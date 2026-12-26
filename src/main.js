@@ -1,9 +1,7 @@
 import "./styles.css";
 import {
-  BRANCH_COLORS,
   asText,
   buildArchiveIndex,
-  getBranchKey,
   normalizeText,
   shortPlace,
   validStatus,
@@ -223,7 +221,7 @@ async function startArchive() {
 
       for (const { id } of scored.slice(0, 30)) {
         const p = archive.people[id];
-        const branchKey = getBranchKey(p);
+        const branchKey = archive.getBranchKey(p);
         const btn = el("button", "search-item");
         btn.type = "button";
         btn.role = "option";
@@ -231,7 +229,7 @@ async function startArchive() {
         const mainCol = el("div", "search-item-main");
         const nameLine = el("div", "search-item-name");
         const dot = el("span", "branch-dot");
-        dot.style.background = (BRANCH_COLORS[branchKey] || BRANCH_COLORS.Direct).accent;
+        dot.style.background = archive.getBranchColor(p).accent;
         nameLine.append(dot, document.createTextNode(p.name));
         mainCol.append(nameLine);
 

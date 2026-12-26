@@ -7,16 +7,41 @@ const el = (tag, cls, txt) => {
   return node;
 };
 
-const QUICK_TOPICS = [
-  { key: "all", label: "All leads" },
-  { key: "eckert", label: "Eckert" },
-  { key: "walsh", label: "Walsh" },
-  { key: "fry", label: "Fry" },
-  { key: "clark", label: "Clark / Hall" },
-  { key: "dna", label: "DNA" },
-  { key: "swiss", label: "Switzerland / Palatinate" },
-  { key: "ireland", label: "Ireland" },
+const STOP_SURNAMES = new Set([
+  "unknown",
+  "unidentified",
+  "wife",
+  "husband",
+  "mother",
+  "father",
+  "mrs",
+  "mr",
+  "jr",
+  "sr",
+  "nee",
+  "born",
+  "von",
+  "van",
+  "der",
+  "den",
+]);
+
+const RECORD_THEMES = [
+  { key: "theme:dna", label: "DNA", regex: /\b(dna|y-dna|mtdna|haplogroup)\b/ },
+  { key: "theme:census", label: "Census", regex: /\bcensus\b/ },
+  { key: "theme:obituary", label: "Obituary", regex: /\bobituar/ },
+  { key: "theme:immigration", label: "Immigration", regex: /\b(immigra|manifest|passenger|ship|emigra|naturaliz)/ },
 ];
+
+function extractSurnamesFromName(name) {
+  const clean = normalizeText(name)
+    .replace(/\([^)]*\)/g, " ")
+    .replace(/[^a-z\s-]/g, " ")
+    .trim();
+  const parts = clean.split(/\s+/).filter((w) => w.length >= 3 && !STOP_SURNAMES.has(w));
+  const last = parts.at(-1);
+  return last ? [last] : [];
+}
 
 export function initLeads(archive, { onOpenLightbox }) {
   const leads = archive.leads || [];
@@ -28,49 +53,92 @@ export function initLeads(archive, { onOpenLightbox }) {
 
   countBadge.textContent = String(leads.length);
 
-  let activeTopic = "all";
+  // Precompute normalized search blob for each lead
+  const leadDocs = leads.map((lead) => ({
+    lead,
+    blob: normalizeText(
+      `${lead.title} ${lead.note} ${(lead.sources || []).map((s) => s?.label || s?.title || "").join(" ")}`
+    ),
+  }));
+
+  // Build topic filters 100% dynamically from discovered branches + record themes present in leads
+  const topics = [{ key: "all", label: "All leads", match: () => true }];
+
+  for (const b of archive.branches || []) {
+    const label = (b.label || archive.people[b.id]?.name || "").replace(/\s+branch$/i, "").trim();
+    if (!label) continue;
+    const subtreeIds = archive.getSubtreeIds(b.id);
+    const terms = new Set([normalizeText(label)]);
+    // Collect actual surnames appearing in this branch's subtree so branch filters catch collateral leads automatically
+    const surnameCounts = new Map();
+    for (const pid of subtreeIds) {
+      for (const s of extractSurnamesFromName(archive.people[pid]?.name)) {
+        surnameCounts.set(s, (surnameCounts.get(s) || 0) + 1);
+      }
+    }
+    // Include surnames that appear in this branch (prioritizing top surnames to avoid accidental false positives)
+    for (const [s] of [...surnameCounts.entries()].sort((a, z) => z[1] - a[1]).slice(0, 14)) {
+      terms.add(s);
+    }
+    const escaped = [...terms].filter((t) => t.length >= 3).map((t) => t.replace(/[.*+?^${}()|[\]\\]/g, "\\$&"));
+    if (!escaped.length) continue;
+    const re = new RegExp(`\\b(${escaped.join("|")})\\b`);
+    const matchCount = leadDocs.filter((d) => re.test(d.blob)).length;
+    if (matchCount > 0) {
+      topics.push({
+        key: `branch:${b.id}`,
+        label,
+        color: archive.getBranchColor(archive.people[b.id]).accent,
+        match: (doc) => re.test(doc.blob),
+      });
+    }
+  }
+
+  for (const theme of RECORD_THEMES) {
+    const count = leadDocs.filter((d) => theme.regex.test(d.blob)).length;
+    if (count >= 2) {
+      topics.push({
+        key: theme.key,
+        label: theme.label,
+        match: (doc) => theme.regex.test(doc.blob),
+      });
+    }
+  }
+
+  let activeTopicKey = "all";
   let query = "";
 
-  // Build quick topic filter chips
   chipsEl.replaceChildren();
-  for (const topic of QUICK_TOPICS) {
-    const btn = el("button", "", topic.label);
+  for (const topic of topics) {
+    const btn = el("button", "");
     btn.type = "button";
     btn.dataset.topic = topic.key;
-    btn.setAttribute("aria-pressed", String(topic.key === activeTopic));
+    btn.setAttribute("aria-pressed", String(topic.key === activeTopicKey));
+    if (topic.color) {
+      const dot = el("span", "branch-dot");
+      dot.style.background = topic.color;
+      btn.append(dot);
+    }
+    btn.append(document.createTextNode(topic.label));
     btn.addEventListener("click", () => {
-      activeTopic = topic.key;
+      activeTopicKey = topic.key;
       for (const b of chipsEl.querySelectorAll("button")) {
-        b.setAttribute("aria-pressed", String(b.dataset.topic === activeTopic));
+        b.setAttribute("aria-pressed", String(b.dataset.topic === activeTopicKey));
       }
       render();
     });
     chipsEl.append(btn);
   }
 
-  function matchesTopic(lead, topic) {
-    if (topic === "all") return true;
-    const blob = normalizeText(`${lead.title} ${lead.note}`);
-    if (topic === "eckert") return /\b(eckert|eckard|egger|eby|royer|deppen|brubaker|keath)\b/.test(blob);
-    if (topic === "walsh") return /\b(walsh|flanagan|keim|rychly|simmons|gable)\b/.test(blob);
-    if (topic === "fry") return /\b(fry|leisey|zinn|wise|snyder|rice)\b/.test(blob);
-    if (topic === "clark") return /\b(clark|hall|heine|green|mckeever|bachman)\b/.test(blob);
-    if (topic === "dna") return /\b(dna|y-dna|haplogroup)\b/.test(blob);
-    if (topic === "swiss") return /\b(swiss|switzerland|palatinate|pfalz|bern|zurich|sumiswald|baden|hesse|wurttemberg|germany)\b/.test(blob);
-    if (topic === "ireland") return /\b(ireland|irish|galway)\b/.test(blob);
-    return true;
-  }
-
   function render() {
     listEl.replaceChildren();
-    const q = normalizeText(query);
-    const filtered = leads.filter((lead) => {
-      if (!matchesTopic(lead, activeTopic)) return false;
-      if (!q) return true;
-      const hay = normalizeText(
-        `${lead.title} ${lead.note} ${(lead.sources || []).map((s) => s.label || s.title || "").join(" ")}`
-      );
-      return hay.includes(q);
+    const activeTopic = topics.find((t) => t.key === activeTopicKey) || topics[0];
+    const tokens = normalizeText(query).split(/\s+/).filter(Boolean);
+
+    const filtered = leadDocs.filter((doc) => {
+      if (!activeTopic.match(doc)) return false;
+      if (tokens.length && !tokens.every((t) => doc.blob.includes(t))) return false;
+      return true;
     });
 
     showingEl.textContent =
@@ -83,7 +151,7 @@ export function initLeads(archive, { onOpenLightbox }) {
       return;
     }
 
-    for (const lead of filtered) {
+    for (const { lead } of filtered) {
       const card = el("article", "lead-card");
       const top = el("div", "lead-card-top");
       top.append(el("span", "badge provisional", "Research lead"));

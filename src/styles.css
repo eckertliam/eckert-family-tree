@@ -1,5 +1,5 @@
 /* ==========================================================================
-   Eckert–Walsh–Clark–Fry Family Archive — Warm Archival Atlas Design System
+   Family Archive — Warm Archival Atlas Design System
    ========================================================================== */
 
 :root {
@@ -29,12 +29,8 @@
   --pine-600: #2d634c;
   --pine-tint: #e4efe8;
 
-  /* 4-Branch Heritage Palette */
-  --branch-eckert: #2a634b;
-  --branch-walsh: #a56628;
-  --branch-clark: #3b5978;
-  --branch-fry: #934743;
-  --branch-direct: #143027;
+  /* Default fallback accent (dynamic per-branch colors are set inline from data.js) */
+  --branch-default: #2a634b;
 
   /* Confidence Semantics */
   --conf-confirmed-fg: #1d583b;
@@ -1108,7 +1104,7 @@ a:hover {
   top: 0;
   bottom: 0;
   width: 4px;
-  background: var(--node-accent, var(--branch-eckert));
+  background: var(--node-accent, var(--branch-default));
 }
 
 .graph-person:hover {

@@ -159,35 +159,20 @@
       <div class="canvas-area">
         <div class="canvas-top-dock" id="mapTopDock">
           <div class="floating-bar map-regions-bar" role="toolbar" aria-label="Region quick jump">
-            <div class="pill-group" id="mapRegionButtons" aria-label="Map regions">
-              <button type="button" data-map-region="transatlantic" aria-pressed="true">Transatlantic</button>
-              <button type="button" data-map-region="pennsylvania" aria-pressed="false">Pennsylvania</button>
-              <button type="button" data-map-region="newengland" aria-pressed="false">US &amp; New England</button>
-              <button type="button" data-map-region="centraleurope" aria-pressed="false">Central Europe</button>
-              <button type="button" data-map-region="britishisles" aria-pressed="false">British Isles</button>
-              <button type="button" data-map-region="world" aria-pressed="false">Globe</button>
-            </div>
+            <div class="pill-group" id="mapRegionButtons" aria-label="Map regions"></div>
           </div>
 
           <div class="floating-bar map-filters-bar" role="toolbar" aria-label="Map filters and display options">
             <label class="inline-select">
-              <span class="sr-only">Branch filter</span>
-              <select id="mapBranch" aria-label="Filter map by family branch">
-                <option value="all">All branches</option>
-                <option value="Eckert">Eckert</option>
-                <option value="Walsh">Walsh</option>
-                <option value="Clark">Clark</option>
-                <option value="Fry">Fry</option>
+              <span class="sr-only">Side or branch filter</span>
+              <select id="mapBranch" aria-label="Filter map by side or family branch">
+                <option value="all">Whole family</option>
               </select>
             </label>
             <label class="inline-select">
               <span class="sr-only">Era filter</span>
               <select id="mapEra" aria-label="Filter map by historical era">
                 <option value="all">All eras</option>
-                <option value="pre1700">Before 1700</option>
-                <option value="1700s">1700s</option>
-                <option value="1800s">1800s</option>
-                <option value="1900s">1900s+</option>
               </select>
             </label>
             <label class="inline-select">

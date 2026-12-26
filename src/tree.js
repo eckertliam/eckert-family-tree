@@ -1,12 +1,9 @@
 import {
-  BRANCH_COLORS,
   STATUS_HELP,
   STATUS_ORDER,
   STATUS_TITLE,
   asText,
   classifySource,
-  getBranchColor,
-  getBranchKey,
   relationshipLabel,
   resolveSourcePreview,
   shortPlace,
@@ -30,7 +27,18 @@ const el = (tag, cls, txt) => {
 };
 
 export function initTree(archive, { onShowOnMap, onMapBranch, onOpenLightbox, onDrawerBackdrop }) {
-  const { people, root, parentsOf, childrenOf, paths, depths, countAncestors, personPlace } = archive;
+  const {
+    people,
+    root,
+    parentsOf,
+    childrenOf,
+    paths,
+    depths,
+    countAncestors,
+    personPlace,
+    getBranchKey,
+    getBranchColor,
+  } = archive;
   const viewport = document.getElementById("treeViewport");
   const topDock = document.getElementById("treeTopDock");
   const genRuler = document.getElementById("treeGenRuler");
@@ -82,16 +90,16 @@ export function initTree(archive, { onShowOnMap, onMapBranch, onOpenLightbox, on
     return parentsOf(id).filter(statusAllowed);
   }
 
-  // Branch quick-focus buttons
+  // Branch quick-focus buttons (100% dynamic from archive.branches)
   function buildBranchBar() {
     branchBar.replaceChildren();
     const shortcuts = archive.branches.filter((b) => people[b.id]);
     const items = [
-      { id: root, label: "Whole tree", branch: "Direct" },
+      { id: root, label: "Whole tree", color: getBranchColor("Direct").accent },
       ...shortcuts.map((b) => ({
         id: b.id,
         label: (b.label || people[b.id].name).replace(/\s+branch$/i, ""),
-        branch: getBranchKey(people[b.id]),
+        color: getBranchColor(people[b.id]).accent,
       })),
     ];
     for (const item of items) {
@@ -100,7 +108,7 @@ export function initTree(archive, { onShowOnMap, onMapBranch, onOpenLightbox, on
       btn.dataset.focus = item.id;
       btn.setAttribute("aria-pressed", String(item.id === state.focus));
       const dot = el("span", "branch-dot");
-      dot.style.background = (BRANCH_COLORS[item.branch] || BRANCH_COLORS.Direct).accent;
+      dot.style.background = item.color;
       btn.append(dot, document.createTextNode(item.label));
       btn.addEventListener("click", () => {
         if (item.id === root) resetToRoot();

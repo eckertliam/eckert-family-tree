@@ -1,23 +1,8 @@
 import maplibregl from "maplibre-gl";
 import "maplibre-gl/dist/maplibre-gl.css";
-import {
-  BRANCH_COLORS,
-  STATUS_ORDER,
-  STATUS_TITLE,
-  asText,
-  resolveSourcePreview,
-} from "./data.js";
+import { STATUS_ORDER, STATUS_TITLE, asText, resolveSourcePreview } from "./data.js";
 
 const STYLE_URL = "https://tiles.openfreemap.org/styles/positron";
-
-const REGIONS = {
-  transatlantic: { center: [-36, 46], zoom: 2.65, pitch: 0, label: "Transatlantic" },
-  pennsylvania: { center: [-76.35, 40.35], zoom: 7.4, pitch: 0, label: "Pennsylvania" },
-  newengland: { center: [-75.5, 41.3], zoom: 5.1, pitch: 0, label: "US & New England" },
-  centraleurope: { center: [8.4, 48.6], zoom: 5.8, pitch: 0, label: "Central Europe" },
-  britishisles: { center: [-3.8, 53.2], zoom: 5.3, pitch: 0, label: "British Isles" },
-  world: { center: [-28, 38], zoom: 1.65, pitch: 0, globe: true, label: "Globe" },
-};
 
 const el = (tag, cls, txt) => {
   const node = document.createElement(tag);
@@ -36,7 +21,7 @@ function countsOf(entries) {
   return c;
 }
 
-// Interpolate a smooth curved arc between two [lon, lat] points (geodesic-like visual bow)
+// Interpolate a smooth curved arc between two [lon, lat] points
 function makeArcCoords(from, to, steps = 28) {
   const [lon1, lat1] = from;
   const [lon2, lat2] = to;
@@ -54,7 +39,7 @@ function makeArcCoords(from, to, steps = 28) {
   return coords;
 }
 
-// Angular distance in degrees between two [lon, lat] points (used for 3D globe front-hemisphere check)
+// Angular distance in degrees between two [lon, lat] points (3D globe front-hemisphere check)
 function angularDistDeg(lon1, lat1, lon2, lat2) {
   const rad = Math.PI / 180;
   const p1 = lat1 * rad;
@@ -67,7 +52,22 @@ function angularDistDeg(lon1, lat1, lon2, lat2) {
   return Math.acos(cos) / rad;
 }
 
-// Transform the free OpenFreeMap vector style into a serene, uncluttered archival historical atlas
+// Compute weighted geographic centroid of a set of placeGroups
+function centroidOf(groups) {
+  if (!groups.length) return [-20, 40];
+  let lonSum = 0;
+  let latSum = 0;
+  let wSum = 0;
+  for (const g of groups) {
+    const w = Math.max(1, g.entries?.length || 1);
+    lonSum += g.lon * w;
+    latSum += g.lat * w;
+    wSum += w;
+  }
+  return [lonSum / wSum, latSum / wSum];
+}
+
+// Transform OpenFreeMap vector style into a serene, uncluttered archival historical atlas
 function applyArchivalAtlasStyle(map) {
   const style = map.getStyle();
   if (!style?.layers) return;
@@ -76,7 +76,7 @@ function applyArchivalAtlasStyle(map) {
     const id = layer.id.toLowerCase();
     const type = layer.type;
 
-    // Strip street-level clutter: roads, highways, rails, buildings, POIs, aeroways, bridges
+    // Strip street-level clutter so the map stays calm and readable as a historical atlas
     if (
       /road|highway|motorway|trunk|street|path|rail|tunnel|bridge|aeroway|airport|building|housenumber|poi|transit|ferry|oneway/.test(
         id
@@ -88,7 +88,6 @@ function applyArchivalAtlasStyle(map) {
       continue;
     }
 
-    // Background -> warm archival parchment
     if (type === "background") {
       try {
         map.setPaintProperty(layer.id, "background-color", "#f2ede1");
@@ -96,7 +95,6 @@ function applyArchivalAtlasStyle(map) {
       continue;
     }
 
-    // Water bodies -> serene coastal mineral slate-teal
     if (id.includes("water") && type === "fill") {
       try {
         map.setPaintProperty(layer.id, "fill-color", "#c9dad8");
@@ -112,16 +110,18 @@ function applyArchivalAtlasStyle(map) {
       continue;
     }
 
-    // Parks, woodland, landcover -> subtle warm sage washes
     if (/park|wood|forest|grass|landcover|landuse|glacier|ice/.test(id) && type === "fill") {
       try {
-        map.setPaintProperty(layer.id, "fill-color", id.includes("ice") || id.includes("glacier") ? "#f7f5ef" : "#e7ebd9");
+        map.setPaintProperty(
+          layer.id,
+          "fill-color",
+          id.includes("ice") || id.includes("glacier") ? "#f7f5ef" : "#e7ebd9"
+        );
         map.setPaintProperty(layer.id, "fill-opacity", 0.55);
       } catch {}
       continue;
     }
 
-    // Country and state borders -> refined engraved cartographic hairlines
     if (/boundary|border|admin/.test(id) && type === "line") {
       try {
         const isCountry = /country|2/.test(id);
@@ -131,7 +131,6 @@ function applyArchivalAtlasStyle(map) {
       continue;
     }
 
-    // Typography -> warm deep pine ink with warm cream halo, keep only clean geographic labels
     if (type === "symbol") {
       if (/water|ocean|sea/.test(id)) {
         try {
@@ -154,7 +153,19 @@ function applyArchivalAtlasStyle(map) {
 }
 
 export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdrop }) {
-  const { people, root, parentsOf, branches, placeGroups, unmapped, lineageArcs, personPlace, getSubtreeIds } = archive;
+  const {
+    people,
+    root,
+    parentsOf,
+    branches,
+    placeGroups,
+    unmapped,
+    lineageArcs,
+    personPlace,
+    getSubtreeIds,
+    availableEras,
+  } = archive;
+
   const container = document.getElementById("mapCanvas");
   const drawer = document.getElementById("mapDrawer");
   const reopenBtn = document.getElementById("mapDrawerOpenBtn");
@@ -163,84 +174,139 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
   const arcsToggleBtn = document.getElementById("mapArcsToggle");
   const projToggleBtn = document.getElementById("mapProjectionToggle");
   const branchSelect = document.getElementById("mapBranch");
+  const eraSelect = document.getElementById("mapEra");
+  const regionButtonsEl = document.getElementById("mapRegionButtons");
 
   unplacedCountEl.textContent = String(unmapped.length);
   if (!unmapped.length) document.getElementById("mapUnplacedBtn").hidden = true;
 
-  // Build dynamic Side / Branch of tree options directly from family.json hierarchy
-  const presetSubtrees = new Map();
+  // Populate Era selector dynamically from actual centuries present in family.json
+  function buildEraOptions() {
+    eraSelect.replaceChildren();
+    const allOpt = document.createElement("option");
+    allOpt.value = "all";
+    allOpt.textContent = "All eras";
+    eraSelect.append(allOpt);
+    for (const era of availableEras) {
+      const opt = document.createElement("option");
+      opt.value = era;
+      opt.textContent = era;
+      eraSelect.append(opt);
+    }
+  }
+  buildEraOptions();
+
+  // Populate Side / Subtree selector dynamically from root's parents, grandparents, and archive.branches
   function buildBranchOptions(customAnchorId = null) {
     branchSelect.replaceChildren();
-    presetSubtrees.clear();
+    const seenIds = new Set();
 
-    const addOpt = (value, label) => {
+    const addOption = (parentEl, value, label) => {
       const opt = document.createElement("option");
       opt.value = value;
       opt.textContent = label;
-      branchSelect.append(opt);
-      presetSubtrees.set(value, label);
+      parentEl.append(opt);
+      seenIds.add(value);
     };
 
-    addOpt("all", "Whole family");
+    addOption(branchSelect, "all", "Whole family");
 
-    // Parent sides (e.g. Liam's side, Kristina's side)
+    // Parent sides (e.g. paternal / maternal sides)
     const rootParents = parentsOf(root);
     if (rootParents.length) {
       const sideGroup = document.createElement("optgroup");
       sideGroup.label = "Side of tree";
       for (const pid of rootParents) {
         const firstName = asText(people[pid]?.name).split(/\s+/)[0] || people[pid]?.name;
-        const opt = document.createElement("option");
-        opt.value = pid;
-        opt.textContent = `${firstName}’s side`;
-        sideGroup.append(opt);
-        presetSubtrees.set(pid, opt.textContent);
+        addOption(sideGroup, pid, `${firstName}’s side`);
       }
       branchSelect.append(sideGroup);
     }
 
-    // Grandparent branches (Eckert, Walsh, Clark, Fry)
-    const validBranches = (branches || []).filter((b) => people[b.id]);
+    // Grandparent lines that aren't already in branches
+    const branchIdSet = new Set((branches || []).map((b) => b.id));
+    const grandparents = rootParents
+      .flatMap((pid) => parentsOf(pid))
+      .filter((gid) => !seenIds.has(gid) && !branchIdSet.has(gid) && parentsOf(gid).length > 0);
+    if (grandparents.length) {
+      const gpGroup = document.createElement("optgroup");
+      gpGroup.label = "Grandparent line";
+      for (const gid of grandparents) {
+        const name = asText(people[gid]?.name).split(/\s+/)[0] || people[gid]?.name;
+        addOption(gpGroup, gid, `${name}’s side`);
+      }
+      branchSelect.append(gpGroup);
+    }
+
+    // Declared / inferred family branches
+    const validBranches = (branches || []).filter((b) => people[b.id] && !seenIds.has(b.id));
     if (validBranches.length) {
       const brGroup = document.createElement("optgroup");
       brGroup.label = "Family branch";
       for (const b of validBranches) {
-        const opt = document.createElement("option");
-        opt.value = b.id;
-        opt.textContent = b.label || `${people[b.id].name} branch`;
-        brGroup.append(opt);
-        presetSubtrees.set(b.id, opt.textContent);
+        addOption(brGroup, b.id, b.label || `${people[b.id].name} branch`);
       }
       branchSelect.append(brGroup);
     }
 
-    // Custom ancestor subtree when triggered from a specific person's profile
-    if (customAnchorId && people[customAnchorId] && !presetSubtrees.has(customAnchorId)) {
+    // Custom ancestor subtree triggered from any profile in the Pedigree tree
+    if (customAnchorId && people[customAnchorId] && !seenIds.has(customAnchorId)) {
       const customGroup = document.createElement("optgroup");
       customGroup.label = "Selected lineage";
-      const opt = document.createElement("option");
-      opt.value = customAnchorId;
-      opt.textContent = `${people[customAnchorId].name}’s ancestors`;
-      customGroup.append(opt);
+      addOption(customGroup, customAnchorId, `${people[customAnchorId].name}’s ancestors`);
       branchSelect.append(customGroup);
-      presetSubtrees.set(customAnchorId, opt.textContent);
     }
   }
   buildBranchOptions();
 
+  // Group any list of placeGroups by their data-derived geographic region/country/state
+  function summarizeRegions(groups) {
+    const byRegion = new Map();
+    for (const g of groups) {
+      const key = g.region || "Other";
+      if (!byRegion.has(key)) byRegion.set(key, { key, label: key, count: 0, groups: [] });
+      const bucket = byRegion.get(key);
+      bucket.count += g.entries.length;
+      bucket.groups.push(g);
+    }
+    return [...byRegion.values()].sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
+  }
+
+  // Build top region quick-jump buttons dynamically from the top regions present in the dataset
+  const topRegions = summarizeRegions(placeGroups).slice(0, 4);
+
+  function buildRegionButtons() {
+    regionButtonsEl.replaceChildren();
+    const items = [
+      { key: "all", label: "All places" },
+      ...topRegions.map((r) => ({ key: `region:${r.key}`, label: r.label })),
+      { key: "globe", label: "Globe" },
+    ];
+    for (const item of items) {
+      const btn = el("button", "", item.label);
+      btn.type = "button";
+      btn.dataset.mapRegion = item.key;
+      btn.setAttribute("aria-pressed", String(item.key === state.currentRegion));
+      btn.addEventListener("click", () => focusRegionKey(item.key));
+      regionButtonsEl.append(btn);
+    }
+  }
+
   const state = {
-    subtreeAnchor: "all", // "all" or any person ID
+    subtreeAnchor: "all",
     era: "all",
     confidence: "all",
     showArcs: true,
     isGlobe: false,
-    currentRegion: "transatlantic",
+    currentRegion: "all",
     selectedGroups: [],
     showingUnmapped: false,
     drawerOpen: true,
     initialized: false,
     usingFallback: false,
   };
+
+  buildRegionButtons();
 
   let map = null;
   let styleReady = false;
@@ -306,7 +372,7 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
 
   function setRegionPressed(regionKey) {
     state.currentRegion = regionKey;
-    for (const btn of document.querySelectorAll("[data-map-region]")) {
+    for (const btn of regionButtonsEl.querySelectorAll("[data-map-region]")) {
       btn.setAttribute("aria-pressed", String(btn.dataset.mapRegion === regionKey));
     }
   }
@@ -316,11 +382,12 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
   // =========================================================================
   function initWebGLMap() {
     try {
+      const initialCenter = centroidOf(placeGroups);
       map = new maplibregl.Map({
         container,
         style: STYLE_URL,
-        center: REGIONS.transatlantic.center,
-        zoom: REGIONS.transatlantic.zoom,
+        center: initialCenter,
+        zoom: 2.3,
         minZoom: 1.2,
         maxZoom: 9.5,
         pitchWithRotate: false,
@@ -344,24 +411,22 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
         }
         setupArcLayers();
         refreshData();
+        // Frame all mapped places cleanly on first load
+        const active = getActiveGroups();
+        if (active.length) fitGroupsImmediate(active);
       });
 
       map.on("error", (e) => {
-        // If initial style fails completely (e.g. offline), swap to offline SVG fallback
         if (!styleReady && !state.usingFallback && e?.error) {
           console.warn("MapLibre tile style failed, falling back to local atlas:", e.error);
           activateFallbackMap();
         }
       });
 
-      map.on("move", () => {
-        renderClusters();
-      });
-
+      map.on("move", () => renderClusters());
       map.on("dragstart", () => setRegionPressed(""));
       map.on("wheel", () => setRegionPressed(""));
 
-      // If style hasn't loaded after 6 seconds (e.g. offline sandbox), switch seamlessly to fallback
       setTimeout(() => {
         if (!styleReady && !state.usingFallback) {
           activateFallbackMap();
@@ -374,15 +439,13 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
   }
 
   function setupArcLayers() {
-    if (!map || !styleReady) return;
-    if (map.getSource("lineage-arcs")) return;
+    if (!map || !styleReady || map.getSource("lineage-arcs")) return;
 
     map.addSource("lineage-arcs", {
       type: "geojson",
       data: { type: "FeatureCollection", features: [] },
     });
 
-    // Soft solid arcs for confirmed & supported lineages
     map.addLayer({
       id: "lineage-arcs-solid",
       type: "line",
@@ -396,7 +459,6 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
       },
     });
 
-    // Delicate dashed arcs for provisional lineages
     map.addLayer({
       id: "lineage-arcs-provisional",
       type: "line",
@@ -421,7 +483,7 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
       return {
         type: "Feature",
         properties: {
-          color: (BRANCH_COLORS[arc.branch] || BRANCH_COLORS.Direct).accent,
+          color: arc.color,
           status: arc.status,
           highlighted: hi,
         },
@@ -460,7 +522,6 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
     const margin = 40;
 
     for (const g of active) {
-      // Avoid rendering markers on the hidden back hemisphere of the 3D globe
       if (state.isGlobe && angularDistDeg(center.lng, center.lat, g.lon, g.lat) > 84) {
         continue;
       }
@@ -508,7 +569,6 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
     const used = Object.keys(counts).filter((k) => counts[k] > 0);
     const styleCls = used.length === 1 ? used[0] : "mixed";
 
-    // Proportional diameter based on ancestor count (30px to 48px)
     const size = Math.round(Math.min(48, Math.max(30, 26 + Math.sqrt(entries.length) * 3.1)));
     const btn = el("button", `atlas-marker ${styleCls}`);
     btn.type = "button";
@@ -532,7 +592,6 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
 
     btn.setAttribute("aria-label", `${title}, ${plural(entries.length, "ancestor")}`);
 
-    // Hover preview popup on desktop
     if (!state.usingFallback && hoverPopup) {
       btn.addEventListener("mouseenter", () => {
         if (isMobile()) return;
@@ -567,29 +626,25 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
     renderDrawer();
   }
 
-  // Camera Navigation
-  function flyToRegion(regionKey) {
-    const r = REGIONS[regionKey];
-    if (!r) return;
-    setRegionPressed(regionKey);
-
-    if (state.usingFallback) {
-      fallbackCtrl?.focusRegion(regionKey);
-      return;
-    }
-
-    if (r.globe && !state.isGlobe) {
-      setGlobeMode(true);
-    }
-    map?.flyTo({
-      center: r.center,
-      zoom: r.zoom,
-      duration: 900,
-      essential: true,
-    });
+  // Dynamic Camera Framing
+  function getMapPadding() {
+    const dockH = document.getElementById("mapTopDock")?.getBoundingClientRect().height || 92;
+    return { top: Math.round(dockH + 34), bottom: 78, left: 56, right: 56 };
   }
 
-  function flyToGroups(groups) {
+  function fitGroupsImmediate(groups) {
+    if (!groups.length || !map) return;
+    if (groups.length === 1) {
+      const g = groups[0];
+      map.jumpTo({ center: [g.lon, g.lat], zoom: ["Country", "State", "Region"].includes(g.precision) ? 5.2 : 7.2 });
+      return;
+    }
+    const bounds = new maplibregl.LngLatBounds();
+    for (const g of groups) bounds.extend([g.lon, g.lat]);
+    map.fitBounds(bounds, { padding: getMapPadding(), maxZoom: 8.0, duration: 0 });
+  }
+
+  function flyToGroups(groups, maxZoom = 8.0) {
     if (!groups.length) return;
     if (state.usingFallback) {
       fallbackCtrl?.fitGroups(groups);
@@ -600,16 +655,42 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
       const broad = ["Country", "State", "Region"].includes(g.precision);
       map?.flyTo({
         center: [g.lon, g.lat],
-        zoom: broad ? 5.6 : 7.8,
-        duration: 850,
+        zoom: broad ? 5.5 : Math.min(maxZoom, 7.6),
+        duration: 820,
         essential: true,
       });
     } else {
       const bounds = new maplibregl.LngLatBounds();
       for (const g of groups) bounds.extend([g.lon, g.lat]);
-      map?.fitBounds(bounds, { padding: 80, maxZoom: 8.2, duration: 850 });
+      map?.fitBounds(bounds, { padding: getMapPadding(), maxZoom, duration: 850 });
     }
-    setRegionPressed("");
+  }
+
+  function focusRegionKey(regionKey) {
+    setRegionPressed(regionKey);
+    const active = getActiveGroups();
+
+    if (regionKey === "globe") {
+      if (!state.usingFallback) {
+        setGlobeMode(true);
+        map?.flyTo({ center: centroidOf(active.length ? active : placeGroups), zoom: 1.75, duration: 900, essential: true });
+      } else {
+        fallbackCtrl?.fitGroups(placeGroups);
+      }
+      return;
+    }
+
+    if (regionKey === "all") {
+      flyToGroups(active.length ? active : placeGroups, 7.2);
+      return;
+    }
+
+    if (regionKey.startsWith("region:")) {
+      const targetRegion = regionKey.slice("region:".length);
+      const matching = active.filter((g) => g.region === targetRegion);
+      const fallbackMatching = placeGroups.filter((g) => g.region === targetRegion);
+      flyToGroups(matching.length ? matching : fallbackMatching, 7.6);
+    }
   }
 
   function setGlobeMode(enabled) {
@@ -644,7 +725,11 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
 
     const header = el("div", "drawer-header");
     header.append(
-      el("div", "drawer-kicker", state.showingUnmapped ? "Unmapped records" : state.selectedGroups.length ? "Selected locality" : "Origins Atlas")
+      el(
+        "div",
+        "drawer-kicker",
+        state.showingUnmapped ? "Unmapped records" : state.selectedGroups.length ? "Selected locality" : "Origins Atlas"
+      )
     );
     const closeBtn = el("button", "drawer-close-btn", "×");
     closeBtn.type = "button";
@@ -655,8 +740,10 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
 
     // 1. Unmapped Ancestors list
     if (state.showingUnmapped) {
+      const allowedSet = getAllowedSubtreeSet();
+      const filteredUnmapped = unmapped.filter((e) => entryAllowed(e, allowedSet));
       drawer.append(
-        el("h2", "profile-name", `Unmapped (${unmapped.length})`),
+        el("h2", "profile-name", `Unmapped (${filteredUnmapped.length})`),
         el("p", "drawer-muted", "Ancestors with unknown or ambiguous places aren’t assigned arbitrary pins.")
       );
       const backBtn = el("button", "btn-secondary", "← Back to overview");
@@ -669,7 +756,7 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
       drawer.append(backBtn);
 
       const list = el("div", "");
-      for (const entry of unmapped) {
+      for (const entry of filteredUnmapped) {
         const row = el("div", "unmapped-item");
         const left = el("div", "");
         const btn = el("button", "text-action-btn", entry.p.name);
@@ -684,13 +771,14 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
       return;
     }
 
-    // 2. Default Atlas Overview
+    // 2. Dynamic Atlas Overview
     if (!state.selectedGroups.length) {
       const active = getActiveGroups();
       const total = active.reduce((sum, g) => sum + g.entries.length, 0);
+      const scopeLabel = branchSelect.selectedOptions?.[0]?.textContent || "Whole family";
 
       drawer.append(
-        el("h2", "profile-name", "Where everyone came from"),
+        el("h2", "profile-name", state.subtreeAnchor === "all" ? "Where everyone came from" : scopeLabel),
         el(
           "p",
           "drawer-muted",
@@ -698,27 +786,25 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
         )
       );
 
-      const regList = el("div", "region-summary-list");
-      const regionStats = [
-        ["pennsylvania", "Pennsylvania", (g) => g.lon < -74 && g.lon > -81 && g.lat > 39 && g.lat < 42.5],
-        ["newengland", "North America (all)", (g) => g.lon < -45],
-        ["centraleurope", "Central Europe & Alps", (g) => g.lon >= 4 && g.lon <= 26 && g.lat >= 45 && g.lat <= 55],
-        ["britishisles", "British Isles", (g) => g.lon >= -11 && g.lon <= 2 && g.lat >= 49.5 && g.lat <= 60],
-      ];
-      for (const [key, label, pred] of regionStats) {
-        const count = active.filter(pred).reduce((sum, g) => sum + g.entries.length, 0);
-        const btn = el("button", "region-summary-btn", label);
-        btn.type = "button";
-        btn.append(el("span", "region-summary-count", String(count)));
-        btn.addEventListener("click", () => {
-          flyToRegion(key);
-          if (isMobile()) setDrawerOpen(false);
-        });
-        regList.append(btn);
+      // Data-driven region summary list
+      const regions = summarizeRegions(active);
+      if (regions.length) {
+        const regList = el("div", "region-summary-list");
+        for (const r of regions.slice(0, 8)) {
+          const btn = el("button", "region-summary-btn", r.label);
+          btn.type = "button";
+          btn.append(el("span", "region-summary-count", String(r.count)));
+          btn.addEventListener("click", () => {
+            setRegionPressed(`region:${r.key}`);
+            flyToGroups(r.groups, 7.6);
+            if (isMobile()) setDrawerOpen(false);
+          });
+          regList.append(btn);
+        }
+        drawer.append(regList);
       }
-      drawer.append(regList);
 
-      // Top localities list for instant browsing
+      // Top recorded localities list
       const topSec = el("section", "drawer-section");
       topSec.append(el("h3", "", `Top recorded localities (${total} shown)`));
       const topList = el("div", "region-summary-list");
@@ -887,14 +973,6 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
 
     const cam = { x: 0, y: 0, k: 2 };
     const worldPt = (g) => ({ x: g.lon + 180, y: 90 - g.lat });
-    const fbRegions = {
-      transatlantic: { left: 85, right: 205, top: 28, bottom: 68 },
-      pennsylvania: { left: 97, right: 110, top: 45, bottom: 54 },
-      newengland: { left: 90, right: 118, top: 40, bottom: 56 },
-      centraleurope: { left: 178, right: 198, top: 36, bottom: 48 },
-      britishisles: { left: 168, right: 184, top: 30, bottom: 42 },
-      world: { left: 0, right: 360, top: 0, bottom: 180 },
-    };
 
     function fitBox(b) {
       const w = Math.max(1, b.right - b.left);
@@ -903,6 +981,20 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
       cam.x = container.clientWidth / 2 - ((b.left + b.right) / 2) * cam.k;
       cam.y = container.clientHeight / 2 - ((b.top + b.bottom) / 2) * cam.k;
       draw();
+    }
+
+    function fitGroupsFB(gs) {
+      const list = gs.length ? gs : placeGroups;
+      if (!list.length) {
+        fitBox({ left: 0, right: 360, top: 0, bottom: 180 });
+        return;
+      }
+      const pts = list.map(worldPt);
+      const xs = pts.map((p) => p.x);
+      const ys = pts.map((p) => p.y);
+      const padX = Math.max(3, (Math.max(...xs) - Math.min(...xs)) * 0.12);
+      const padY = Math.max(3, (Math.max(...ys) - Math.min(...ys)) * 0.12);
+      fitBox({ left: Math.min(...xs) - padX, right: Math.max(...xs) + padX, top: Math.min(...ys) - padY, bottom: Math.max(...ys) + padY });
     }
 
     function draw() {
@@ -974,13 +1066,7 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
 
     fallbackCtrl = {
       draw,
-      focusRegion: (k) => fitBox(fbRegions[k] || fbRegions.transatlantic),
-      fitGroups: (gs) => {
-        const pts = gs.map(worldPt);
-        const xs = pts.map((p) => p.x);
-        const ys = pts.map((p) => p.y);
-        fitBox({ left: Math.min(...xs) - 2, right: Math.max(...xs) + 2, top: Math.min(...ys) - 2, bottom: Math.max(...ys) + 2 });
-      },
+      fitGroups: fitGroupsFB,
       zoomBy: (f) => {
         const mx = container.clientWidth / 2;
         const my = container.clientHeight / 2;
@@ -994,30 +1080,23 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
       },
     };
 
-    fitBox(fbRegions.transatlantic);
+    fitGroupsFB(placeGroups);
     renderDrawer();
   }
 
   // =========================================================================
   // Control Bindings
   // =========================================================================
-  for (const btn of document.querySelectorAll("[data-map-region]")) {
-    btn.addEventListener("click", () => flyToRegion(btn.dataset.mapRegion));
-  }
-
   branchSelect.addEventListener("change", (e) => {
     state.subtreeAnchor = e.target.value;
     state.selectedGroups = [];
     refreshData();
     const active = getActiveGroups();
-    if (state.subtreeAnchor !== "all" && active.length) {
-      flyToGroups(active);
-    } else {
-      flyToRegion("transatlantic");
-    }
+    setRegionPressed("all");
+    if (active.length) flyToGroups(active, 7.4);
   });
 
-  document.getElementById("mapEra").addEventListener("change", (e) => {
+  eraSelect.addEventListener("change", (e) => {
     state.era = e.target.value;
     state.selectedGroups = [];
     refreshData();
@@ -1038,7 +1117,7 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
   projToggleBtn.addEventListener("click", () => {
     setGlobeMode(!state.isGlobe);
     if (state.isGlobe && map && map.getZoom() > 3.2) {
-      map.flyTo({ center: [-30, 42], zoom: 1.9, duration: 800 });
+      map.flyTo({ center: centroidOf(getActiveGroups()), zoom: 1.85, duration: 800 });
     }
   });
 
@@ -1058,7 +1137,7 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
     else map?.zoomOut({ duration: 260 });
   });
 
-  document.getElementById("mapFit").addEventListener("click", () => flyToRegion("transatlantic"));
+  document.getElementById("mapFit").addEventListener("click", () => focusRegionKey("all"));
 
   function ensureInitialized() {
     if (state.initialized) {
@@ -1085,7 +1164,7 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
       state.confidence = "all";
       buildBranchOptions();
       branchSelect.value = "all";
-      document.getElementById("mapEra").value = "all";
+      eraSelect.value = "all";
       document.getElementById("mapConfidence").value = "all";
     }
     const active = getActiveGroups();
@@ -1105,9 +1184,10 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
     state.selectedGroups = [];
     state.showingUnmapped = false;
     refreshData();
+    setRegionPressed("all");
     const active = getActiveGroups();
     if (active.length) {
-      setTimeout(() => flyToGroups(active), styleReady ? 60 : 500);
+      setTimeout(() => flyToGroups(active, 7.4), styleReady ? 60 : 500);
     }
     setDrawerOpen(true);
   }

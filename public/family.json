@@ -2575,12 +2575,16 @@
       "years": "1801–1875",
       "place": "Brickerville, PA",
       "parents": [],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. The county unrecorded-deed index includes a release dated 11 Apr 1876, grantor and grantee both indexed Samuel Beck, deed 2465. The timing is interesting but the parties and connection to this Samuel are not yet established.",
       "status": "supported",
       "sources": [
         {
           "label": "Family memorial and linked records",
           "url": "https://www.findagrave.com/memorial/95878126/samuel-beck"
+        },
+        {
+          "label": "Lancaster County original unrecorded-deed index, grantors p5",
+          "url": "https://co.lancaster.pa.us/DocumentCenter/View/12164/Unrecorded-Deed-Index-Grantor#page=5"
         }
       ],
       "branch": "Eckert"
@@ -5995,7 +5999,7 @@
         "johanntraut",
         "mariawalter"
       ],
-      "note": "First wife of Balthaser Romberger. Parents Johann Wendel George Traut and Maria Magdalena Walter identified in compiled genealogy. The proposed parents’ marriage and probate account references are now documented independently. The missing parent-child link to Anna Maria is not yet proved; original probate account pages25–26 may identify heirs.",
+      "note": "First wife of Balthaser Romberger. Parents Johann Wendel George Traut and Maria Magdalena Walter identified in compiled genealogy. The proposed parents’ marriage and probate account references are now documented independently. The missing parent-child link to Anna Maria is not yet proved; original probate account pages25–26 may identify heirs. Lancaster birth index p271 records children Henry (12 Jul 1773), Adam (baptized 9 Jul 1775), and Catherine (19 Mar 1777) with parents Baltzer and Anna Maria; the 1778–1800 index p277 also records Baltser, born 26 Dec 1778. This corroborates the given name but not her maiden surname or parents.",
       "status": "provisional",
       "sources": [
         {
@@ -6017,6 +6021,14 @@
         {
           "label": "Original Lancaster County T-V probate account index, Wendel and Magdalena Trout",
           "url": "https://co.lancaster.pa.us/DocumentCenter/View/11637/T-V-Account-Index#page=1"
+        },
+        {
+          "label": "Lancaster County birth index p271, Ramberger children",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Lindeschmidt-Ricker_212-281-1.pdf#page=60"
+        },
+        {
+          "label": "Lancaster County births 1778–1800 p277, Baltser",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/LancasterCountyBirths_Muller_Schweikard_252-325.pdf#page=26"
         }
       ],
       "branch": "Walsh"
@@ -6026,7 +6038,7 @@
       "years": "c.1689–c.1760/63",
       "place": "Pennsylvania",
       "parents": [],
-      "note": "Named in Romberger family genealogy as father of Anna Maria Traut. The published original passenger and qualification lists of Winter Galley arriving Philadelphia 5 Sep1738 name Wintell Draut age49 (signed Wenell Trauth). Stoever’s church marriage transcript records Wendel Traut marrying Magdalena Walter 23 Jan1739 at Strasburgh. The original Lancaster probate account index places his account 1760–1763 Miscellaneous Book p25. Exact death and parents, and identification as Anna Maria’s father, remain provisional.",
+      "note": "Named in Romberger family genealogy as father of Anna Maria Traut. The published original passenger and qualification lists of Winter Galley arriving Philadelphia 5 Sep1738 name Wintell Draut age49 (signed Wenell Trauth). Stoever’s church marriage transcript records Wendel Traut marrying Magdalena Walter 23 Jan1739 at Strasburgh. The original Lancaster probate account index places his account 1760–1763 Miscellaneous Book p25. Exact death and parents, and identification as Anna Maria’s father, remain provisional. Compiled trees propose Hans Velten Traut and Margaretha Mock, reportedly married 24 Apr 1672, as his parents and give birth 5 Sep 1689 in Kleinfischlingen. The German state archive inventory confirms that Lutheran baptism registers for 1689–1691 survive there; no actual baptism inspected. These are leads, not attached parents. The Lancaster county birth index p354 names Wendel with three children in 1739–1743, but not Anna Maria, so the later parent-child bridge remains unproved.",
       "status": "provisional",
       "sources": [
         {
@@ -6044,6 +6056,18 @@
         {
           "label": "Original Lancaster County T-V probate account index, Wendel and Magdalena Trout",
           "url": "https://co.lancaster.pa.us/DocumentCenter/View/11637/T-V-Account-Index#page=1"
+        },
+        {
+          "label": "Compiled Traut outline (candidate, not original)",
+          "url": "https://www.jaknouse.athens.oh.us/genealogy/trout1.html"
+        },
+        {
+          "label": "Rhineland-Palatinate state archive inventory p211, church registers",
+          "url": "https://lav.rlp.de/fileadmin/lav/Bilder/Finden_und_Benutzen/Tipps_fuer_den_Einstieg/Kirchenbuchverzeichnis_uebergreifend_18.12.2023.pdf#page=211"
+        },
+        {
+          "label": "Lancaster County birth index p354, Traut entries",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Steinkonig-Zwik-Misc_340-397-1.pdf#page=15"
         }
       ],
       "branch": "Walsh"
@@ -8364,7 +8388,7 @@
       "name": "John Keim",
       "years": "c.1837–1895",
       "place": "Kingdom of Bavaria (historical region) → Yorkville, Schuylkill County, Pennsylvania",
-      "note": "The 1880 Pottsville census explicitly names daughter Mary age seven and father John, born about 1837 in Germany, a laborer. John and Margretta Kime were also enumerated in Yorkville in 1870. Cemetery record gives death 1895. The precise German birthplace is unknown. The 1891 published substitute for the 1890 census records John Keim, age 56, laborer, in Pottsville Middle Ward; household includes Margaret, Barbara, Frances and George, age five. His reported age suggests birth around 1834 (earlier census approx. 1837). The 1889 original directory lists John and Anthony A. Keim, both laborers, at 1446 W Norwegian St; the 1891 substitute census gives same address for John and Margaret household. Anthony is a potential relative, not yet established son. 1871–72 directory lists John Kime laborer Market St Yorkville, which may be same person but not confirmed by relatives. The original 1880 census image explicitly records Bavaria as birthplace of both John and Margaret and of both parents of each. It is a documented regional origin, not a specific town; the historical kingdom included territories outside modern Bavaria such as the Rhine Palatinate. The 1870 Yorkville household lists only John and Margretta, weakening the 1867 passenger candidate with an infant (not excluded). In 1880 son Anthony age 10, Mary age 7, Barbara 3 and Fannie 2 are listed.",
+      "note": "The 1880 Pottsville census explicitly names daughter Mary age seven and father John, born about 1837 in Germany, a laborer. John and Margretta Kime were also enumerated in Yorkville in 1870. Cemetery record gives death 1895. The precise German birthplace is unknown. The 1891 published substitute for the 1890 census records John Keim, age 56, laborer, in Pottsville Middle Ward; household includes Margaret, Barbara, Frances and George, age five. His reported age suggests birth around 1834 (earlier census approx. 1837). The 1889 original directory lists John and Anthony A. Keim, both laborers, at 1446 W Norwegian St; the 1891 substitute census gives same address for John and Margaret household. Anthony is a potential relative, not yet established son. 1871–72 directory lists John Kime laborer Market St Yorkville, which may be same person but not confirmed by relatives. The original 1880 census image explicitly records Bavaria as birthplace of both John and Margaret and of both parents of each. It is a documented regional origin, not a specific town; the historical kingdom included territories outside modern Bavaria such as the Rhine Palatinate. The 1870 Yorkville household lists only John and Margretta, weakening the 1867 passenger candidate with an infant (not excluded). In 1880 son Anthony age 10, Mary age 7, Barbara 3 and Fannie 2 are listed. The official county archive inventory includes death registers and indexes 1893–1905 (five rolls); they are a specific potential source for his 1895 death and birthplace. The actual death entry has not been located.",
       "parents": [],
       "status": "supported",
       "sources": [
@@ -8423,6 +8447,10 @@
         {
           "label": "1880 census index, household of John Keim",
           "url": "https://www.familysearch.org/ark:/61903/1:1:MWVH-Y1G"
+        },
+        {
+          "label": "Pennsylvania State Archives, RG47 county records, Schuylkill section",
+          "url": "https://www.phmc.state.pa.us/BAH/DAM/rg/rg47m.htm"
         }
       ],
       "branch": "Walsh"
@@ -8596,7 +8624,7 @@
         "patrickheenan",
         "catherineheenan"
       ],
-      "note": "Born November 8 1853 (memorial; 1880 census implies c.1851) in Ireland; died December 11 1912. Her memorial explicitly links husband Martin Bergan (married 1869), second husband Theobald Ruffing (married 1883), and daughter Mary Ellen Bergan Walsh. The 1880 census independently establishes Margaret as Mary's mother and daughter of Catherine Heenan. Theobald was Mary Ellen's stepfather and may explain the unusual middle name of her son James Theobald Walsh.",
+      "note": "Born November 8 1853 (memorial; 1880 census implies c.1851) in Ireland; died December 11 1912. Her memorial explicitly links husband Martin Bergan (married 1869), second husband Theobald Ruffing (married 1883), and daughter Mary Ellen Bergan Walsh. The 1880 census independently establishes Margaret as Mary's mother and daughter of Catherine Heenan. Theobald was Mary Ellen's stepfather and may explain the unusual middle name of her son James Theobald Walsh. The original Pennsylvania death index for 1912 lists her surname misspelled Ruffnig, Margaret, Pottsville, 11 Dec, certificate 115593. This independently corroborates the memorial death date. The 1891 Schuylkill directory, St Clair South Ward p793, records Theobold Ruffin, age 58, railroad laborer on 2nd Street, with Maggie, George age 19 (laborer), and Maggie. It corroborates her second married household but does not establish her parents or Irish birthplace.",
       "status": "supported",
       "sources": [
         {
@@ -8614,6 +8642,14 @@
         {
           "label": "Margaret Heenan Bergan Ruffing grave memorial, family links",
           "url": "https://www.findagrave.com/memorial/166591870/margaret-ruffing"
+        },
+        {
+          "label": "Pennsylvania original death index 1912, PDF p237, certificate 115593",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1912/D-12%20P-Q-R.pdf#page=237"
+        },
+        {
+          "label": "Original 1891 Schuylkill directory, South Ward p793",
+          "url": "https://archive.org/details/directoryofeleve0000eesh/page/793/mode/1up"
         }
       ],
       "branch": "Walsh"
@@ -11217,8 +11253,11 @@
       "name": "Anna Pfister",
       "years": "d.1639",
       "place": "Hirzel, Zürich",
-      "parents": [],
-      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. Jane Evans Best’s 1993 original published reconstruction supplies a possible shared earlier line for both Liam’s A-1 Brubaker and Kristina’s Abraham Brubaker line. The key Europe-to-Pennsylvania bridge remains provisional, as the author explicitly cautioned. The original Hirzel baptism entries name Anna Pfister as mother of Hans Heinrich in 1627 and Hans Jacob in 1631. The relationship is documented within this family, but the later immigrant bridge to Liam is still provisional.",
+      "parents": [
+        "brubaker_werner_pfister",
+        "brubaker_kathrin_hoehn"
+      ],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. Jane Evans Best’s 1993 original published reconstruction supplies a possible shared earlier line for both Liam’s A-1 Brubaker and Kristina’s Abraham Brubaker line. The key Europe-to-Pennsylvania bridge remains provisional, as the author explicitly cautioned. The original Hirzel baptism entries name Anna Pfister as mother of Hans Heinrich in 1627 and Hans Jacob in 1631. The relationship is documented within this family, but the later immigrant bridge to Liam is still provisional. Richard Warren Davis's research, reproduced with citations by Bob Wolfe, identifies Anna of Stocken as the daughter of the Anabaptist Werner Pfister and gives burial 19 Mar 1639 in Hirzel. A local Pfister compilation identifies her mother as Kathrin Höhn and gives birth 1594, but neither her own baptism nor an original parent-naming record has been examined. The surviving Wädenswil register has a 1571–1594 baptism gap and begins marriages in 1597. Both parent relationships are provisional, and the later connection to Liam and Kristina is also provisional. A published transcription of the 14 March 1658 petition by Rudolf Pfister, manuscript Cgm 6083 in Munich, expressly identifies both Werner Pfister and Catharina Höhn as his deceased parents and describes confiscation of their property. A local historian’s reading of the 1634 Stocken census names a Pfister household with Kathrin Höhn and children Hans and Anna, but the husband is rendered Hans with a bracketed correction to Werner and Anna was already married by 1634, so the exact household identity is uncertain.",
       "status": "provisional",
       "sources": [
         {
@@ -11236,6 +11275,22 @@
         {
           "label": "Original Hirzel baptism register manuscript p31, Hans Jacob, 9 Oct 1631",
           "url": "https://archivkatalog.ji.zh.ch/Dateien/311/D1555091.pdf#page=20"
+        },
+        {
+          "label": "Richard Warren Davis research reproduced by Bob Wolfe, Bruppacher family",
+          "url": "https://websites.umich.edu/~bobwolfe/gen/mn/m5264x5265.htm"
+        },
+        {
+          "label": "Local Pfister family compilation, Schönenberg / Wädenswil",
+          "url": "https://www.rolfpfischter.ch/schoenenberg_zh.html"
+        },
+        {
+          "label": "Zürich State Archives Wädenswil baptism and marriage register E III 132.1",
+          "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=318409"
+        },
+        {
+          "label": "Published transcription of 14 March 1658 Rudolf Pfister petition, BSB Cgm 6083",
+          "url": "https://www.rolfpfischter.ch/Zuercher_Taeufer_Baptisten_Mennoniten.html"
         }
       ],
       "branch": "Eckert / Fry"
@@ -16340,7 +16395,7 @@
       "years": "fl. 1715–1723",
       "place": "Schleitheim → Gächlingen, Schaffhausen, Switzerland",
       "parents": [],
-      "note": "Named as parent of Magdalena in both her 28 Feb 1723 Swiss baptism in the Gächlingen parish copy and her original 1798 York Moravian funeral record. Exact dates, parents and migration history remain unverified. The original contemporaneous Neunkirch mixed parish register p95, 28 Feb1723, Gächlingen baptism, names Magdalena, parents Moses Schnetzler and Elisabetha Wannerin; witnesses Sebastian Vögelin and Magdalena Murbachin. This is the original behind the later copy and matches the Pennsylvania funeral. Original Neunkirch mixed parish marriage register viewer589 records Moses Schnetzler and Elisabetha Wannerin of Schleitheim marrying on 11 Nov1715 in Gächlingen. A Schleitheim 1695 Elisabeth Wanner daughter of Jacob and Barbara was subsequently recorded marrying Hans Häusli in 1726 and dying in 1756. Without evidence of earlier marriage or widowhood, that baptism is not safely attributable to our Elisabeth. No parent assignment is made. Original parish baptisms name three older children of Moses and Elisabeth: Hans Jacob (26 Jul1716), Hans (12 Sep1717), and Ulrich (9 Jul1719), all with sponsors Ulrich Rüdi and Maria Huber. The first son named Hans Jacob is additional circumstantial evidence for the proposed Hans Jacob grandfather, not conclusive parentage. Schleitheim baptism register contains numerous Elisabeth Wanner daughters in 1685–1700. Two candidate women had documented later marriages in 1726 and 1729; at least three other candidates with no local marriage/death record remain unresolved. Her 1715 marriage gives exact hometown but does not identify parents.",
+      "note": "Named as parent of Magdalena in both her 28 Feb 1723 Swiss baptism in the Gächlingen parish copy and her original 1798 York Moravian funeral record. Exact dates, parents and migration history remain unverified. The original contemporaneous Neunkirch mixed parish register p95, 28 Feb1723, Gächlingen baptism, names Magdalena, parents Moses Schnetzler and Elisabetha Wannerin; witnesses Sebastian Vögelin and Magdalena Murbachin. This is the original behind the later copy and matches the Pennsylvania funeral. Original Neunkirch mixed parish marriage register viewer589 records Moses Schnetzler and Elisabetha Wannerin of Schleitheim marrying on 11 Nov1715 in Gächlingen. A Schleitheim 1695 Elisabeth Wanner daughter of Jacob and Barbara was subsequently recorded marrying Hans Häusli in 1726 and dying in 1756. Without evidence of earlier marriage or widowhood, that baptism is not safely attributable to our Elisabeth. No parent assignment is made. Original parish baptisms name three older children of Moses and Elisabeth: Hans Jacob (26 Jul1716), Hans (12 Sep1717), and Ulrich (9 Jul1719), all with sponsors Ulrich Rüdi and Maria Huber. The first son named Hans Jacob is additional circumstantial evidence for the proposed Hans Jacob grandfather, not conclusive parentage. Schleitheim baptism register contains numerous Elisabeth Wanner daughters in 1685–1700. Two candidate women had documented later marriages in 1726 and 1729; at least three other candidates with no local marriage/death record remain unresolved. Her 1715 marriage gives exact hometown but does not identify parents. Three original Schleitheim family-register pages further narrow the namesake candidates. The woman born 1 May 1687 to Conrad Wanner and Margreth Heusi is documented marrying Hans Russenberger on 20 Nov 1709, with children baptized 7 Apr 1715 and 22 Feb 1721, and died 13 Jan 1747: exclude her from the contemporaneous Moses Schnetzler household. Georg Wanner and Barbara Pletscher's daughter was born 24 Jan 1695 (not February) and married Hans Jacob Tenger 4 Mar 1728, dying 15 Dec 1768; this candidate is less likely, but earlier widowhood cannot be ruled out. Alexander Stamm's wife Elisabetha had son Georg on 21 May 1716 and died 16 Jul 1731; her birth date is blank in the register, so cannot be equated with the candidate born 21 Nov 1686. No parent attached.",
       "status": "confirmed",
       "sources": [
         {
@@ -16374,6 +16429,22 @@
         {
           "label": "Schleitheim family register 1-31/9 p25 viewer33",
           "url": "https://klio.sh.ch/records/031272f7d2cb4bc3b79cf5bd2dd745b1/5562f3f00942cc893eeb2d63b93c9812/preview?context=%2Frecords%2F031272f7d2cb4bc3b79cf5bd2dd745b1&options=%7B%22pages%22%3A%5B32%2C33%5D%2C%22pan%22%3A%7B%22x%22%3A1.001%2C%22y%22%3A0.782%7D%2C%22zoom%22%3A0.874%7D"
+        },
+        {
+          "label": "Schleitheim original family register p56, Russenberger household",
+          "url": "https://www.wikitree.com/photo.php/5/5d/Wanner-960.png"
+        },
+        {
+          "label": "Schleitheim original family register p22, Georg Wanner household",
+          "url": "https://www.wikitree.com/photo.php/5/57/Pletscher-157.png"
+        },
+        {
+          "label": "Schleitheim original family register p82, Tenger household",
+          "url": "https://www.wikitree.com/photo.php/a/a7/Tenger-19.png"
+        },
+        {
+          "label": "Schleitheim original family register p50, Stamm household",
+          "url": "https://www.wikitree.com/photo.php/9/9b/Wanner-959.png"
         }
       ],
       "branch": "Eckert"
@@ -16539,6 +16610,64 @@
         }
       ],
       "branch": "Eckert"
+    },
+    "brubaker_werner_pfister": {
+      "name": "Werner (Werni) Pfister (candidate)",
+      "years": "c.1570–1640",
+      "place": "Stocken, Wädenswil, Zürich, Switzerland",
+      "parents": [],
+      "note": "Candidate father of Anna Pfister, identified by Richard Warren Davis's original-derived Anabaptist research and a local Pfister compilation. Historical scholarship based on Zürich Anabaptist records identifies him as an elder of the Wädenswil congregation, transferred to Oetenbach prison on 18 Jan 1640 and deceased there on 31 Mar 1640. The later Martyrs Mirror records his persecution and death in prison. The Zürich State Archives holds the confiscation/inheritance file F III 36 b16 (1640–1668); its catalog is verified but the file itself has not been examined. His relationship to Anna and the later American immigrant bridge are provisional. No earlier parents attached. A published transcription of the 14 March 1658 petition by Rudolf Pfister, manuscript Cgm 6083 in Munich, expressly identifies both Werner Pfister and Catharina Höhn as his deceased parents and describes confiscation of their property. A local historian’s reading of the 1634 Stocken census names a Pfister household with Kathrin Höhn and children Hans and Anna, but the husband is rendered Hans with a bracketed correction to Werner and Anna was already married by 1634, so the exact household identity is uncertain.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Richard Warren Davis research reproduced by Bob Wolfe",
+          "url": "https://websites.umich.edu/~bobwolfe/gen/mn/m5264x5265.htm"
+        },
+        {
+          "label": "Local Pfister family compilation",
+          "url": "https://www.rolfpfischter.ch/schoenenberg_zh.html"
+        },
+        {
+          "label": "Martyrs Mirror, chapter 11, German text p12",
+          "url": "https://info2.sermon-online.com/german/Others/Maertyrer_Spiegel_Teil_11_1615_1672.pdf#page=12"
+        },
+        {
+          "label": "Historical scholarship, citing Lavater Zürich Anabaptist records, p139 n116",
+          "url": "https://www.academia.edu/95971584/_Ach_Gott_wem_soll_ichs_klagen_Schweizer_S%C3%A4ngerdichter_als_Chronisten_der_T%C3%A4uferverfolgungen_im_17_Jahrhundert"
+        },
+        {
+          "label": "Zürich State Archives confiscation file F III 36 b16 (catalog only)",
+          "url": "https://archivkatalog.ji.zh.ch/archivplansuche.aspx?ID=324337"
+        },
+        {
+          "label": "Published transcription of 14 March 1658 Rudolf Pfister petition, BSB Cgm 6083",
+          "url": "https://www.rolfpfischter.ch/Zuercher_Taeufer_Baptisten_Mennoniten.html"
+        }
+      ],
+      "branch": "Eckert / Fry"
+    },
+    "brubaker_kathrin_hoehn": {
+      "name": "Kathrin (Cathrina) Höhn (candidate)",
+      "years": "c.1574?–before 1658",
+      "place": "Stocken, Wädenswil, Zürich, Switzerland",
+      "parents": [],
+      "note": "Candidate mother of Anna Pfister and wife of Werner Pfister, named by a local Schönenberg Pfister family compilation. Her marriage and Anna's baptism are not independently substantiated; the parish baptism register has a 1571–1594 gap, and surviving marriages start in 1597. Treat dates as approximate and the entire lineage as provisional. A published transcription of the 14 March 1658 petition by Rudolf Pfister, manuscript Cgm 6083 in Munich, expressly identifies both Werner Pfister and Catharina Höhn as his deceased parents and describes confiscation of their property. A local historian’s reading of the 1634 Stocken census names a Pfister household with Kathrin Höhn and children Hans and Anna, but the husband is rendered Hans with a bracketed correction to Werner and Anna was already married by 1634, so the exact household identity is uncertain. Her reported 1574 birth and 1655 death are derived; a conflicting 1654 census summary gives birth in 1594. The 1658 petition securely places death before that date, not in a specific year.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Local Pfister family compilation",
+          "url": "https://www.rolfpfischter.ch/schoenenberg_zh.html"
+        },
+        {
+          "label": "Zürich State Archives Wädenswil register E III 132.1 (coverage)",
+          "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=318409"
+        },
+        {
+          "label": "Published transcription of 14 March 1658 Rudolf Pfister petition, BSB Cgm 6083",
+          "url": "https://www.rolfpfischter.ch/Zuercher_Taeufer_Baptisten_Mennoniten.html"
+        }
+      ],
+      "branch": "Eckert / Fry"
     }
   },
   "root": "vera",

@@ -1,0 +1,276 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="theme-color" content="#143027">
+  <meta name="description" content="An interactive family history archive with an animated pedigree explorer, WebGL origins atlas, historical records, and research leads.">
+  <title>Family Archive</title>
+  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23143027'/%3E%3Cpath d='M8 24c9-2 15-9 16-18C13 7 7 12 8 19c1 3 4 4 8 2M8 24c1-7 6-10 11-14' fill='none' stroke='%23e4efe8' stroke-width='2.1' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+  <header class="topbar">
+    <div class="topbar-brand">
+      <button type="button" id="brandHome" class="brand-btn" title="Return to starting person">
+        <span class="brand-mark" aria-hidden="true">
+          <svg viewBox="0 0 24 24" width="18" height="18" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round">
+            <path d="M5 20c8-2 13-8 14-16C9 5 4 9 5 15c1 3 4 4 7 2"/>
+            <path d="M5 20c1-6 5-9 10-12"/>
+          </svg>
+        </span>
+        <span class="brand-text">
+          <h1 id="archiveTitle">Family Archive</h1>
+          <span class="brand-stats" id="brandStats" aria-label="Archive summary">—</span>
+        </span>
+      </button>
+    </div>
+
+    <nav class="view-tabs" aria-label="Archive views">
+      <button type="button" id="treeTab" class="view-tab" data-view="tree" aria-pressed="true">
+        <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+          <circle cx="10" cy="15.5" r="2.2"/>
+          <circle cx="5.5" cy="5.5" r="2.2"/>
+          <circle cx="14.5" cy="5.5" r="2.2"/>
+          <path d="M10 13.3V10.5M10 10.5C10 8.8 5.5 9.2 5.5 7.7M10 10.5C10 8.8 14.5 9.2 14.5 7.7"/>
+        </svg>
+        <span>Pedigree</span>
+      </button>
+      <button type="button" id="mapTab" class="view-tab" data-view="map" aria-pressed="false">
+        <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+          <circle cx="10" cy="10" r="7.5"/>
+          <path d="M2.8 10h14.4M10 2.5c2.2 2.2 3.3 4.7 3.3 7.5S12.2 15.3 10 17.5C7.8 15.3 6.7 12.8 6.7 10S7.8 4.7 10 2.5Z"/>
+        </svg>
+        <span>Origins Atlas</span>
+      </button>
+      <button type="button" id="leadsTab" class="view-tab" data-view="leads" aria-pressed="false">
+        <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.7" aria-hidden="true">
+          <path d="M4.5 3.5h8.2L16 6.8V16.5H4.5z"/>
+          <path d="M12.5 3.5V7H16M7.2 10.2h5.6M7.2 13.2h4"/>
+        </svg>
+        <span>Leads</span>
+        <span class="tab-count" id="leadsCountBadge">0</span>
+      </button>
+    </nav>
+
+    <div class="topbar-search">
+      <div class="search-box" id="searchBox">
+        <svg class="search-icon" viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+          <circle cx="8.8" cy="8.8" r="5.5"/>
+          <path d="m13 13 4 4"/>
+        </svg>
+        <input id="globalSearch" type="search" placeholder="Search ancestors, places, years…" aria-label="Search family archive" autocomplete="off" aria-controls="searchResults" aria-expanded="false">
+        <kbd class="search-kbd" aria-hidden="true">/</kbd>
+        <div id="searchResults" class="search-dropdown" role="listbox" aria-label="Search results"></div>
+      </div>
+    </div>
+  </header>
+
+  <section id="archiveLoading" class="loading-screen" aria-live="polite">
+    <div class="loading-card">
+      <div class="loading-spinner" aria-hidden="true"></div>
+      <h2 id="archiveLoadTitle">Loading family archive…</h2>
+      <p id="archiveLoadMessage">Reading pedigree records and gazetteer coordinates.</p>
+      <button type="button" id="archiveRetry" class="btn-primary" hidden>Retry</button>
+    </div>
+  </section>
+
+  <noscript>
+    <p class="loading-screen">JavaScript is required to explore the interactive family archive.</p>
+  </noscript>
+
+  <main id="archiveMain" class="workspace" hidden>
+    <!-- ===================== PEDIGREE TREE VIEW ===================== -->
+    <section id="treeView" class="view-pane view-tree" aria-label="Interactive family tree">
+      <div class="canvas-area">
+        <div class="canvas-top-dock" id="treeTopDock">
+          <div class="floating-bar" role="toolbar" aria-label="Branch and evidence filters">
+            <div id="branchBar" class="pill-group" aria-label="Focus a family branch"></div>
+            <div class="bar-divider" aria-hidden="true"></div>
+            <label class="inline-select" title="Filter tree by evidence level">
+              <span class="sr-only">Evidence filter</span>
+              <select id="treeConfidence" aria-label="Filter ancestors by evidence level">
+                <option value="all">All evidence</option>
+                <option value="supported">Confirmed &amp; supported</option>
+                <option value="confirmed">Confirmed only</option>
+              </select>
+            </label>
+          </div>
+
+          <div class="floating-bar" role="toolbar" aria-label="Tree layout controls">
+            <div class="segmented-mini" role="group" aria-label="Tree orientation">
+              <button type="button" id="orientVertical" data-orient="vertical" aria-pressed="true" title="Vertical pedigree (ancestors above)">Vertical</button>
+              <button type="button" id="orientHorizontal" data-orient="horizontal" aria-pressed="false" title="Horizontal pedigree (left to right)">Horizontal</button>
+            </div>
+            <div class="bar-divider" aria-hidden="true"></div>
+            <button type="button" id="expandOne" class="ctrl-btn" title="Reveal one more generation of visible ancestors">+1 Gen</button>
+            <button type="button" id="expandAll" class="ctrl-btn" title="Expand all recorded ancestors in view">Expand all</button>
+            <button type="button" id="collapseAll" class="ctrl-btn" title="Collapse back to focus">Collapse</button>
+            <button type="button" id="homeBtn" class="ctrl-btn" title="Reset to starting person">Reset</button>
+          </div>
+        </div>
+
+        <div id="treeViewport" class="tree-viewport" tabindex="0" aria-label="Interactive family tree canvas. Drag to pan, scroll or pinch to zoom, arrow keys pan, plus and minus zoom, F fits view.">
+          <div id="treeGenRuler" class="gen-ruler" aria-hidden="true"></div>
+        </div>
+
+        <div class="floating-bar floating-bottom-left">
+          <div class="status-pill">
+            <strong id="focusLabel">Whole family</strong>
+            <span class="dot-sep">·</span>
+            <span id="visibleCount">—</span>
+          </div>
+          <div class="legend-inline" aria-label="Evidence legend">
+            <span class="legend-item"><i class="leg-dot confirmed"></i>Confirmed</span>
+            <span class="legend-item"><i class="leg-dot supported"></i>Supported</span>
+            <span class="legend-item"><i class="leg-dot provisional"></i>Provisional</span>
+          </div>
+        </div>
+
+        <div class="floating-bottom-right">
+          <div id="minimapWrap" class="minimap-wrap" aria-label="Tree overview minimap">
+            <canvas id="treeMinimap" width="188" height="116"></canvas>
+            <button type="button" id="minimapToggle" class="minimap-close" title="Toggle minimap" aria-label="Hide minimap">×</button>
+          </div>
+          <div class="zoom-dock" role="group" aria-label="Zoom controls">
+            <button type="button" id="zoomOut" aria-label="Zoom out" title="Zoom out (−)">−</button>
+            <span id="zoomLevel" aria-live="polite">100%</span>
+            <button type="button" id="zoomIn" aria-label="Zoom in" title="Zoom in (+)">+</button>
+            <button type="button" id="fitBtn" aria-label="Fit tree to screen" title="Fit all visible ancestors (F)">Fit</button>
+            <button type="button" id="minimapShowBtn" class="icon-only" title="Show minimap" aria-label="Show minimap" hidden>
+              <svg viewBox="0 0 18 18" width="14" height="14" fill="none" stroke="currentColor" stroke-width="1.6"><rect x="2" y="3" width="14" height="12" rx="2"/><rect x="8.5" y="6" width="5" height="4" rx=".8"/></svg>
+            </button>
+          </div>
+        </div>
+
+        <button type="button" id="treeDrawerOpenBtn" class="drawer-reopen-btn" hidden aria-label="Open profile inspector">
+          <svg viewBox="0 0 18 18" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 4 6 9l5 5"/></svg>
+          <span>Profile</span>
+        </button>
+      </div>
+
+      <aside id="detailDrawer" class="inspector-drawer" aria-labelledby="detailName" aria-live="polite" tabindex="-1"></aside>
+    </section>
+
+    <!-- ===================== WEBGL ORIGINS ATLAS VIEW ===================== -->
+    <section id="mapView" class="view-pane view-map" hidden aria-label="Origins Atlas map">
+      <div class="canvas-area">
+        <div class="canvas-top-dock" id="mapTopDock">
+          <div class="floating-bar map-regions-bar" role="toolbar" aria-label="Region quick jump">
+            <div class="pill-group" id="mapRegionButtons" aria-label="Map regions"></div>
+          </div>
+
+          <div class="floating-bar map-filters-bar" role="toolbar" aria-label="Map filters and display options">
+            <label class="inline-select">
+              <span class="sr-only">Side or branch filter</span>
+              <select id="mapBranch" aria-label="Filter map by side or family branch">
+                <option value="all">Whole family</option>
+              </select>
+            </label>
+            <label class="inline-select">
+              <span class="sr-only">Era filter</span>
+              <select id="mapEra" aria-label="Filter map by historical era">
+                <option value="all">All eras</option>
+              </select>
+            </label>
+            <label class="inline-select">
+              <span class="sr-only">Evidence level filter</span>
+              <select id="mapConfidence" aria-label="Filter map by evidence level">
+                <option value="all">All evidence</option>
+                <option value="supported">Confirmed &amp; supported</option>
+                <option value="confirmed">Confirmed only</option>
+                <option value="provisional">Provisional only</option>
+              </select>
+            </label>
+            <div class="bar-divider" aria-hidden="true"></div>
+            <button type="button" id="mapArcsToggle" class="ctrl-btn toggle-chip" aria-pressed="true" title="Show curved parent-to-child locality connections">
+              <span class="chip-dot"></span>Lineage arcs
+            </button>
+            <button type="button" id="mapProjectionToggle" class="ctrl-btn toggle-chip" aria-pressed="false" title="Switch between flat map and 3D WebGL globe">
+              3D Globe
+            </button>
+          </div>
+        </div>
+
+        <div id="mapCanvas" class="map-canvas" tabindex="0" aria-label="Interactive WebGL origins map"></div>
+
+        <div class="floating-bar floating-bottom-left map-legend-bar">
+          <div class="status-pill">
+            <strong id="mappedSummary">—</strong>
+          </div>
+          <div class="legend-inline" aria-label="Map evidence legend">
+            <span class="legend-item"><i class="leg-dot confirmed"></i>Confirmed</span>
+            <span class="legend-item"><i class="leg-dot supported"></i>Supported</span>
+            <span class="legend-item"><i class="leg-dot provisional"></i>Provisional</span>
+            <span class="legend-item"><i class="leg-dot mixed"></i>Mixed</span>
+          </div>
+          <button type="button" id="mapUnplacedBtn" class="ctrl-btn subtle-btn" title="View ancestors with unknown or unmapped locations">
+            Unmapped · <span id="mapUnplacedCount">0</span>
+          </button>
+        </div>
+
+        <div class="floating-bottom-right">
+          <div class="zoom-dock map-zoom-dock" role="group" aria-label="Map zoom controls">
+            <button type="button" id="mapZoomOut" aria-label="Zoom out" title="Zoom out">−</button>
+            <button type="button" id="mapZoomIn" aria-label="Zoom in" title="Zoom in">+</button>
+            <button type="button" id="mapFit" aria-label="Reset map view" title="Fit transatlantic view">Reset</button>
+          </div>
+        </div>
+
+        <button type="button" id="mapDrawerOpenBtn" class="drawer-reopen-btn" hidden aria-label="Open place details">
+          <svg viewBox="0 0 18 18" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8"><path d="M11 4 6 9l5 5"/></svg>
+          <span>Places</span>
+        </button>
+      </div>
+
+      <aside id="mapDrawer" class="inspector-drawer" aria-live="polite" aria-label="Selected ancestor locations"></aside>
+    </section>
+
+    <!-- ===================== RESEARCH LEADS VIEW ===================== -->
+    <section id="leadsView" class="view-pane view-leads" hidden aria-labelledby="leadsTitle">
+      <div class="leads-container">
+        <header class="leads-header">
+          <div>
+            <p class="eyebrow-label">Open Investigations</p>
+            <h2 id="leadsTitle">Research Leads</h2>
+            <p class="leads-subtitle">Candidate connections, DNA hints, and unresolved records kept outside the documented pedigree until the evidence is sufficient.</p>
+          </div>
+          <div class="leads-controls">
+            <div class="leads-search-wrap">
+              <svg viewBox="0 0 20 20" width="15" height="15" fill="none" stroke="currentColor" stroke-width="1.8" aria-hidden="true">
+                <circle cx="8.8" cy="8.8" r="5.5"/><path d="m13 13 4 4"/>
+              </svg>
+              <input id="leadsSearch" type="search" placeholder="Filter leads by surname, place, record…" aria-label="Filter research leads">
+            </div>
+            <div id="leadsChips" class="pill-group leads-chips" aria-label="Quick topic filters"></div>
+          </div>
+        </header>
+        <div class="leads-meta-bar">
+          <span id="leadsShowing">—</span>
+        </div>
+        <div id="leadList" class="leads-grid"></div>
+      </div>
+    </section>
+  </main>
+
+  <div id="drawerBackdrop" class="drawer-backdrop" aria-hidden="true"></div>
+
+  <!-- Lightbox for digitized historical record scans -->
+  <dialog id="lightbox" class="lightbox" aria-label="Historical record image viewer">
+    <div class="lightbox-bar">
+      <div class="lightbox-caption" id="lightboxCaption">Record</div>
+      <div class="lightbox-actions">
+        <a id="lightboxExternal" class="ctrl-btn" target="_blank" rel="noopener noreferrer">Open original ↗</a>
+        <button type="button" id="lightboxClose" class="ctrl-btn" aria-label="Close viewer">Close</button>
+      </div>
+    </div>
+    <div class="lightbox-stage">
+      <img id="lightboxImg" alt="Digitized historical record">
+    </div>
+  </dialog>
+
+  <script type="module" src="/src/main.js"></script>
+</body>
+</html>

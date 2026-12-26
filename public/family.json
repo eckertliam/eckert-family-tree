@@ -15651,13 +15651,13 @@
     },
     "host_stauffer_hans": {
       "name": "Hans Stauffer",
-      "years": "bap.1613?–?",
+      "years": "bap.1613–?",
       "place": "Eggiwil, Bern, Switzerland",
       "parents": [
         "host_stauffer_christian_candidate",
         "host_opliger_adelheit_candidate"
       ],
-      "note": "Davis identifies him as father of Anna Stauffer, wife of Michael Schenk Jr. The same article names persecuted Anabaptist preacher Christian Stauffer as Anna’s grandfather, imprisoned Thun in 1644 and exiled in 1671; exact intermediate relationship requires further source verification. The ancestry connection to the Pennsylvania Hostetter family remains conditional on the identification of the Swiss-born Hans with the 1733 Helmhof testator. Davis’s parish-derived Stauffer research and Felix Aeppli family chart identify Hans, baptized 18 Apr1613 at Signau, as son of Christian Stauffer and Adelheit Opliger, and husband of Magdalena Neuenschwander. The parish image reference is known but has not been personally examined. These are provisional parents, and the Pennsylvania Hostetter bridge is not established.",
+      "note": "The official Röthenbach municipal baptism transcription (serial 893, manuscript p85/Rodel p149, 1613, cross-reference Signau Taufrodel) directly names Johannes as son of Christian Stauffer and Adelheid Oppliger. This documents the local baptism and parent-child relationship, independently corroborating Davis’s reported 18 April 1613 baptism. Davis also identifies this Hans as husband of Magdalena Neuenschwander and father of Anna Stauffer, wife of Michael Schenk Jr.; those identifications still require further independent corroboration. The Pennsylvania Hostetter bridge remains conditional on the identification of the Swiss-born Hans with the 1733 Helmhof testator. The node remains provisional as an ancestor, although the 1613 baptism parentage is strongly supported.",
       "status": "provisional",
       "sources": [
         {
@@ -15675,6 +15675,22 @@
         {
           "label": "Signau original baptism image reference 18 Apr1613 (not inspected)",
           "url": "https://familysearch.org/ark:/61903/3:1:939L-LQSV-K8"
+        },
+        {
+          "label": "Official Röthenbach baptism transcription 1613, Johannes, serial893, manuscript p85/Rodel 149",
+          "url": "https://roethenbach.ch/sites/default/files/2018-10/taufenr11569-1684burger.pdf#page=53"
+        },
+        {
+          "label": "Official Röthenbach baptism transcription 1615, Christian, serial952",
+          "url": "https://roethenbach.ch/sites/default/files/2018-10/taufenr11569-1684burger.pdf#page=56"
+        },
+        {
+          "label": "Official Röthenbach baptism transcription 1617, Anna, serial1015",
+          "url": "https://roethenbach.ch/sites/default/files/2018-10/taufenr11569-1684burger.pdf#page=59"
+        },
+        {
+          "label": "Official Röthenbach baptism transcription 1622, Peter, serial1144, manuscript p170/Rodel 53",
+          "url": "https://roethenbach.ch/sites/default/files/2018-10/taufenr11569-1684burger.pdf#page=66"
         }
       ],
       "branch": "Eckert"
@@ -16124,10 +16140,10 @@
     },
     "host_stauffer_christian_candidate": {
       "name": "Christian Stauffer (candidate)",
-      "years": "c.1581–?",
-      "place": "Signau, Bern, Switzerland / Dirmstein, Palatinate (candidate)",
+      "years": "fl.1613; identity disputed",
+      "place": "Signau / Eggiwil, Bern, Switzerland",
       "parents": [],
-      "note": "Davis and Aeppli’s research name Christian Stauffer and Adelheit Opliger as parents of Hans baptized 18 Apr1613; their marriage is reported at Signau 18 Jun1610. A contemporaneous Dutch printed translation of the January 1672 Mennonite refugee report entry40 describes Christiaen Stauffert, age over 90, married to a second wife of 70, whose descendants numbered 94 and who arrived without property. Entry44 names his grandson Hans Stauffert age27, unmarried; this is NOT Hans baptized 1613. The report proves the older refugee’s existence, not his identity as father of Hans baptized 1613. A 1615 Signau contract transcription refers to a deceased Christen Stouffer and his widow/children, in conflict with the proposed identification with the 1672 exile. Exact identity and earlier family links therefore remain provisional. If all intervening proposed links hold, Christian is Liam’s 13th great-grandfather. Researcher Gerhard Weiss explicitly proposes two Christians: son of Claus, husband of Adelheid, father of Hans baptized1613 and deceased by 1615; and another Christian born c1581, of Glashütte and later refugee (1672), whom Adelheid is hypothesized to have married c1614/15. The hypothesized remarriage is not independently documented. A 1617 baptism witness Uli Galli matches a guardian in the 1615 document, and in 1622 an Ulrich brother reports the baptism of son Peter of Christian and Adeli; these support family continuity but do not resolve whether two men were involved. The refugee’s grandson Hans in 1672 might represent step-kinship if this hypothesis is correct. Therefore do not treat the refugee biography as securely attributable to the candidate ancestor.",
+      "note": "The official Röthenbach municipal baptism transcription independently establishes Christian Stauffer and Adelheid Oppliger as parents of Johannes in 1613 (serial893). It also names the same couple in baptisms Christian (1615, serial952), Anna (1617, serial1015), and Peter (1622, serial1144); in 1622 Christian is described as a public Anabaptist and his brother Ulrich reported the baptism. The 1611 municipal index separately records Christian son of Wolfgang (serial839, son Hans) and Christian son of Niklaus (serial845, daughter Magdalena), establishing multiple contemporaneous same-name men. Davis and Aeppli report marriage 18 June 1610. Weiss’s transcription of a Signau 1615 contract (Kontraktenprotokoll vol2 1614–1620 p102) names deceased Christian Stouffer, his widow Adelheit and children represented by guardian Ulli Galli, in an inheritance involving Anna Stouffer and late father Glaus. The original contract was not independently examined. Weiss hypothesizes two husbands named Christian; the remarriage is unproven. The 1672 refugee aged over 90 and grandson Hans aged 27 are documented, but the refugee must not be identified with the 1613 father without further evidence. The baptism parentage is strongly supported; his precise identity, earlier parents and the Pennsylvania descendant bridge remain provisional. If intervening links hold, Christian is Liam’s 13th great-grandfather.",
       "status": "provisional",
       "sources": [
         {
@@ -16153,16 +16169,44 @@
         {
           "label": "Gerhard Weiss competing second Christian profile with Glashütte records",
           "url": "https://gw.geneanet.org/geriweiss?lang=en&n=stauffer&oc=28&p=christian"
+        },
+        {
+          "label": "Official Röthenbach baptism transcription 1613, Johannes, serial893, manuscript p85/Rodel 149",
+          "url": "https://roethenbach.ch/sites/default/files/2018-10/taufenr11569-1684burger.pdf#page=53"
+        },
+        {
+          "label": "Official Röthenbach baptism transcription 1611, two Christians, serial839/845",
+          "url": "https://roethenbach.ch/sites/default/files/2018-10/taufenr11569-1684burger.pdf#page=50"
+        },
+        {
+          "label": "Official Röthenbach baptism transcription 1615, Christian, serial952",
+          "url": "https://roethenbach.ch/sites/default/files/2018-10/taufenr11569-1684burger.pdf#page=56"
+        },
+        {
+          "label": "Official Röthenbach baptism transcription 1617, Anna, serial1015",
+          "url": "https://roethenbach.ch/sites/default/files/2018-10/taufenr11569-1684burger.pdf#page=59"
+        },
+        {
+          "label": "Official Röthenbach baptism transcription 1622, Peter, serial1144, manuscript p170/Rodel 53",
+          "url": "https://roethenbach.ch/sites/default/files/2018-10/taufenr11569-1684burger.pdf#page=66"
+        },
+        {
+          "label": "Official municipal Signau contract register, 1613–1699, p30",
+          "url": "https://roethenbach.ch/sites/default/files/2018-10/04-1613-1699register(nach-name).pdf#page=30"
+        },
+        {
+          "label": "Weiss transcription of 12 Apr 1615 Signau marriage contract, p138, different Christian",
+          "url": "https://gw.geneanet.org/geriweiss?lang=en&n=lehmann&oc=1&p=barbara"
         }
       ],
       "branch": "Eckert"
     },
     "host_opliger_adelheit_candidate": {
       "name": "Adelheit Opliger (candidate)",
-      "years": "fl.1610–1613",
+      "years": "fl.1613–1622?",
       "place": "Signau, Bern, Switzerland",
       "parents": [],
-      "note": "Davis’s parish-derived history and Aeppli’s chart name Adelheit as wife of Christian and mother of Hans baptized18 Apr1613; marriage reported at Signau18 Jun1610. Earlier parents Peter Opliger and Adelheit Blonier are reported but not independently verified. She is not the unnamed second wife of the 1672 refugee. Parentage and identities remain provisional.",
+      "note": "The official Röthenbach municipal baptism transcription, 1613 Johannes (serial893), directly names Adelheid Oppliger as mother with father Christian Stauffer. Baptisms 1615, 1617 and 1622 also name a couple Christian Stauffer and Adelheid Oppliger, but the 1615 contract transcription suggests the possibility that her first husband Christian died and she remarried another Christian. Davis and Aeppli report 18 June 1610 marriage. Earlier parents Peter Opliger and Adelheid Blonier are not independently verified. She is not the unnamed second wife of the 1672 refugee. The local baptism parentage is strongly supported but the Pennsylvania descendant bridge remains provisional.",
       "status": "provisional",
       "sources": [
         {
@@ -16172,6 +16216,26 @@
         {
           "label": "Felix Aeppli Stauffer genealogical chart p1",
           "url": "https://aeppli.ch/Stammb/NameStauffer.pdf"
+        },
+        {
+          "label": "Official Röthenbach baptism transcription 1613, Johannes, serial893, manuscript p85/Rodel 149",
+          "url": "https://roethenbach.ch/sites/default/files/2018-10/taufenr11569-1684burger.pdf#page=53"
+        },
+        {
+          "label": "Official Röthenbach baptism transcription 1615, Christian, serial952",
+          "url": "https://roethenbach.ch/sites/default/files/2018-10/taufenr11569-1684burger.pdf#page=56"
+        },
+        {
+          "label": "Official Röthenbach baptism transcription 1617, Anna, serial1015",
+          "url": "https://roethenbach.ch/sites/default/files/2018-10/taufenr11569-1684burger.pdf#page=59"
+        },
+        {
+          "label": "Official Röthenbach baptism transcription 1622, Peter, serial1144, manuscript p170/Rodel 53",
+          "url": "https://roethenbach.ch/sites/default/files/2018-10/taufenr11569-1684burger.pdf#page=66"
+        },
+        {
+          "label": "Weiss transcription of 1615 Signau contract, vol2 p102 (not original inspection)",
+          "url": "https://gw.geneanet.org/geriweiss?lang=en&n=stauffer&oc=17&p=anna"
         }
       ],
       "branch": "Eckert"
@@ -18155,7 +18219,7 @@
     },
     {
       "title": "Earlier Stauffer and Opliger parents (conflicting, not attached)",
-      "note": "Davis’s transcriptions and Aeppli’s chart propose Niclaus (Claus) Stauffer, c1555–1615, and Trini/Katharina Leemann as parents of Christian, based partly on 1609 and 1611 baptism references naming Claus; Adelheit Opliger’s proposed parents Peter Opliger and Adelheit Blonier are also named. A 1615 contract transcription mentioning a deceased Christen Stouffer contradicts the proposed identity with the 1672 refugee. The chart’s earlier Niklaus c1495 and Ulrich c1528 are not independently verified. Do not attach these generations until identities and original sources resolve.",
+      "note": "Davis’s transcriptions and Aeppli’s chart propose Niclaus (Claus) Stauffer, c1555–1615, and Trini/Katharina Leemann as parents of Christian, based partly on 1609 and 1611 baptism references naming Claus; Adelheit Opliger’s proposed parents Peter Opliger and Adelheit Blonier are also named. A 1615 contract transcription mentioning a deceased Christen Stouffer contradicts the proposed identity with the 1672 refugee. The chart’s earlier Niklaus c1495 and Ulrich c1528 are not independently verified. Do not attach these generations until identities and original sources resolve. Independent municipal 1611 baptism index differentiates Christian son of Niklaus (serial845) from Christian son of Wolfgang (serial839). The 1613 Johannes entry directly identifies parents Christian and Adelheid but does not identify which Christian, so do not attach Niclaus as father absent a direct link. The exact disputed 1615 inheritance reference is Signau contract book 2 (1614–1620) p102, available as Weiss’s transcription, not an inspected original.",
       "sources": [
         {
           "label": "Davis, Niclaus Stauffer research",
@@ -18172,6 +18236,26 @@
         {
           "label": "1615 conflicting Signau contract transcription",
           "url": "https://gw.geneanet.org/geriweiss?lang=en&n=stauffer&oc=17&p=anna"
+        },
+        {
+          "label": "Official Röthenbach baptism transcription 1611, two Christians, serial839/845",
+          "url": "https://roethenbach.ch/sites/default/files/2018-10/taufenr11569-1684burger.pdf#page=50"
+        },
+        {
+          "label": "Official Röthenbach baptism transcription 1613, Johannes, serial893, manuscript p85/Rodel 149",
+          "url": "https://roethenbach.ch/sites/default/files/2018-10/taufenr11569-1684burger.pdf#page=53"
+        },
+        {
+          "label": "Weiss transcription of 1615 Signau contract, vol2 p102 (not original inspection)",
+          "url": "https://gw.geneanet.org/geriweiss?lang=en&n=stauffer&oc=17&p=anna"
+        },
+        {
+          "label": "Weiss transcription of 12 Apr 1615 Signau marriage contract, p138, different Christian",
+          "url": "https://gw.geneanet.org/geriweiss?lang=en&n=lehmann&oc=1&p=barbara"
+        },
+        {
+          "label": "Official municipal Signau contract register, 1613–1699, p30",
+          "url": "https://roethenbach.ch/sites/default/files/2018-10/04-1613-1699register(nach-name).pdf#page=30"
         }
       ]
     },
@@ -18232,6 +18316,20 @@
         {
           "label": "Frutigen family register research discussion",
           "url": "https://www.geneal-forum.com/phpbb/phpBB3/viewtopic.php?f=129&t=26267"
+        }
+      ]
+    },
+    {
+      "title": "Collateral Michael Keath, possible brother of Peter (unproven)",
+      "note": "Original 1850 Elizabeth Township census lists Michael Keath age 50, laborer, wife Elizabeth age 39 and children Marietta 17, Elizabeth 13, Michael 11, Caroline 8, Sarah 5 and Jacob 3, all born Pennsylvania. Original 24 Nov 1893 Lititz Record obituary says Michael Keath died 17 November near Sporting Hill aged 94 years 8 months 8 days (calculated birth 9 March 1799), father of Mrs Martin Singer, buried Brickerville. This independently establishes an older Michael matching the compiled possible brother of Peter, but the obituary names neither parents nor siblings. Do not attach him or treat him as proof of Balthasar’s parentage.",
+      "sources": [
+        {
+          "label": "Original 1850 census, Elizabeth Township, Lancaster County, p266B, lines30–37",
+          "url": "https://archive.org/details/populationschedu0789unix/page/n531/mode/1up"
+        },
+        {
+          "label": "Original Lititz Record, 24 Nov 1893, p3, He Was Very Old",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_5085"
         }
       ]
     }

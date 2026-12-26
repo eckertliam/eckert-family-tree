@@ -1294,7 +1294,7 @@
       "parents": [
         "josephyoung"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. A 1911 biography of son Emanuel Will Young identifies Michael's father Joseph Young, a cooper from Penn Township, and Michael's wife Fannie Will, daughter of Peter Will. Michael died Aug 10 1890, farmed 20 acres near Manheim, and was a deacon and trustee at White Oak Union Church.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. A 1911 biography of son Emanuel Will Young identifies Michael's father Joseph Young, a cooper from Penn Township, and Michael's wife Fannie Will, daughter of Peter Will. Michael died Aug 10 1890, farmed 20 acres near Manheim, and was a deacon and trustee at White Oak Union Church. Original obituary records death Aug10 near White Oak, age75y5m25d, implying approximately February 1815, whereas later biography says January. Retain year only until original baptism checked.",
       "status": "supported",
       "sources": [
         {
@@ -1304,6 +1304,10 @@
         {
           "label": "1911 Genealogical and Biographical Annals of Northumberland County, Part 69",
           "url": "https://ldsgenealogy.com/PA/books/Genealogical-and-biographical-annals-of-Northumberland-County-Pennsylvania-Vol-2-part-69.htm"
+        },
+        {
+          "label": "Original Michael Young obituary, Aug15 1890",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_4228"
         }
       ],
       "branch": "Eckert"
@@ -2449,13 +2453,13 @@
     },
     "henrichfrey": {
       "name": "Johann Henrich Frey",
-      "years": "1693/94–1766",
+      "years": "1693–1766",
       "place": "Alsace / North Carolina",
       "parents": [
         "jacobfrey",
         "annaschaub"
       ],
-      "note": "Published Ensminger and Strock family histories identify Heinrich (born June 27, 1693) as son of Johann Jacob Frey and a Schaub mother, marrying Dorothy Rummel April 23, 1715. The family emigrated to Pennsylvania in 1738. Memorial gives June 23 birth and 1766 death in North Carolina; dates vary by source. Burgert's transcription of the Wingen Lutheran churchbook gives June 17/27, 1694, a further birth-year discrepancy. Original 1715 Lembach parish marriage names groom (apparently Hans Heinrich), citizen of Wingen and son of late Jacob Frey, and bride Maria Dorothea Rummelin, lawful daughter of Hans Michel Rummel, citizen of Lembach. Confirms named fathers, not their earlier ancestors.",
+      "note": "Published Ensminger and Strock family histories identify Heinrich (born June 27, 1693) as son of Johann Jacob Frey and a Schaub mother, marrying Dorothy Rummel April 23, 1715. The family emigrated to Pennsylvania in 1738. Memorial gives June 23 birth and 1766 death in North Carolina; dates vary by source. Burgert's transcription of the Wingen Lutheran churchbook gives June 17/27, 1694, a further birth-year discrepancy. Original 1715 Lembach parish marriage names groom (apparently Hans Heinrich), citizen of Wingen and son of late Jacob Frey, and bride Maria Dorothea Rummelin, lawful daughter of Hans Michel Rummel, citizen of Lembach. Confirms named fathers, not their earlier ancestors. Original 1693 Wingen baptism #9 explicitly names Jacob Frey and Anna Maria, born 17/27 June (dual date), baptized Visitation feast 2 July; resolves birth-year disagreement. 1688 marriage confirms mother’s maiden name Schaub.",
       "status": "supported",
       "sources": [
         {
@@ -2477,6 +2481,14 @@
         {
           "label": "Original Lembach Protestant marriage, 23 April 1715, 3 E 263/11 scan 67",
           "url": "https://archives67.alsace.eu/ark:/78665/1994821/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1994821%2Fcanvas%2F0%2F67"
+        },
+        {
+          "label": "Original Wingen 3 E 537/1 p18 no.9 birth/baptism 1693",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F18"
+        },
+        {
+          "label": "Original Wingen 3 E 537/1 p115, marriage 11/21 Oct 1688",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F115"
         }
       ],
       "branch": "Eckert"
@@ -2489,7 +2501,7 @@
         "hansrummel",
         "annamotz"
       ],
-      "note": "Published Ensminger family history names Dorothy Rummel as wife of Heinrich and mother of Barbara and Martin. It reports she died aboard ship on the 1738 voyage, contradicting a compiled memorial's 1768 death date. Her death date and parentage remain unresolved. Original 1715 Lembach parish marriage names groom (apparently Hans Heinrich), citizen of Wingen and son of late Jacob Frey, and bride Maria Dorothea Rummelin, lawful daughter of Hans Michel Rummel, citizen of Lembach. Confirms named fathers, not their earlier ancestors.",
+      "note": "Published Ensminger family history names Dorothy Rummel as wife of Heinrich and mother of Barbara and Martin. It reports she died aboard ship on the 1738 voyage, contradicting a compiled memorial's 1768 death date. Her death date and parentage remain unresolved. Original 1715 Lembach parish marriage names groom (apparently Hans Heinrich), citizen of Wingen and son of late Jacob Frey, and bride Maria Dorothea Rummelin, lawful daughter of Hans Michel Rummel, citizen of Lembach. Confirms named fathers, not their earlier ancestors. Original 1685 Wingen register proves her father Hans Michael married Anna Catharina Motz, daughter of Hans Jacob Motz. Her birth/baptism must still establish mother.",
       "status": "supported",
       "sources": [
         {
@@ -2503,6 +2515,10 @@
         {
           "label": "Original Lembach Protestant marriage, 23 April 1715, 3 E 263/11 scan 67",
           "url": "https://archives67.alsace.eu/ark:/78665/1994821/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1994821%2Fcanvas%2F0%2F67"
+        },
+        {
+          "label": "Original Wingen 3 E 537/1 p114, marriage 20 Feb 1685",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F114"
         }
       ],
       "branch": "Eckert"
@@ -2515,8 +2531,8 @@
         "gregorius",
         "verenaober"
       ],
-      "note": "Published family histories identify Jacob Frey as Heinrich's father and a Schaub wife. Jacob's death and birth dates differ across records (born c.1648/1659; died 1705 or 1715). Strock history names Gregor Frey as Jacob's father; European identity and dates require original record confirmation. Original 1715 Lembach parish marriage names groom (apparently Hans Heinrich), citizen of Wingen and son of late Jacob Frey, and bride Maria Dorothea Rummelin, lawful daughter of Hans Michel Rummel, citizen of Lembach. Confirms named fathers, not their earlier ancestors.",
-      "status": "provisional",
+      "note": "Original 28 Oct 1684 Wingen marriage records Jacob Frey son of Gregorius marrying Anna Catharina Rummel, daughter of late Hans Rummel. Original burial names Anna Catharina wife of Johann Jacob Frey, died 12/22 July1688 and buried 13/23 July. Original second marriage 11/21 Oct1688 names Johann Jacob and Anna Maria, daughter of deceased Matthias Schaub. Johann Henricus baptized in 1693 names parents Jacob and Anna Maria, and 1715 marriage gives late Jacob as father. This chain strongly supports Gregorius as Jacob’s father; Jacob’s mother Verena remains provisional and dates uncertain.",
+      "status": "supported",
       "sources": [
         {
           "label": "Family memorial and linked records",
@@ -2541,6 +2557,22 @@
         {
           "label": "Original Lembach Protestant marriage, 23 April 1715, 3 E 263/11 scan 67",
           "url": "https://archives67.alsace.eu/ark:/78665/1994821/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1994821%2Fcanvas%2F0%2F67"
+        },
+        {
+          "label": "Original Wingen 3 E 537/1 p114, Frey marriage 28 Oct 1684",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F114"
+        },
+        {
+          "label": "Original Wingen 3 E 537/1 p131, first wife burial 1688",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F131"
+        },
+        {
+          "label": "Original Wingen 3 E 537/1 p115, marriage 11/21 Oct 1688",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F115"
+        },
+        {
+          "label": "Original Wingen 3 E 537/1 p18 no.9 birth/baptism 1693",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F18"
         }
       ],
       "branch": "Eckert"
@@ -2552,8 +2584,8 @@
       "parents": [
         "matthiasschaub"
       ],
-      "note": "Ensminger history identifies Jacob's wife as Mary Schaub, and Strock history calls Heinrich's mother Anna Catharine Schaub. Identity and dates need original confirmation.",
-      "status": "provisional",
+      "note": "Original 1688 Wingen marriage names Anna Maria daughter of deceased Matthias Schaub, married Johann Jacob Frey. 1693 baptism names their son Johann Henricus. Exact birth/death dates from family compilation.",
+      "status": "supported",
       "sources": [
         {
           "label": "Family memorial and linked records",
@@ -2570,6 +2602,14 @@
         {
           "label": "Burgert, Northern Alsace immigrants (Wingen churchbook excerpt)",
           "url": "https://www.wikitree.com/wiki/Frey-1921"
+        },
+        {
+          "label": "Original Wingen 3 E 537/1 p115, marriage 11/21 Oct 1688",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F115"
+        },
+        {
+          "label": "Original Wingen 3 E 537/1 p18 no.9 birth/baptism 1693",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F18"
         }
       ],
       "branch": "Eckert"
@@ -2578,8 +2618,10 @@
       "name": "Hans Michael Rummel",
       "years": "1656–1731",
       "place": "Lembach, Alsace",
-      "parents": [],
-      "note": "Family memorial only; link provisional. Original 1715 Lembach parish marriage names groom (apparently Hans Heinrich), citizen of Wingen and son of late Jacob Frey, and bride Maria Dorothea Rummelin, lawful daughter of Hans Michel Rummel, citizen of Lembach. Confirms named fathers, not their earlier ancestors.",
+      "parents": [
+        "hans_rummel_elder"
+      ],
+      "note": "Original 1685 Wingen parish marriage names Hans Michael Rümmel, lawful son of Hans Rümmel former citizen of Lembach, and bride Anna Catharina Motz. Original 1715 Lembach marriage names Hans Michel Rummel as father of Dorothea.",
       "status": "supported",
       "sources": [
         {
@@ -2589,6 +2631,10 @@
         {
           "label": "Original Lembach Protestant marriage, 23 April 1715, 3 E 263/11 scan 67",
           "url": "https://archives67.alsace.eu/ark:/78665/1994821/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1994821%2Fcanvas%2F0%2F67"
+        },
+        {
+          "label": "Original Wingen 3 E 537/1 p114, marriage 20 Feb 1685",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F114"
         }
       ],
       "branch": "Eckert"
@@ -2597,13 +2643,19 @@
       "name": "Anna Catherine Motz",
       "years": "1664–1737",
       "place": "Climbach, Alsace",
-      "parents": [],
-      "note": "Family memorial only; link provisional.",
-      "status": "provisional",
+      "parents": [
+        "hans_jacob_motz"
+      ],
+      "note": "1685 original Wingen marriage at Climbach records Anna Catharina as daughter of Hans Jacob Motz, linen weaver, marrying Hans Michael Rummel. Likely mother of Maria Dorothea; her own baptism remains to be located.",
+      "status": "supported",
       "sources": [
         {
           "label": "Family memorial and linked records",
           "url": "https://www.findagrave.com/memorial/156857034/anna_catherine-rummel"
+        },
+        {
+          "label": "Original Wingen 3 E 537/1 p114, marriage 20 Feb 1685",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F114"
         }
       ],
       "branch": "Eckert"
@@ -2616,8 +2668,8 @@
         "hansfrey1583",
         "annahohn"
       ],
-      "note": "Published and compiled histories identify Gregor/Gregorius as Jacob Frey's father. FamilySearch lists his birth in Knonau, Zürich, and parents Hans Heinrich Frey and Anna Höhn. The original Swiss parish register confirms his 29 August 1610 baptism and parents Hans Heinrich Fry and Anna Höhn (from Wädenswil); the indexed 1633 Knonau marriage for Gorius Frei names a different spouse, so the earlier line remains provisional. Konstantin Huber’s historical study citing the 1656 Swiss absentee parish register documents Goris Frei of Knonau, formerly an innkeeper in Maur, emigrating with wife and four children, buying a farm at Hochhausen am Neckar; he remained Reformed. His eldest daughter Catharina resisted conversion for marriage, and daughter Regina was born in Hochhausen. This independently supports the emigrant's identity, but does not name Jacob or his wife. Parentage remains provisional.",
-      "status": "provisional",
+      "note": "Published and compiled histories identify Gregor/Gregorius as Jacob Frey's father. FamilySearch lists his birth in Knonau, Zürich, and parents Hans Heinrich Frey and Anna Höhn. The original Swiss parish register confirms his 29 August 1610 baptism and parents Hans Heinrich Fry and Anna Höhn (from Wädenswil); the indexed 1633 Knonau marriage for Gorius Frei names a different spouse, so the earlier line remains provisional. Konstantin Huber’s historical study citing the 1656 Swiss absentee parish register documents Goris Frei of Knonau, formerly an innkeeper in Maur, emigrating with wife and four children, buying a farm at Hochhausen am Neckar; he remained Reformed. His eldest daughter Catharina resisted conversion for marriage, and daughter Regina was born in Hochhausen. This independently supports the emigrant's identity, but does not name Jacob or his wife. The original Wingen 1684 marriage directly names Gregorius as Jacob’s father; age at death matches the Swiss baptism closely, supporting the identity, although the spouse and exact migration bridge remain provisional. Original Wingen register records Gregorius Frey citizen of village, died 10 March 1687, buried 12 March, aged 76. This is closely consistent with the original Knonau 29 Aug1610 baptism.",
+      "status": "supported",
       "sources": [
         {
           "label": "Family memorial and linked records",
@@ -2650,6 +2702,14 @@
         {
           "label": "Zürich State Archives: 1656 absentee parish register catalog",
           "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=324782"
+        },
+        {
+          "label": "Original Wingen 3 E 537/1 p114, Frey marriage 28 Oct 1684",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F114"
+        },
+        {
+          "label": "Original Wingen 3 E 537/1 p131 no.12, Gregorius death 1687",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F131"
         }
       ],
       "branch": "Eckert"
@@ -2846,7 +2906,7 @@
         "johannesstoehr",
         "annadock"
       ],
-      "note": "Born January 11, 1715 in Langensoultzbach, Alsace (Moravian register). Immigrated 1737 aboard the St Andrew Galley, reported with parents. Land and church records establish his daughter's identity.",
+      "note": "Later Moravian register reports January 11, 1715 in Langensoultzbach, Alsace; original baptism dates 6 January. Immigrated 1737 aboard the St Andrew Galley, reported with parents. Land and church records establish his daughter's identity. Original Langensoultzbach baptism entry for Johann Henrich Stöhr, 6 January 1715, names Johannes Stöhr and lawful wife Margaretha Dockin as parents. Later Moravian account reports birth Jan 11, inconsistent with baptism date; do not assume exact birth date.",
       "status": "supported",
       "sources": [
         {
@@ -2864,6 +2924,10 @@
         {
           "label": "Anna Margaretha Dock, research notes and migration citations",
           "url": "https://www.wikitree.com/wiki/Dock-49"
+        },
+        {
+          "label": "Original Langensoultzbach baptism 6 January 1715, 3 E 259/1 scan82 p130",
+          "url": "https://archives67.alsace.eu/ark:/78665/1992541/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1992541%2Fcanvas%2F0%2F82"
         }
       ],
       "branch": "Eckert"
@@ -2906,7 +2970,7 @@
         "hansstoehr",
         "cathdithmar"
       ],
-      "note": "Born September 16, 1687, Rumbach. Family history cites 1737 ship arrival and German baptism/marriage records. His parents are supported by German genealogy and matching family records.",
+      "note": "Born September 16, 1687, Rumbach. Family history cites 1737 ship arrival and German baptism/marriage records. His parents are supported by German genealogy and matching family records. Original Langensoultzbach baptism entry for Johann Henrich Stöhr, 6 January 1715, names Johannes Stöhr and lawful wife Margaretha Dockin as parents. Later Moravian account reports birth Jan 11, inconsistent with baptism date; do not assume exact birth date.",
       "status": "supported",
       "sources": [
         {
@@ -2920,6 +2984,10 @@
         {
           "label": "2001 Rumbach family research PDF",
           "url": "https://occgs.com/projects/rescue/family_files/files/WINEMILLER%20Family.pdf#page=9"
+        },
+        {
+          "label": "Original Langensoultzbach baptism 6 January 1715, 3 E 259/1 scan82 p130",
+          "url": "https://archives67.alsace.eu/ark:/78665/1992541/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1992541%2Fcanvas%2F0%2F82"
         }
       ],
       "branch": "Eckert"
@@ -2929,7 +2997,7 @@
       "years": "c.1685/88–c.1753",
       "place": "Alsace / Pennsylvania",
       "parents": [],
-      "note": "Wife of Johannes Stoehr. Immigrated with family aboard St Andrew Galley, September 26, 1737, according to shipping and published migration references.",
+      "note": "Wife of Johannes Stoehr. Immigrated with family aboard St Andrew Galley, September 26, 1737, according to shipping and published migration references. Original Langensoultzbach baptism entry for Johann Henrich Stöhr, 6 January 1715, names Johannes Stöhr and lawful wife Margaretha Dockin as parents. Later Moravian account reports birth Jan 11, inconsistent with baptism date; do not assume exact birth date.",
       "status": "supported",
       "sources": [
         {
@@ -2939,6 +3007,10 @@
         {
           "label": "Johannes Stoehr profile with German church references",
           "url": "https://ancestors.familysearch.org/en/LDN1-Y2G/johannes-stoehr-1687-1753"
+        },
+        {
+          "label": "Original Langensoultzbach baptism 6 January 1715, 3 E 259/1 scan82 p130",
+          "url": "https://archives67.alsace.eu/ark:/78665/1992541/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1992541%2Fcanvas%2F0%2F82"
         }
       ],
       "branch": "Eckert"
@@ -3431,8 +3503,8 @@
       "years": "c.1635–before 1688",
       "place": "Northern Alsace",
       "parents": [],
-      "note": "Burgert's published Wingen Lutheran churchbook extract names the late Matthias Schaub as father of Anna Maria Schaub at her 1688 marriage to Jacob Frey. The approximate dates are from compiled memorials; original church record should be checked.",
-      "status": "provisional",
+      "note": "Burgert's published Wingen Lutheran churchbook extract names the late Matthias Schaub as father of Anna Maria Schaub at her 1688 marriage to Jacob Frey. The approximate dates are from compiled memorials; original church record should be checked. Original 1688 marriage explicitly names deceased Matthias Schaub as father of Anna Maria; birthplace appears Langen…; exact locality uncertain.",
+      "status": "supported",
       "sources": [
         {
           "label": "Burgert, Northern Alsace immigrants (Wingen churchbook excerpt)",
@@ -3441,6 +3513,10 @@
         {
           "label": "Family memorial",
           "url": "https://www.findagrave.com/memorial/156929337/matthias-schaub"
+        },
+        {
+          "label": "Original Wingen 3 E 537/1 p115, marriage 11/21 Oct 1688",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F115"
         }
       ],
       "branch": "Eckert"
@@ -4272,7 +4348,7 @@
         "edwardfather",
         "edwardmother"
       ],
-      "note": "The 1926 marriage index names him as Helen's father; 1910 and 1920 censuses locate the family in Pottsville, daughter Helen L. in 1920. Her 1930 census says her father was born in Illinois. Born March 28 1871 in Illinois, died June 30 1951 in Pottsville, buried Yorkville Cemetery. His 1920 census lists father born Ireland and mother Pennsylvania. A July 28, 1951 Billboard obituary identifies Edward J. Flanagan as a veteran theater worker, first at the Academy of Music in the late 1880s, later the Slater, and for 37 years at the Hippodrome until it closed in 1950. Mary Keim’s 1938 obituary summary independently identifies her husband as the Hippodrome stage manager, making this a strong match. However, Billboard gives age 87 and death July 6 (birth about 1864), whereas the state death index lists June 30, 1951 and the burial index gives a 1871 birth. Preserve the discrepancy rather than assume the birth and death dates. The 1891 Port Carbon directory names a 24-year-old Edward J. Flanagan with Margaret, Joseph J., and Thomas; this is a candidate household only. An alternate 1889–90 Palo Alto household includes Edward Flanagan and Edward Jr. Neither identifies Helen’s father conclusively.",
+      "note": "The 1926 marriage index names him as Helen's father; 1910 and 1920 censuses locate the family in Pottsville, daughter Helen L. in 1920. Her 1930 census says her father was born in Illinois. Born March 28 1871 in Illinois, died June 30 1951 in Pottsville, buried Yorkville Cemetery. His 1920 census lists father born Ireland and mother Pennsylvania. A July 28, 1951 Billboard obituary identifies Edward J. Flanagan as a veteran theater worker, first at the Academy of Music in the late 1880s, later the Slater, and for 37 years at the Hippodrome until it closed in 1950. Mary Keim’s 1938 obituary summary independently identifies her husband as the Hippodrome stage manager, making this a strong match. However, Billboard gives age 87 and death July 6 (birth about 1864), whereas the state death index lists June 30, 1951 and the burial index gives a 1871 birth. Preserve the discrepancy rather than assume the birth and death dates. The 1891 Port Carbon directory names a 24-year-old Edward J. Flanagan with Margaret, Joseph J., and Thomas; this is a candidate household only. An alternate 1889–90 Palo Alto household includes Edward Flanagan and Edward Jr. Neither identifies Helen’s father conclusively. The 1900 census in Palo Alto records John Flanigan born Illinois Dec 1873 to Irish father and Pennsylvania-born mother, with his father Edward born Aug 1839 Ireland and moulder, corresponding to the John and Edward Sr in the 1891 directory with Edward Jr age20. This greatly strengthens the identification of elder Edward as probable father (still provisional).",
       "status": "supported",
       "sources": [
         {
@@ -4318,6 +4394,14 @@
         {
           "label": "Boyd’s 1889–90 Pottsville directory, p.118 (search Edward Flanagan)",
           "url": "https://archive.org/stream/boydspottsvilled0000whar_h4b0/boydspottsvilled0000whar_h4b0_djvu.txt"
+        },
+        {
+          "label": "Original 1891 Palo Alto directory p553",
+          "url": "https://archive.org/details/directoryofeleve0000eesh/page/553/mode/1up"
+        },
+        {
+          "label": "Original 1900 Palo Alto census n772 rows42–49",
+          "url": "https://archive.org/details/12thcensusofpopu1484unit/page/n772/mode/1up"
         }
       ],
       "branch": "Walsh"
@@ -7067,12 +7151,12 @@
       "branch": "Eckert"
     },
     "edwardfather": {
-      "name": "Flanagan (Edward’s father; given name unknown)",
-      "years": "19th century",
-      "place": "Ireland",
-      "note": "Edward J. Flanagan’s 1920 census reports Irish birthplace for his father. Name and county unknown.",
+      "name": "Edward Flanagan Sr. (probable)",
+      "years": "1839–after 1900",
+      "place": "Ireland → Palo Alto, Schuylkill County, Pennsylvania",
+      "note": "Edward J. Flanagan’s 1920 census gives father born Ireland, mother Pennsylvania. The 1891 Palo Alto census-directory lists iron moulder Edward 52 with son-like Edward B.J. 20 and John H.18. The original 1900 census records John Flanigan born December 1873 Illinois, father Ireland, mother Pennsylvania, and his widowed father Edward born August 1839 Ireland, moulder. John and Edward Jr share Illinois birth and both parent birthplaces, and the household matches 1891 by siblings and West Bacon location. Strong candidate, but no direct parentage record for adult Edward Jr yet. The 1891 Susanna D. is not necessarily Jr’s biological mother; do not attach her. 1908 state death index candidate Edward of Palo Alto unconfirmed.",
       "parents": [],
-      "status": "supported",
+      "status": "provisional",
       "sources": [
         {
           "label": "1920 U.S. census, George M. Keim listed as brother-in-law of Edward Flanagan",
@@ -7085,6 +7169,22 @@
         {
           "label": "1920 U.S. census, Pottsville, Helen L. Flanagan and family",
           "url": "https://www.familysearch.org/ark:/61903/1:1:M6YB-1BX"
+        },
+        {
+          "label": "Original 1891 Palo Alto directory p553",
+          "url": "https://archive.org/details/directoryofeleve0000eesh/page/553/mode/1up"
+        },
+        {
+          "label": "Original 1900 Palo Alto census n772 rows42–49",
+          "url": "https://archive.org/details/12thcensusofpopu1484unit/page/n772/mode/1up"
+        },
+        {
+          "label": "1889–90 directory",
+          "url": "https://archive.org/details/boydspottsvilled0000whar_h4b0"
+        },
+        {
+          "label": "PA death index candidate #67867",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1908/D08%20E-F-G.pdf#page=133"
         }
       ],
       "branch": "Walsh"
@@ -13065,10 +13165,10 @@
     },
     "jameswhite": {
       "name": "James White",
-      "years": "",
+      "years": "c. 1802–after 1870",
       "place": "England → Wiconisco, Pennsylvania",
       "parents": [],
-      "note": "Job’s 1893 marriage index explicitly names James White as father; 1870 Wiconisco census corroborates household. Exact English origin remains open.",
+      "note": "Job’s 1893 marriage index explicitly names James White as father; 1870 Wiconisco census corroborates household. Exact English origin remains open. 1870 age68 born England matches Camerton 1851 James age49, with Ann age44, newborn grandson Job and one-year-old Ann B (potentially US Bertha). The 1825 local marriage to Anne Beven and 1803 baptism son of John/Elizabeth are promising but transatlantic link remains unproven. The US James could be social father, rather than biological father, if the English Job son of Eliza is same individual. Do not yet merge English ancestry.",
       "status": "supported",
       "branch": "Walsh",
       "sources": [
@@ -13083,15 +13183,71 @@
         {
           "label": "1870 Wiconisco census",
           "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZ7?lang=en"
+        },
+        {
+          "label": "1870 James White census line",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZS?lang=en"
+        },
+        {
+          "label": "1870 Ann White census line",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZ3?lang=en"
+        },
+        {
+          "label": "1870 Bertha White",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZQ?lang=en"
+        },
+        {
+          "label": "1870 Amanda White",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZW?lang=en"
+        },
+        {
+          "label": "1870 Henry Collicot",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZ4?lang=en"
+        },
+        {
+          "label": "1880 Ann White",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWF3-139?lang=en"
+        },
+        {
+          "label": "1880 Amanda White",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWF3-133?lang=en"
+        },
+        {
+          "label": "1851 census Camerton, original transcription",
+          "url": "https://www.freecen.org.uk/search_records/697c8655b18f7c1f1ec807b7/job-white-1851-somerset-camerton-1851-"
+        },
+        {
+          "label": "1825 James White and Anne Beven marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502da2865574058a38952a/james-white-anne-beven-marriage-somerset-camerton-1825-05-26"
+        },
+        {
+          "label": "1831 Eliza baptism",
+          "url": "https://www.freereg.org.uk/search_records/68502c5b865574058a381f06/eliza-white-baptism-somerset-camerton-1831-02-20"
+        },
+        {
+          "label": "1803 James baptism",
+          "url": "https://www.freereg.org.uk/search_records/68502c31865574058a3803de/james-white-baptism-somerset-camerton-1803-03-06"
+        },
+        {
+          "label": "1797 John White/Elizabeth Green marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502d97865574058a3890ed/john-white-elizabeth-green-marriage-somerset-camerton-1797-12-26"
+        },
+        {
+          "label": "Possible 1855 NY passenger index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:27R4-8WH?lang=en"
+        },
+        {
+          "label": "Clutton birth index, Bethia Ann and Job",
+          "url": "https://www.freebmd.org.uk/cgi/search.pl?type=Births&eq=4&sq=1&start=1849&end=1851&surname=White&districtid=1132"
         }
       ]
     },
     "annwhite": {
       "name": "Ann White",
-      "years": "",
+      "years": "c. 1805–10–after 1880",
       "place": "England → Wiconisco, Pennsylvania",
       "parents": [],
-      "note": "1880 Wiconisco census explicitly identifies Ann White as Job’s mother, and Amanda as sister; 1870 census corroborates. Maiden name and English origin unresolved.",
+      "note": "1880 Wiconisco census explicitly identifies Ann White as Job’s mother, and Amanda as sister; 1870 census corroborates. Maiden name and English origin unresolved. 1870 birth about 1805 England, 1880 about 1810; Camerton 1851 Ann age44 and daughter Ann B age1 closely match name and ages, marriage Anne Beven. If same couple she was Job’s grandmother/social mother, not biological mother. English identity remains unproved.",
       "status": "supported",
       "branch": "Walsh",
       "sources": [
@@ -13102,6 +13258,62 @@
         {
           "label": "1880 Wiconisco census",
           "url": "https://www.familysearch.org/ark:/61903/1:1:MWF3-13S?lang=en"
+        },
+        {
+          "label": "1870 James White census line",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZS?lang=en"
+        },
+        {
+          "label": "1870 Ann White census line",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZ3?lang=en"
+        },
+        {
+          "label": "1870 Bertha White",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZQ?lang=en"
+        },
+        {
+          "label": "1870 Amanda White",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZW?lang=en"
+        },
+        {
+          "label": "1870 Henry Collicot",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZ4?lang=en"
+        },
+        {
+          "label": "1880 Ann White",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWF3-139?lang=en"
+        },
+        {
+          "label": "1880 Amanda White",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWF3-133?lang=en"
+        },
+        {
+          "label": "1851 census Camerton, original transcription",
+          "url": "https://www.freecen.org.uk/search_records/697c8655b18f7c1f1ec807b7/job-white-1851-somerset-camerton-1851-"
+        },
+        {
+          "label": "1825 James White and Anne Beven marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502da2865574058a38952a/james-white-anne-beven-marriage-somerset-camerton-1825-05-26"
+        },
+        {
+          "label": "1831 Eliza baptism",
+          "url": "https://www.freereg.org.uk/search_records/68502c5b865574058a381f06/eliza-white-baptism-somerset-camerton-1831-02-20"
+        },
+        {
+          "label": "1803 James baptism",
+          "url": "https://www.freereg.org.uk/search_records/68502c31865574058a3803de/james-white-baptism-somerset-camerton-1803-03-06"
+        },
+        {
+          "label": "1797 John White/Elizabeth Green marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502d97865574058a3890ed/john-white-elizabeth-green-marriage-somerset-camerton-1797-12-26"
+        },
+        {
+          "label": "Possible 1855 NY passenger index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:27R4-8WH?lang=en"
+        },
+        {
+          "label": "Clutton birth index, Bethia Ann and Job",
+          "url": "https://www.freebmd.org.uk/cgi/search.pl?type=Births&eq=4&sq=1&start=1849&end=1851&surname=White&districtid=1132"
         }
       ]
     },
@@ -13170,6 +13382,40 @@
         {
           "label": "John H Young family profile",
           "url": "https://ancestors.familysearch.org/en/KH4F-1R7/john-h.-young-1839-1923"
+        }
+      ]
+    },
+    "hans_rummel_elder": {
+      "name": "Hans Rummel",
+      "years": "–before 1685",
+      "place": "Lembach, Alsace, France",
+      "parents": [],
+      "note": "Original 1685 Wingen register records son Hans Michael, son of Hans Rümmel former citizen of Lembach. The 1684 Jacob Frey marriage also names his daughter Anna Catharina as surviving daughter of Hans Rummel.",
+      "status": "supported",
+      "branch": "Eckert",
+      "sources": [
+        {
+          "label": "Original Wingen 3 E 537/1 p114, marriage 20 Feb 1685",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F114"
+        },
+        {
+          "label": "Original Wingen 3 E 537/1 p114, Frey marriage 28 Oct 1684",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F114"
+        }
+      ]
+    },
+    "hans_jacob_motz": {
+      "name": "Hans Jacob Motz",
+      "years": "",
+      "place": "Climbach, Alsace, France",
+      "parents": [],
+      "note": "Original 1685 Wingen marriage names daughter Anna Catharina, lawful daughter of Hans Jacob Motz, linen weaver at Climbach.",
+      "status": "supported",
+      "branch": "Eckert",
+      "sources": [
+        {
+          "label": "Original Wingen 3 E 537/1 p114, marriage 20 Feb 1685",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F114"
         }
       ]
     }
@@ -13854,7 +14100,7 @@
     },
     {
       "title": "Crawford: sister located; possible Irish-born father",
-      "note": "Eliza Keath’s 1881 obituary identifies a sister Mrs. Todd. Margaret Crawford Todd’s 1905 obituary reports birth near Mount Hope in Rapho Township around July 1820. A genealogical society article identifies Thomas Crawford (1772–1860), born in Ireland, living near Mount Hope Furnace and working as an auctioneer; his land patent is independently documented. He is a plausible candidate to investigate, not yet a parent or established ancestor. Seek 1860 estate, deeds, and censuses for daughters Eliza and Margaret. The county intestate index lists Thomas Crawford in 1860, Bond Book S volume 1 page 113. The Pennsylvania Supreme Court decision Lineweaver v. Crawford (1856) documents Thomas cultivating the Rapho property since the early nineteenth century, and affirms the favorable trial verdict. This confirms his presence near the sisters’ reported birthplace, not kinship. Original Lancaster County Deed Book A9 p.593, 20 March 1861, identifies death in February 1860 intestate with no widow, nine children and eight grandchildren through deceased daughters. Administrator John Crawford sold land under Orphans’ Court order 27 Aug 1860, sale 22 Sep, confirmed 15 Oct 1860. Petition and confirmation may list heirs; no proof yet of Eliza or Margaret. Another Thomas Crawford petition #75 dated 27 Aug 1802 is a naturalization lead, identity unverified. The original county Orphans’ Court index identifies sale award and confirmation Miscellaneous Book 1859–1861 pp.375–376 and guardian appointments 1861–1863 p.105 and 1863–1865 p.276 (potentially the eight grandchildren). State microfilm reels 2346, 2347 and 2348; FamilySearch film 941242 DGS 007725326 requires sign-in. No anonymous scan obtained yet. County estate account index Book 14 (1861) p103 and auditors p324; land genealogy cites March 26 1862 transfer from Samuel Zug and Joseph Masterson to Martin K Greiner, later deed O14:515, patent H55:41 Thomas Crafferd 1859. Seek heirs, not proof of parentage.",
+      "note": "Eliza Keath’s 1881 obituary identifies a sister Mrs. Todd. Margaret Crawford Todd’s 1905 obituary reports birth near Mount Hope in Rapho Township around July 1820. A genealogical society article identifies Thomas Crawford (1772–1860), born in Ireland, living near Mount Hope Furnace and working as an auctioneer; his land patent is independently documented. He is a plausible candidate to investigate, not yet a parent or established ancestor. Seek 1860 estate, deeds, and censuses for daughters Eliza and Margaret. The county intestate index lists Thomas Crawford in 1860, Bond Book S volume 1 page 113. The Pennsylvania Supreme Court decision Lineweaver v. Crawford (1856) documents Thomas cultivating the Rapho property since the early nineteenth century, and affirms the favorable trial verdict. This confirms his presence near the sisters’ reported birthplace, not kinship. Original Lancaster County Deed Book A9 p.593, 20 March 1861, identifies death in February 1860 intestate with no widow, nine children and eight grandchildren through deceased daughters. Administrator John Crawford sold land under Orphans’ Court order 27 Aug 1860, sale 22 Sep, confirmed 15 Oct 1860. Petition and confirmation may list heirs; no proof yet of Eliza or Margaret. Another Thomas Crawford petition #75 dated 27 Aug 1802 is a naturalization lead, identity unverified. The original county Orphans’ Court index identifies sale award and confirmation Miscellaneous Book 1859–1861 pp.375–376 and guardian appointments 1861–1863 p.105 and 1863–1865 p.276 (potentially the eight grandchildren). State microfilm reels 2346, 2347 and 2348; FamilySearch film 941242 DGS 007725326 requires sign-in. No anonymous scan obtained yet. County estate account index Book 14 (1861) p103 and auditors p324; land genealogy cites March 26 1862 transfer from Samuel Zug and Joseph Masterson to Martin K Greiner, later deed O14:515, patent H55:41 Thomas Crafferd 1859. Seek heirs, not proof of parentage. 1850 census Raphoe dwelling50 family53 Thomas 77 farmer born Ireland, Lydian age74 born Maryland, Eliza Rebecca age26 PA, John19 PA. Younger household relationships unknown; Eliza Rebecca differs from our ancestor Eliza born c1814. 1860 sale names administrator John but not heirs. County guest index images failed; estate account remains best target.",
       "sources": [
         {
           "label": "Lititz Record, 22 April 1881, Mrs. Peter Keath obituary",
@@ -13903,12 +14149,20 @@
         {
           "label": "Greiner land genealogy",
           "url": "https://greinergenealogy.com/Greiner/ui51.htm"
+        },
+        {
+          "label": "1850 original census",
+          "url": "https://archive.org/details/populationschedu0787unix/page/n706/mode/1up"
+        },
+        {
+          "label": "1860 original estate sale notice",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-leh02_1197"
         }
       ]
     },
     {
       "title": "Keath estate and Buffenmoyer family: exact archival leads",
-      "note": "The 1800 original census places Baltzer Gise next to three Buffenmeyers, and baptism sponsors consistently link the families. The probate indexes point to Balthaser Keith’s 1842 administration and 1844–1847 account, and Mathias Buffenmyer’s 1806 German will. Find the complete probate packets and Peter Keath’s baptism to settle the two provisional generations.",
+      "note": "The 1800 original census places Baltzer Gise next to three Buffenmeyers, and baptism sponsors consistently link the families. The probate indexes point to Balthaser Keith’s 1842 administration and 1844–1847 account, and Mathias Buffenmyer’s 1806 German will. Find the complete probate packets and Peter Keath’s baptism to settle the two provisional generations. E&R Library Lancaster archival holdings Jerusalem/White Oak Union Church Penryn original baptisms 1753–1893, cemetery 1771–1928, box1; directly covers Peter, Thomas, Michael Young and Joseph Young burial.",
       "sources": [
         {
           "label": "1800 U.S. census original, Elizabeth Township, Lancaster County, sheet 99",
@@ -13937,6 +14191,10 @@
         {
           "label": "Lancaster County original will index: Mathias Buffenmyer, 1806, I-1-54; German translation Y-2-76",
           "url": "https://co.lancaster.pa.us/DocumentCenter/View/21131#page=98"
+        },
+        {
+          "label": "E&R original archive finding aid",
+          "url": "https://archivesspace.erlibrary-archives.org/repositories/2/resources/2561"
         }
       ]
     },
@@ -13968,7 +14226,7 @@
     },
     {
       "title": "Flanagan: career obituary and competing households",
-      "note": "Edward J. Flanagan’s theater obituary strongly matches Mary Keim’s husband and says he was 87, died July 6, 1951, whereas death index certificate 54549 records June 30. Age suggests c.1864. The 1891 Port Carbon Edward J. aged 24, household Margaret, Joseph J. (18), Thomas (11), and the 1889–90 Palo Alto Edward Jr. household are candidates, not proven. Seek certificate or contemporary local obituary and earlier census. Original 1891 Palo Alto directory p553 names Edward Flamingan 52 iron moulder, Susanna D., Edward B. J. 20 laborer, John H. 18, Thomas 10, Frederick W. 8. Age fits March1871 better than Port Carbon candidate, but no Illinois birthplace bridge. All 1880 Palo Alto ED210 sheets inspected without finding this family.",
+      "note": "Edward J. Flanagan’s theater obituary strongly matches Mary Keim’s husband and says he was 87, died July 6, 1951, whereas death index certificate 54549 records June 30. Age suggests c.1864. The 1891 Port Carbon Edward J. aged 24, household Margaret, Joseph J. (18), Thomas (11), and the 1889–90 Palo Alto Edward Jr. household are candidates, not proven. Seek certificate or contemporary local obituary and earlier census. Original 1891 Palo Alto directory p553 names Edward Flamingan 52 iron moulder, Susanna D., Edward B. J. 20 laborer, John H. 18, Thomas 10, Frederick W. 8. Age fits March1871 better than Port Carbon candidate, but no Illinois birthplace bridge. All 1880 Palo Alto ED210 sheets inspected without finding this family. New 1900 original census names John Flanigan born Illinois Dec1873, father Ireland and mother PA, with father Edward widowed moulder born Aug1839 Ireland. This matches the 1891 household and Edward Jr parent birthplace combination; elder Edward is now linked as a provisional father. Susanna D not linked as mother. Illinois marriage index search produced no pre-1871 match.",
       "sources": [
         {
           "label": "Billboard, 28 July 1951, printed p.48: Edward J. Flanagan obituary",
@@ -13997,6 +14255,14 @@
         {
           "label": "1880 census ED210",
           "url": "https://archive.org/details/populationsc18801192unit/page/n653/mode/1up"
+        },
+        {
+          "label": "Original 1900 Palo Alto census n772 rows42–49",
+          "url": "https://archive.org/details/12thcensusofpopu1484unit/page/n772/mode/1up"
+        },
+        {
+          "label": "Official Illinois marriage index",
+          "url": "https://apps.ilsos.gov/isavital/marriagesrch.jsp"
         }
       ]
     },
@@ -14384,7 +14650,7 @@
     },
     {
       "title": "Job White: promising but unproven 1851 Somerset infant",
-      "note": "Camerton St Peter baptism register #557, 8 June 1851, names mother Eliza White and no father. 1851 census shows Job age one month as grandson in James White (49, miner), Ann White (44) household in Camerton, Somerset. Coal-miner background and birth timing match Pennsylvania records. Several other Job White candidates survived in Britain in later censuses; exact NARA childhood passenger name not found. Need migration or US death/naturalization record before identifying parents. No Camerton ancestors attached yet. 1893 marriage index names father James; 1870 Wiconisco census and 1880 mother relationship identify James and Ann, now attached. The 1851 Camerton grandparents are not established as same family.",
+      "note": "Camerton St Peter baptism register #557, 8 June 1851, names mother Eliza White and no father. 1851 census shows Job age one month as grandson in James White (49, miner), Ann White (44) household in Camerton, Somerset. Coal-miner background and birth timing match Pennsylvania records. Several other Job White candidates survived in Britain in later censuses; exact NARA childhood passenger name not found. Need migration or US death/naturalization record before identifying parents. No Camerton ancestors attached yet. 1893 marriage index names father James; 1870 Wiconisco census and 1880 mother relationship identify James and Ann, now attached. The 1851 Camerton grandparents are not established as same family. 1870 census James born c1802, Ann c1805, Bertha c1850 England, Amanda c1859 PA and Henry Collicot c1846 England. Matching Camerton 1851 ages James49, Ann44, Ann B1 and grandson Job1 month make candidate very strong. Possible Bethia Ann White birth June quarter1850 Clutton vol11 p112. Camerton James/Anne Beven married 1825; 1831 Eliza baptism names them, 1803 James baptism names John/Elizabeth; 1797 John White/Elizabeth Green married Camerton. These English links remain provisional, not attached until migration or siblings confirm identity. NY index 1855 Job White b1852 is plausible but manifest not recovered.",
       "sources": [
         {
           "label": "FreeCEN transcription of 1851 census, Camerton HO107/1939A folio527 p4 household13",
@@ -14417,6 +14683,62 @@
         {
           "label": "1880 Wiconisco census",
           "url": "https://www.familysearch.org/ark:/61903/1:1:MWF3-13S?lang=en"
+        },
+        {
+          "label": "1870 James White census line",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZS?lang=en"
+        },
+        {
+          "label": "1870 Ann White census line",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZ3?lang=en"
+        },
+        {
+          "label": "1870 Bertha White",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZQ?lang=en"
+        },
+        {
+          "label": "1870 Amanda White",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZW?lang=en"
+        },
+        {
+          "label": "1870 Henry Collicot",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZ4?lang=en"
+        },
+        {
+          "label": "1880 Ann White",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWF3-139?lang=en"
+        },
+        {
+          "label": "1880 Amanda White",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWF3-133?lang=en"
+        },
+        {
+          "label": "1851 census Camerton, original transcription",
+          "url": "https://www.freecen.org.uk/search_records/697c8655b18f7c1f1ec807b7/job-white-1851-somerset-camerton-1851-"
+        },
+        {
+          "label": "1825 James White and Anne Beven marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502da2865574058a38952a/james-white-anne-beven-marriage-somerset-camerton-1825-05-26"
+        },
+        {
+          "label": "1831 Eliza baptism",
+          "url": "https://www.freereg.org.uk/search_records/68502c5b865574058a381f06/eliza-white-baptism-somerset-camerton-1831-02-20"
+        },
+        {
+          "label": "1803 James baptism",
+          "url": "https://www.freereg.org.uk/search_records/68502c31865574058a3803de/james-white-baptism-somerset-camerton-1803-03-06"
+        },
+        {
+          "label": "1797 John White/Elizabeth Green marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502d97865574058a3890ed/john-white-elizabeth-green-marriage-somerset-camerton-1797-12-26"
+        },
+        {
+          "label": "Possible 1855 NY passenger index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:27R4-8WH?lang=en"
+        },
+        {
+          "label": "Clutton birth index, Bethia Ann and Job",
+          "url": "https://www.freebmd.org.uk/cgi/search.pl?type=Births&eq=4&sq=1&start=1849&end=1851&surname=White&districtid=1132"
         }
       ]
     },

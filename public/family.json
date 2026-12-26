@@ -2863,7 +2863,7 @@
         "anthony",
         "anneevans"
       ],
-      "note": "Possible grandfather of Joseph born 1738. Compiled genealogies identify Cornelius and Elizabeth Millard as parents of Joseph Sr.; this specific link awaits original will evidence. Anthony's 1702 will names Cornelius. The heir index to Will Book B p.348 confirms Elizabeth Sturgis and Cornelius’s children as heirs, but does not identify each child by name. The catalog of an original 25 November 1703 mortgage to Henry Flower documents Cornelius Sturges at Farmers Town. It does not identify his children. The 1729 baptism of Cornelius, son of Joseph and Jane, provides suggestive naming evidence, not proof of the proposed relationship.",
+      "note": "Possible grandfather of Joseph born 1738. Compiled genealogies identify Cornelius and Elizabeth Millard as parents of Joseph Sr.; this specific link awaits original will evidence. Anthony's 1702 will names Cornelius. The heir index to Will Book B p.348 confirms Elizabeth Sturgis and Cornelius’s children as heirs, but does not identify each child by name. The catalog of an original 25 November 1703 mortgage to Henry Flower documents Cornelius Sturges at Farmers Town. It does not identify his children. The 1729 baptism of Cornelius, son of Joseph and Jane, provides suggestive naming evidence, not proof of the proposed relationship. Original Philadelphia Monthly Meeting Friends section lists burial 2nd month 15 of 1704 (April15 rather than February). Supports identity, not descent to Joseph Sr.",
       "status": "provisional",
       "sources": [
         {
@@ -2885,6 +2885,10 @@
         {
           "label": "Swarthmore Friends Historical Library original mortgage, Cornelius Sturges, 25 Nov. 1703",
           "url": "https://archives.tricolib.brynmawr.edu/archival_objects/f8dea9f0d7db46f9fc5dfb55b8ea5773"
+        },
+        {
+          "label": "Original Philadelphia Friends burial book, p287 Friends section",
+          "url": "https://www.philageohistory.org/rdic-images/iiif.cfm/FHL.PMM_BBur16771827.171/full/1000,/0/default.jpg"
         }
       ],
       "branch": "Eckert"
@@ -2919,7 +2923,7 @@
         "anthonysr",
         "sarahvinnell"
       ],
-      "note": "Welcome Society passenger list records Antony Sturgis aboard the Bristol Factor in October 1683. His 1702 will identifies son Cornelius. The surviving uncertain link is Cornelius to Joseph Sr., not the existence of Anthony. Contemporary 1690 business descriptions identify him as one of Philadelphia's first hatmakers. He acquired a large lot at the northwest corner of Third and High Streets; in 1702 his will described him as a feltmaker. A published transcription of the Bristol port book documents Anthony Strugs loading twelve felt hats, shoes, cheese, butter and other goods aboard the Bristol Factor on 26 July 1683, master Roger Drew. This independently supports his occupation and voyage; the exact arrival date is not recorded.",
+      "note": "Welcome Society passenger list records Antony Sturgis aboard the Bristol Factor in October 1683. His 1702 will identifies son Cornelius. The surviving uncertain link is Cornelius to Joseph Sr., not the existence of Anthony. Contemporary 1690 business descriptions identify him as one of Philadelphia's first hatmakers. He acquired a large lot at the northwest corner of Third and High Streets; in 1702 his will described him as a feltmaker. A published transcription of the Bristol port book documents Anthony Strugs loading twelve felt hats, shoes, cheese, butter and other goods aboard the Bristol Factor on 26 July 1683, master Roger Drew. This independently supports his occupation and voyage; the exact arrival date is not recorded. Original Philadelphia Monthly Meeting register records burial of Anthony Sturges among non-Friends, sixth month 21 in 1702 = August 21 under contemporary Quaker calendar. Burial by Friends does not establish membership.",
       "status": "provisional",
       "sources": [
         {
@@ -2945,6 +2949,10 @@
         {
           "label": "Pennsylvania Genealogical Magazine vol.24, p.89: 1683 Bristol customs port book E190/114/6/1",
           "url": "https://genpa.org/wp-content/uploads/2017/08/Pennsylvania_1683_Ships.pdf"
+        },
+        {
+          "label": "Original Philadelphia Friends burial book, p425 non-Friends section",
+          "url": "https://www.philageohistory.org/rdic-images/iiif.cfm/FHL.PMM_BBur16771827.315/full/1200,/0/default.jpg"
         }
       ],
       "branch": "Eckert"
@@ -3036,7 +3044,7 @@
         "hansstoehr",
         "cathdithmar"
       ],
-      "note": "Born September 16, 1687, Rumbach. Family history cites 1737 ship arrival and German baptism/marriage records. His parents are supported by German genealogy and matching family records. Original Langensoultzbach baptism entry for Johann Henrich Stöhr, 6 January 1715, names Johannes Stöhr and lawful wife Margaretha Dockin as parents. Later Moravian account reports birth Jan 11, inconsistent with baptism date; do not assume exact birth date.",
+      "note": "Born September 16, 1687, Rumbach. Family history cites 1737 ship arrival and German baptism/marriage records. His parents are supported by German genealogy and matching family records. Original Langensoultzbach baptism entry for Johann Henrich Stöhr, 6 January 1715, names Johannes Stöhr and lawful wife Margaretha Dockin as parents. Later Moravian account reports birth Jan 11, inconsistent with baptism date; do not assume exact birth date. Public indexed baptism Sept25 1687 Bergzabern near Rumbach names parents Johannes Stoer and Catharina, aligns with reported birth Sept16 1687 but direct identity not certain. Nicolaus Stöhr 1724 original marriage identifies Hans Stöhr weaver Rumbach as father; collateral study names mother Catherine Dithmar.",
       "status": "supported",
       "sources": [
         {
@@ -3054,6 +3062,18 @@
         {
           "label": "Original Langensoultzbach baptism 6 January 1715, 3 E 259/1 scan82 p130",
           "url": "https://archives67.alsace.eu/ark:/78665/1992541/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1992541%2Fcanvas%2F0%2F82"
+        },
+        {
+          "label": "1687 Bergzabern baptism index, Johannes Stoer",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:ND32-9QB?lang=en"
+        },
+        {
+          "label": "Original Nicolaus Stöhr 1724 marriage register scan120",
+          "url": "https://archives67.alsace.eu/ark:/78665/1992542/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1992542%2Fcanvas%2F0%2F120"
+        },
+        {
+          "label": "Winemiller study, Nicolaus family",
+          "url": "https://occgs.com/projects/rescue/family_files/files/WINEMILLER%20Family.pdf#page=9"
         }
       ],
       "branch": "Eckert"
@@ -3089,7 +3109,7 @@
         "peterstoehr",
         "annasteier"
       ],
-      "note": "FamilySearch cites German records; a 2001 Rumbach genealogy independently records the couple. Earlier parentage remains provisional.",
+      "note": "FamilySearch cites German records; a 2001 Rumbach genealogy independently records the couple. Earlier parentage remains provisional. 1724 marriage directly identifies Hans Stöhr weaver of Rumbach as Nicolaus’s father; probable same family as Johannes, not independently proven by baptism of Johannes.",
       "status": "supported",
       "sources": [
         {
@@ -3099,6 +3119,14 @@
         {
           "label": "2001 Rumbach family research PDF",
           "url": "https://occgs.com/projects/rescue/family_files/files/WINEMILLER%20Family.pdf#page=9"
+        },
+        {
+          "label": "1687 Bergzabern baptism index, Johannes Stoer",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:ND32-9QB?lang=en"
+        },
+        {
+          "label": "Original Nicolaus Stöhr 1724 marriage register scan120",
+          "url": "https://archives67.alsace.eu/ark:/78665/1992542/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1992542%2Fcanvas%2F0%2F120"
         }
       ],
       "branch": "Eckert"
@@ -3111,7 +3139,7 @@
         "valentindith",
         "agnesmand"
       ],
-      "note": "Wife of Hans Stoehr; earlier Dithmar links are compiled genealogical leads and need original records.",
+      "note": "Wife of Hans Stoehr; earlier Dithmar links are compiled genealogical leads and need original records. Indexed 28 December 1656 baptism Catharina Margretha Diethmaren, Bergzabern, father Valentin Diethmaren, exact name/date match to compilation. Mother Agnes not named in accessible index; identification and maternal connection remain qualified.",
       "status": "supported",
       "sources": [
         {
@@ -3125,6 +3153,10 @@
         {
           "label": "Compiled Dithmar genealogy",
           "url": "https://gw.geneanet.org/robmor?lang=de&m=N&v=Dithmar"
+        },
+        {
+          "label": "1656 Bergzabern baptism index Catharina Margretha Diethmaren",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:NVBF-W8N?lang=en"
         }
       ],
       "branch": "Eckert"
@@ -3167,12 +3199,16 @@
         "johannvalentin1580",
         "annahoffmann"
       ],
-      "note": "Potential father of Catharina; the earlier Dithmar chain is a compiled genealogy requiring primary confirmation.",
+      "note": "Potential father of Catharina; the earlier Dithmar chain is a compiled genealogy requiring primary confirmation. Public indexed baptism of Catharina Margretha Diethmaren, 28 December 1656, names father Valentin; earlier link to Johann Valentin and Anna Margaretha Hoffmann not independently established.",
       "status": "provisional",
       "sources": [
         {
           "label": "Compiled Dithmar genealogy",
           "url": "https://gw.geneanet.org/robmor?lang=de&m=N&v=Dithmar"
+        },
+        {
+          "label": "1656 Bergzabern baptism index Catharina Margretha Diethmaren",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:NVBF-W8N?lang=en"
         }
       ],
       "branch": "Eckert"
@@ -3200,7 +3236,7 @@
         "johannvalentin1550",
         "annasturtz"
       ],
-      "note": "A German historical biography cites a pastor book for his court role and marriage, but the genealogical links to the later family remain provisional.",
+      "note": "A German historical biography cites a pastor book for his court role and marriage, but the genealogical links to the later family remain provisional. Archival manuscript catalog names wedding Johann Valentin Dithmar and Anna Margareta Hoffmann in 1611. Historical park publication identifies Jean-Valentin Dithmar as estate farmer of count of Bitche, authorized by Duke Henri II to build ironworks in Mouterhouse in 1611; no proof that this is father of younger Valentin.",
       "status": "provisional",
       "sources": [
         {
@@ -3210,6 +3246,14 @@
         {
           "label": "Palatinate historical biographies, Dithmar entries",
           "url": "https://www.eberhard-ref.net/pf%C3%A4lzer-pers%C3%B6nlichkeiten/litera-d/"
+        },
+        {
+          "label": "Bibliotheca Bipontina manuscript catalog, 1611 wedding Hs2 p67",
+          "url": "https://lbz.rlp.de/fileadmin/lbz/Kulturgut/Sammlungen_und_historische_Bestaende/Handschriften_Bibliotheca_Bipontina.pdf#page=67"
+        },
+        {
+          "label": "Regional heritage study, 1611 ironworks authorization",
+          "url": "https://www.eco-renover-parcs-vosges.fr/wp-content/uploads/2025/10/03-La-maison-ouvriere_PNRVN.pdf#page=4"
         }
       ],
       "branch": "Eckert"
@@ -3554,7 +3598,7 @@
         "pawlorychly",
         "varvarawojtuik"
       ],
-      "note": "1920 and 1930 original census scans identify Katie/Kathryn as Anna's mother. In 1930 her birthplace and parents’ birthplace were Poland-Galicia, her native language Ukrainian, and her immigration year 1912. Exact birthplace remains unverified. Anna’s obituary names mother Catherine Rychley, and daughter’s marriage index gives Kate Reichley, confirming maiden surname variants. A separate Rychly descendant’s family history names Katherine Rychly, born about 1879, married to Michael Domelko, settling in Reinerton and immigrating in 1912—the same spouse, residence and immigration year as the independent census documents. Proposed parents remain plausible but not directly verified. Her family lived in Bila near Ternopil (not Bila near Chortkiv). Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional. Maiden surname independently corroborated, parentage remains provisional. Official Ellis Island collateral records independently corroborate Bila migration: Selwester and Kosc on Roon 1910 Ruthenian, Kosc last residence Bila Tarnipol Galicia; Paranka 1914 lists Biala Galicia. Not direct proof of Katherine’s parents.",
+      "note": "1920 and 1930 original census scans identify Katie/Kathryn as Anna's mother. In 1930 her birthplace and parents’ birthplace were Poland-Galicia, her native language Ukrainian, and her immigration year 1912. Exact birthplace remains unverified. Anna’s obituary names mother Catherine Rychley, and daughter’s marriage index gives Kate Reichley, confirming maiden surname variants. A separate Rychly descendant’s family history names Katherine Rychly, born about 1879, married to Michael Domelko, settling in Reinerton and immigrating in 1912—the same spouse, residence and immigration year as the independent census documents. Proposed parents remain plausible but not directly verified. Her family lived in Bila near Ternopil (not Bila near Chortkiv). Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional. Maiden surname independently corroborated, parentage remains provisional. Official Ellis Island collateral records independently corroborate Bila migration: Selwester and Kosc on Roon 1910 Ruthenian, Kosc last residence Bila Tarnipol Galicia; Paranka 1914 lists Biala Galicia. Not direct proof of Katherine’s parents. Original 1910 Roon passenger ledger rows21–22 independently records Selwester and Kosc Rychly, married Ruthenian Austrians, nearest-relative wives at Bila Tarnopol, destination Tower City PA. Wife names and US contact handwriting ambiguous; not proof of Katherine’s own parentage.",
       "status": "confirmed",
       "sources": [
         {
@@ -3620,6 +3664,14 @@
         {
           "label": "Official Ellis Island Paranka Rychlyj, 1914",
           "url": "https://www.statueofliberty.org/arrival-details/?id=JJQ6-5Z6"
+        },
+        {
+          "label": "Original Roon passenger list16 rows21–22 page1",
+          "url": "https://archive.org/details/passengercrewlis1594unit/page/n735/mode/1up"
+        },
+        {
+          "label": "Original Roon passenger list16 rows21–22 page2",
+          "url": "https://archive.org/details/passengercrewlis1594unit/page/n736/mode/1up"
         }
       ],
       "branch": "Walsh"
@@ -3955,7 +4007,7 @@
         "junghans",
         "margreb"
       ],
-      "note": "Compiled Hollinger family genealogies give marriage August 19, 1583, but the FamilySearch profile attaches no historical sources. Bern State Archives does record a Heini Holliger and brothers Hans and Othmar in a 1591 Boniswil mill agreement; this may be a different similarly named man.",
+      "note": "Compiled Hollinger family genealogies give marriage August 19, 1583, but the FamilySearch profile attaches no historical sources. Bern State Archives does record a Heini Holliger and brothers Hans and Othmar in a 1591 Boniswil mill agreement; this may be a different similarly named man. Bern archive charter dated 5 Jan1592 names Heini and Hans Holliger and brother Othmar in Boniswil, confirming surname/locality but this precise Heini identification is unproved.",
       "status": "provisional",
       "sources": [
         {
@@ -3972,6 +4024,10 @@
         },
         {
           "label": "Bern State Archives: 1591 Boniswil Holliger mill agreement",
+          "url": "https://www.query.sta.be.ch/detail.aspx?ID=821191"
+        },
+        {
+          "label": "Hallwyl archive charter",
           "url": "https://www.query.sta.be.ch/detail.aspx?ID=821191"
         }
       ],
@@ -4940,7 +4996,7 @@
         "balthaserrom",
         "susannahlehman"
       ],
-      "note": "Born May 19 1803; baptized June 19 St. John’s Lutheran, Berrysburg; married Mary Elizabeth Brown c.1825. Named in Cramer's compiled family history and local historical research.",
+      "note": "Born May 19 1803; baptized June 19 St. John’s Lutheran, Berrysburg; married Mary Elizabeth Brown c.1825. Named in Cramer's compiled family history and local historical research. Direct St John Lutheran baptism transcript: 19 June1803 Samuel, parents Baltzer Ramberger and Susanna; sponsors Samuel Bayer and Margareth. Link from Joseph to Samuel remains provisional.",
       "status": "provisional",
       "sources": [
         {
@@ -4950,6 +5006,10 @@
         {
           "label": "Lykens Valley history: Romberger family, baptism and tax records",
           "url": "https://www.lykensvalley.org/the-romberger-family-in-the-lykens-valley/"
+        },
+        {
+          "label": "St John Lutheran Berrysburg p16 register transcription baptism Samuel, June19 1803",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/St.-Johns-Lutheran-Church-near-Berrysburg-Mifflin-Township-Dauphin-Co-PA-Records-beginning-1780_ocr.pdf#page=19"
         }
       ],
       "branch": "Walsh"
@@ -5010,7 +5070,7 @@
         "bartholomraumb",
         "annabruckner"
       ],
-      "note": "Baptized 5 July 1747 at Catholic church in Ingolstadt, according to family historian. Arrived aged about six with parents aboard Neptune in 1753. First wife Anna Maria Traut; second Susannah Lehman, married 1798. Appears twice in the tree through different spouses. Death dated 12 Sep 1833 by local history, c.1825 by Cramer. The German heritage marker for his probable father locates the mill near Ingolstadt in Unterfranken (Giebelstadt), clarifying which Ingolstadt the compiled parish history likely means. I inspected the original Latin parish register: on 5 July 1747 Balthasar Rauenberger was born and baptized, legitimate son of Bartholomaeus Rauenberger and Anna Maria, his wife; his godfather Balthasar Rauenberger junior was the father’s brother. This establishes the birth, place and immediate parent relationship independently of the compiled family history; the downstream lineage to Liam is still provisional.",
+      "note": "Baptized 5 July 1747 at Catholic church in Ingolstadt, according to family historian. Arrived aged about six with parents aboard Neptune in 1753. First wife Anna Maria Traut; second Susannah Lehman, married 1798. Appears twice in the tree through different spouses. Death dated 12 Sep 1833 by local history, c.1825 by Cramer. The German heritage marker for his probable father locates the mill near Ingolstadt in Unterfranken (Giebelstadt), clarifying which Ingolstadt the compiled parish history likely means. I inspected the original Latin parish register: on 5 July 1747 Balthasar Rauenberger was born and baptized, legitimate son of Bartholomaeus Rauenberger and Anna Maria, his wife; his godfather Balthasar Rauenberger junior was the father’s brother. This establishes the birth, place and immediate parent relationship independently of the compiled family history; the downstream lineage to Liam is still provisional. Samuel’s 1803 baptism explicitly names Baltzer Ramberger and Susanna as parents.",
       "status": "supported",
       "sources": [
         {
@@ -5032,6 +5092,10 @@
         {
           "label": "German Kautzenmühle heritage marker",
           "url": "https://www.spessartprojekt.de/wordpress/wp-content/uploads/2019/04/Giebelstadt-T5.pdf"
+        },
+        {
+          "label": "St John Lutheran Berrysburg p16 register transcription baptism Samuel, June19 1803",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/St.-Johns-Lutheran-Church-near-Berrysburg-Mifflin-Township-Dauphin-Co-PA-Records-beginning-1780_ocr.pdf#page=19"
         }
       ],
       "branch": "Walsh"
@@ -5185,7 +5249,7 @@
         "hermanuszerbe",
         "mariarieth"
       ],
-      "note": "Born 11 June 1804, baptized 19 August 1804 at Christ Lutheran, Stouchsburg. Parents documented in published church record transcription.",
+      "note": "Born 11 June 1804, baptized 19 August 1804 at Christ Lutheran, Stouchsburg. Parents documented in published church record transcription. 1916 Blue Book quotes baptism Henry 11 June1804 to Hermanus and Maria and siblings Samuel, Elizabeth.",
       "status": "provisional",
       "sources": [
         {
@@ -5199,6 +5263,10 @@
         {
           "label": "Roger Cramer, Romberger first five generations (cites church and census records)",
           "url": "https://www.roger-cramer-genealogy.org/Romberger5.html"
+        },
+        {
+          "label": "1916 Blue Book Stouchsburg baptism extracts",
+          "url": "https://ldsgenealogy.com/PA/books/Blue-book-of-Schuylkill-County-who-was-who-and-why-in-interior-eastern-Pennsylvania-in-Colonial-days-history-of-representative-families-part-25.htm"
         }
       ],
       "branch": "Walsh"
@@ -5393,7 +5461,7 @@
         "benjaminzerbe",
         "elizabethzerbe"
       ],
-      "note": "Born March 24 1765; married Maria Rieth 12 May 1799. Published Christ Church records and county history identify parents Benjamin and Elizabeth.",
+      "note": "Born March 24 1765; married Maria Rieth 12 May 1799. Published Christ Church records and county history identify parents Benjamin and Elizabeth. Original register transcription Hermanus Zerben married Maria Rith 12 May1799. Humphrey church birth extract names father Benjamin, date Mar20 1765 (1916 book says Mar24; discrepancy may be baptism date). Mother Elizabeth is stated in older book, not named by Humphrey.",
       "status": "provisional",
       "sources": [
         {
@@ -5403,6 +5471,22 @@
         {
           "label": "Hans Matter Family Outline, citing Pennsylvania church registers",
           "url": "https://www.roger-cramer-genealogy.org/matteroutline.html"
+        },
+        {
+          "label": "Christ Lutheran Stouchsburg church transcript p51, 1799 marriage",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/ChristLutheran-Stouchsburg-Berks.pdf#page=52"
+        },
+        {
+          "label": "Humphrey Berks births p385 source13, Hermanus Zerwe born 20 March1765",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Berks_County_Births_Snider-Zweysich-Misc_328-393.pdf#page=58"
+        },
+        {
+          "label": "1916 Blue Book earlier family and baptism extracts",
+          "url": "https://ldsgenealogy.com/PA/books/Blue-book-of-Schuylkill-County-who-was-who-and-why-in-interior-eastern-Pennsylvania-in-Colonial-days-history-of-representative-families-part-20.htm"
+        },
+        {
+          "label": "1916 Blue Book Stouchsburg baptism extracts",
+          "url": "https://ldsgenealogy.com/PA/books/Blue-book-of-Schuylkill-County-who-was-who-and-why-in-interior-eastern-Pennsylvania-in-Colonial-days-history-of-representative-families-part-25.htm"
         }
       ],
       "branch": "Walsh"
@@ -5412,7 +5496,7 @@
       "years": "18th–19th century",
       "place": "Berks County, PA",
       "parents": [],
-      "note": "Named in published register transcription as mother of Christian Henrich; married Hermanus May 12 1799.",
+      "note": "Named in published register transcription as mother of Christian Henrich; married Hermanus May 12 1799. Original church marriage transcript names Hermanus Zerben and Maria Rith May12 1799. Candidate baptism Anna Maria daughter Samuel and Christina Rieth Oct9 1782 fits age and locality but not established.",
       "status": "provisional",
       "sources": [
         {
@@ -5422,6 +5506,18 @@
         {
           "label": "Hans Matter Family Outline, citing Pennsylvania church registers",
           "url": "https://www.roger-cramer-genealogy.org/matteroutline.html"
+        },
+        {
+          "label": "Christ Lutheran Stouchsburg church transcript p51, 1799 marriage",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/ChristLutheran-Stouchsburg-Berks.pdf#page=52"
+        },
+        {
+          "label": "1916 Blue Book Stouchsburg baptism extracts",
+          "url": "https://ldsgenealogy.com/PA/books/Blue-book-of-Schuylkill-County-who-was-who-and-why-in-interior-eastern-Pennsylvania-in-Colonial-days-history-of-representative-families-part-25.htm"
+        },
+        {
+          "label": "Possible Maria Rieth baptism",
+          "url": "https://ldsgenealogy.com/PA/books/Blue-book-of-Schuylkill-County-who-was-who-and-why-in-interior-eastern-Pennsylvania-in-Colonial-days-history-of-representative-families-part-18.htm"
         }
       ],
       "branch": "Walsh"
@@ -5434,7 +5530,7 @@
         "johnzerbe",
         "evalisabeth"
       ],
-      "note": "Published county genealogy gives birth c.1739 and baptized 1740, versus Berks baptism transcription for Benjamin 12 Sep 1745 identifying father Johanne and mother Eva Lisabeth. Dates and identity need reconciliation.",
+      "note": "Published county genealogy gives birth c.1739 and baptized 1740, versus Berks baptism transcription for Benjamin 12 Sep 1745 identifying father Johanne and mother Eva Lisabeth. Dates and identity need reconciliation. Humphrey church birth transcription explicitly names Benjamin Zerwe as father of Hermanus and brother Benjamin. The upstream link and farther ancestry to Liam remain provisional.",
       "status": "provisional",
       "sources": [
         {
@@ -5444,6 +5540,14 @@
         {
           "label": "Genealogical Society of Pennsylvania, Berks County Baptisms, p.57",
           "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Berks_County_Births_Snider-Zweysich-Misc_328-393.pdf#page=57"
+        },
+        {
+          "label": "Humphrey Berks births p385 source13, Hermanus Zerwe born 20 March1765",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Berks_County_Births_Snider-Zweysich-Misc_328-393.pdf#page=58"
+        },
+        {
+          "label": "1916 Blue Book earlier family and baptism extracts",
+          "url": "https://ldsgenealogy.com/PA/books/Blue-book-of-Schuylkill-County-who-was-who-and-why-in-interior-eastern-Pennsylvania-in-Colonial-days-history-of-representative-families-part-20.htm"
         }
       ],
       "branch": "Walsh"
@@ -8200,7 +8304,7 @@
       "years": "c.1850–?",
       "place": "Bila, Ternopil, Ukraine (residence)",
       "parents": [],
-      "note": "Proposed father of Katherine Rychly, per a Rychly descendant’s oral-history-based genealogy. Reportedly married Varvara Wojtuik in Bila around 1870–71; family farmed hemp. Possible Czech/Bohemian ancestry is a family tradition, not established; birthplace unknown. Original parish registers have not yet confirmed this relationship. Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional. Official Ellis Island collateral records independently corroborate Bila migration: Selwester and Kosc on Roon 1910 Ruthenian, Kosc last residence Bila Tarnipol Galicia; Paranka 1914 lists Biala Galicia. Not direct proof of Katherine’s parents.",
+      "note": "Proposed father of Katherine Rychly, per a Rychly descendant’s oral-history-based genealogy. Reportedly married Varvara Wojtuik in Bila around 1870–71; family farmed hemp. Possible Czech/Bohemian ancestry is a family tradition, not established; birthplace unknown. Original parish registers have not yet confirmed this relationship. Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional. Official Ellis Island collateral records independently corroborate Bila migration: Selwester and Kosc on Roon 1910 Ruthenian, Kosc last residence Bila Tarnipol Galicia; Paranka 1914 lists Biala Galicia. Not direct proof of Katherine’s parents. Original 1910 Roon passenger ledger rows21–22 independently records Selwester and Kosc Rychly, married Ruthenian Austrians, nearest-relative wives at Bila Tarnopol, destination Tower City PA. Wife names and US contact handwriting ambiguous; not proof of Katherine’s own parentage.",
       "status": "provisional",
       "sources": [
         {
@@ -8250,6 +8354,14 @@
         {
           "label": "Official Ellis Island Paranka Rychlyj, 1914",
           "url": "https://www.statueofliberty.org/arrival-details/?id=JJQ6-5Z6"
+        },
+        {
+          "label": "Original Roon passenger list16 rows21–22 page1",
+          "url": "https://archive.org/details/passengercrewlis1594unit/page/n735/mode/1up"
+        },
+        {
+          "label": "Original Roon passenger list16 rows21–22 page2",
+          "url": "https://archive.org/details/passengercrewlis1594unit/page/n736/mode/1up"
         }
       ],
       "branch": "Walsh"
@@ -8259,7 +8371,7 @@
       "years": "c.1850–?",
       "place": "Bila, Ternopil, Ukraine",
       "parents": [],
-      "note": "Proposed mother of Katherine Rychly; born around 1850 in Bila, according to a descendant’s family history, which cites a 1933 baptismal certificate for her name. Married Pawlo circa 1870–71; original marriage and birth entries not yet checked. Both the parent link and exact birthplace remain provisional. Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional. Official Ellis Island collateral records independently corroborate Bila migration: Selwester and Kosc on Roon 1910 Ruthenian, Kosc last residence Bila Tarnipol Galicia; Paranka 1914 lists Biala Galicia. Not direct proof of Katherine’s parents.",
+      "note": "Proposed mother of Katherine Rychly; born around 1850 in Bila, according to a descendant’s family history, which cites a 1933 baptismal certificate for her name. Married Pawlo circa 1870–71; original marriage and birth entries not yet checked. Both the parent link and exact birthplace remain provisional. Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional. Official Ellis Island collateral records independently corroborate Bila migration: Selwester and Kosc on Roon 1910 Ruthenian, Kosc last residence Bila Tarnipol Galicia; Paranka 1914 lists Biala Galicia. Not direct proof of Katherine’s parents. Original 1910 Roon passenger ledger rows21–22 independently records Selwester and Kosc Rychly, married Ruthenian Austrians, nearest-relative wives at Bila Tarnopol, destination Tower City PA. Wife names and US contact handwriting ambiguous; not proof of Katherine’s own parentage.",
       "status": "provisional",
       "sources": [
         {
@@ -8309,6 +8421,14 @@
         {
           "label": "Official Ellis Island Paranka Rychlyj, 1914",
           "url": "https://www.statueofliberty.org/arrival-details/?id=JJQ6-5Z6"
+        },
+        {
+          "label": "Original Roon passenger list16 rows21–22 page1",
+          "url": "https://archive.org/details/passengercrewlis1594unit/page/n735/mode/1up"
+        },
+        {
+          "label": "Original Roon passenger list16 rows21–22 page2",
+          "url": "https://archive.org/details/passengercrewlis1594unit/page/n736/mode/1up"
         }
       ],
       "branch": "Walsh"
@@ -13708,7 +13828,7 @@
       "years": "–1811",
       "place": "Cumru Township, Berks County, Pennsylvania",
       "parents": [],
-      "note": "1795 marriage names father Daniel of Daniel Will Jr; 1804 Peter Weid petition names Daniel Jr married Elizabeth; original elder Daniel Will testament names son Daniel Jr and wife Anna Maria. Signed July25 1804 probate Oct24 1811. Distinguish Cumru and Bern Township namesakes. Earlier European origin unknown.",
+      "note": "1795 marriage names father Daniel of Daniel Will Jr; 1804 Peter Weid petition names Daniel Jr married Elizabeth; original elder Daniel Will testament names son Daniel Jr and wife Anna Maria. Signed July25 1804 probate Oct24 1811. Distinguish Cumru and Bern Township namesakes. Earlier European origin unknown. Original oath list from ship Two Brothers Sep21 1751 has signature Johann Daniel Will, a plausible immigrant candidate, but not yet linked to Cumru testator; Windsor namesake was US-born.",
       "status": "supported",
       "branch": "Eckert",
       "sources": [
@@ -13747,6 +13867,14 @@
         {
           "label": "1781 Cumru tax transcript p468",
           "url": "https://archive.org/details/proprietaryands00pagoog/page/n488/mode/1up"
+        },
+        {
+          "label": "Original immigration oath facsimile list170C p548",
+          "url": "https://archive.org/details/pennsylvaniagerm43stra/page/548/mode/1up"
+        },
+        {
+          "label": "Ship header p547",
+          "url": "https://archive.org/details/pennsylvaniagerm43stra/page/547/mode/1up"
         }
       ]
     },
@@ -14011,7 +14139,7 @@
     },
     {
       "title": "Julius Sturgis, America’s commercial pretzel pioneer",
-      "note": "Julius Ferdinand Sturgis (1835–1897) is likely a collateral relative, not a direct ancestor. A compiled record identifies parents Jacob Correll Sturgis and Mary Ann Cassler; the 1905 Moravian history confirms Jacob was Samuel Justinus's son. If the Julius parent link is confirmed, he and James Orlando were first cousins, making Julius Liam's first cousin six times removed.",
+      "note": "Julius Ferdinand Sturgis (1835–1897), collateral relative and founder of famous Lititz pretzel bakery, is explicitly named as son of late Jacob Sturgis in the contemporary October 8 1897 obituary. The obituary states he was born in Lititz February 15 1835 (not Jacksonville, Florida, as a compiled tree claims) and learned pretzel baking from William H Rauch. The 1905 Moravian grave history establishes Jacob Correll Sturgis was Samuel Justinus’s son. This corroborates that Julius and James Orlando were first cousins, and Julius was Liam’s first cousin six times removed. Not a direct ancestor.",
       "sources": [
         {
           "label": "Official Julius Sturgis Pretzel Bakery history",
@@ -14024,6 +14152,10 @@
         {
           "label": "Julius Ferdinand Sturgis compiled tree profile",
           "url": "https://www.ancestry.com/genealogy/records/julius-ferdinand-sturgis-24-21ybp23"
+        },
+        {
+          "label": "Original Lititz Record obituary, 8 October 1897",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_6097"
         }
       ]
     },
@@ -14069,7 +14201,7 @@
     },
     {
       "title": "Hollinger genealogy suggests 1400s Swiss origins",
-      "note": "A compiled Hollinger family history connects the line of Hans Jacob Hollinger to Junghans (1504), Hans (c.1478), Heini (c.1446) and Henri Hollinger (c.1425) in Boniswil, Aargau. This is the earliest lead found, but pre-Reformation parent links rely on compiled family trees without independently inspected records. Aargau State Archives lists Seengen parish registers beginning in 1539; older land and court records may be necessary to verify the 1400s genealogy.",
+      "note": "A compiled Hollinger family history connects the line of Hans Jacob Hollinger to Junghans (1504), Hans (c.1478), Heini (c.1446) and Henri Hollinger (c.1425) in Boniswil, Aargau. This is the earliest lead found, but pre-Reformation parent links rely on compiled family trees without independently inspected records. Aargau State Archives lists Seengen parish registers beginning in 1539; older land and court records may be necessary to verify the 1400s genealogy. 1592 Bern State Archive Hallwyl charter names Heini, Hans and Othmar Holliger brothers of Boniswil regarding mill/water/woodland rights. Their precise identities with pedigree are unproved. Hallwyl estate manuscripts A793 (1500) and A798 (1504) and c1500 taxation list Boniswil are targeted pre-parish evidence, catalog not images.",
       "sources": [
         {
           "label": "Compiled Hollinger family genealogy",
@@ -14094,12 +14226,28 @@
         {
           "label": "Bern State Archives: 1591 Boniswil Holliger mill agreement",
           "url": "https://www.query.sta.be.ch/detail.aspx?ID=821191"
+        },
+        {
+          "label": "Bern Hallwyl charter 5 January 1592",
+          "url": "https://www.query.sta.be.ch/detail.aspx?ID=821191"
+        },
+        {
+          "label": "Hallwyl estate A793/A798 inventories",
+          "url": "https://www.query.sta.be.ch/archivplansuche.aspx?ID=418112"
+        },
+        {
+          "label": "Hallwyl early tax inventory",
+          "url": "https://www.query.sta.be.ch/archivplansuche.aspx?ID=635563"
+        },
+        {
+          "label": "Aargau Seengen marriage microfilm",
+          "url": "https://www.ag.ch/staatsarchiv/suche/detail.aspx?ID=107158"
         }
       ]
     },
     {
       "title": "The Hoffmann, Stahel and Lechler historical families",
-      "note": "An unresolved Dithmar link may connect Liam to real, independently documented Palatine historical figures: chancellor Balthasar Hoffmann, Heidelberg medical professor Johann Georg Stahel, the architect Heinrich Guth and master builder Lorenz Lechler (c.1460). A 1768 work quoting a contemporary 1624 oration, a Basel medical thesis from 1579, Heidelberg university minutes, and modern scholarly research corroborate the people and relationships. The crucial missing bridge is Catharina Dithmar’s early parentage. The Rumbach/Wegelnburg baptism register (1631–1721) is catalogued and digitized, but access is subscription-restricted. These nodes are explicitly provisional because descent from Liam is not proven.",
+      "note": "An unresolved Dithmar link may connect Liam to real, independently documented Palatine historical figures: chancellor Balthasar Hoffmann, Heidelberg medical professor Johann Georg Stahel, the architect Heinrich Guth and master builder Lorenz Lechler (c.1460). A 1768 work quoting a contemporary 1624 oration, a Basel medical thesis from 1579, Heidelberg university minutes, and modern scholarly research corroborate the people and relationships. The crucial missing bridge is Catharina Dithmar’s early parentage. The Rumbach/Wegelnburg baptism register (1631–1721) is catalogued and digitized, but access is subscription-restricted. These nodes are explicitly provisional because descent from Liam is not proven. 1687 Bergzabern baptism index names Johannes Stoer and Catharina, good match to reported immigrant; 1656 baptism names Catharina Margretha Diethmaren father Valentin. 1611 wedding manuscript and ironworks authorization verify elder Dithmar marriage/context. The younger Valentin→elder Johann Valentin and Agnes maternity remain unproven, not a fully established historical-family descent.",
       "sources": [
         {
           "label": "Palatinate historical lexicon: Hoffmann, citing Pfarrerbuch and administrative personnel records",
@@ -14128,6 +14276,26 @@
         {
           "label": "Rheinland-Pfalz church register archive index, F 6 Nr. 314",
           "url": "https://lav.rlp.de/fileadmin/lav/Bilder/Finden_und_Benutzen/Tipps_fuer_den_Einstieg/Kirchenbuchverzeichnis_uebergreifend_18.12.2023.pdf#page=396"
+        },
+        {
+          "label": "1687 Bergzabern baptism index, Johannes Stoer",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:ND32-9QB?lang=en"
+        },
+        {
+          "label": "1656 Bergzabern baptism index Catharina Margretha Diethmaren",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:NVBF-W8N?lang=en"
+        },
+        {
+          "label": "Bibliotheca Bipontina manuscript catalog, 1611 wedding Hs2 p67",
+          "url": "https://lbz.rlp.de/fileadmin/lbz/Kulturgut/Sammlungen_und_historische_Bestaende/Handschriften_Bibliotheca_Bipontina.pdf#page=67"
+        },
+        {
+          "label": "Regional heritage study, 1611 ironworks authorization",
+          "url": "https://www.eco-renover-parcs-vosges.fr/wp-content/uploads/2025/10/03-La-maison-ouvriere_PNRVN.pdf#page=4"
+        },
+        {
+          "label": "Official French archive Dithmar index p47",
+          "url": "https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/Table_Series_Anciennes_Personnes.pdf#page=47"
         }
       ]
     },
@@ -14277,7 +14445,7 @@
     },
     {
       "title": "Quickel and Britsch families in Hesse, Germany",
-      "note": "Original 1854 death register identifies Henry Herchelroth and his parents Lawrence and Catharine Quickel. Lancaster church birth index establishes Catharine Margaret’s parents; 1736 passenger list and compiled church-index research trace them to Modautal. A proposed Nieder-Ramstadt pedigree reaches c.1575, explicitly provisional.",
+      "note": "Original 1854 death register identifies Henry Herchelroth and his parents Lawrence and Catharine Quickel. Lancaster church birth index establishes Catharine Margaret’s parents; 1736 passenger list and compiled church-index research trace them to Modautal. A proposed Nieder-Ramstadt pedigree reaches c.1575, explicitly provisional. Neunkirchen Brandau parish books 1596–1887 exact catalog82739 film1269703 items5–6; Hessian society transcripts cover 1635–1705 and 1705–38 baptisms. German published study specifically concerns Quickel/Mohr/Britsch migration from Groß-Rohrheim/Brandau 1732–36, contents available. Nieder-Ramstadt Quick surname documented in 1302 and mills in 1360/1456, but no kinship to modern branch.",
       "sources": [
         {
           "label": "Lancaster County original 1854 Henry Herchelroth death register",
@@ -14298,6 +14466,22 @@
         {
           "label": "1825 will of Catharine Herchelroth, Book P, transcribed",
           "url": "https://familytree.pmhahn.com/p62.htm"
+        },
+        {
+          "label": "Neunkirchen church book catalog",
+          "url": "https://www.werelate.org/wiki/Source:Neunkirchen,_Hessen,_Germany._Kirchenbuch,_1596-1887"
+        },
+        {
+          "label": "Hessian society archive holdings",
+          "url": "https://www.hfv-ev.de/archivbestande/ortsfamilienbuecher/"
+        },
+        {
+          "label": "Published migration history contents",
+          "url": "https://d-nb.info/880899182/04#page=1"
+        },
+        {
+          "label": "LAGIS historical field name record",
+          "url": "https://www.lagis-hessen.de/de/subjects/idrec/id/2719/chapter/commentary/origin/1643/camefrom/gsrec/current/1372/sn/shfb"
         }
       ]
     },
@@ -14361,7 +14545,7 @@
     },
     {
       "title": "Romberger mill in Lower Franconia",
-      "note": "German archaeological heritage marker independently identifies Barthel Raumberger as tenant of Kautzenmühle, near Ingolstadt in Unterfranken (Giebelstadt), 1742, from Neumühle near Theilheim. The linked PDF includes historical maps and photographs. This strengthens the European origins of the provisional Romberger branch but does not establish the Pennsylvania connection by itself.",
+      "note": "German archaeological heritage marker independently identifies Barthel Raumberger as tenant of Kautzenmühle, near Ingolstadt in Unterfranken (Giebelstadt), 1742, from Neumühle near Theilheim. The linked PDF includes historical maps and photographs. This strengthens the European origins of the provisional Romberger branch but does not establish the Pennsylvania connection by itself. Historian explicitly says Theilheim south of Würzburg, near Albertshausen; local Neumühle history corroborates this location, not north Theilheim near Schweinfurt. Correct digitized Matricula St John Baptist Theilheim A1 #4910 1603–1835 and Maria Immaculata Ingolstadt i.Ufr #2512 1674–1792. Viewer images blank, no individual original verified.",
       "sources": [
         {
           "label": "German heritage marker",
@@ -14370,6 +14554,18 @@
         {
           "label": "Local Neumühle history",
           "url": "https://wuerzburgwiki.de/wiki/Neum%C3%BChle_%28Theilheim%29"
+        },
+        {
+          "label": "Theilheim Neumühle local history",
+          "url": "https://wuerzburgwiki.de/wiki/Neum%C3%BChle_%28Theilheim%29"
+        },
+        {
+          "label": "Matricula Theilheim bei Würzburg register4910",
+          "url": "https://data.matricula-online.eu/en/deutschland/wuerzburg/theilheim-bei-wuerzburg/04910/"
+        },
+        {
+          "label": "Matricula Ingolstadt in Unterfranken register2512",
+          "url": "https://data.matricula-online.eu/en/deutschland/wuerzburg/ingolstadt-in-unterfranken/02512/"
         }
       ]
     },
@@ -14427,7 +14623,7 @@
     },
     {
       "title": "Rychly–Wojtuik family: Bila, Ternopil, Ukraine",
-      "note": "Two independently inspected U.S. census schedules prove Anna Demelko’s parents Michael and Katherine/Katie in Reinerton; the separate Rychly family history matches the couple, location and 1912 immigration of Katherine. This makes the maiden name and proposed Ukrainian parents a strong lead, though not proof from a contemporaneous record. Archive files: Ternopil R-3572/2/1201 and 1202 births 1870–1944 and 1784–1942; 1205 marriages 1872–1942, 1206 marriages 1891–1943. Greek Catholic fond 487/1/1077 marriage register 1784–1872 may include Pawlo and Varvara. Lviv fond 201/4a/261–262 covers earlier registers in the area. Coverage may have gaps; Earlier Lviv duplicate register images now accessed; 1857–58 inspected without unequivocal parent matches. Katherine Pylatiuk, a likely niece of Katherine Demelko (distinct person), left a personal account of ordinary life in Bila, reproduced by her descendant; historical background from that memoir is accessible online. Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional. Lviv digital files cover 1835–45 and 1857–65 with gaps. Ternopil 487/1/1077 catalog specifically identifies marriages 1784–1872; no digitized copy located. The Demelko marriage and Katherine’s birth are still priority. Three official Ellis Island indexes independently confirm collateral Bila/Tarnipol origin, not direct parentage of Katherine.",
+      "note": "Two independently inspected U.S. census schedules prove Anna Demelko’s parents Michael and Katherine/Katie in Reinerton; the separate Rychly family history matches the couple, location and 1912 immigration of Katherine. This makes the maiden name and proposed Ukrainian parents a strong lead, though not proof from a contemporaneous record. Archive files: Ternopil R-3572/2/1201 and 1202 births 1870–1944 and 1784–1942; 1205 marriages 1872–1942, 1206 marriages 1891–1943. Greek Catholic fond 487/1/1077 marriage register 1784–1872 may include Pawlo and Varvara. Lviv fond 201/4a/261–262 covers earlier registers in the area. Coverage may have gaps; Earlier Lviv duplicate register images now accessed; 1857–58 inspected without unequivocal parent matches. Katherine Pylatiuk, a likely niece of Katherine Demelko (distinct person), left a personal account of ordinary life in Bila, reproduced by her descendant; historical background from that memoir is accessible online. Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional. Lviv digital files cover 1835–45 and 1857–65 with gaps. Ternopil 487/1/1077 catalog specifically identifies marriages 1784–1872; no digitized copy located. The Demelko marriage and Katherine’s birth are still priority. Three official Ellis Island indexes independently confirm collateral Bila/Tarnipol origin, not direct parentage of Katherine. Original 1910 manifest confirms Sylvester and Kosc’s wives at Bila Tarnopol and common US destination Tower City, Pennsylvania. Still no direct birth or marriage record for Catherine.",
       "sources": [
         {
           "label": "Rychly descendant’s family history (2013)",
@@ -14484,6 +14680,14 @@
         {
           "label": "Official Ellis Island Paranka Rychlyj, 1914",
           "url": "https://www.statueofliberty.org/arrival-details/?id=JJQ6-5Z6"
+        },
+        {
+          "label": "Original Roon passenger list16 rows21–22 page1",
+          "url": "https://archive.org/details/passengercrewlis1594unit/page/n735/mode/1up"
+        },
+        {
+          "label": "Original Roon passenger list16 rows21–22 page2",
+          "url": "https://archive.org/details/passengercrewlis1594unit/page/n736/mode/1up"
         }
       ]
     },
@@ -14519,17 +14723,21 @@
     },
     {
       "title": "Jane Hatfield: possible 1723 Philadelphia probate lead",
-      "note": "George Hatfield, Philadelphia freeholder, will dated 6 July 1722 and proved 20 March 1723, names wife Jane and daughter Jane. No record yet links that daughter to Joseph Sturgis’s wife Jane Hatfield, so neither is attached as a parent.",
+      "note": "George Hatfield, Philadelphia freeholder, will dated 6 July 1722 and proved 20 March 1723, names wife Jane and daughter Jane. No record yet links that daughter to Joseph Sturgis’s wife Jane Hatfield, so neither is attached as a parent. 1989 Hartsfield extract describes daughter Susanna Talbot, daughter Jane Hatfield, son George, widow Jane life use house; previous abstract may have misread Talbert as separate son. Candidate only.",
       "sources": [
         {
           "label": "Hatfield compiled genealogy citing Philadelphia will book D p.388",
           "url": "https://www.theheritagelady.com/jerry-hatfields-compiled-genealogy/hatfxpa0.htm"
+        },
+        {
+          "label": "Hartsfield family extract, George Hatfield will D388",
+          "url": "https://en.geneanet.org/fonds/bibliotheque/?collection_id=bibliotheque_premium_5943319&go=1&nom=HATFIELD&nom_collection=The+Hartsfield+story+with+a+few+notes+on+allied+Hatfield+families&size=50"
         }
       ]
     },
     {
       "title": "Lancaster immigration / naturalization candidates: Resh and Jurell",
-      "note": "Lancaster naturalization index lists several Resh immigrants including Mathias (1834), Daniel (1838), George (1856), Lenhart (1857), John and Conrad (1858), and John George (1872). None yet tied to Mary Margaret Resh. No Jurell exact surname found. Death registers may name parents or birthplaces.",
+      "note": "Lancaster naturalization index lists several Resh immigrants including Mathias (1834), Daniel (1838), George (1856), Lenhart (1857), John and Conrad (1858), and John George (1872). None yet tied to Mary Margaret Resh. No Jurell exact surname found. Death registers may name parents or birthplaces. Lebanon official archive inventory roll2402 death1893–1906, roll2403 marriage1852–55 and birth1853–54, roll2404 F-K estates to1935. Online portal does not expose relevant records. NARA passenger index exact surname variants no age-compatible arrival; BOREL John33 France merchant aboard Baltimore NY Oct19 1844 candidate only, surname differs and destination absent.",
       "sources": [
         {
           "label": "Lancaster naturalization index, p. 254",
@@ -14538,12 +14746,20 @@
         {
           "label": "Lancaster death registers 1893–1907",
           "url": "https://prison.co.lancaster.pa.us/1174/Death-Registrations-1893-1907"
+        },
+        {
+          "label": "PA archives Lebanon County inventory p4",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Lebanon.pdf#page=4"
+        },
+        {
+          "label": "NARA Castle Garden data",
+          "url": "https://catalog.archives.gov/id/229630477"
         }
       ]
     },
     {
       "title": "Rychly collateral passenger manifest target",
-      "note": "Family history describes Pauline Rychly traveling with Constantine, Maria and Anna on Kronprinz Wilhelm in June 1914. Irene’s obituary independently identifies her parents Stanley and Maria Rychley of Minneapolis. The original manifest is not yet inspected. Official Ellis Island indexes confirm Paranka Jun30 1914 Kronprinz Wilhelm, Biala Galicia; Selwester/Kosc Nov17 1910 Roon, Kosc Bila Tarnipol Galicia. Full manifest not yet reviewed.",
+      "note": "Family history describes Pauline Rychly traveling with Constantine, Maria and Anna on Kronprinz Wilhelm in June 1914. Irene’s obituary independently identifies her parents Stanley and Maria Rychley of Minneapolis. The original manifest is not yet inspected. Official Ellis Island indexes confirm Paranka Jun30 1914 Kronprinz Wilhelm, Biala Galicia; Selwester/Kosc Nov17 1910 Roon, Kosc Bila Tarnipol Galicia. Full manifest not yet reviewed. Original NARA Roon manifest Nov17 1910 located at roll1594 frame735, list16 lines21–22 Selwester and Kosc Rychly adjacent; both pages personally examined: nearest relatives wives in Bila Tarnopol, destination Tower City PA. Wife names appear Marya/Maria, US contact may be brother-in-law Wasyl Rychly, handwriting not certain; no unverified names attached.",
       "sources": [
         {
           "label": "Rychly family account, July 2014",
@@ -14564,6 +14780,18 @@
         {
           "label": "Official Ellis Island Paranka Rychlyj, 1914",
           "url": "https://www.statueofliberty.org/arrival-details/?id=JJQ6-5Z6"
+        },
+        {
+          "label": "Original Roon passengers list16 n735",
+          "url": "https://archive.org/details/passengercrewlis1594unit/page/n735/mode/1up"
+        },
+        {
+          "label": "Original Roon passenger list16 rows21–22 page1",
+          "url": "https://archive.org/details/passengercrewlis1594unit/page/n735/mode/1up"
+        },
+        {
+          "label": "Original Roon passenger list16 rows21–22 page2",
+          "url": "https://archive.org/details/passengercrewlis1594unit/page/n736/mode/1up"
         }
       ]
     },
@@ -14833,7 +15061,7 @@
     },
     {
       "title": "Sturgis: 1683 Bristol port customs and 1703 mortgage",
-      "note": "Anthony Strugs loaded felt hats and other goods aboard Bristol Factor on 26 July 1683 according to the Bristol port book transcription. The 1703 Cornelius Sturges mortgage survives at Swarthmore. These support identities and migration, not the missing parent link between elder Joseph and Cornelius.",
+      "note": "Anthony Strugs loaded felt hats and other goods aboard Bristol Factor on 26 July 1683 according to the Bristol port book transcription. The 1703 Cornelius Sturges mortgage survives at Swarthmore. These support identities and migration, not the missing parent link between elder Joseph and Cornelius. Original Philadelphia Friends register confirms Cornelius burial April15 1704, Anthony burial August21 1702 non-Friends section. Official PA Archives Philadelphia Wills roll2815 Books A-B 1683–1706 contains Anthony B221, Cornelius B348; HSP XW/Pa/Ph/1; actual will images not publicly accessible. Anthony candidate English origin must stay unproven: museum parish transcripts Winterbourne 1600–1643 contain Anthony son of Christopher baptized 21 April 1633, but 1644–99 transcript has no Anthony/Anne Evans marriage or Cornelius baptism; this cannot identify the immigrant.",
       "sources": [
         {
           "label": "Pennsylvania Genealogical Magazine vol.24, p.89: 1683 Bristol customs port book E190/114/6/1",
@@ -14842,6 +15070,30 @@
         {
           "label": "Swarthmore Friends Historical Library original mortgage, Cornelius Sturges, 25 Nov. 1703",
           "url": "https://archives.tricolib.brynmawr.edu/archival_objects/f8dea9f0d7db46f9fc5dfb55b8ea5773"
+        },
+        {
+          "label": "Original Philadelphia Friends burial book, p425 non-Friends section",
+          "url": "https://www.philageohistory.org/rdic-images/iiif.cfm/FHL.PMM_BBur16771827.315/full/1200,/0/default.jpg"
+        },
+        {
+          "label": "Original Philadelphia Friends burial book, p287 Friends section",
+          "url": "https://www.philageohistory.org/rdic-images/iiif.cfm/FHL.PMM_BBur16771827.171/full/1000,/0/default.jpg"
+        },
+        {
+          "label": "PA archive Philadelphia inventory p18",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Philadelphia.pdf#page=18"
+        },
+        {
+          "label": "PGM 1698 Cornelius conveyance",
+          "url": "https://genpa.org/wp-content/uploads/publications/pennsylvania-genealogical-magazine/PGM-Volume-23-Number-2.pdf#page=105"
+        },
+        {
+          "label": "Winterbourne 1600–1643 parish transcript",
+          "url": "https://www.frenchaymuseumarchives.co.uk/Archives/Parish_Records/Winterbourne/Winterbourne_1600-1643_BapMarBur.rtf"
+        },
+        {
+          "label": "Winterbourne 1644–1699 parish transcript",
+          "url": "https://www.frenchaymuseumarchives.co.uk/Archives/Parish_Records/Winterbourne/Winterbourne_1644-1699_BapMarBur.rtf"
         }
       ]
     },
@@ -15185,7 +15437,7 @@
     },
     {
       "title": "Shared Swiss Brubaker ancestry: proposed A-1 lineage",
-      "note": "Jane Evans Best (1993, pp22–23) explicitly proposes but does not prove a path from Hans A-1 (1685–1748) through Hans born by 1661, Hans Heinrich baptized 1627, Peter baptized 1596, Peter baptized 1566, to Rutschli born c1540 and Anna Wis. This possible shared line connects Eckert and Fry branches and is explicitly provisional. Corrected Daniel’s date to 1735 per same article and probable mother to second Anna (Annelly, maiden unknown), replacing older Anna Ernst hypothesis. Zürich Täuferamt individual accounts index identifies records of the persecuted relatives.",
+      "note": "Jane Evans Best (1993, pp22–23) explicitly proposes but does not prove a path from Hans A-1 (1685–1748) through Hans born by 1661, Hans Heinrich baptized 1627, Peter baptized 1596, Peter baptized 1566, to Rutschli born c1540 and Anna Wis. This possible shared line connects Eckert and Fry branches and is explicitly provisional. Corrected Daniel’s date to 1735 per same article and probable mother to second Anna (Annelly, maiden unknown), replacing older Anna Ernst hypothesis. Zürich Täuferamt individual accounts index identifies records of the persecuted relatives. Official Zürich marriage table confirms Heinrich Bruppacher and Elisabeth Rusterholz married 2 May1648 Wädenswil. Published Davis transcription reports 1640 census brothers Hans Heinrich 12 and Jacob 9 children of Peter, 1661 petition for mother Anna Pfister inheritance while both residing in Ibersheim. The later Pennsylvania immigrant bridge remains provisional.",
       "sources": [
         {
           "label": "Jane Evans Best, Swiss Bruppachers in Lancaster County, Pennsylvania, Pennsylvania Mennonite Heritage July 1993 pp.22–23, original article scan",
@@ -15210,6 +15462,18 @@
         {
           "label": "Zürich State Archive Hirzel baptism registers 1617–1754 E III 53.1",
           "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=313192"
+        },
+        {
+          "label": "Official Zürich marriage index p770",
+          "url": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/politik-staat/recherche-im-staatsarchiv/ehedatenbank/Ehedaten_Mann_A-F_16-17_Jh.pdf#page=770"
+        },
+        {
+          "label": "Zurich archival Peter Bruppacher confiscation files F III36 b17",
+          "url": "https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=324352"
+        },
+        {
+          "label": "Richard Warren Davis transcription quoted, 1640 census and 1661 petition",
+          "url": "https://websites.umich.edu/~bobwolfe/gen/mn/m5264x5265.htm"
         }
       ]
     },

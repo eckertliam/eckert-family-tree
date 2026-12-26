@@ -267,7 +267,7 @@
       "years": "1778–1860",
       "place": "Schaefferstown, Pennsylvania",
       "parents": [],
-      "note": "Born about 1778 (birthplace uncertain, Pennsylvania or New Jersey). Married Elizabeth Roth around 1805 and acquired a 44-acre farm in 1830. His parents remain unproved. DNA matches descendants of Casper Eckard, recorded in Lancaster County in 1738; do not confuse that with a proven father-son link. Surname Y-STR project's tested descendant of Peter's recorded male line matches a descendant of John Acord (1766–1855) at all 67 displayed markers; a Casper-line descendant differs by one. This is a shared paternal family clue, not proof of Peter's father. Francis Acord descendant kit154178 E-M35 is distinct from Peter and Casper’s R-M269; do not conflate Francis and John Acord lines. Casper’s documented sons Philip, Casper Jr and Abraham are not linked to Peter. Besse, Hesse local genealogy has Johann Caspar Eckhardt born 12 March 1725, but no evidence connects him to Pennsylvania. A published tree proposes John Nicholas Eckert and Rosina Miller as parents, but Nicholas’s 1824 will lists deceased daughter Elizabeth, other relatives and two nephews named Peter (sons of Conrad and Jonas), not a son Peter. The Hain’s church family record corroborates Nicholas and Rosina’s identity. This provides a strong reason not to accept that popular parent assignment. Direct surname parentage remains unproved.",
+      "note": "Born about 1778 (birthplace uncertain, Pennsylvania or New Jersey). Married Elizabeth Roth around 1805 and acquired a 44-acre farm in 1830. His parents remain unproved. DNA matches descendants of Casper Eckard, recorded in Lancaster County in 1738; do not confuse that with a proven father-son link. Surname Y-STR project's tested descendant of Peter's recorded male line matches a descendant of John Acord (1766–1855) at all 67 displayed markers; a Casper-line descendant differs by one. This is a shared paternal family clue, not proof of Peter's father. Francis Acord descendant kit154178 E-M35 is distinct from Peter and Casper’s R-M269; do not conflate Francis and John Acord lines. Casper’s documented sons Philip, Casper Jr and Abraham are not linked to Peter. Besse, Hesse local genealogy has Johann Caspar Eckhardt born 12 March 1725, but no evidence connects him to Pennsylvania. A published tree proposes John Nicholas Eckert and Rosina Miller as parents, but Nicholas’s 1824 will lists deceased daughter Elizabeth, other relatives and two nephews named Peter (sons of Conrad and Jonas), not a son Peter. The Hain’s church family record corroborates Nicholas and Rosina’s identity. This provides a strong reason not to accept that popular parent assignment. Direct surname parentage remains unproved. The original 17 Aug 1850 federal schedule, dwelling 67 family 71, Heidelberg Township, Lebanon County, names Peter aged 72, laborer, born New Jersey, with Elizabeth aged 64 and John aged 18, both born Pennsylvania. The original 13 Aug 1860 schedule, dwelling 1274 family 1304, Heidelberg Township, names Peter aged 80, gentleman, born Pennsylvania, in the household with Obetz Young, Mary Young and Anna Eckert. The two original censuses explicitly disagree on birthplace; neither state can be accepted as established.",
       "status": "supported",
       "sources": [
         {
@@ -297,6 +297,14 @@
         {
           "label": "Hain’s Reformed Church family record and sponsorship",
           "url": "https://ldsgenealogy.com/PA/books/History-of-St-Johns-Hains-Reformed-church-in-Lower-Heidelberg-Township-Berks-County-Penna-part-9.htm"
+        },
+        {
+          "label": "Original 1850 federal census M432 roll791 frame13, lines17–19",
+          "url": "https://archive.org/details/populationschedu0791unix/page/n13/mode/1up"
+        },
+        {
+          "label": "Original 1860 federal census roll1128 frame193, stamped p188 lines23–26",
+          "url": "https://archive.org/details/populationschedu1128unix/page/n193/mode/1up"
         }
       ],
       "branch": "Eckert"
@@ -338,7 +346,7 @@
       "parents": [
         "jacobzimmer_candidate"
       ],
-      "note": "Probable father of Magdalena; listed in FamilySearch and Ancestry collaborative trees. Direct parentage record not yet examined. A 1794 Lititz Moravian church birth index identifies Georg Zimmermann, son of Jacob, born January 25; George Carpenter is recorded in a collaborative profile as born January 24. This is a promising surname-translation match, not yet established.",
+      "note": "Probable father of Magdalena; listed in FamilySearch and Ancestry collaborative trees. Direct parentage record not yet examined. A 1794 Lititz Moravian church birth index identifies Georg Zimmermann, son of Jacob, born January 25; George Carpenter is recorded in a collaborative profile as born January 24. This is a promising surname-translation match, not yet established. The original Lititz Moravian register, ChReg246 p50 entry264, identifies Georg born 25 Jan 1794 in Conestoga, son of Jacob Zimmermann and a mother whose name begins M (the given name is obscured), maiden surname Zimmermann. A 1792 Lancaster marriage license for Jacob Carpenter and Mary Carpenter may correspond, but the identification of their child with George Carpenter is still provisional.",
       "status": "provisional",
       "sources": [
         {
@@ -356,6 +364,14 @@
         {
           "label": "Lancaster County Births, p.395; Lititz Moravian register index",
           "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/LancasterCountyBirths_JSchweirker-Zwecker-Misc-326-398.pdf#page=70"
+        },
+        {
+          "label": "Original Lititz Moravian register ChReg246 p50 entry264",
+          "url": "https://www.moravianchurcharchives.findbuch.net/php/view.php?link=4368526567x246#&posX=0.1384820239680426&posY=0.11085219707057258&zoom=0.05&path=../pics/X.._Church%20Registers._~ChReg_246._~ChReg_246_1029.jpg"
+        },
+        {
+          "label": "Lancaster marriage licenses 18 Oct1792 Jacob Carpenter and Mary Carpenter",
+          "url": "https://www.pa-roots.com/2014/01/27/marriage-licenses-lancaster-pennsylvania-1791-1799/"
         }
       ],
       "branch": "Eckert"
@@ -5496,7 +5512,7 @@
         "adamrom",
         "annapaul"
       ],
-      "note": "Born June 6 1809, died February 2 1849. Compiled genealogy links her to Adam and Anna Catharina Paul; daughter's grave corroborates her name.",
+      "note": "Born June 6 1809, died February 2 1849. Compiled genealogy links her to Adam and Anna Catharina Paul; daughter's grave corroborates her name. St John’s Berrysburg register transcription p25 records Christina born 6 Jun 1809, baptized 16 Jul, parents Adam Ramberger and Catharina, sponsors Georg Paul and Catharina.",
       "status": "provisional",
       "sources": [
         {
@@ -5510,6 +5526,10 @@
         {
           "label": "Emeline Zerbe Romberger grave memorial",
           "url": "https://www.findagrave.com/memorial/155654127/emeline-romberger"
+        },
+        {
+          "label": "St John’s Lutheran Berrysburg register p25",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/St.-Johns-Lutheran-Church-near-Berrysburg-Mifflin-Township-Dauphin-Co-PA-Records-beginning-1780_ocr.pdf#page=28"
         }
       ],
       "branch": "Walsh"
@@ -5522,7 +5542,7 @@
         "balthaserrom",
         "annatraut"
       ],
-      "note": "Born June 3 1775, died August 7 1867; census and compiled genealogy identify father Balthaser and his first wife Anna Maria Traut.",
+      "note": "Born June 3 1775, died August 7 1867; census and compiled genealogy identify father Balthaser and his first wife Anna Maria Traut. St John’s Berrysburg register transcription p25 records Christina born 6 Jun 1809, baptized 16 Jul, parents Adam Ramberger and Catharina, sponsors Georg Paul and Catharina. New Holland register transcription records Adam Ramberger baptized 9 Jul 1775, parents Balsar and Anna Maria.",
       "status": "provisional",
       "sources": [
         {
@@ -5536,6 +5556,14 @@
         {
           "label": "Lykens Valley history: Romberger family, baptism and tax records",
           "url": "https://www.lykensvalley.org/the-romberger-family-in-the-lykens-valley/"
+        },
+        {
+          "label": "St John’s Lutheran Berrysburg register p25",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/St.-Johns-Lutheran-Church-near-Berrysburg-Mifflin-Township-Dauphin-Co-PA-Records-beginning-1780_ocr.pdf#page=28"
+        },
+        {
+          "label": "Lancaster County birth records, Ramberger entry",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Lindeschmidt-Ricker_212-281-1.pdf#page=60"
         }
       ],
       "branch": "Walsh"
@@ -5548,7 +5576,7 @@
         "georgepaul",
         "annamatter"
       ],
-      "note": "Born April 10 1788, baptized May 1 St. John’s Berrysburg, died May 9 1862; compiled genealogy identifies parents George Paul and Anna Catharina Matter.",
+      "note": "Born April 10 1788, baptized May 1 St. John’s Berrysburg, died May 9 1862; compiled genealogy identifies parents George Paul and Anna Catharina Matter. Berrysburg Lutheran church record transcription p3 names Anna Catharina Paul born 14 Apr 1788, baptized 1 May, parents Georg Paul and Catharina, sponsors Johannes Matter Sr and A. Catharina. St John’s Berrysburg register transcription p25 records Christina born 6 Jun 1809, baptized 16 Jul, parents Adam Ramberger and Catharina, sponsors Georg Paul and Catharina.",
       "status": "provisional",
       "sources": [
         {
@@ -5558,6 +5586,14 @@
         {
           "label": "Hans Matter Family Outline, citing Pennsylvania church registers",
           "url": "https://www.roger-cramer-genealogy.org/matteroutline.html"
+        },
+        {
+          "label": "St John’s Lutheran Berrysburg register p3",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/St.-Johns-Lutheran-Church-near-Berrysburg-Mifflin-Township-Dauphin-Co-PA-Records-beginning-1780_ocr.pdf#page=6"
+        },
+        {
+          "label": "St John’s Lutheran Berrysburg register p25",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/St.-Johns-Lutheran-Church-near-Berrysburg-Mifflin-Township-Dauphin-Co-PA-Records-beginning-1780_ocr.pdf#page=28"
         }
       ],
       "branch": "Walsh"
@@ -5658,7 +5694,7 @@
         "johannespaul",
         "annacathpaul"
       ],
-      "note": "Named in compiled genealogy as father of Anna Catharina Paul. The Matter ancestry gives death June 24 1818 and parents Johannes Paul and Anna Catharina.",
+      "note": "Named in compiled genealogy as father of Anna Catharina Paul. The Matter ancestry gives death June 24 1818 and parents Johannes Paul and Anna Catharina. Berrysburg Lutheran church record transcription p3 names Anna Catharina Paul born 14 Apr 1788, baptized 1 May, parents Georg Paul and Catharina, sponsors Johannes Matter Sr and A. Catharina.",
       "status": "provisional",
       "sources": [
         {
@@ -5672,6 +5708,10 @@
         {
           "label": "Hans Matter Family Outline, citing explicit Alsace parish research",
           "url": "https://roger-cramer-genealogy.org/matteroutline.html"
+        },
+        {
+          "label": "St John’s Lutheran Berrysburg register p3",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/St.-Johns-Lutheran-Church-near-Berrysburg-Mifflin-Township-Dauphin-Co-PA-Records-beginning-1780_ocr.pdf#page=6"
         }
       ],
       "branch": "Walsh"
@@ -5684,7 +5724,7 @@
         "hansmatter",
         "annaarnhold"
       ],
-      "note": "Named in compiled genealogy as mother of Anna Catharina Paul. Born May 1 1765, baptized May 26 in New Holland. Compiled Matter genealogy identifies parents Johannes Matter and Anna Barbara Arnhold.",
+      "note": "Named in compiled genealogy as mother of Anna Catharina Paul. Born May 1 1765, baptized May 26 in New Holland. Compiled Matter genealogy identifies parents Johannes Matter and Anna Barbara Arnhold. New Holland Trinity Lutheran register transcription records Anna Catharina Matter born 1 May 1765 to Johann and Anna Barbara, and her sibling Johannes born 17 Aug 1759 identifies mother Anna Barbara (Arnhold). Parenthetical surnames indicate maternal maiden names per the source preface. Berrysburg Lutheran church record transcription p3 names Anna Catharina Paul born 14 Apr 1788, baptized 1 May, parents Georg Paul and Catharina, sponsors Johannes Matter Sr and A. Catharina.",
       "status": "provisional",
       "sources": [
         {
@@ -5698,6 +5738,22 @@
         {
           "label": "Hans Matter Family Outline, citing explicit Alsace parish research",
           "url": "https://roger-cramer-genealogy.org/matteroutline.html"
+        },
+        {
+          "label": "Lancaster County birth records, Matter children, pp13–14",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Lindeschmidt-Ricker_212-281-1.pdf#page=13"
+        },
+        {
+          "label": "Lancaster County birth records, Matter sibling entry",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Lindeschmidt-Ricker_212-281-1.pdf#page=14"
+        },
+        {
+          "label": "Humphrey birth-record source conventions",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Title-Preface-1.pdf#page=8"
+        },
+        {
+          "label": "St John’s Lutheran Berrysburg register p3",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/St.-Johns-Lutheran-Church-near-Berrysburg-Mifflin-Township-Dauphin-Co-PA-Records-beginning-1780_ocr.pdf#page=6"
         }
       ],
       "branch": "Walsh"
@@ -6536,7 +6592,7 @@
         "johannesmatter",
         "christinakeiser"
       ],
-      "note": "Born Jan 24 1732, arrived Sept 16 1751 aboard Edinburgh, married Anna Barbara Arnhold Oct 24 1758 Lancaster, died May 22 1802. Family outline cites German-language Alsace parish research.",
+      "note": "Born Jan 24 1732, arrived Sept 16 1751 aboard Edinburgh, married Anna Barbara Arnhold Oct 24 1758 Lancaster, died May 22 1802. Family outline cites German-language Alsace parish research. New Holland Trinity Lutheran register transcription records Anna Catharina Matter born 1 May 1765 to Johann and Anna Barbara, and her sibling Johannes born 17 Aug 1759 identifies mother Anna Barbara (Arnhold). Parenthetical surnames indicate maternal maiden names per the source preface.",
       "status": "provisional",
       "sources": [
         {
@@ -6550,6 +6606,18 @@
         {
           "label": "Archives d’Alsace, Alteckendorf parish register AD67 3 E 5/2 (1685–1736)",
           "url": "https://archives.alsace.eu/kiosque/votre-recherche-en-salle-de-lecture-a-strasbourg/registres-paroissiaux-et-detat-civil/"
+        },
+        {
+          "label": "Lancaster County birth records, Matter children, pp13–14",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Lindeschmidt-Ricker_212-281-1.pdf#page=13"
+        },
+        {
+          "label": "Lancaster County birth records, Matter sibling entry",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Lindeschmidt-Ricker_212-281-1.pdf#page=14"
+        },
+        {
+          "label": "Humphrey birth-record source conventions",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Title-Preface-1.pdf#page=8"
         }
       ],
       "branch": "Walsh"
@@ -6559,12 +6627,24 @@
       "years": "d. 1783–87",
       "place": "Pennsylvania",
       "parents": [],
-      "note": "Married Johannes Matter October 24 1758 in Lancaster, according to Matter compiled genealogy.",
+      "note": "Married Johannes Matter October 24 1758 in Lancaster, according to Matter compiled genealogy. New Holland Trinity Lutheran register transcription records Anna Catharina Matter born 1 May 1765 to Johann and Anna Barbara, and her sibling Johannes born 17 Aug 1759 identifies mother Anna Barbara (Arnhold). Parenthetical surnames indicate maternal maiden names per the source preface.",
       "status": "provisional",
       "sources": [
         {
           "label": "Hans Matter Family Outline, citing explicit Alsace parish research",
           "url": "https://roger-cramer-genealogy.org/matteroutline.html"
+        },
+        {
+          "label": "Lancaster County birth records, Matter children, pp13–14",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Lindeschmidt-Ricker_212-281-1.pdf#page=13"
+        },
+        {
+          "label": "Lancaster County birth records, Matter sibling entry",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Lindeschmidt-Ricker_212-281-1.pdf#page=14"
+        },
+        {
+          "label": "Humphrey birth-record source conventions",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Title-Preface-1.pdf#page=8"
         }
       ],
       "branch": "Walsh"
@@ -8712,7 +8792,7 @@
       "years": "18th century",
       "place": "Lititz, Pennsylvania",
       "parents": [],
-      "note": "Lancaster church-register index names Jacob as father of Georg Zimmermann born 25 Jan 1794 in the Lititz Moravian register. George Carpenter was reportedly born 24 Jan 1794 in Warwick Township. Carpenter is the English translation of Zimmermann, and his son Reuben is associated with both surnames in compiled records. One-day discrepancy and unverified identity preclude a confirmed relationship.",
+      "note": "Lancaster church-register index names Jacob as father of Georg Zimmermann born 25 Jan 1794 in the Lititz Moravian register. George Carpenter was reportedly born 24 Jan 1794 in Warwick Township. Carpenter is the English translation of Zimmermann, and his son Reuben is associated with both surnames in compiled records. One-day discrepancy and unverified identity preclude a confirmed relationship. The original Lititz Moravian register, ChReg246 p50 entry264, identifies Georg born 25 Jan 1794 in Conestoga, son of Jacob Zimmermann and a mother whose name begins M (the given name is obscured), maiden surname Zimmermann. A 1792 Lancaster marriage license for Jacob Carpenter and Mary Carpenter may correspond, but the identification of their child with George Carpenter is still provisional.",
       "status": "provisional",
       "sources": [
         {
@@ -8722,6 +8802,14 @@
         {
           "label": "George Carpenter collaborative profile and dates",
           "url": "https://ancestors.familysearch.org/en/L1FN-33X/george-carpenter-1794-1860"
+        },
+        {
+          "label": "Original Lititz Moravian register ChReg246 p50 entry264",
+          "url": "https://www.moravianchurcharchives.findbuch.net/php/view.php?link=4368526567x246#&posX=0.1384820239680426&posY=0.11085219707057258&zoom=0.05&path=../pics/X.._Church%20Registers._~ChReg_246._~ChReg_246_1029.jpg"
+        },
+        {
+          "label": "Lancaster marriage licenses 18 Oct1792 Jacob Carpenter and Mary Carpenter",
+          "url": "https://www.pa-roots.com/2014/01/27/marriage-licenses-lancaster-pennsylvania-1791-1799/"
         }
       ],
       "branch": "Eckert"
@@ -14710,7 +14798,7 @@
         "clark_walter_r_duncan",
         "clark_dorothy_beasley"
       ],
-      "note": "Born Robert W. Duncan, 27 Feb 1933, in Colorado Springs. Original Shoshone Agency census 1 Apr 1933, p25, entry258, names him as son of Walter R. Duncan and Dorothy L. Duncan (Beasley). The 1940 and 1950 Colorado census indexes list Robert W. Clark with Emil and Edna Clark. His 1999 obituary gives exact same birth date and birthplace and names his son Ron; Emil’s 1997 obituary also names Robert W. Clark as his son. Colorado Springs cemetery register gives full name Robert William Clark. This evidence corroborates the family account of adoption by Emil Clark. The pedigree here shows biological parents; Emil E. Clark (1911–1997) and Edna V. Clark (d.1966) were his adoptive household, not his biological parents. Original court adoption decree not yet obtained. Emil’s livestock and rodeo involvement is independently corroborated by his listing on the ProRodeo Hall of Fame Wall of Honor (not necessarily an induction). Historical Shoshone census records establish his enrollment at the time, not the current citizenship of descendants. Duplicate evidence for the same name and precise birth date makes this a strong identification. Whether the Ron named in the obituary is Luke’s father is strongly supported by family testimony and Colorado connection; exact civil parentage remains unverified. Colorado marriage index shows Emil E. Clark married Edna Duncan on 29 Dec1932 in El Paso County, license19425, before Robert’s 1933 birth. This independently links Emil to the Duncan surname, but Edna’s relationship to Walter and the older Robert remains unknown. A 2013 Clark Ranch history documents Emil’s horse and cattle ranch in Divide, Colorado. The original 1950 federal census ED21-97 p6 lines27–29 describes Emil E Clark, Edna V Clark and son Robert W age17, born Colorado. Edna reported born Pennsylvania, Emil Illinois (conflicts with Arkansas obituary). This confirms their household; the historical 1950 classification does not change the earlier Shoshone agency record. A 1931 original Colorado Springs directory lists Robert L. Duncan with wife Edna V., and the 1932 directory lists Mrs. Edna V. Duncan separately before her marriage to Emil. The elder Robert L. Duncan on the Shoshone rolls was married in 1930 Colorado Springs, but a competing compiled Robert Loyd Duncan of Idaho/Wyoming married Edna Mathill. Thus the exact identity of the 1931 directory Robert and Edna’s relation to Walter remain under investigation; Edna is not attached as a biological ancestor.",
+      "note": "Born Robert W. Duncan, 27 Feb 1933, in Colorado Springs. Original Shoshone Agency census 1 Apr 1933, p25, entry258, names him as son of Walter R. Duncan and Dorothy L. Duncan (Beasley). The 1940 and 1950 Colorado census indexes list Robert W. Clark with Emil and Edna Clark. His 1999 obituary gives exact same birth date and birthplace and names his son Ron; Emil’s 1997 obituary also names Robert W. Clark as his son. Colorado Springs cemetery register gives full name Robert William Clark. This evidence corroborates the family account of adoption by Emil Clark. The pedigree here shows biological parents; Emil E. Clark (1911–1997) and Edna V. Clark (d.1966) were his adoptive household, not his biological parents. Original court adoption decree not yet obtained. Emil’s livestock and rodeo involvement is independently corroborated by his listing on the ProRodeo Hall of Fame Wall of Honor (not necessarily an induction). Historical Shoshone census records establish his enrollment at the time, not the current citizenship of descendants. Duplicate evidence for the same name and precise birth date makes this a strong identification. Whether the Ron named in the obituary is Luke’s father is strongly supported by family testimony and Colorado connection; exact civil parentage remains unverified. Colorado marriage index shows Emil E. Clark married Edna Duncan on 29 Dec1932 in El Paso County, license19425, before Robert’s 1933 birth. This independently links Emil to the Duncan surname, but Edna’s relationship to Walter and the older Robert remains unknown. A 2013 Clark Ranch history documents Emil’s horse and cattle ranch in Divide, Colorado. The original 1950 federal census ED21-97 p6 lines27–29 describes Emil E Clark, Edna V Clark and son Robert W age17, born Colorado. Edna reported born Pennsylvania, Emil Illinois (conflicts with Arkansas obituary). This confirms their household; the historical 1950 classification does not change the earlier Shoshone agency record. A 1931 original Colorado Springs directory lists Robert L. Duncan with wife Edna V., and the 1932 directory lists Mrs. Edna V. Duncan separately before her marriage to Emil. The elder Robert L. Duncan on the Shoshone rolls was married in 1930 Colorado Springs, but a competing compiled Robert Loyd Duncan of Idaho/Wyoming married Edna Mathill. Thus the exact identity of the 1931 directory Robert and Edna’s relation to Walter remain under investigation; Edna is not attached as a biological ancestor. The original 1940 census lists Robert W. Clark in Emil and Edna Clark’s household. The 1931 directory’s Robert L. Duncan and Edna V. strongly suggest Edna was the elder Robert’s spouse, prior to marrying Emil; this is not a proven biological relationship to Walter. The distinct Idaho Robert of the competing compiled account should not be merged with the Wyoming-born Robert Loyd Duncan.",
       "status": "supported",
       "sources": [
         {
@@ -14768,6 +14856,10 @@
         {
           "label": "Compiled competing Robert Loyd Duncan family history (identity unverified)",
           "url": "https://www.collettfamilyhistory.co.uk/Part-61-The-Gloucestershire-and-Worcestershire-to-Utah-Line-Rev.11.htm"
+        },
+        {
+          "label": "Original 1940 Teller County Colorado census ED60-7, NARA image",
+          "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/co/teller-county/ed/60-7/m-t0627-00480-00335.jpg"
         }
       ],
       "branch": "Clark"
@@ -14841,14 +14933,14 @@
       "branch": "Clark"
     },
     "clark_robert_duncan_1889": {
-      "name": "Robert L. Duncan",
-      "years": "b. Dec1889",
+      "name": "Robert Loyd Duncan",
+      "years": "Dec 1889–18 Apr 1932",
       "place": "Wind River Shoshone Agency, Wyoming / Colorado Springs, Colorado",
       "parents": [
         "clark_william_duncan_1864",
         "clark_annie_duncan"
       ],
-      "note": "The 1926 original Shoshone Agency Indian census records Robert born 1889, head of household, and son Walter born 1911. The 1930 original census records Robert age40, married, head and Walter R. age19, son, both residing Colorado Springs. Walter’s 1933 census ID agrees with his 1930 entry. This documents the paternal Duncan lineage through historical Shoshone agency records. Parents, full birth and death dates, and spouse still unverified. The 26 July1904 original agency census establishes Robert age15 as son of Annie Duncan alongside his siblings Francis, William, Clyde and Eva. Father still unidentified. The original 1900 federal reservation census first household directly names Robert L. Duncan, born Dec1889 Wyoming, son of William Duncan and Anna C. Duncan. His parents and siblings match the 1904 Shoshoni agency roll. This documents the father not named in the agency census; William born Minnesota to father born Scotland and mother New York. Anna born Wyoming to father born Illinois and mother Wyoming.",
+      "note": "The 1926 original Shoshone Agency Indian census records Robert born 1889, head of household, and son Walter born 1911. The 1930 original census records Robert age40, married, head and Walter R. age19, son, both residing Colorado Springs. Walter’s 1933 census ID agrees with his 1930 entry. This documents the paternal Duncan lineage through historical Shoshone agency records.  The 26 July1904 original agency census establishes Robert age15 as son of Annie Duncan alongside his siblings Francis, William, Clyde and Eva.  The original 1900 federal reservation census first household directly names Robert L. Duncan, born Dec1889 Wyoming, son of William Duncan and Anna C. Duncan. His parents and siblings match the 1904 Shoshoni agency roll. This documents the father not named in the agency census; William born Minnesota to father born Scotland and mother New York. Anna born Wyoming to father born Illinois and mother Wyoming. Original 1933 Shoshone Agency supplemental deaths record Robert Duncan died 18 Apr 1932 at Thermopolis, Hot Springs County, Wyoming, allotment 261c; the 1932 live roll reports 16 Dec 1889 but the death roll reports 18 Dec 1889. Retain month and year only. The official Wyoming death index lists Robert Loyd Duncan, 18 Apr 1932, Hot Springs County, certificate 569, accidental death. The distinct Idaho Robert Collett household (July 1890 birth, parents born Utah) is not this Robert born December 1889 to Minnesota- and Wyoming-born parents.",
       "status": "confirmed",
       "sources": [
         {
@@ -14878,6 +14970,22 @@
         {
           "label": "Original 1900 federal Indian population schedule, T623 roll1826 ED73 sheet1A first household",
           "url": "https://archive.org/details/12thcensusofpopu1826unit/page/n860/mode/1up"
+        },
+        {
+          "label": "Original Shoshone deaths supplement 1933 M595 roll504 frame190",
+          "url": "https://archive.org/details/indiancensusroll504unit/page/n190/mode/1up"
+        },
+        {
+          "label": "Original Shoshone live roll 1932 roll503 frame377",
+          "url": "https://archive.org/details/indiancensusroll503unit/page/n377/mode/1up"
+        },
+        {
+          "label": "Original Wyoming death index, certificate 569",
+          "url": "https://archive.org/details/Wyoming_Death_Index_pre-1939_Coh-to-Foy/page/n4469/mode/1up"
+        },
+        {
+          "label": "Original 1900 Idaho census, distinct Robert Collett household",
+          "url": "https://archive.org/details/12thcensusofpopu231unit/page/n548/mode/1up"
         }
       ],
       "branch": "Clark"
@@ -15080,10 +15188,10 @@
     },
     "clark_annie_duncan": {
       "name": "Anna C. (Annie) Duncan",
-      "years": "b. Oct1866",
+      "years": "Oct 1866–by Jun 1920",
       "place": "Wind River Shoshone Agency, Wyoming",
       "parents": [],
-      "note": "The original Shoshoni Agency census of 26 July 1904 explicitly shows Annie Duncan, 38, head of household, and Robert, 15, relationship son, along with his siblings Francis, William, Clyde and Eva. This confirms the mother of the elder Robert Duncan. The record establishes the historical tribal census family, not present-day citizenship of descendants. Annie’s maiden name, husband, parents and exact dates remain unverified. The original 1900 federal reservation census names Anna C. Duncan born October1866 in Wyoming, wife of William Duncan, father born Illinois and mother born Wyoming, mother of Robert L. Duncan. The historical Indian schedule identifies her tribe as Shoshoni, with a father recorded as white and a mother Shoshone; it records citizenship in 1890 via allotment. This describes the historical record, not current citizenship or ancestry percentages of living descendants. Her parents’ names remain unknown.",
+      "note": "The original Shoshoni Agency census of 26 July 1904 explicitly shows Annie Duncan, 38, head of household, and Robert, 15, relationship son, along with his siblings Francis, William, Clyde and Eva. This confirms the mother of the elder Robert Duncan. The record establishes the historical tribal census family, not present-day citizenship of descendants. Annie’s maiden name, parents and exact dates remain unverified. The original 1900 federal reservation census names Anna C. Duncan born October1866 in Wyoming, wife of William Duncan, father born Illinois and mother born Wyoming, mother of Robert L. Duncan. The historical Indian schedule identifies her tribe as Shoshoni, with a father recorded as white and a mother Shoshone; it records citizenship in 1890 via allotment. This describes the historical record, not current citizenship or ancestry percentages of living descendants. Her parents’ names remain unknown. The original agency roll dated 30 Jun 1920 marks Annie Duncan as deceased (date unknown); allotment 360c. The 1921 roll removes her. Death date remains unknown.",
       "status": "confirmed",
       "sources": [
         {
@@ -15097,6 +15205,14 @@
         {
           "label": "Original 1900 federal Indian population schedule, T623 roll1826 ED73 sheet1A first household",
           "url": "https://archive.org/details/12thcensusofpopu1826unit/page/n860/mode/1up"
+        },
+        {
+          "label": "Original Shoshone Agency roll501 frame177, 1920",
+          "url": "https://archive.org/details/indiancensusroll501unit/page/n177/mode/1up"
+        },
+        {
+          "label": "Original 1921 roll501 frame303",
+          "url": "https://archive.org/details/indiancensusroll501unit/page/n303/mode/1up"
         }
       ],
       "branch": "Clark"

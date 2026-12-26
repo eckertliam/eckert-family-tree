@@ -11883,12 +11883,23 @@
       "name": "Alan R. Souders",
       "years": "",
       "place": "Pennsylvania",
-      "parents": [],
-      "note": "Liam explicitly confirms Alan as his maternal grandfather. The original Lancaster County 1972 marriage license index corroborates Alan R. Souders and Marilyn E. Grube as spouses. Earlier ancestry remains under investigation.",
+      "parents": [
+        "james_n_souders",
+        "christine_m_hartman"
+      ],
+      "note": "Liam explicitly confirms Alan as his maternal grandfather. The 1972 marriage index corroborates the couple. The 1974 military notice and Christine Souders’s 1995 obituary identify his parents.",
       "sources": [
         {
           "label": "Lancaster County original marriage license index, Alan R Souders and Marilyn E Grube, 1972, M-11 license 6419",
           "url": "https://prison.co.lancaster.pa.us/DocumentCenter/View/15251/Groom-Index-S-Z-1952-1972?bidId=#page=92"
+        },
+        {
+          "label": "1974 Lititz Record Express military notice",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_72156"
+        },
+        {
+          "label": "1995 Christine Souders obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_63201"
         }
       ],
       "status": "confirmed",
@@ -11898,12 +11909,27 @@
       "name": "Marilyn E. Grube",
       "years": "",
       "place": "Pennsylvania",
-      "parents": [],
-      "note": "Liam identifies Marilyn Grube as his maternal grandmother. 1972 marriage index corroborates her full name and marriage to Alan R. Souders.",
+      "parents": [
+        "rufus_w_grube",
+        "marcella_stauffer"
+      ],
+      "note": "Liam identifies Marilyn as his maternal grandmother. The 1972 marriage index corroborates her full name. Rufus rings a bell to Liam and he independently remembers Minnie Cooper, matching the candidate family’s documented ancestor. The 1971 obituary names Rufus’s daughter Marlyn E. and 1972 local news names daughter Marilyn. The parent link is strongly supported, while a direct remarriage record remains to be found.",
       "sources": [
         {
           "label": "Lancaster County original marriage license index, Alan R Souders and Marilyn E Grube, 1972, M-11 license 6419",
           "url": "https://prison.co.lancaster.pa.us/DocumentCenter/View/15251/Groom-Index-S-Z-1952-1972?bidId=#page=92"
+        },
+        {
+          "label": "1971 family obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_43053"
+        },
+        {
+          "label": "1972 Rothsville local news",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_70482"
+        },
+        {
+          "label": "1975 Minnie Cooper Stauffer obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_73707"
         }
       ],
       "status": "confirmed",
@@ -11985,6 +12011,848 @@
       ],
       "status": "provisional",
       "branch": "Fry"
+    },
+    "james_n_souders": {
+      "name": "James N. Souders",
+      "years": "",
+      "place": "Brunnerville, Lancaster County, Pennsylvania",
+      "parents": [
+        "harry_l_souders",
+        "olive_bedger"
+      ],
+      "note": "1974 newspaper identifies Alan's father as James Souders; Christine's 1995 obituary identifies both James and Alan. The distinctive James N. in the 1940/1950 censuses is a strong match, but no direct adult-to-child record has yet proved the parents.",
+      "status": "supported",
+      "branch": "Souders",
+      "sources": [
+        {
+          "label": "1974 Lititz Record Express military family notice",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_72156"
+        },
+        {
+          "label": "1995 Christine Souders obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_63201"
+        },
+        {
+          "label": "1950 US census original image, Myerstown ED 38-68 sheet 15 lines 1–3",
+          "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Pennsylvania%2F43290879-Pennsylvania-026185%2F43290879-Pennsylvania-026185-0016.jpg/full/1800,/0/default.jpg"
+        },
+        {
+          "label": "1940 census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:KQH1-RLX?lang=en"
+        }
+      ]
+    },
+    "christine_m_hartman": {
+      "name": "Christine M. Hartman",
+      "years": "c. 1933–1995",
+      "place": "Lebanon, Pennsylvania",
+      "parents": [
+        "charles_j_hartman",
+        "mary_c_knoll"
+      ],
+      "note": "Her obituary explicitly names husband James N., son Alan, and parents Charles J. Hartman and Mary C. Knoll.",
+      "status": "supported",
+      "branch": "Souders",
+      "sources": [
+        {
+          "label": "Lititz Record Express, 3 August 1995",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_63201"
+        },
+        {
+          "label": "Bruce Hartman obituary corroborates sister and parents",
+          "url": "https://www.legacy.com/us/obituaries/ldnews/name/bruce-hartman-obituary?id=18842414"
+        }
+      ]
+    },
+    "charles_j_hartman": {
+      "name": "Charles J. Hartman",
+      "years": "c. 1900–1971",
+      "place": "Lebanon, Pennsylvania",
+      "parents": [
+        "george_a_hartman",
+        "mary_r_aurentz"
+      ],
+      "note": "Indexed obituary identifies wife Mary Knoll and parents George and Mary Aurentz. Full original image not reviewed.",
+      "status": "supported",
+      "branch": "Souders",
+      "sources": [
+        {
+          "label": "Lebanon Daily News, 16 December 1971, p. 1 indexed obituary",
+          "url": "https://newspaperarchive.com/lebanon-daily-news-dec-16-1971-p-1/"
+        },
+        {
+          "label": "Christine's obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_63201"
+        }
+      ]
+    },
+    "mary_c_knoll": {
+      "name": "Mary C. Knoll",
+      "years": "",
+      "place": "Lebanon, Pennsylvania",
+      "parents": [],
+      "note": "Named in daughter Christine’s obituary and son Bruce’s obituary.",
+      "status": "supported",
+      "branch": "Souders",
+      "sources": [
+        {
+          "label": "Christine's obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_63201"
+        },
+        {
+          "label": "Bruce Hartman obituary",
+          "url": "https://www.legacy.com/us/obituaries/ldnews/name/bruce-hartman-obituary?id=18842414"
+        }
+      ]
+    },
+    "george_a_hartman": {
+      "name": "George Aloysius Hartman",
+      "years": "c. 1871–",
+      "place": "Lebanon, Pennsylvania",
+      "parents": [],
+      "note": "George named in Charles's indexed obituary; middle name and approximate birth from sibling's sourced family tree, not independently confirmed.",
+      "status": "supported",
+      "branch": "Souders",
+      "sources": [
+        {
+          "label": "Charles obituary index",
+          "url": "https://newspaperarchive.com/lebanon-daily-news-dec-16-1971-p-1/"
+        },
+        {
+          "label": "Ericus Hartman family profile",
+          "url": "https://ancestors.familysearch.org/en/LJ18-WH1/ericus-lawrence-hartman-1902-1975"
+        }
+      ]
+    },
+    "mary_r_aurentz": {
+      "name": "Mary Regina Aurentz",
+      "years": "c. 1873–",
+      "place": "Lebanon, Pennsylvania",
+      "parents": [],
+      "note": "Mary Aurentz named in Charles's indexed obituary; second initial/name from sibling family profile. Original 1908 birth index of Aloysius G. Hartman corroborates maternal surname.",
+      "status": "supported",
+      "branch": "Souders",
+      "sources": [
+        {
+          "label": "Charles obituary index",
+          "url": "https://newspaperarchive.com/lebanon-daily-news-dec-16-1971-p-1/"
+        },
+        {
+          "label": "1908 Pennsylvania birth index",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_089_BirthIndexes/Birth_1908/H.PDF#page=122"
+        },
+        {
+          "label": "Ericus Hartman family profile",
+          "url": "https://ancestors.familysearch.org/en/LJ18-WH1/ericus-lawrence-hartman-1902-1975"
+        }
+      ]
+    },
+    "harry_l_souders": {
+      "name": "Harry Leroy Souders",
+      "years": "1895–",
+      "place": "Schuylkill County, Pennsylvania",
+      "parents": [
+        "harry_w_souders",
+        "sallie_karterman"
+      ],
+      "note": "James N.'s probable father per 1940/1950 censuses. Birth index and marriage index identify parents. Do not confuse with Montgomery County namesake.",
+      "status": "provisional",
+      "branch": "Souders",
+      "sources": [
+        {
+          "label": "Pennsylvania birth index, 19 January 1895",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:HHVX-D6MM?lang=en"
+        },
+        {
+          "label": "1910 Jackson Township census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MG42-7CT?lang=en"
+        },
+        {
+          "label": "1918 county marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFM3-FSN?lang=en"
+        },
+        {
+          "label": "1950 census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6XBY-PRP6?lang=en"
+        }
+      ]
+    },
+    "olive_bedger": {
+      "name": "Olive B. Bedger",
+      "years": "1897–",
+      "place": "Myerstown, Lebanon County, Pennsylvania",
+      "parents": [
+        "frank_bedger",
+        "henrietta_kurtz"
+      ],
+      "note": "Probable mother of James N. Marriage index identifies parents; 1920 household has sister Ella Bedger.",
+      "status": "provisional",
+      "branch": "Souders",
+      "sources": [
+        {
+          "label": "1918 marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFM3-FSN?lang=en"
+        },
+        {
+          "label": "1920 Myerstown census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MFYZ-ZB1?lang=en"
+        },
+        {
+          "label": "1950 census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6XBY-PRP6?lang=en"
+        },
+        {
+          "label": "1900 census, August 1897 birth",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M33L-NJY?lang=en"
+        }
+      ]
+    },
+    "harry_w_souders": {
+      "name": "Harry W. Souders",
+      "years": "c. 1870–",
+      "place": "Lebanon County, Pennsylvania",
+      "parents": [],
+      "note": "Father of Harry Leroy in 1910 census and 1918 marriage record. Depends on probable James N. identity.",
+      "status": "provisional",
+      "branch": "Souders",
+      "sources": [
+        {
+          "label": "1910 census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MG42-7CP?lang=en"
+        },
+        {
+          "label": "1918 marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFM3-FSN?lang=en"
+        }
+      ]
+    },
+    "sallie_karterman": {
+      "name": "Sallie V. Katterman",
+      "years": "–1952",
+      "place": "Lebanon County, Pennsylvania",
+      "parents": [],
+      "note": "Marriage of Harry Leroy spells mother’s surname Karterman, but daughter Ruth’s and son Andrew’s marriage records give Katterman. Official Pennsylvania death index lists Sallie V. Souders, died 25 November 1952 Myerstown. Depends on probable James N. identity.",
+      "status": "provisional",
+      "branch": "Souders",
+      "sources": [
+        {
+          "label": "1910 census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MG42-7C5?lang=en"
+        },
+        {
+          "label": "1918 marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFM3-FSN?lang=en"
+        },
+        {
+          "label": "1926 Ruth marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VF9Y-M6J?lang=en"
+        },
+        {
+          "label": "1933 Andrew marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFS2-G6F?lang=en"
+        },
+        {
+          "label": "Pennsylvania death index, certificate 95958",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1952/D-52%20S.pdf#page=159"
+        }
+      ]
+    },
+    "frank_bedger": {
+      "name": "Franklin B. Bedger",
+      "years": "1876–1954",
+      "place": "Lebanon County, Pennsylvania",
+      "parents": [
+        "david_bedger",
+        "lucy_bedger"
+      ],
+      "note": "Father named in Olive's marriage index. Depends on probable James N. identity.",
+      "status": "provisional",
+      "branch": "Souders",
+      "sources": [
+        {
+          "label": "1918 marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFM3-FSN?lang=en"
+        },
+        {
+          "label": "1894 Franklin B. Bedger and Henrietta Kurtz marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFMS-X58?lang=en"
+        },
+        {
+          "label": "1880 census, Franklin age 4",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWNS-SJ4?lang=en"
+        },
+        {
+          "label": "1900 census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M33L-NJY?lang=en"
+        },
+        {
+          "label": "Albright Cemetery index",
+          "url": "https://www.familysearch.org/en/cemeteries/sites/218278/albright-cemetery?showMap=false"
+        }
+      ]
+    },
+    "henrietta_kurtz": {
+      "name": "Henrietta Kurtz",
+      "years": "c. 1869–1872 birth",
+      "place": "Lebanon County, Pennsylvania",
+      "parents": [
+        "john_kurtz",
+        "sarah_kurtz"
+      ],
+      "note": "Mother named in Olive's marriage index. Depends on probable James N. identity. 1900 census states April 1872 birth, inconsistent with age 25 in 1894 marriage index.",
+      "status": "provisional",
+      "branch": "Souders",
+      "sources": [
+        {
+          "label": "1918 marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFM3-FSN?lang=en"
+        },
+        {
+          "label": "1894 Franklin B. Bedger and Henrietta Kurtz marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFMS-X58?lang=en"
+        },
+        {
+          "label": "1900 census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M33L-NJY?lang=en"
+        }
+      ]
+    },
+    "rufus_w_grube": {
+      "name": "Rufus W. Grube",
+      "years": "1918–1993",
+      "place": "Rothsville, Lancaster County, Pennsylvania",
+      "parents": [
+        "edward_s_grube",
+        "mary_s_weidler"
+      ],
+      "note": "Liam recalls Rufus and Minnie Cooper; 1971 sibling obituary names sister Marlyn E., 1972 local item names daughter Marilyn, and later obituary identifies a daughter of the same given name. This is a strongly supported connection, not independently proven by a remarriage record.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "1971 family obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_43053"
+        },
+        {
+          "label": "1972 local newspaper",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_70482"
+        },
+        {
+          "label": "1993 Rufus obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_59869"
+        },
+        {
+          "label": "1937 wedding notice",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_145"
+        }
+      ]
+    },
+    "marcella_stauffer": {
+      "name": "Marcella M. Stauffer",
+      "years": "1920–",
+      "place": "Rothsville, Lancaster County, Pennsylvania",
+      "parents": [
+        "a_lincoln_stauffer",
+        "minnie_cooper"
+      ],
+      "note": "1937 wedding notice names parents, confirmed by both parents' obituaries. Pennsylvania original birth index lists 5 March 1920.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "1937 wedding notice",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_145"
+        },
+        {
+          "label": "1920 PA birth index",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/1920-S.pdf#page=143"
+        },
+        {
+          "label": "Father obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_70111"
+        },
+        {
+          "label": "Mother obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_73707"
+        }
+      ]
+    },
+    "edward_s_grube": {
+      "name": "Edward S. Grube",
+      "years": "1894–1971",
+      "place": "Rothsville, Lancaster County, Pennsylvania",
+      "parents": [
+        "george_s_grube",
+        "sara_stella_young"
+      ],
+      "note": "Wedding notice names Edward as Rufus's father; Edward's obituary names his parents.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "1937 wedding",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_145"
+        },
+        {
+          "label": "1971 obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_43524"
+        },
+        {
+          "label": "George obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_37082"
+        }
+      ]
+    },
+    "mary_s_weidler": {
+      "name": "Mary S. Weidler",
+      "years": "c. 1897–1968",
+      "place": "Rothsville, Lancaster County, Pennsylvania",
+      "parents": [
+        "lewis_s_weidler",
+        "ida_l_groff"
+      ],
+      "note": "Her obituary names parents Lewis S. Weidler and Ida L. Groff.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "1968 Mary obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_40963"
+        },
+        {
+          "label": "Ida obituary names daughter Mary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_12204"
+        }
+      ]
+    },
+    "george_s_grube": {
+      "name": "George S. Grube",
+      "years": "c. 1871–1963",
+      "place": "Warwick Township, Lancaster County, Pennsylvania",
+      "parents": [
+        "isaac_grube",
+        "susanna_sheaffer"
+      ],
+      "note": "Obituary names parents Isaac and Susanna, wife Sara Stella and son Edward. LancasterHistory holds Isaac's family farm daybook.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "1963 George obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_37082"
+        },
+        {
+          "label": "LancasterHistory farm daybook, folders 50–51",
+          "url": "https://www.lancasterhistory.org/finding-aids/daybook-ledger-and-minute-book-collection-series-4-individuals/"
+        }
+      ]
+    },
+    "sara_stella_young": {
+      "name": "Sara Stella Young",
+      "years": "c. 1871–1964",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [
+        "john_h_young",
+        "heddy_zern"
+      ],
+      "note": "1964 obituary names her parents and son Edward.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "1964 obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_37302"
+        }
+      ]
+    },
+    "isaac_grube": {
+      "name": "Isaac Grube",
+      "years": "c. 1831–1913",
+      "place": "Warwick Township, Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "1913 obituary gives age 82 years 29 days and names son George. LancasterHistory holds his farm daybook (1860–1883).",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "1913 Isaac Grube obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_12685"
+        },
+        {
+          "label": "LancasterHistory archival finding aid",
+          "url": "https://www.lancasterhistory.org/finding-aids/daybook-ledger-and-minute-book-collection-series-4-individuals/"
+        }
+      ]
+    },
+    "susanna_sheaffer": {
+      "name": "Susanna Sheaffer",
+      "years": "",
+      "place": "Warwick Township, Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "George's obituary and Isaac's farm daybook finding aid identify Susanna as his mother.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "George obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_37082"
+        },
+        {
+          "label": "LancasterHistory finding aid",
+          "url": "https://www.lancasterhistory.org/finding-aids/daybook-ledger-and-minute-book-collection-series-4-individuals/"
+        }
+      ]
+    },
+    "john_h_young": {
+      "name": "John H. Young",
+      "years": "",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "Father named in Sara Stella's obituary.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "Sara Stella obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_37302"
+        }
+      ]
+    },
+    "heddy_zern": {
+      "name": "Heddy Zern",
+      "years": "",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "Mother named in Sara Stella's obituary.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "Sara Stella obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_37302"
+        }
+      ]
+    },
+    "lewis_s_weidler": {
+      "name": "Lewis Stoner Weidler",
+      "years": "1862–1926",
+      "place": "Manheim Township, Lancaster County, Pennsylvania",
+      "parents": [
+        "jacob_g_weidler",
+        "margaret_steiner"
+      ],
+      "note": "Mary’s obituary identifies parents. Lewis’s obituary identifies retired farmer. Published source-cited genealogy gives birth July 5 1862 and death January 21 1926 (newspaper says Jan 20), parents Jacob and Margaret per 1870 census.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "Mary's obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_40963"
+        },
+        {
+          "label": "1926 Lewis obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_17822"
+        },
+        {
+          "label": "Bob Wolfe genealogy, cited census and death/grave records",
+          "url": "https://websites.umich.edu/~bobwolfe/gen/pn/p40871.htm"
+        }
+      ]
+    },
+    "ida_l_groff": {
+      "name": "Ida L. Groff",
+      "years": "–1912",
+      "place": "Manheim Township, Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "Mary's obituary identifies parents; Ida's 1912 obituary names Mary among children.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "Mary obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_40963"
+        },
+        {
+          "label": "1912 Ida obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_12204"
+        }
+      ]
+    },
+    "a_lincoln_stauffer": {
+      "name": "A. Lincoln Stauffer",
+      "years": "c. 1892–1972",
+      "place": "East Cocalico Township, Lancaster County, Pennsylvania",
+      "parents": [
+        "abram_lincoln_stauffer",
+        "mary_l_lorah"
+      ],
+      "note": "Obituary explicitly names parents Abram Lincoln Stauffer and Mary L. Lorah, wife Minnie, daughter Marcella wife of Rufus.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "1972 obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_70111"
+        }
+      ]
+    },
+    "minnie_cooper": {
+      "name": "Minnie A. Cooper",
+      "years": "c. 1888–1975",
+      "place": "Warwick Township, Lancaster County, Pennsylvania",
+      "parents": [
+        "henry_f_cooper",
+        "mary_adams"
+      ],
+      "note": "Liam independently remembers Minnie Cooper. Her obituary names Henry F. Cooper and Mary Adams as parents, husband A. Lincoln Stauffer and daughter Marcella wife of Rufus Grube. Earlier obituaries of both parents give her father’s initial as L.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "1975 Minnie A. Cooper Stauffer obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_73707"
+        }
+      ]
+    },
+    "abram_lincoln_stauffer": {
+      "name": "Abram Lincoln Stauffer",
+      "years": "",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "Named father of A. Lincoln in the 1972 obituary.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "A. Lincoln obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_70111"
+        }
+      ]
+    },
+    "mary_l_lorah": {
+      "name": "Mary L. Lorah",
+      "years": "",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "Named mother of A. Lincoln in the 1972 obituary.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "A. Lincoln obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_70111"
+        }
+      ]
+    },
+    "henry_f_cooper": {
+      "name": "Henry L. Cooper",
+      "years": "c. 1850–1924",
+      "place": "Rothsville, Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "Minnie’s 1975 obituary spells his initial F. His own 1924 death notice and wife Mary’s 1930 obituary independently name Henry L. Cooper, with daughter Minnie wife of A. L. Stauffer. Rothsville farmer.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "Minnie obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_73707"
+        },
+        {
+          "label": "Henry Cooper obituary, November 1924",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_15254"
+        },
+        {
+          "label": "Mary Cooper obituary, May 1930",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_19834"
+        }
+      ]
+    },
+    "mary_adams": {
+      "name": "Mary M. Adams",
+      "years": "c. 1853–1930",
+      "place": "Rothsville, Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "Mother of Minnie named in her obituary.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "Minnie obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_73707"
+        },
+        {
+          "label": "Mary Cooper obituary, May 1930",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_19834"
+        }
+      ]
+    },
+    "david_bedger": {
+      "name": "David Bedger",
+      "years": "c. 1830–1917",
+      "place": "Lebanon County, Pennsylvania",
+      "parents": [],
+      "note": "Father of Franklin. Named in 1894 marriage index; depends on probable James N. identity. 1880 census identifies carpenter, with son Franklin age 4. Cemetery index gives dates.",
+      "status": "provisional",
+      "branch": "Souders",
+      "sources": [
+        {
+          "label": "1894 Franklin B. Bedger and Henrietta Kurtz marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFMS-X58?lang=en"
+        },
+        {
+          "label": "1880 census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWNS-SJ9?lang=en"
+        },
+        {
+          "label": "Albright Cemetery index",
+          "url": "https://www.familysearch.org/en/cemeteries/sites/218278/albright-cemetery?showMap=false"
+        }
+      ]
+    },
+    "lucy_bedger": {
+      "name": "Lucy / Louisa (maiden name unverified)",
+      "years": "c. 1847–",
+      "place": "Lebanon County, Pennsylvania",
+      "parents": [],
+      "note": "Mother of Franklin. Named in 1894 marriage index; depends on probable James N. identity. 1880 census records wife Louisa; possibly Burkholder, not established.",
+      "status": "provisional",
+      "branch": "Souders",
+      "sources": [
+        {
+          "label": "1894 Franklin B. Bedger and Henrietta Kurtz marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFMS-X58?lang=en"
+        },
+        {
+          "label": "1880 census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWNS-SJS?lang=en"
+        }
+      ]
+    },
+    "john_kurtz": {
+      "name": "John Kurtz",
+      "years": "",
+      "place": "Lebanon County, Pennsylvania",
+      "parents": [],
+      "note": "Father of Henrietta. Named in 1894 marriage index; depends on probable James N. identity.",
+      "status": "provisional",
+      "branch": "Souders",
+      "sources": [
+        {
+          "label": "1894 Franklin B. Bedger and Henrietta Kurtz marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFMS-X58?lang=en"
+        }
+      ]
+    },
+    "sarah_kurtz": {
+      "name": "Sarah (maiden name unknown)",
+      "years": "",
+      "place": "Lebanon County, Pennsylvania",
+      "parents": [],
+      "note": "Mother of Henrietta. Named in 1894 marriage index; depends on probable James N. identity.",
+      "status": "provisional",
+      "branch": "Souders",
+      "sources": [
+        {
+          "label": "1894 Franklin B. Bedger and Henrietta Kurtz marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFMS-X58?lang=en"
+        }
+      ]
+    },
+    "jacob_g_weidler": {
+      "name": "Jacob G. Weidler",
+      "years": "1816–1902",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [
+        "john_weidler",
+        "susanna_weidler"
+      ],
+      "note": "Source-cited compiled family genealogy provides census and death records; original records not independently examined.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "Bob Wolfe genealogy, cited census and death/grave records",
+          "url": "https://websites.umich.edu/~bobwolfe/gen/pn/p40871.htm"
+        }
+      ]
+    },
+    "margaret_steiner": {
+      "name": "Margaret Steiner",
+      "years": "1826–1902",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [
+        "joseph_steiner",
+        "elizabeth_kehly"
+      ],
+      "note": "Source-cited genealogy lists parents; deeper parent relationships are indirect.",
+      "status": "supported",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "Bob Wolfe genealogy, cited census and death/grave records",
+          "url": "https://websites.umich.edu/~bobwolfe/gen/pn/p40871.htm"
+        }
+      ]
+    },
+    "john_weidler": {
+      "name": "John Weidler",
+      "years": "",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "Father of Jacob G. per compiled genealogy. Original parentage not yet independently checked.",
+      "status": "provisional",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "Bob Wolfe genealogy, cited census and death/grave records",
+          "url": "https://websites.umich.edu/~bobwolfe/gen/pn/p40871.htm"
+        }
+      ]
+    },
+    "susanna_weidler": {
+      "name": "Susanna (maiden name unknown)",
+      "years": "",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "Mother of Jacob G. per compiled genealogy. Original parentage not yet independently checked.",
+      "status": "provisional",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "Bob Wolfe genealogy, cited census and death/grave records",
+          "url": "https://websites.umich.edu/~bobwolfe/gen/pn/p40871.htm"
+        }
+      ]
+    },
+    "joseph_steiner": {
+      "name": "Joseph Steiner",
+      "years": "1795–1831",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "Father of Margaret according to compiled genealogy. Original parentage not yet independently checked.",
+      "status": "provisional",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "Bob Wolfe genealogy, cited census and death/grave records",
+          "url": "https://websites.umich.edu/~bobwolfe/gen/pn/p40871.htm"
+        }
+      ]
+    },
+    "elizabeth_kehly": {
+      "name": "Elizabeth Kehly",
+      "years": "",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "Mother of Margaret according to compiled genealogy. Original parentage not yet independently checked.",
+      "status": "provisional",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "Bob Wolfe genealogy, cited census and death/grave records",
+          "url": "https://websites.umich.edu/~bobwolfe/gen/pn/p40871.htm"
+        }
+      ]
     }
   },
   "root": "vera",
@@ -13081,7 +13949,7 @@
     },
     {
       "title": "Souders–Grube: maternal grandparents identified in county index",
-      "note": "Liam supplies mother Mona, grandmother Marilyn Grube and grandfather Alan Souders. Original Lancaster County marriage index names Alan R Souders and Marilyn E Grube in 1972, license 6419 Book M-11. All direct relationships are user-confirmed; research deceased ancestors through public historical records. Exact full license may supply parents; Lancaster County Archives describes paid copies under Book/License reference, so not requested under current free-sources-only instruction. Seek free wedding announcement or historical yearbook first.",
+      "note": "1972 marriage index and user confirmation establish the couple. 1974 newspaper and 1995 obituary identify Alan’s parents. The Grube branch is strongly supported by the 1971 sibling obituary, 1972 local item and Liam independently recalling Rufus and Minnie Cooper. Harry and Olive Souders are a strong but not fully established census match to James N.; their earlier ancestry is marked provisional. Seek direct record linking adult James to parents and direct record bridging Marilyn’s later surname.",
       "sources": [
         {
           "label": "Lancaster County original marriage license index, Alan R Souders and Marilyn E Grube, 1972, M-11 license 6419",
@@ -13090,6 +13958,26 @@
         {
           "label": "Lancaster County Archives record request information",
           "url": "https://www.co.lancaster.pa.us/194/Requesting-RecordsPayment"
+        },
+        {
+          "label": "1974 Lititz Record Express military notice",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_72156"
+        },
+        {
+          "label": "1995 Christine Souders obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_63201"
+        },
+        {
+          "label": "1971 family obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_43053"
+        },
+        {
+          "label": "1972 Rothsville local news",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_70482"
+        },
+        {
+          "label": "1975 Minnie Cooper Stauffer obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_73707"
         }
       ]
     },

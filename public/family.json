@@ -267,7 +267,7 @@
       "years": "1778–1860",
       "place": "Schaefferstown, Pennsylvania",
       "parents": [],
-      "note": "Born about 1778 (birthplace uncertain, Pennsylvania or New Jersey). Married Elizabeth Roth around 1805 and acquired a 44-acre farm in 1830. His parents remain unproved. DNA matches descendants of Casper Eckard, recorded in Lancaster County in 1738; do not confuse that with a proven father-son link. Surname Y-STR project's tested descendant of Peter's recorded male line matches a descendant of John Acord (1766–1855) at all 67 displayed markers; a Casper-line descendant differs by one. This is a shared paternal family clue, not proof of Peter's father.",
+      "note": "Born about 1778 (birthplace uncertain, Pennsylvania or New Jersey). Married Elizabeth Roth around 1805 and acquired a 44-acre farm in 1830. His parents remain unproved. DNA matches descendants of Casper Eckard, recorded in Lancaster County in 1738; do not confuse that with a proven father-son link. Surname Y-STR project's tested descendant of Peter's recorded male line matches a descendant of John Acord (1766–1855) at all 67 displayed markers; a Casper-line descendant differs by one. This is a shared paternal family clue, not proof of Peter's father. Francis Acord descendant kit154178 E-M35 is distinct from Peter and Casper’s R-M269; do not conflate Francis and John Acord lines. Casper’s documented sons Philip, Casper Jr and Abraham are not linked to Peter. Besse, Hesse local genealogy has Johann Caspar Eckhardt born 12 March 1725, but no evidence connects him to Pennsylvania.",
       "status": "supported",
       "sources": [
         {
@@ -281,6 +281,14 @@
         {
           "label": "Public surname Y-DNA results",
           "url": "https://www.familytreedna.com/public/eckhardt?iframe=ydna-results-overview"
+        },
+        {
+          "label": "Current surname Y-DNA project",
+          "url": "https://www.familytreedna.com/public/eckhardt?iframe=ydna-results-overview"
+        },
+        {
+          "label": "Besse compiled genealogy",
+          "url": "https://gw.geneanet.org/iris50?lang=en&n=eckhardt&p=johann+caspar"
         }
       ],
       "branch": "Eckert"
@@ -1020,7 +1028,7 @@
         "michaeldemelko",
         "katiedemelko"
       ],
-      "note": "Born January 5, 1913; died May 15, 2008. 1940 census names Anna E. as wife of Hayden and Alice as daughter. 1950 census corroborates their family. Her own parents were confirmed from an original 1920 census record. Pennsylvania’s original 1913 alphabetical birth index pages 111–113 were manually inspected, with no exact Demelko entry; the Dimelko variant was also checked. The absence may reflect a differently spelled or delayed registration, not a disproof.",
+      "note": "Born January 5, 1913; died May 15, 2008. 1940 census names Anna E. as wife of Hayden and Alice as daughter. 1950 census corroborates their family. Her own parents were confirmed from an original 1920 census record. Pennsylvania’s original 1913 alphabetical birth index pages 111–113 were manually inspected, with no exact Demelko entry; the Dimelko variant was also checked. The absence may reflect a differently spelled or delayed registration, not a disproof. Her own 2008 obituary index independently states parents Michael Demelko and Catherine Rychley Demelko, birthplace Good Spring. Indexed death May 17 conflicts with memorial May 15.",
       "status": "confirmed",
       "sources": [
         {
@@ -1046,6 +1054,18 @@
         {
           "label": "Pennsylvania original 1913 birth index, Dem- surnames",
           "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/1913-D.PDF#page=112"
+        },
+        {
+          "label": "Anna White 2008 obituary index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QVTF-6RQG?lang=en"
+        },
+        {
+          "label": "Mother Catherine named",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QVTF-6RQ5?lang=en"
+        },
+        {
+          "label": "Father Michael named",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QVTF-6RQP?lang=en"
         }
       ],
       "branch": "Walsh"
@@ -1058,12 +1078,16 @@
         "thomaskeath",
         "elizabethyoung"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. 25 January 1945 obituary explicitly names parents Thomas and Elizabeth Young Keath, wife Alice Steffy, daughter Mrs Horace Sturgis; operated Elstonville general store 46 years.",
       "status": "supported",
       "sources": [
         {
           "label": "Family memorial and linked records",
           "url": "https://www.findagrave.com/memorial/92129491/frank_young-keath"
+        },
+        {
+          "label": "1945 Frank obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_24699"
         }
       ],
       "branch": "Eckert"
@@ -1094,12 +1118,28 @@
         "peterkeath",
         "elizacrawford"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. 1913 obituary names son Frank and brothers Michael and Samuel; Michael and David’s obituaries name Peter as father, David’s names Eliza Crawford as mother. Thomas operated Penryn general store.",
       "status": "supported",
       "sources": [
         {
           "label": "Family memorial and linked records",
           "url": "https://www.findagrave.com/memorial/89231073/thomas-keath"
+        },
+        {
+          "label": "1913 Thomas obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_12631"
+        },
+        {
+          "label": "1930 Michael obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_19778"
+        },
+        {
+          "label": "1933 David obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_17106"
+        },
+        {
+          "label": "1945 Frank obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_24699"
         }
       ],
       "branch": "Eckert"
@@ -1112,12 +1152,20 @@
         "michaelyoung",
         "fannywill"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. 1933 obituary names son Frank and sisters Mrs Annie Hammer and Mrs Mary Behm.",
       "status": "supported",
       "sources": [
         {
           "label": "Family memorial and linked records",
           "url": "https://www.findagrave.com/memorial/89231187/elizabeth_will-keath"
+        },
+        {
+          "label": "1933 Elizabeth obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_17570"
+        },
+        {
+          "label": "1945 Frank obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_24699"
         }
       ],
       "branch": "Eckert"
@@ -1166,7 +1214,7 @@
         "balthasarkeath",
         "annabuff"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. A compiled family tree identifies Balthasar Keeth and Anna Maria Buffenmyer as parents of Peter (1811–1886). Historical Schaefferstown church records independently name Balthasar and Anna Maria as a couple; Peter’s own baptism is not verified. The 1886 obituary reports he died Wednesday night (14 April) at his son-in-law Samuel Beard’s home near Unionville, age 75, with funeral at White Oak. The exact dates differ by a day from compiled memorial data. His probable parents are still not proven by his own baptism.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. A compiled family tree identifies Balthasar Keeth and Anna Maria Buffenmyer as parents of Peter (1811–1886). Historical Schaefferstown church records independently name Balthasar and Anna Maria as a couple; Peter’s own baptism is not verified. The 1886 obituary reports he died Wednesday night (14 April) at his son-in-law Samuel Beard’s home near Unionville, age 75, with funeral at White Oak. The exact dates differ by a day from compiled memorial data. His probable parents are still not proven by his own baptism. Son Michael’s obituary reports Peter’s native home was Switzerland, conflicting with proposed Pennsylvania birth/parents. Treat as family tradition pending baptism. David’s obituary names Peter and Eliza.",
       "status": "supported",
       "sources": [
         {
@@ -1192,6 +1240,14 @@
         {
           "label": "1800 U.S. census original, Elizabeth Township, Lancaster County, sheet 99",
           "url": "https://archive.org/details/populationsc18000039unit/page/n53/mode/1up"
+        },
+        {
+          "label": "1930 Michael obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_19778"
+        },
+        {
+          "label": "1933 David obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_17106"
         }
       ],
       "branch": "Eckert"
@@ -1201,7 +1257,7 @@
       "years": "1814–1881",
       "place": "Penryn, PA",
       "parents": [],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. Her original obituary identifies a surviving sister Mrs. Todd of Lititz and reports death on Wednesday, 20 April 1881, with burial at White Oak. Margaret (Crawford) Todd, wife of Ralph Todd, is a strong match: her 1905 obituary reports birth near Mount Hope, Rapho Township, and age 85 years, 5 months, 12 days at death on 23 December 1905 (implied birth 11 July 1820). This creates a new avenue to identify their parents.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. Her original obituary identifies a surviving sister Mrs. Todd of Lititz and reports death on Wednesday, 20 April 1881, with burial at White Oak. Margaret (Crawford) Todd, wife of Ralph Todd, is a strong match: her 1905 obituary reports birth near Mount Hope, Rapho Township, and age 85 years, 5 months, 12 days at death on 23 December 1905 (implied birth 11 July 1820). This creates a new avenue to identify their parents. David’s obituary names his parents Peter and Eliza Crawford Keath. Thomas names brother Michael, whose obituary identifies David as brother; corroborates Thomas parentage.",
       "status": "supported",
       "sources": [
         {
@@ -1215,6 +1271,18 @@
         {
           "label": "Lititz Record, 29 December 1905, Margaret Crawford Todd obituary",
           "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_8236"
+        },
+        {
+          "label": "1913 Thomas obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_12631"
+        },
+        {
+          "label": "1930 Michael obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_19778"
+        },
+        {
+          "label": "1933 David obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_17106"
         }
       ],
       "branch": "Eckert"
@@ -2387,7 +2455,7 @@
         "jacobfrey",
         "annaschaub"
       ],
-      "note": "Published Ensminger and Strock family histories identify Heinrich (born June 27, 1693) as son of Johann Jacob Frey and a Schaub mother, marrying Dorothy Rummel April 23, 1715. The family emigrated to Pennsylvania in 1738. Memorial gives June 23 birth and 1766 death in North Carolina; dates vary by source. Burgert's transcription of the Wingen Lutheran churchbook gives June 17/27, 1694, a further birth-year discrepancy.",
+      "note": "Published Ensminger and Strock family histories identify Heinrich (born June 27, 1693) as son of Johann Jacob Frey and a Schaub mother, marrying Dorothy Rummel April 23, 1715. The family emigrated to Pennsylvania in 1738. Memorial gives June 23 birth and 1766 death in North Carolina; dates vary by source. Burgert's transcription of the Wingen Lutheran churchbook gives June 17/27, 1694, a further birth-year discrepancy. Original 1715 Lembach parish marriage names groom (apparently Hans Heinrich), citizen of Wingen and son of late Jacob Frey, and bride Maria Dorothea Rummelin, lawful daughter of Hans Michel Rummel, citizen of Lembach. Confirms named fathers, not their earlier ancestors.",
       "status": "supported",
       "sources": [
         {
@@ -2405,6 +2473,10 @@
         {
           "label": "Burgert, Northern Alsace immigrants (Wingen churchbook excerpt)",
           "url": "https://www.wikitree.com/wiki/Frey-1921"
+        },
+        {
+          "label": "Original Lembach Protestant marriage, 23 April 1715, 3 E 263/11 scan 67",
+          "url": "https://archives67.alsace.eu/ark:/78665/1994821/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1994821%2Fcanvas%2F0%2F67"
         }
       ],
       "branch": "Eckert"
@@ -2417,7 +2489,7 @@
         "hansrummel",
         "annamotz"
       ],
-      "note": "Published Ensminger family history names Dorothy Rummel as wife of Heinrich and mother of Barbara and Martin. It reports she died aboard ship on the 1738 voyage, contradicting a compiled memorial's 1768 death date. Her death date and parentage remain unresolved.",
+      "note": "Published Ensminger family history names Dorothy Rummel as wife of Heinrich and mother of Barbara and Martin. It reports she died aboard ship on the 1738 voyage, contradicting a compiled memorial's 1768 death date. Her death date and parentage remain unresolved. Original 1715 Lembach parish marriage names groom (apparently Hans Heinrich), citizen of Wingen and son of late Jacob Frey, and bride Maria Dorothea Rummelin, lawful daughter of Hans Michel Rummel, citizen of Lembach. Confirms named fathers, not their earlier ancestors.",
       "status": "supported",
       "sources": [
         {
@@ -2427,6 +2499,10 @@
         {
           "label": "Published Ensminger family history, p.17 (Library of Congress)",
           "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/44/80/01/2020448001/2020448001.pdf#page=33"
+        },
+        {
+          "label": "Original Lembach Protestant marriage, 23 April 1715, 3 E 263/11 scan 67",
+          "url": "https://archives67.alsace.eu/ark:/78665/1994821/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1994821%2Fcanvas%2F0%2F67"
         }
       ],
       "branch": "Eckert"
@@ -2439,7 +2515,7 @@
         "gregorius",
         "verenaober"
       ],
-      "note": "Published family histories identify Jacob Frey as Heinrich's father and a Schaub wife. Jacob's death and birth dates differ across records (born c.1648/1659; died 1705 or 1715). Strock history names Gregor Frey as Jacob's father; European identity and dates require original record confirmation.",
+      "note": "Published family histories identify Jacob Frey as Heinrich's father and a Schaub wife. Jacob's death and birth dates differ across records (born c.1648/1659; died 1705 or 1715). Strock history names Gregor Frey as Jacob's father; European identity and dates require original record confirmation. Original 1715 Lembach parish marriage names groom (apparently Hans Heinrich), citizen of Wingen and son of late Jacob Frey, and bride Maria Dorothea Rummelin, lawful daughter of Hans Michel Rummel, citizen of Lembach. Confirms named fathers, not their earlier ancestors.",
       "status": "provisional",
       "sources": [
         {
@@ -2461,6 +2537,10 @@
         {
           "label": "Burgert, Northern Alsace immigrants (Wingen churchbook excerpt)",
           "url": "https://www.wikitree.com/wiki/Frey-1921"
+        },
+        {
+          "label": "Original Lembach Protestant marriage, 23 April 1715, 3 E 263/11 scan 67",
+          "url": "https://archives67.alsace.eu/ark:/78665/1994821/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1994821%2Fcanvas%2F0%2F67"
         }
       ],
       "branch": "Eckert"
@@ -2499,12 +2579,16 @@
       "years": "1656–1731",
       "place": "Lembach, Alsace",
       "parents": [],
-      "note": "Family memorial only; link provisional.",
-      "status": "provisional",
+      "note": "Family memorial only; link provisional. Original 1715 Lembach parish marriage names groom (apparently Hans Heinrich), citizen of Wingen and son of late Jacob Frey, and bride Maria Dorothea Rummelin, lawful daughter of Hans Michel Rummel, citizen of Lembach. Confirms named fathers, not their earlier ancestors.",
+      "status": "supported",
       "sources": [
         {
           "label": "Family memorial and linked records",
           "url": "https://www.findagrave.com/memorial/156856728/hans_michael-rummel"
+        },
+        {
+          "label": "Original Lembach Protestant marriage, 23 April 1715, 3 E 263/11 scan 67",
+          "url": "https://archives67.alsace.eu/ark:/78665/1994821/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1994821%2Fcanvas%2F0%2F67"
         }
       ],
       "branch": "Eckert"
@@ -3081,8 +3165,11 @@
       "name": "Job White",
       "years": "1850/51–1926 or 1928",
       "place": "England → Wiconisco, PA",
-      "parents": [],
-      "note": "Original 1900 census lists Job, born March 1851 in England to English-born parents, as head of household, with son Haden (born May 1894). Job immigrated 1854 and was naturalized; occupation coal miner. The 1926 Pennsylvania death-index entry is a possible match but unverified. A matching Jobe White buried in Wiconisco Calvary Cemetery (1850–1928) is linked to Mary Alice Romberger White. Birth year differs from the census by one year; the match is highly plausible but not independently proved. A second original census in 1920 shows Job/Jobe, wife Mary A., and son Haydn living together in Wiconisco. In 1920, age 67 (c.1852–53), born England to English parents; recorded immigration year appears 1857 but 1900 gives 1854. The original state death index identifies a Job White dying March 23, 1926 in Dauphin County, certificate #32942. This is almost certainly a relevant candidate, but the 1928 grave date remains in conflict; full certificate required. A 1922 valley history reproduces an 1887 group photograph at Lykens Reservoir, identifying Job White as the fourth man standing from the left. The book also remembers him among well-known local hunters. The unusual name and the location make this a strong identification, although the caption provides no birth date. Historic portrait scan is preserved here. Candidate English family: 1851 Camerton, Somerset, census transcribed by FreeCEN records infant Job White, age one month, grandson of James White, coal miner, and wife Ann. St Peter parish baptism 8 June1851 names infant Job and mother Eliza White (no father stated). Birth timing and mining household match, but English infant is NOT yet proven to be our Pennsylvania Job. An indexed NARA passenger search yielded no age-compatible exact Job or Jobe White. Do not assign England locality or ancestors without further evidence.",
+      "parents": [
+        "jameswhite",
+        "annwhite"
+      ],
+      "note": "Original 1900 census lists Job, born March 1851 in England to English-born parents, as head of household, with son Haden (born May 1894). Job immigrated 1854 and was naturalized; occupation coal miner. The 1926 Pennsylvania death-index entry is a possible match but unverified. A matching Jobe White buried in Wiconisco Calvary Cemetery (1850–1928) is linked to Mary Alice Romberger White. Birth year differs from the census by one year; the match is highly plausible but not independently proved. A second original census in 1920 shows Job/Jobe, wife Mary A., and son Haydn living together in Wiconisco. In 1920, age 67 (c.1852–53), born England to English parents; recorded immigration year appears 1857 but 1900 gives 1854. The original state death index identifies a Job White dying March 23, 1926 in Dauphin County, certificate #32942. This is almost certainly a relevant candidate, but the 1928 grave date remains in conflict; full certificate required. A 1922 valley history reproduces an 1887 group photograph at Lykens Reservoir, identifying Job White as the fourth man standing from the left. The book also remembers him among well-known local hunters. The unusual name and the location make this a strong identification, although the caption provides no birth date. Historic portrait scan is preserved here. Candidate English family: 1851 Camerton, Somerset, census transcribed by FreeCEN records infant Job White, age one month, grandson of James White, coal miner, and wife Ann. St Peter parish baptism 8 June1851 names infant Job and mother Eliza White (no father stated). Birth timing and mining household match, but English infant is NOT yet proven to be our Pennsylvania Job. An indexed NARA passenger search yielded no age-compatible exact Job or Jobe White. Direct county marriage and census records name his father James and mother Ann. The Camerton 1851 infant was listed as their grandson, rather than their son; exact English parish and relationship remain open. Marriage 29 April 1893 to Mary A Rumberger names his father James and bride’s father Joseph; 1870 Wiconisco household records James, Ann, Job, Bertha, Amanda, Henry Collicot, and 1880 identifies Ann as mother.",
       "status": "confirmed",
       "sources": [
         {
@@ -3156,19 +3243,35 @@
         {
           "label": "NARA digitized index of British and Irish immigrant arrivals, Castle Garden",
           "url": "https://catalog.archives.gov/medialz/electronic-records/CGIC/PAS/PAS_IRUK_NSTR.zip"
+        },
+        {
+          "label": "1893 county marriage, Job White and Mary A Rumberger",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VF4S-C6C?lang=en"
+        },
+        {
+          "label": "Pennsylvania marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:H5KR-VVZM?lang=en"
+        },
+        {
+          "label": "1870 Wiconisco census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZ7?lang=en"
+        },
+        {
+          "label": "1880 Wiconisco census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWF3-13S?lang=en"
         }
       ],
       "branch": "Walsh"
     },
     "maryawhite": {
-      "name": "Mary Alice Romberger White (probable)",
+      "name": "Mary Alice Romberger White",
       "years": "1853/55–1934?",
       "place": "Pennsylvania",
       "parents": [
         "josephrom",
         "emelinezerbe"
       ],
-      "note": "Probable match: Mary Alice Romberger White, born Dec 19 1853, died Oct 20 1934, Wiconisco Calvary Cemetery; grave memorial links her to spouse Jobe White and parents Joseph and Emeline. She had a daughter Florence Mae Davis Woland by a prior marriage. The 1900 census of Job and Mary A. shows a December birth but c.1859. The important bridge to Haydn is plausible, not independently certain; every Romberger descendant link from Liam depends on this identification. A second original 1920 census confirms Mary A. was still Job's wife and Haydn resided as son in the same Wiconisco household, substantially strengthening the proposed identification. Zoomed 1920 record reads Mary A., age 65, and Hayden age 24. That age implies 1854–55, within 1–2 years of 1853 gravestone, and is considerably closer than 1900's birth year. Strongly supports identity; a death or marriage record directly naming maiden surname and son would make it conclusive.",
+      "note": "County marriage record 29 April 1893 names Job White and Mary A Rumberger and her father Joseph. Subsequent original censuses identify their son Haydn. Grave memorial links Mary to spouse Jobe, parents Joseph and Emeline; birth Dec 19 1853 and death Oct 20 1934 remain supported by memorial. This marriage establishes identity and the paternal Romberger bridge; Emeline remains supported by memorial link.",
       "status": "supported",
       "sources": [
         {
@@ -3190,6 +3293,14 @@
         {
           "label": "Original 1920 Federal census, Wiconisco ED150 sheet 6A lines 33–35",
           "url": "https://archive.org/details/14thcensusofpopu1560unit/page/n438/mode/1up"
+        },
+        {
+          "label": "1893 county marriage, Job White and Mary A Rumberger",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VF4S-C6C?lang=en"
+        },
+        {
+          "label": "Pennsylvania marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:H5KR-VVZM?lang=en"
         }
       ],
       "branch": "Walsh"
@@ -3199,7 +3310,7 @@
       "years": "c.1875–?",
       "place": "Galicia, Austria-Hungary → Reinerton, PA",
       "parents": [],
-      "note": "The 1920 original census records Michael, 45, wife Katie, 42, and daughter Annie age seven. The 1930 original census lists Michael and Kathryn with Anna age 17 and identifies birthplace Poland-Galicia and language Ukrainian; Michael immigrated in 1907. Naturalized and worked in coal mining. Historical Galicia is today divided between Poland and Ukraine; exact village still unknown. The 1940 Porter Township census index appears to list the same household under the spelling Demelto, with John (born c.1901). Other Demelko families in Reinerton include Ukrainian-born Petrunela (Beatrice) Demelko Denkowicz; relationship not yet determined. Their manifests and naturalization petitions may identify a shared village. The Rychly family history corroborates his spouse and settlement, spelling the surname Domelko. His own birthplace remains unknown; Bila is tied to the wife’s family, not proof of his birthplace.",
+      "note": "The 1920 original census records Michael, 45, wife Katie, 42, and daughter Annie age seven. The 1930 original census lists Michael and Kathryn with Anna age 17 and identifies birthplace Poland-Galicia and language Ukrainian; Michael immigrated in 1907. Naturalized and worked in coal mining. Historical Galicia is today divided between Poland and Ukraine; exact village still unknown. The 1940 Porter Township census index appears to list the same household under the spelling Demelto, with John (born c.1901). Other Demelko families in Reinerton include Ukrainian-born Petrunela (Beatrice) Demelko Denkowicz; relationship not yet determined. Their manifests and naturalization petitions may identify a shared village. The Rychly family history corroborates his spouse and settlement, spelling the surname Domelko. His own birthplace remains unknown; Bila is tied to the wife’s family, not proof of his birthplace. Anna’s obituary confirms father Michael. 1950 census corroborates Michael and Catharine in Porter Township; possible Social Security birth 19 Aug 1873 not yet established.",
       "status": "confirmed",
       "sources": [
         {
@@ -3233,19 +3344,31 @@
         {
           "label": "Rychly descendant’s family history (2013)",
           "url": "https://eeroots.blogspot.com/2013/04/"
+        },
+        {
+          "label": "Anna obituary",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QVTF-6RQP?lang=en"
+        },
+        {
+          "label": "1950 census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6XB2-DNGG?lang=en"
+        },
+        {
+          "label": "Possible NUMIDENT",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6K9L-RVRB?lang=en"
         }
       ],
       "branch": "Walsh"
     },
     "katiedemelko": {
-      "name": "Katie (Katherine) Rychly (?) Demelko",
+      "name": "Katie (Katherine) Rychly Demelko",
       "years": "c.1874–78–?",
       "place": "Galicia, Austria-Hungary → Reinerton, PA",
       "parents": [
         "pawlorychly",
         "varvarawojtuik"
       ],
-      "note": "1920 and 1930 original census scans identify Katie/Kathryn as Anna's mother. In 1930 her birthplace and parents’ birthplace were Poland-Galicia, her native language Ukrainian, and her immigration year 1912. Exact birthplace and maiden name remain unverified. A separate Rychly descendant’s family history names Katherine Rychly, born about 1879, married to Michael Domelko, settling in Reinerton and immigrating in 1912—the same spouse, residence and immigration year as the independent census documents. Maiden name and proposed parents strongly plausible but not yet verified in original records. Her family lived in Bila near Ternopil (not Bila near Chortkiv). Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional.",
+      "note": "1920 and 1930 original census scans identify Katie/Kathryn as Anna's mother. In 1930 her birthplace and parents’ birthplace were Poland-Galicia, her native language Ukrainian, and her immigration year 1912. Exact birthplace remains unverified. Anna’s obituary names mother Catherine Rychley, and daughter’s marriage index gives Kate Reichley, confirming maiden surname variants. A separate Rychly descendant’s family history names Katherine Rychly, born about 1879, married to Michael Domelko, settling in Reinerton and immigrating in 1912—the same spouse, residence and immigration year as the independent census documents. Proposed parents remain plausible but not directly verified. Her family lived in Bila near Ternopil (not Bila near Chortkiv). Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional. Maiden surname independently corroborated, parentage remains provisional.",
       "status": "confirmed",
       "sources": [
         {
@@ -3291,6 +3414,14 @@
         {
           "label": "Ternopil archive Greek Catholic fond487 opis1 file1077 marriage 1784–1872 (inventory)",
           "url": "https://archives.te.gov.ua/media/documents/e-arhiv/2026/6/804-03494729-t-f-w-F487-1.pdf#page=94"
+        },
+        {
+          "label": "Anna obituary",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QVTF-6RQ5?lang=en"
+        },
+        {
+          "label": "Daughter marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:KMC1-WWY?lang=en"
         }
       ],
       "branch": "Walsh"
@@ -4535,7 +4666,7 @@
         "samuelrom",
         "marybrown"
       ],
-      "note": "Grave and compiled genealogy identify daughter Mary Alice, spouse Emeline, and parents Samuel Romberger and Mary Elizabeth Brown. February 1829 birth and March 18 1897 death.",
+      "note": "Grave and compiled genealogy identify daughter Mary Alice, spouse Emeline, and parents Samuel Romberger and Mary Elizabeth Brown. February 1829 birth and March 18 1897 death. 1893 marriage names Joseph Rumberger as father of Mary A., wife of Job White.",
       "status": "provisional",
       "sources": [
         {
@@ -4549,6 +4680,14 @@
         {
           "label": "Roger Cramer, Romberger first five generations (cites church and census records)",
           "url": "https://www.roger-cramer-genealogy.org/Romberger5.html"
+        },
+        {
+          "label": "1893 county marriage, Job White and Mary A Rumberger",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VF4S-C6C?lang=en"
+        },
+        {
+          "label": "Pennsylvania marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:H5KR-VVZM?lang=en"
         }
       ],
       "branch": "Walsh"
@@ -12014,13 +12153,13 @@
     },
     "james_n_souders": {
       "name": "James N. Souders",
-      "years": "",
+      "years": "1933–2010",
       "place": "Brunnerville, Lancaster County, Pennsylvania",
       "parents": [
         "harry_l_souders",
         "olive_bedger"
       ],
-      "note": "1974 newspaper identifies Alan's father as James Souders; Christine's 1995 obituary identifies both James and Alan. The distinctive James N. in the 1940/1950 censuses is a strong match, but no direct adult-to-child record has yet proved the parents.",
+      "note": "2010 obituary index names parents Harry L Souders and Olive B Bedger, wife Christine Hartman, son Alan and granddaughter Mona. Born 12 October 1933; died 30 August 2010, corroborated by SSDI and census.",
       "status": "supported",
       "branch": "Souders",
       "sources": [
@@ -12039,6 +12178,18 @@
         {
           "label": "1940 census",
           "url": "https://www.familysearch.org/ark:/61903/1:1:KQH1-RLX?lang=en"
+        },
+        {
+          "label": "James N Souders 2010 obituary index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QVYV-KTFS?lang=en"
+        },
+        {
+          "label": "Alternate obituary index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QVTN-49XY?lang=en"
+        },
+        {
+          "label": "SSDI",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VM85-NXM?lang=en"
         }
       ]
     },
@@ -12155,8 +12306,8 @@
         "harry_w_souders",
         "sallie_karterman"
       ],
-      "note": "James N.'s probable father per 1940/1950 censuses. Birth index and marriage index identify parents. Do not confuse with Montgomery County namesake.",
-      "status": "provisional",
+      "note": "Father of James N per his 2010 obituary and 1940/1950 census; birth and marriage indexes identify his parents.",
+      "status": "supported",
       "branch": "Souders",
       "sources": [
         {
@@ -12174,6 +12325,18 @@
         {
           "label": "1950 census",
           "url": "https://www.familysearch.org/ark:/61903/1:1:6XBY-PRP6?lang=en"
+        },
+        {
+          "label": "James N Souders 2010 obituary index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QVYV-KTFS?lang=en"
+        },
+        {
+          "label": "Alternate obituary index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QVTN-49XY?lang=en"
+        },
+        {
+          "label": "SSDI",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VM85-NXM?lang=en"
         }
       ]
     },
@@ -12185,8 +12348,8 @@
         "frank_bedger",
         "henrietta_kurtz"
       ],
-      "note": "Probable mother of James N. Marriage index identifies parents; 1920 household has sister Ella Bedger.",
-      "status": "provisional",
+      "note": "Mother of James N. Marriage index identifies parents; 1920 household has sister Ella Bedger.",
+      "status": "supported",
       "branch": "Souders",
       "sources": [
         {
@@ -12204,16 +12367,28 @@
         {
           "label": "1900 census, August 1897 birth",
           "url": "https://www.familysearch.org/ark:/61903/1:1:M33L-NJY?lang=en"
+        },
+        {
+          "label": "James N Souders 2010 obituary index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QVYV-KTFS?lang=en"
+        },
+        {
+          "label": "Alternate obituary index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QVTN-49XY?lang=en"
+        },
+        {
+          "label": "SSDI",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VM85-NXM?lang=en"
         }
       ]
     },
     "harry_w_souders": {
       "name": "Harry W. Souders",
-      "years": "c. 1870–",
+      "years": "1869–1921",
       "place": "Lebanon County, Pennsylvania",
       "parents": [],
-      "note": "Father of Harry Leroy in 1910 census and 1918 marriage record. Depends on probable James N. identity.",
-      "status": "provisional",
+      "note": "Father of Harry Leroy in 1910 census and 1918 marriage record. James N. parentage now corroborated.",
+      "status": "supported",
       "branch": "Souders",
       "sources": [
         {
@@ -12223,16 +12398,23 @@
         {
           "label": "1918 marriage index",
           "url": "https://www.familysearch.org/ark:/61903/1:1:VFM3-FSN?lang=en"
+        },
+        {
+          "label": "Cemetery index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QVK4-2L13?lang=en"
         }
       ]
     },
     "sallie_karterman": {
       "name": "Sallie V. Katterman",
-      "years": "–1952",
+      "years": "1873–1952",
       "place": "Lebanon County, Pennsylvania",
-      "parents": [],
-      "note": "Marriage of Harry Leroy spells mother’s surname Karterman, but daughter Ruth’s and son Andrew’s marriage records give Katterman. Official Pennsylvania death index lists Sallie V. Souders, died 25 November 1952 Myerstown. Depends on probable James N. identity.",
-      "status": "provisional",
+      "parents": [
+        "andrew_katerman",
+        "annie_katerman"
+      ],
+      "note": "Marriage of Harry Leroy spells mother’s surname Karterman, but daughter Ruth’s and son Andrew’s marriage records give Katterman. Official Pennsylvania death index lists Sallie V. Souders, died 25 November 1952 Myerstown. James N. parentage now corroborated.",
+      "status": "supported",
       "branch": "Souders",
       "sources": [
         {
@@ -12254,6 +12436,14 @@
         {
           "label": "Pennsylvania death index, certificate 95958",
           "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1952/D-52%20S.pdf#page=159"
+        },
+        {
+          "label": "Cemetery index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QVK4-2L1C?lang=en"
+        },
+        {
+          "label": "1880 census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWNS-Z8D?lang=en"
         }
       ]
     },
@@ -12265,8 +12455,8 @@
         "david_bedger",
         "lucy_bedger"
       ],
-      "note": "Father named in Olive's marriage index. Depends on probable James N. identity.",
-      "status": "provisional",
+      "note": "Father named in Olive's marriage index. James N. parentage now corroborated.",
+      "status": "supported",
       "branch": "Souders",
       "sources": [
         {
@@ -12299,8 +12489,8 @@
         "john_kurtz",
         "sarah_kurtz"
       ],
-      "note": "Mother named in Olive's marriage index. Depends on probable James N. identity. 1900 census states April 1872 birth, inconsistent with age 25 in 1894 marriage index.",
-      "status": "provisional",
+      "note": "Mother named in Olive's marriage index. James N. parentage now corroborated. 1900 census states April 1872 birth, inconsistent with age 25 in 1894 marriage index.",
+      "status": "supported",
       "branch": "Souders",
       "sources": [
         {
@@ -12505,9 +12695,12 @@
     },
     "john_h_young": {
       "name": "John H. Young",
-      "years": "",
+      "years": "1839–1923",
       "place": "Lancaster County, Pennsylvania",
-      "parents": [],
+      "parents": [
+        "jacob_young_jr",
+        "sarah_hull"
+      ],
       "note": "Father named in Sara Stella's obituary.",
       "status": "supported",
       "branch": "Grube",
@@ -12515,21 +12708,37 @@
         {
           "label": "Sara Stella obituary",
           "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_37302"
+        },
+        {
+          "label": "1923 obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_14568"
+        },
+        {
+          "label": "Source-cited profile",
+          "url": "https://ancestors.familysearch.org/en/KH4F-1R7/john-h.-young-1839-1923"
         }
       ]
     },
     "heddy_zern": {
-      "name": "Heddy Zern",
-      "years": "",
+      "name": "Hettie B. Zern",
+      "years": "1842–1916",
       "place": "Lancaster County, Pennsylvania",
       "parents": [],
-      "note": "Mother named in Sara Stella's obituary.",
+      "note": "Also spelled Heddy. 1916 obituary names husband John, daughter Mrs George Grube and brother Jacob of Lehighton; probably brother Dr Jacob Gilbert Zern but parents not established.",
       "status": "supported",
       "branch": "Grube",
       "sources": [
         {
           "label": "Sara Stella obituary",
           "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_37302"
+        },
+        {
+          "label": "1916 obituary",
+          "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_9625"
+        },
+        {
+          "label": "Pennsylvania Senate biography of possible brother",
+          "url": "https://www.library.pasen.gov/people/member-biography?ID=2487"
         }
       ]
     },
@@ -12691,8 +12900,8 @@
       "years": "c. 1830–1917",
       "place": "Lebanon County, Pennsylvania",
       "parents": [],
-      "note": "Father of Franklin. Named in 1894 marriage index; depends on probable James N. identity. 1880 census identifies carpenter, with son Franklin age 4. Cemetery index gives dates.",
-      "status": "provisional",
+      "note": "Father of Franklin. Named in 1894 marriage index; James N. parentage now corroborated. 1880 census identifies carpenter, with son Franklin age 4. Cemetery index gives dates.",
+      "status": "supported",
       "branch": "Souders",
       "sources": [
         {
@@ -12714,8 +12923,8 @@
       "years": "c. 1847–",
       "place": "Lebanon County, Pennsylvania",
       "parents": [],
-      "note": "Mother of Franklin. Named in 1894 marriage index; depends on probable James N. identity. 1880 census records wife Louisa; possibly Burkholder, not established.",
-      "status": "provisional",
+      "note": "Mother of Franklin. Named in 1894 marriage index; James N. parentage now corroborated. 1880 census records wife Louisa; possibly Burkholder, not established.",
+      "status": "supported",
       "branch": "Souders",
       "sources": [
         {
@@ -12733,8 +12942,8 @@
       "years": "",
       "place": "Lebanon County, Pennsylvania",
       "parents": [],
-      "note": "Father of Henrietta. Named in 1894 marriage index; depends on probable James N. identity.",
-      "status": "provisional",
+      "note": "Father of Henrietta. Named in 1894 marriage index; James N. parentage now corroborated.",
+      "status": "supported",
       "branch": "Souders",
       "sources": [
         {
@@ -12748,8 +12957,8 @@
       "years": "",
       "place": "Lebanon County, Pennsylvania",
       "parents": [],
-      "note": "Mother of Henrietta. Named in 1894 marriage index; depends on probable James N. identity.",
-      "status": "provisional",
+      "note": "Mother of Henrietta. Named in 1894 marriage index; James N. parentage now corroborated.",
+      "status": "supported",
       "branch": "Souders",
       "sources": [
         {
@@ -12851,6 +13060,116 @@
         {
           "label": "Bob Wolfe genealogy, cited census and death/grave records",
           "url": "https://websites.umich.edu/~bobwolfe/gen/pn/p40871.htm"
+        }
+      ]
+    },
+    "jameswhite": {
+      "name": "James White",
+      "years": "",
+      "place": "England → Wiconisco, Pennsylvania",
+      "parents": [],
+      "note": "Job’s 1893 marriage index explicitly names James White as father; 1870 Wiconisco census corroborates household. Exact English origin remains open.",
+      "status": "supported",
+      "branch": "Walsh",
+      "sources": [
+        {
+          "label": "1893 county marriage, Job White and Mary A Rumberger",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VF4S-C6C?lang=en"
+        },
+        {
+          "label": "Pennsylvania marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:H5KR-VVZM?lang=en"
+        },
+        {
+          "label": "1870 Wiconisco census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZ7?lang=en"
+        }
+      ]
+    },
+    "annwhite": {
+      "name": "Ann White",
+      "years": "",
+      "place": "England → Wiconisco, Pennsylvania",
+      "parents": [],
+      "note": "1880 Wiconisco census explicitly identifies Ann White as Job’s mother, and Amanda as sister; 1870 census corroborates. Maiden name and English origin unresolved.",
+      "status": "supported",
+      "branch": "Walsh",
+      "sources": [
+        {
+          "label": "1870 Wiconisco census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZ7?lang=en"
+        },
+        {
+          "label": "1880 Wiconisco census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWF3-13S?lang=en"
+        }
+      ]
+    },
+    "andrew_katerman": {
+      "name": "Andrew Katerman",
+      "years": "c. 1846–",
+      "place": "Lebanon County, Pennsylvania",
+      "parents": [],
+      "note": "1880 census and son Charles’s 1903 marriage verify Andrew and Annie as parents. Possible 1850 childhood not yet linked.",
+      "status": "supported",
+      "branch": "Souders",
+      "sources": [
+        {
+          "label": "1880 census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWNS-Z8C?lang=en"
+        },
+        {
+          "label": "1903 marriage",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFMS-XBD?lang=en"
+        }
+      ]
+    },
+    "annie_katerman": {
+      "name": "Annie (maiden name unknown)",
+      "years": "c. 1848–",
+      "place": "Lebanon County, Pennsylvania",
+      "parents": [],
+      "note": "1880 census and son Charles’s 1903 marriage corroborate.",
+      "status": "supported",
+      "branch": "Souders",
+      "sources": [
+        {
+          "label": "1880 census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWNS-Z8Z?lang=en"
+        },
+        {
+          "label": "1903 marriage",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFMS-XBD?lang=en"
+        }
+      ]
+    },
+    "jacob_young_jr": {
+      "name": "Jacob Young Jr.",
+      "years": "c. 1813–",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "Parent of John H Young according to source-cited family profile; original not independently checked.",
+      "status": "provisional",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "John H Young family profile",
+          "url": "https://ancestors.familysearch.org/en/KH4F-1R7/john-h.-young-1839-1923"
+        }
+      ]
+    },
+    "sarah_hull": {
+      "name": "Sarah Hull",
+      "years": "c. 1807–",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "Parent of John H Young according to source-cited family profile; original not independently checked.",
+      "status": "provisional",
+      "branch": "Grube",
+      "sources": [
+        {
+          "label": "John H Young family profile",
+          "url": "https://ancestors.familysearch.org/en/KH4F-1R7/john-h.-young-1839-1923"
         }
       ]
     }
@@ -13197,7 +13516,7 @@
     },
     {
       "title": "Eckert surname: 67-marker Ecker/Acord comparison",
-      "note": "Public male-line project connects tested Peter-line and John Acord-line descendants at 67 displayed markers. Not a test of Liam or proof of fatherhood. Bern records document other Egger/Ecker migrations toward Alsace, no proven relationship.",
+      "note": "Public male-line project connects tested Peter-line and John Acord-line descendants at 67 displayed markers. Not a test of Liam or proof of fatherhood. Bern records document other Egger/Ecker migrations toward Alsace, no proven relationship. Francis Acord kit154178 E-M35 differs from matching John Acord line. Casper sons remain unconnected to Peter. Besse Hesse Johann Caspar b1725 is unproven candidate. County deed access only starts 1925 online; RG47 films contain older deeds.",
       "sources": [
         {
           "label": "Public Y-DNA surname project",
@@ -13206,6 +13525,22 @@
         {
           "label": "Bern emigration/citizenship renunciation records",
           "url": "https://www.kunden.eye.ch/swissgen/kant/bemare-d.pdf#page=9"
+        },
+        {
+          "label": "Casper deed reconstruction",
+          "url": "https://family.beacondeacon.com/ae.htm"
+        },
+        {
+          "label": "County deed FAQ",
+          "url": "https://www.lebanoncountypa.gov/getmedia/a055a4a7-8e91-45db-bcd6-fcabd03ac533/FAQ.pdf#page=1"
+        },
+        {
+          "label": "PA archives RG47",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/rg47m.htm"
+        },
+        {
+          "label": "Besse parish registers since 1574",
+          "url": "https://www.vhghessen.de/inhalt/zhg/zhg_83/Baetzing_Kirchenbuecher_Besse.pdf#page=1"
         }
       ]
     },
@@ -13423,7 +13758,7 @@
     },
     {
       "title": "Huber family of Oberkulm, Switzerland",
-      "note": "The 1905 Moravian burial history places Verona Huber’s 1812 birth in Oberkulm. The Kulm 06 register (1795–1816) includes Oberkulm; 1812 is on microfilm MF.1/K05/0062 or the end of /0061. The municipality identifies Oberkulm as the ancestral town of U.S. president Herbert Hoover’s Huber line, but the shared town and surname alone establish no cousin relationship. The exact 1812 baptism must identify Verona’s parents first.",
+      "note": "The 1905 Moravian burial history places Verona Huber’s 1812 birth in Oberkulm. The Kulm 06 register (1795–1816) includes Oberkulm; 1812 is on microfilm MF.1/K05/0062 or the end of /0061. The municipality identifies Oberkulm as the ancestral town of U.S. president Herbert Hoover’s Huber line, but the shared town and surname alone establish no cousin relationship. The exact 1812 baptism must identify Verona’s parents first. Lititz Moravian Kirchenbuch 1810–1858 likely contains marriage/funeral record; public scan not found.",
       "sources": [
         {
           "label": "Aargau State Archives Kulm baptism register",
@@ -13436,6 +13771,14 @@
         {
           "label": "1929 historical review of Herbert Hoover’s ancestry",
           "url": "https://scholarworks.iu.edu/journals/index.php/imh/article/download/6514/6750/18951#page=4"
+        },
+        {
+          "label": "Oberkulm microfilm /0061",
+          "url": "https://www.ag.ch/staatsarchiv/suche/detail.aspx?ID=107113"
+        },
+        {
+          "label": "Müller study citing Lititz register",
+          "url": "https://historicalhappenings674329098.wordpress.com/wp-content/uploads/2022/10/mueller.pdf#page=18"
         }
       ]
     },
@@ -13511,7 +13854,7 @@
     },
     {
       "title": "Crawford: sister located; possible Irish-born father",
-      "note": "Eliza Keath’s 1881 obituary identifies a sister Mrs. Todd. Margaret Crawford Todd’s 1905 obituary reports birth near Mount Hope in Rapho Township around July 1820. A genealogical society article identifies Thomas Crawford (1772–1860), born in Ireland, living near Mount Hope Furnace and working as an auctioneer; his land patent is independently documented. He is a plausible candidate to investigate, not yet a parent or established ancestor. Seek 1860 estate, deeds, and censuses for daughters Eliza and Margaret. The county intestate index lists Thomas Crawford in 1860, Bond Book S volume 1 page 113. The Pennsylvania Supreme Court decision Lineweaver v. Crawford (1856) documents Thomas cultivating the Rapho property since the early nineteenth century, and affirms the favorable trial verdict. This confirms his presence near the sisters’ reported birthplace, not kinship. Original Lancaster County Deed Book A9 p.593, 20 March 1861, identifies death in February 1860 intestate with no widow, nine children and eight grandchildren through deceased daughters. Administrator John Crawford sold land under Orphans’ Court order 27 Aug 1860, sale 22 Sep, confirmed 15 Oct 1860. Petition and confirmation may list heirs; no proof yet of Eliza or Margaret. Another Thomas Crawford petition #75 dated 27 Aug 1802 is a naturalization lead, identity unverified. The original county Orphans’ Court index identifies sale award and confirmation Miscellaneous Book 1859–1861 pp.375–376 and guardian appointments 1861–1863 p.105 and 1863–1865 p.276 (potentially the eight grandchildren). State microfilm reels 2346, 2347 and 2348; FamilySearch film 941242 DGS 007725326 requires sign-in. No anonymous scan obtained yet.",
+      "note": "Eliza Keath’s 1881 obituary identifies a sister Mrs. Todd. Margaret Crawford Todd’s 1905 obituary reports birth near Mount Hope in Rapho Township around July 1820. A genealogical society article identifies Thomas Crawford (1772–1860), born in Ireland, living near Mount Hope Furnace and working as an auctioneer; his land patent is independently documented. He is a plausible candidate to investigate, not yet a parent or established ancestor. Seek 1860 estate, deeds, and censuses for daughters Eliza and Margaret. The county intestate index lists Thomas Crawford in 1860, Bond Book S volume 1 page 113. The Pennsylvania Supreme Court decision Lineweaver v. Crawford (1856) documents Thomas cultivating the Rapho property since the early nineteenth century, and affirms the favorable trial verdict. This confirms his presence near the sisters’ reported birthplace, not kinship. Original Lancaster County Deed Book A9 p.593, 20 March 1861, identifies death in February 1860 intestate with no widow, nine children and eight grandchildren through deceased daughters. Administrator John Crawford sold land under Orphans’ Court order 27 Aug 1860, sale 22 Sep, confirmed 15 Oct 1860. Petition and confirmation may list heirs; no proof yet of Eliza or Margaret. Another Thomas Crawford petition #75 dated 27 Aug 1802 is a naturalization lead, identity unverified. The original county Orphans’ Court index identifies sale award and confirmation Miscellaneous Book 1859–1861 pp.375–376 and guardian appointments 1861–1863 p.105 and 1863–1865 p.276 (potentially the eight grandchildren). State microfilm reels 2346, 2347 and 2348; FamilySearch film 941242 DGS 007725326 requires sign-in. No anonymous scan obtained yet. County estate account index Book 14 (1861) p103 and auditors p324; land genealogy cites March 26 1862 transfer from Samuel Zug and Joseph Masterson to Martin K Greiner, later deed O14:515, patent H55:41 Thomas Crafferd 1859. Seek heirs, not proof of parentage.",
       "sources": [
         {
           "label": "Lititz Record, 22 April 1881, Mrs. Peter Keath obituary",
@@ -13552,6 +13895,14 @@
         {
           "label": "PA State Archives Lancaster microfilm inventory p.28",
           "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Lancaster.pdf#page=28"
+        },
+        {
+          "label": "Original county account index",
+          "url": "https://co.lancaster.pa.us/DocumentCenter/View/11622/C-Account-Index#page=92"
+        },
+        {
+          "label": "Greiner land genealogy",
+          "url": "https://greinergenealogy.com/Greiner/ui51.htm"
         }
       ]
     },
@@ -13617,7 +13968,7 @@
     },
     {
       "title": "Flanagan: career obituary and competing households",
-      "note": "Edward J. Flanagan’s theater obituary strongly matches Mary Keim’s husband and says he was 87, died July 6, 1951, whereas death index certificate 54549 records June 30. Age suggests c.1864. The 1891 Port Carbon Edward J. aged 24, household Margaret, Joseph J. (18), Thomas (11), and the 1889–90 Palo Alto Edward Jr. household are candidates, not proven. Seek certificate or contemporary local obituary and earlier census.",
+      "note": "Edward J. Flanagan’s theater obituary strongly matches Mary Keim’s husband and says he was 87, died July 6, 1951, whereas death index certificate 54549 records June 30. Age suggests c.1864. The 1891 Port Carbon Edward J. aged 24, household Margaret, Joseph J. (18), Thomas (11), and the 1889–90 Palo Alto Edward Jr. household are candidates, not proven. Seek certificate or contemporary local obituary and earlier census. Original 1891 Palo Alto directory p553 names Edward Flamingan 52 iron moulder, Susanna D., Edward B. J. 20 laborer, John H. 18, Thomas 10, Frederick W. 8. Age fits March1871 better than Port Carbon candidate, but no Illinois birthplace bridge. All 1880 Palo Alto ED210 sheets inspected without finding this family.",
       "sources": [
         {
           "label": "Billboard, 28 July 1951, printed p.48: Edward J. Flanagan obituary",
@@ -13638,6 +13989,14 @@
         {
           "label": "Boyd’s 1889–90 Pottsville directory, p.118 (search Edward Flanagan)",
           "url": "https://archive.org/stream/boydspottsvilled0000whar_h4b0/boydspottsvilled0000whar_h4b0_djvu.txt"
+        },
+        {
+          "label": "1891 directory",
+          "url": "https://archive.org/details/directoryofeleve0000eesh/page/553/mode/1up"
+        },
+        {
+          "label": "1880 census ED210",
+          "url": "https://archive.org/details/populationsc18801192unit/page/n653/mode/1up"
         }
       ]
     },
@@ -13949,7 +14308,7 @@
     },
     {
       "title": "Souders–Grube: maternal grandparents identified in county index",
-      "note": "1972 marriage index and user confirmation establish the couple. 1974 newspaper and 1995 obituary identify Alan’s parents. The Grube branch is strongly supported by the 1971 sibling obituary, 1972 local item and Liam independently recalling Rufus and Minnie Cooper. Harry and Olive Souders are a strong but not fully established census match to James N.; their earlier ancestry is marked provisional. Seek direct record linking adult James to parents and direct record bridging Marilyn’s later surname.",
+      "note": "1972 marriage index and user confirmation establish the couple. 1974 newspaper and 1995 obituary identify Alan’s parents. 2010 James N Souders obituary explicitly names parents Harry and Olive, spouse Christine, son Alan and granddaughter Mona; census corroborates. Grube branch strongly supported by 1971 sibling obituary, 1972 local item and Liam independently recalling Rufus and Minnie Cooper. Direct later surname bridge for Marilyn remains desirable.",
       "sources": [
         {
           "label": "Lancaster County original marriage license index, Alan R Souders and Marilyn E Grube, 1972, M-11 license 6419",
@@ -13978,6 +14337,18 @@
         {
           "label": "1975 Minnie Cooper Stauffer obituary",
           "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_73707"
+        },
+        {
+          "label": "James N Souders 2010 obituary index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QVYV-KTFS?lang=en"
+        },
+        {
+          "label": "Alternate obituary index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QVTN-49XY?lang=en"
+        },
+        {
+          "label": "SSDI",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VM85-NXM?lang=en"
         }
       ]
     },
@@ -14013,7 +14384,7 @@
     },
     {
       "title": "Job White: promising but unproven 1851 Somerset infant",
-      "note": "Camerton St Peter baptism register #557, 8 June 1851, names mother Eliza White and no father. 1851 census shows Job age one month as grandson in James White (49, miner), Ann White (44) household in Camerton, Somerset. Coal-miner background and birth timing match Pennsylvania records. Several other Job White candidates survived in Britain in later censuses; exact NARA childhood passenger name not found. Need migration or US death/naturalization record before identifying parents. No mother or grandfather attached yet.",
+      "note": "Camerton St Peter baptism register #557, 8 June 1851, names mother Eliza White and no father. 1851 census shows Job age one month as grandson in James White (49, miner), Ann White (44) household in Camerton, Somerset. Coal-miner background and birth timing match Pennsylvania records. Several other Job White candidates survived in Britain in later censuses; exact NARA childhood passenger name not found. Need migration or US death/naturalization record before identifying parents. No Camerton ancestors attached yet. 1893 marriage index names father James; 1870 Wiconisco census and 1880 mother relationship identify James and Ann, now attached. The 1851 Camerton grandparents are not established as same family.",
       "sources": [
         {
           "label": "FreeCEN transcription of 1851 census, Camerton HO107/1939A folio527 p4 household13",
@@ -14030,6 +14401,22 @@
         {
           "label": "NARA digitized index of British and Irish immigrant arrivals, Castle Garden",
           "url": "https://catalog.archives.gov/medialz/electronic-records/CGIC/PAS/PAS_IRUK_NSTR.zip"
+        },
+        {
+          "label": "1893 county marriage, Job White and Mary A Rumberger",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VF4S-C6C?lang=en"
+        },
+        {
+          "label": "Pennsylvania marriage index",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:H5KR-VVZM?lang=en"
+        },
+        {
+          "label": "1870 Wiconisco census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZGK-BZ7?lang=en"
+        },
+        {
+          "label": "1880 Wiconisco census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWF3-13S?lang=en"
         }
       ]
     },

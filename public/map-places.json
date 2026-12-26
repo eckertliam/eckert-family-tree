@@ -1013,5 +1013,54 @@
     40.53,
     -77.42,
     "County"
+  ],
+  [
+    "böhl-iggelheim|bohl-iggelheim",
+    "Böhl-Iggelheim, Germany",
+    49.383,
+    8.3,
+    "Town"
+  ],
+  [
+    "haßloch|hassloch",
+    "Haßloch, Germany",
+    49.363,
+    8.256,
+    "Town"
+  ],
+  [
+    "neustadt an der weinstraße|neustadt an der weinstrasse",
+    "Neustadt an der Weinstraße, Germany",
+    49.35,
+    8.15,
+    "Town"
+  ],
+  [
+    "mühlethurnen|muhlethurnen",
+    "Mühlethurnen, Bern, Switzerland",
+    46.814,
+    7.5075,
+    "Town"
+  ],
+  [
+    "womelsdorf",
+    "Womelsdorf, Pennsylvania",
+    40.36176,
+    -76.1841,
+    "Town"
+  ],
+  [
+    "steffisburg",
+    "Steffisburg, Bern, Switzerland",
+    46.77807,
+    7.63249,
+    "Town"
+  ],
+  [
+    "robesonia",
+    "Robesonia, Pennsylvania",
+    40.3518,
+    -76.1344,
+    "Town"
   ]
 ]

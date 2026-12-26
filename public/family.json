@@ -9563,7 +9563,7 @@
         "fry_john_f_fry",
         "fry_ellen_leisey"
       ],
-      "note": "Plumbing contractor and father of John Z. in the 1940 census. 1950 same page shows owner of plumbing company. His daughter Eleanor’s obituary corroborates name and wife Sarah Zinn. 1916 Royer genealogy gives birth November 23, 1895 and parents John F. Fry and Ellen R. Leisey; the Leisey family database also names them with 1900 and 1910 census citations. 1940 age 40 conflicts with earlier sources and 1950 age about 54. His 1960 obituary independently confirms birth 23 November 1895 in East Cocalico Township, parents John and Ellen (Leisy) Fry, wife Sara Zinn and son John Z. Fry. He died 21 May 1960 in Ephrata. The original marriage license index records Sara Zinn marrying Harvey L. Fry in 1917 (license 5524), superseding the family database’s approximate 1916 marriage.",
+      "note": "Plumbing contractor and father of John Z. in the 1940 census. 1950 same page shows owner of plumbing company. His daughter Eleanor’s obituary corroborates name and wife Sarah Zinn. 1928 Royer genealogy gives birth November 23, 1895 and parents John F. Fry and Ellen R. Leisey; the Leisey family database also names them with 1900 and 1910 census citations. 1940 age 40 conflicts with earlier sources and 1950 age about 54. His 1960 obituary independently confirms birth 23 November 1895 in East Cocalico Township, parents John and Ellen (Leisy) Fry, wife Sara Zinn and son John Z. Fry. He died 21 May 1960 in Ephrata. The original marriage license index records Sara Zinn marrying Harvey L. Fry in 1917 (license 5524), superseding the family database’s approximate 1916 marriage.",
       "status": "supported",
       "sources": [
         {
@@ -9579,7 +9579,7 @@
           "url": "https://mcusa-archives.org/mennobits/Lazarus/2013/LP%202013%20M.html"
         },
         {
-          "label": "Royer Family in America (1916), p.54, Matilda Royer and Ellen Leisey descendants",
+          "label": "Royer Family in America (1928), p.54, Matilda Royer and Ellen Leisey descendants",
           "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=124"
         },
         {
@@ -9637,11 +9637,11 @@
       "years": "1870–?",
       "place": "Lancaster County, Pennsylvania",
       "parents": [],
-      "note": "1916 Royer family book gives birth 7 June 1870, marriage 6 Nov 1894 to Ellen R. Leisey, and names son Harvey. Leisey family database identifies him in 1900 (miller) and 1920 (farmer) censuses. Harvey’s 1960 obituary explicitly names parents John and Ellen (Leisy) Fry.",
+      "note": "1928 Royer family book gives birth 7 June 1870, marriage 6 Nov 1894 to Ellen R. Leisey, and names son Harvey. Leisey family database identifies him in 1900 (miller) and 1920 (farmer) censuses. Harvey’s 1960 obituary explicitly names parents John and Ellen (Leisy) Fry. Original marriage index confirms 1894 (license 10212, Book R).",
       "status": "supported",
       "sources": [
         {
-          "label": "Royer Family in America (1916), p.54, Matilda Royer and Ellen Leisey descendants",
+          "label": "Royer Family in America (1928), p.54, Matilda Royer and Ellen Leisey descendants",
           "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=124"
         },
         {
@@ -9655,6 +9655,10 @@
         {
           "label": "Gospel Herald, July 1960, Harvey L. Fry obituary",
           "url": "https://mcusa-archives.org/MennObits/60/jul1960.html"
+        },
+        {
+          "label": "Lancaster County original 1894 marriage license index John F Fry and Ellen R Leisey, license 10212, Book R",
+          "url": "https://lancastercountyparks.org/DocumentCenter/View/12001/L-Bride?bidId=#page=33"
         }
       ],
       "branch": "Fry"
@@ -9667,16 +9671,20 @@
         "fry_abraham_leisey",
         "fry_matilda_royer"
       ],
-      "note": "The 1916 Royer genealogy, based on family information, gives birth 18 September 1876 and identifies her parents Abraham and Matilda, husband John F Fry and son Harvey.",
+      "note": "The 1928 Royer genealogy, based on family information, gives birth 18 September 1876 and identifies her parents Abraham and Matilda, husband John F Fry and son Harvey. Original marriage index confirms marriage in 1894, rather than the compiled 1895 date.",
       "status": "supported",
       "sources": [
         {
-          "label": "Royer Family in America (1916), p.54, Matilda Royer and Ellen Leisey descendants",
+          "label": "Royer Family in America (1928), p.54, Matilda Royer and Ellen Leisey descendants",
           "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=124"
         },
         {
           "label": "Leisey family genealogy, Harvey L. Fry profile and census citations",
           "url": "https://www.leisey.family/html/d0000/g0000039.html"
+        },
+        {
+          "label": "Lancaster County original 1894 marriage license index John F Fry and Ellen R Leisey, license 10212, Book R",
+          "url": "https://lancastercountyparks.org/DocumentCenter/View/12001/L-Bride?bidId=#page=33"
         }
       ],
       "branch": "Fry"
@@ -9693,7 +9701,7 @@
       "status": "provisional",
       "sources": [
         {
-          "label": "Royer Family in America (1916), p.54, Matilda Royer and Ellen Leisey descendants",
+          "label": "Royer Family in America (1928), p.54, Matilda Royer and Ellen Leisey descendants",
           "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=124"
         },
         {
@@ -9719,16 +9727,24 @@
         "fry_philip_royer",
         "fry_catharine_royer"
       ],
-      "note": "The 1916 Royer family history gives marriage to Abraham and daughter Ellen. The Leisey database names Philip and Catharine as her parents; dates and their parentage need primary confirmation.",
-      "status": "provisional",
+      "note": "Born 13 July 1856; Francis’s 1928 family history explicitly names her as daughter of Philip Royer and his second wife Catharine Deppen. The 1909 Berks history independently confirms Catharine Deppen married Philip Royer. She married Abraham Leisey in fall 1875. Death year 1939 from compiled genealogy.",
+      "status": "supported",
       "sources": [
         {
-          "label": "Royer Family in America (1916), p.54, Matilda Royer and Ellen Leisey descendants",
+          "label": "Royer Family in America (1928), p.54, Matilda Royer and Ellen Leisey descendants",
           "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=124"
         },
         {
           "label": "Leisey family genealogy, Harvey L. Fry profile and census citations",
           "url": "https://www.leisey.family/html/d0000/g0000039.html"
+        },
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), p. 51, Philip, Catharine and Matilda",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=121"
+        },
+        {
+          "label": "Morton Montgomery, Historical and Biographical Annals of Berks County (1909), p. 802, Deppen family",
+          "url": "https://www.pagenweb.org/~berks/oldberkssite/books/montgomery/d04.html"
         }
       ],
       "branch": "Fry"
@@ -9741,11 +9757,11 @@
         "fry_george_leysey",
         "fry_barbara_leysey"
       ],
-      "note": "1916 Royer genealogy names Amos as father of Abraham. Compiled Leisey database cites family Bible and 1850–1880 census records, giving his parents George and Barbara, birth November 29, 1821 and death June 30, 1890. These particular earlier links remain provisional.",
+      "note": "1928 Royer genealogy names Amos as father of Abraham. Compiled Leisey database cites family Bible and 1850–1880 census records, giving his parents George and Barbara, birth November 29, 1821 and death June 30, 1890. These particular earlier links remain provisional.",
       "status": "provisional",
       "sources": [
         {
-          "label": "Royer Family in America (1916), p.54, Matilda Royer and Ellen Leisey descendants",
+          "label": "Royer Family in America (1928), p.54, Matilda Royer and Ellen Leisey descendants",
           "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=124"
         },
         {
@@ -9780,38 +9796,68 @@
     },
     "fry_philip_royer": {
       "name": "Philip Royer",
-      "years": "c.1814–?",
-      "place": "Pennsylvania",
-      "parents": [],
-      "note": "Possible father of Matilda Royer, identified by the Leisey family genealogy; identify in original census and contemporary Royer family book.",
-      "status": "provisional",
+      "years": "1812–1891",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [
+        "royer_samuel1788",
+        "royer_sarah_keller"
+      ],
+      "note": "Born 16 Dec 1812, died 28 May 1891. The 1928 Royer family history explicitly identifies Matilda as his child by second wife Catharine Deppen, married January 1846 (day uncertain). First wife Rebecca Ream. His parents are Samuel Royer and Sarah Keller in the printed pedigree and derivative family trees.",
+      "status": "supported",
       "sources": [
         {
           "label": "Leisey family genealogy, Harvey L. Fry profile and census citations",
           "url": "https://www.leisey.family/html/d0000/g0000039.html"
         },
         {
-          "label": "Royer Family in America (1916), p.54, Matilda Royer and Ellen Leisey descendants",
+          "label": "Royer Family in America (1928), p.54, Matilda Royer and Ellen Leisey descendants",
           "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=124"
+        },
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), p. 51, Philip, Catharine and Matilda",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=121"
+        },
+        {
+          "label": "Morton Montgomery, Historical and Biographical Annals of Berks County (1909), p. 802, Deppen family",
+          "url": "https://www.pagenweb.org/~berks/oldberkssite/books/montgomery/d04.html"
+        },
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), p. 50, Samuel Royer family",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=120"
+        },
+        {
+          "label": "Compiled Royer family outline; details need original verification",
+          "url": "https://www.geocities.ws/charlescuy/royer.html"
         }
       ],
       "branch": "Fry"
     },
     "fry_catharine_royer": {
-      "name": "Catharine Royer",
-      "years": "c.1818–?",
-      "place": "Pennsylvania",
-      "parents": [],
-      "note": "Possible mother of Matilda Royer from Leisey family genealogy. Maiden name unverified.",
-      "status": "provisional",
+      "name": "Catharine Deppen Royer",
+      "years": "1818–?",
+      "place": "Berks County, Pennsylvania",
+      "parents": [
+        "deppen_samuel1796",
+        "royer_maria1797"
+      ],
+      "note": "Born 31 March 1818 per Royer family history. Married Philip Royer as his second wife in January 1846; she and Philip were reportedly third cousins. The 1909 Berks history names her parents Samuel Deppen and Mary Royer and identifies her spouse. Original marriage/death record still wanted.",
+      "status": "supported",
       "sources": [
         {
           "label": "Leisey family genealogy, Harvey L. Fry profile and census citations",
           "url": "https://www.leisey.family/html/d0000/g0000039.html"
         },
         {
-          "label": "Royer Family in America (1916), p.54, Matilda Royer and Ellen Leisey descendants",
+          "label": "Royer Family in America (1928), p.54, Matilda Royer and Ellen Leisey descendants",
           "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=124"
+        },
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), p. 51, Philip, Catharine and Matilda",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=121"
+        },
+        {
+          "label": "Morton Montgomery, Historical and Biographical Annals of Berks County (1909), p. 802, Deppen family",
+          "url": "https://www.pagenweb.org/~berks/oldberkssite/books/montgomery/d04.html"
         }
       ],
       "branch": "Fry"
@@ -9985,9 +10031,10 @@
       "years": "1868–1957",
       "place": "Germany → Norwalk, Connecticut",
       "parents": [
-        "albert_heine"
+        "albert_heine",
+        "heine_dorothea_candidate"
       ],
-      "note": "Local veteran biography names Anna as Walter Kenneth’s mother and John’s probable mother. The original 1918 burial file confirms Mrs Anna M Hall received her son’s remains; state death index gives 12 September 1957 rather than historian’s 1967. A compiled profile gives maiden name Heine and conflicts on Walter Kenneth’s birth year; further proof needed. Frederick Hall reports mother born Germany in the 1950 census. Original 1950 Norwalk census ED 1-176 image 2 lines 15–17 identifies widowed Anna M. Hall, 82, born Germany, naturalized, residing with daughter Alice L. Allison, age 56. Her sample line reports both parents born Germany; this independently corroborates the local historian’s family and the birthplace reported by Frederick Hall. The precise John-to-Anna parent link is still provisional. The 1912 marriage report names Alice as daughter of Mrs Marie Hall and Kenneth Hall attended the wedding. Walter’s 1906 obituary names his wife as a daughter of Professor Albert Heine; Albert’s 1911 obituary independently lists Mrs Walter Hall among his children. This strongly supports Anna’s maiden family; the segment through John remains provisional.",
+      "note": "Local veteran biography names Anna as Walter Kenneth’s mother and John’s probable mother. The original 1918 burial file confirms Mrs Anna M Hall received her son’s remains; state death index gives 12 September 1957 rather than historian’s 1967. A compiled profile gives maiden name Heine and conflicts on Walter Kenneth’s birth year; further proof needed. Frederick Hall reports mother born Germany in the 1950 census. Original 1950 Norwalk census ED 1-176 image 2 lines 15–17 identifies widowed Anna M. Hall, 82, born Germany, naturalized, residing with daughter Alice L. Allison, age 56. Her sample line reports both parents born Germany; this independently corroborates the local historian’s family and the birthplace reported by Frederick Hall. The precise John-to-Anna parent link is still provisional. The 1912 marriage report names Alice as daughter of Mrs Marie Hall and Kenneth Hall attended the wedding. Walter’s 1906 obituary names his wife as a daughter of Professor Albert Heine; Albert’s 1911 obituary independently lists Mrs Walter Hall among his children. This strongly supports Anna’s maiden family; the segment through John remains provisional. The 1900 original Soundex card establishes Albert’s wife Dorothea, born Feb 1842 Germany; whether she was Anna’s mother or stepmother awaits marriage-duration and child-birth evidence.",
       "status": "provisional",
       "sources": [
         {
@@ -10033,16 +10080,20 @@
         {
           "label": "Evening Sentinel, 5 Mar 1912, Alice Hall wedding attended by Kenneth Hall",
           "url": "https://norwalkocr.com/page/15505%2FEvening_sentinel_1912-03-05_Page_1__15356.txt?s=19239&e=20703&t=Alice%2BHall"
+        },
+        {
+          "label": "Original 1900 Connecticut census Soundex card, Albert and Dorothea Heine, ED90 sheet22 line40",
+          "url": "https://archive.org/details/soundex1900ct046/page/n1248/mode/1up"
         }
       ],
       "branch": "Clark"
     },
     "albert_heine": {
       "name": "Professor Albert Heine",
-      "years": "c.1833–1911",
+      "years": "1833–1911",
       "place": "Germany → Norwalk, Connecticut",
       "parents": [],
-      "note": "South Norwalk music teacher and leader of a band and orchestra; reported age 78 at death on 3 December 1911. His daughter Mrs Walter Hall is named in his obituary, reciprocally corroborating Walter Hall’s 1906 obituary identifying his father-in-law. His wife survived but is unnamed; children also included Meinrad Heine, G. Frederick Heine, Albert J. Heine, Mrs E. B. Hyde, Mrs John Hamilton, Verna and Dora. Buried Riverside Cemetery. Anna’s 1950 census reports both parents born Germany. This documented parentage is part of a still-provisional link through John Hall.",
+      "note": "South Norwalk music teacher and leader of a band and orchestra; reported age 78 at death on 3 December 1911. His daughter Mrs Walter Hall is named in his obituary, reciprocally corroborating Walter Hall’s 1906 obituary identifying his father-in-law. His wife survived but is unnamed; children also included Meinrad Heine, G. Frederick Heine, Albert J. Heine, Mrs E. B. Hyde, Mrs John Hamilton, Verna and Dora. Buried Riverside Cemetery. Anna’s 1950 census reports both parents born Germany. This documented parentage is part of a still-provisional link through John Hall. 1883 Fairfield County directory already records him as a music teacher in South Norwalk. The original 1900 census Soundex card records birth May 1833 in Germany, naturalized, wife Dorothea born Feb 1842 Germany, and twin daughters Dora and Verena born Oct 1883 Connecticut.",
       "status": "provisional",
       "sources": [
         {
@@ -10060,6 +10111,1152 @@
         {
           "label": "Evening Sentinel, 6 December 1911, Professor Albert Heine funeral notice",
           "url": "https://norwalkocr.com/page/15505%2FEvening_sentinel_1911-12-06_Page_5__36770.txt?s=1270&e=2951&t=Heine"
+        },
+        {
+          "label": "1883 Boyd Fairfield County directory, original scan p. 193",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/2/27/Boyd%27s_Fairfield_County_directory_%28IA_boydsfairfieldco00boyd%29.pdf#page=193"
+        },
+        {
+          "label": "Original 1900 Connecticut census Soundex card, Albert and Dorothea Heine, ED90 sheet22 line40",
+          "url": "https://archive.org/details/soundex1900ct046/page/n1248/mode/1up"
+        }
+      ],
+      "branch": "Clark"
+    },
+    "royer_samuel1788": {
+      "name": "Samuel Royer",
+      "years": "1788–1853",
+      "place": "West Cocalico Township, Lancaster County, PA",
+      "parents": [
+        "royer_philip1759",
+        "royer_elizabeth1763"
+      ],
+      "note": "Born 12 Jan 1788, died 8 Oct 1853 according to compiled records. Named in the printed Royer genealogy; census citations list him farming in West Cocalico in 1850 with Sarah and two children.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), p. 50, Samuel Royer family",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=120"
+        },
+        {
+          "label": "Early Settlers of Lancaster County, Royer family (cites family history and federal censuses)",
+          "url": "https://www.maxfieldgenealogy.com/royer.html"
+        },
+        {
+          "label": "Compiled Royer family outline; details need original verification",
+          "url": "https://www.geocities.ws/charlescuy/royer.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "royer_sarah_keller": {
+      "name": "Sarah “Sally” Keller Royer",
+      "years": "1791–1873",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [
+        "keller_samuel_l_candidate",
+        "martin_anna_maria_candidate"
+      ],
+      "note": "Birth 19 May 1791 and death 26 Mar 1873. Identified as Sally or Sarah Keller by the printed genealogy; reported parents Samuel L. Keller and Anna Maria Martin from a modern genealogy citing that book. Their connection remains provisional.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), p. 50, Samuel Royer family",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=120"
+        },
+        {
+          "label": "Early Settlers of Lancaster County, Royer family (cites family history and federal censuses)",
+          "url": "https://www.maxfieldgenealogy.com/royer.html"
+        },
+        {
+          "label": "Compiled Royer family outline; details need original verification",
+          "url": "https://www.geocities.ws/charlescuy/royer.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "keller_samuel_l_candidate": {
+      "name": "Samuel L. Keller (candidate)",
+      "years": "18th century",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Candidate father of Sarah Keller in a compiled lineage; original marriage or probate records required.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Early Settlers of Lancaster County, Royer family (cites family history and federal censuses)",
+          "url": "https://www.maxfieldgenealogy.com/royer.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "martin_anna_maria_candidate": {
+      "name": "Anna Maria Martin (candidate)",
+      "years": "18th century",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Candidate mother of Sarah Keller; original parentage and maiden-name records required.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Early Settlers of Lancaster County, Royer family (cites family history and federal censuses)",
+          "url": "https://www.maxfieldgenealogy.com/royer.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "royer_philip1759": {
+      "name": "Philip Royer",
+      "years": "1759–1810",
+      "place": "Manheim Township → West Cocalico Township, Lancaster County, PA",
+      "parents": [
+        "royer_philip1733",
+        "royer_elizabeth_hernley"
+      ],
+      "note": "Born 5 Dec 1759, died 13 July 1810. Named as child of Philip Royer and Elizabeth Hernley in the 1928 printed record. Farmer near Schoeneck; baptized in the Brethren church in 1787 according to genealogy.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), p. 20, Philip Royer and Elizabeth Hernley",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=90"
+        },
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), p. 32, Philip Royer family",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=102"
+        },
+        {
+          "label": "Early Settlers of Lancaster County, Royer family (cites family history and federal censuses)",
+          "url": "https://www.maxfieldgenealogy.com/royer.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "royer_elizabeth1763": {
+      "name": "Elizabeth Royer (maiden name unknown)",
+      "years": "1763–1845",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "Born 30 Sep 1763. Death date is conflicting: 26 Aug or 26 Oct 1845. Maiden identity unknown.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Early Settlers of Lancaster County, Royer family (cites family history and federal censuses)",
+          "url": "https://www.maxfieldgenealogy.com/royer.html"
+        },
+        {
+          "label": "Compiled Royer family outline; details need original verification",
+          "url": "https://www.geocities.ws/charlescuy/royer.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "royer_philip1733": {
+      "name": "Philip Royer",
+      "years": "1733–1804",
+      "place": "Manheim Township, Lancaster County, PA",
+      "parents": [
+        "royer_emig1707",
+        "royer_catharine1713"
+      ],
+      "note": "Born 1 Sep 1733; died 12 Sep 1804. Farmer; compiled genealogy and printed family account describe land received from his father in Oct 1768. Married Elizabeth Hernley.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), p. 20, Philip Royer and Elizabeth Hernley",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=90"
+        },
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), Emig Royer family Bible record, transcribed in 1898",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=86"
+        },
+        {
+          "label": "Early Settlers of Lancaster County, Royer family (cites family history and federal censuses)",
+          "url": "https://www.maxfieldgenealogy.com/royer.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "royer_elizabeth_hernley": {
+      "name": "Elizabeth Hernley Royer",
+      "years": "1729–1804",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [
+        "hernley_christian"
+      ],
+      "note": "Born July 1729, died 24 Sep 1804; contemporary-family-history transcription expressly gives father Christian Hernley.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), p. 20, Philip Royer and Elizabeth Hernley",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=90"
+        },
+        {
+          "label": "Early Settlers of Lancaster County, Royer family (cites family history and federal censuses)",
+          "url": "https://www.maxfieldgenealogy.com/royer.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "hernley_christian": {
+      "name": "Christian Hernley",
+      "years": "18th century",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Named as Elizabeth’s father in the printed Royer genealogy. Birth and parents unknown.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), p. 20, Philip Royer and Elizabeth Hernley",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=90"
+        },
+        {
+          "label": "Early Settlers of Lancaster County, Royer family (cites family history and federal censuses)",
+          "url": "https://www.maxfieldgenealogy.com/royer.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "royer_emig1707": {
+      "name": "Johann Emig (Emick/Amos) Royer",
+      "years": "1707–1769",
+      "place": "Haßloch, Palatinate? → Lancaster County, Pennsylvania",
+      "parents": [
+        "royer_sebastian",
+        "royer_agnes_flockert"
+      ],
+      "note": "Born 18 Dec 1707, died 2 Apr 1769; family Bible birth dates transcribed in 1898 and his father’s 1758 will names eldest son John Emick. The compiled biography alleges his mother was an unnamed first wife who died before emigration, while the German archival index records Sebastian marrying Agnes Flockert 15 Feb 1707, before Emig’s birth; Agnes is therefore a strong candidate but maternity still provisional. Haßloch birth from compiled record citing a baptism index, not yet independently inspected.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), p. 11, translation of Sebastian and Agnes’s 1758 will",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=77"
+        },
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), Emig Royer family Bible record, transcribed in 1898",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=86"
+        },
+        {
+          "label": "Early Settlers of Lancaster County, Royer family (cites family history and federal censuses)",
+          "url": "https://www.maxfieldgenealogy.com/royer.html"
+        },
+        {
+          "label": "FamilySearch compiled Emig Royer profile, cites German baptism index",
+          "url": "https://ancestors.familysearch.org/en/L4HW-JC5/johann-emig-royer-1707-1769"
+        },
+        {
+          "label": "Institute for Palatine History, archival migration index: Sebastian Reyer",
+          "url": "https://migration.pfalzgeschichte.de/person/144046"
+        },
+        {
+          "label": "Institute for Palatine History, archival migration index: Agnes Flockert",
+          "url": "https://migration.pfalzgeschichte.de/person/144049"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "royer_catharine1713": {
+      "name": "Catharine Royer (maiden name unknown)",
+      "years": "c.1713–after 1759",
+      "place": "Europe → Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "Wife of Emig and mother in family Bible transcription. The printed 1928 author treats supposed Dunker surname only as conjecture; she is named in a deed in 1759, disproving a common 1748 death claim.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), Emig Royer family Bible record, transcribed in 1898",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=86"
+        },
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), p. 15, note about Catharine",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=85"
+        },
+        {
+          "label": "Early Settlers of Lancaster County, Royer family (cites family history and federal censuses)",
+          "url": "https://www.maxfieldgenealogy.com/royer.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "royer_sebastian": {
+      "name": "Hans Bastian (Sebastian) Reyer/Royer",
+      "years": "c.1685–1758/59",
+      "place": "Böhl-Iggelheim, Rhineland-Palatinate, Germany → Pennsylvania",
+      "parents": [
+        "royer_hans_georg",
+        "royer_magdalena"
+      ],
+      "note": "Archival German migration register gives birth 1685 at Böhl (older histories claim 1676 or Metz), Reformed faith, parents Hans Georg Reyer and Magdalena, marriage with Agnes Flockert on 15 Feb 1707 at Böhl, destination Pennsylvania. Original 1758 joint will names eldest son John Emick. Immigration date often reported as 1718 but not established.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Institute for Palatine History, archival migration index: Sebastian Reyer",
+          "url": "https://migration.pfalzgeschichte.de/person/144046"
+        },
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), p. 11, translation of Sebastian and Agnes’s 1758 will",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=77"
+        },
+        {
+          "label": "Early Settlers of Lancaster County, Royer family (cites family history and federal censuses)",
+          "url": "https://www.maxfieldgenealogy.com/royer.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "royer_agnes_flockert": {
+      "name": "Agnes Flockert (probable mother)",
+      "years": "1688–after 1758",
+      "place": "Neustadt an der Weinstraße → Böhl-Iggelheim, Germany",
+      "parents": [
+        "flockerth_wendel",
+        "flockerth_anna_maria"
+      ],
+      "note": "Archive index gives birth 12 Apr 1688 at Neustadt, parents Wendel and Anna Maria, and marriage to Sebastian 15 Feb 1707. The name matches Sebastian’s wife in the 1758 will. Whether she was the same Agnes and Emig’s mother needs original baptism; older published accounts propose an unidentified first wife.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Institute for Palatine History, archival migration index: Agnes Flockert",
+          "url": "https://migration.pfalzgeschichte.de/person/144049"
+        },
+        {
+          "label": "Institute for Palatine History, archival migration index: Sebastian Reyer",
+          "url": "https://migration.pfalzgeschichte.de/person/144046"
+        },
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), p. 11, translation of Sebastian and Agnes’s 1758 will",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=77"
+        },
+        {
+          "label": "Early Settlers of Lancaster County, Royer family (cites family history and federal censuses)",
+          "url": "https://www.maxfieldgenealogy.com/royer.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "royer_hans_georg": {
+      "name": "Hans Georg Reyer",
+      "years": "17th century",
+      "place": "Böhl-Iggelheim, Rhineland-Palatinate, Germany",
+      "parents": [],
+      "note": "Named as father of Sebastian by the Institute for Palatine History archival index. Exact birth and death dates not established.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Institute for Palatine History, archival migration index: Hans Georg Reyer",
+          "url": "https://migration.pfalzgeschichte.de/person/144047"
+        },
+        {
+          "label": "Institute for Palatine History, archival migration index: Sebastian Reyer",
+          "url": "https://migration.pfalzgeschichte.de/person/144046"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "royer_magdalena": {
+      "name": "Magdalena Reyer (maiden name unknown)",
+      "years": "17th century",
+      "place": "Böhl-Iggelheim, Rhineland-Palatinate, Germany",
+      "parents": [],
+      "note": "Named as mother of Sebastian by the German archival index; maiden name unknown.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Institute for Palatine History, archival migration index: Magdalena Reyer",
+          "url": "https://migration.pfalzgeschichte.de/person/144048"
+        },
+        {
+          "label": "Institute for Palatine History, archival migration index: Sebastian Reyer",
+          "url": "https://migration.pfalzgeschichte.de/person/144046"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "flockerth_wendel": {
+      "name": "Wendel Flockerth",
+      "years": "17th century",
+      "place": "Neustadt an der Weinstraße, Germany",
+      "parents": [],
+      "note": "A miller named in German archive index as father of Agnes. This entire branch depends on unverified Agnes maternity.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Institute for Palatine History, archival migration index: Wendel Flockerth",
+          "url": "https://migration.pfalzgeschichte.de/person/144050"
+        },
+        {
+          "label": "Institute for Palatine History, archival migration index: Agnes Flockert",
+          "url": "https://migration.pfalzgeschichte.de/person/144049"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "flockerth_anna_maria": {
+      "name": "Anna Maria Flockerth (maiden name unknown)",
+      "years": "17th century",
+      "place": "Neustadt an der Weinstraße, Germany",
+      "parents": [],
+      "note": "Named in German archive index as mother of Agnes. Maiden name unknown; link to Emig still provisional.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Institute for Palatine History, archival migration index: Anna Maria Flockerth",
+          "url": "https://migration.pfalzgeschichte.de/person/144051"
+        },
+        {
+          "label": "Institute for Palatine History, archival migration index: Agnes Flockert",
+          "url": "https://migration.pfalzgeschichte.de/person/144049"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "deppen_samuel1796": {
+      "name": "Samuel Deppen",
+      "years": "1796–1868",
+      "place": "Womelsdorf, Berks County, PA",
+      "parents": [
+        "deppen_joseph",
+        "deppen_weigley"
+      ],
+      "note": "Born 30 Mar 1796 in Womelsdorf, died 6 Feb 1868. 1909 Berks history describes him as a farmer, son of Joseph, husband of Mary Royer and father of Catherine, wife of Philip Royer.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Morton Montgomery, Historical and Biographical Annals of Berks County (1909), p. 802, Deppen family",
+          "url": "https://www.pagenweb.org/~berks/oldberkssite/books/montgomery/d04.html"
+        },
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), p. 51, Philip, Catharine and Matilda",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=121"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "deppen_joseph": {
+      "name": "Joseph Deppen",
+      "years": "?–1826",
+      "place": "Berks County, Pennsylvania",
+      "parents": [
+        "deppen_johannes"
+      ],
+      "note": "Farmer, named in 1909 Berks history as son of John Deppen and father of Samuel; his wife’s maiden name was Weigley. A local family history names wife Elizabeth, daughter of Adam Weigley and Eva H. Walter, and death 13 Oct 1826. Estate reportedly left son Samuel and 11 other heirs. Original probate verification needed.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Morton Montgomery, Historical and Biographical Annals of Berks County (1909), p. 802, Deppen family",
+          "url": "https://www.pagenweb.org/~berks/oldberkssite/books/montgomery/d04.html"
+        },
+        {
+          "label": "Press and Journal, historical Deppen family article naming Joseph’s wife and her parents",
+          "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/0e84fb563a.pdf#page=5"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "deppen_weigley": {
+      "name": "Elizabeth Weigley Deppen",
+      "years": "?–1859",
+      "place": "Berks County, Pennsylvania",
+      "parents": [
+        "weigley_adam",
+        "walter_eva_h"
+      ],
+      "note": "The 1909 Berks history names her maiden surname Weigley. A later local history supplies given name Elizabeth, parents Adam Weigley and Eva H. Walter, and death in Womelsdorf in 1859. Original probate or church records still needed.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Morton Montgomery, Historical and Biographical Annals of Berks County (1909), p. 802, Deppen family",
+          "url": "https://www.pagenweb.org/~berks/oldberkssite/books/montgomery/d04.html"
+        },
+        {
+          "label": "Press and Journal, historical Deppen family article naming Joseph’s wife and her parents",
+          "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/0e84fb563a.pdf#page=5"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "deppen_johannes": {
+      "name": "Johannes (John) Deppen",
+      "years": "c.1745–1827",
+      "place": "Womelsdorf, Berks County, PA",
+      "parents": [
+        "deppen_christian1705",
+        "deppen_veronica_ruchti"
+      ],
+      "note": "1909 Berks County history identifies him as son of immigrant Christian and father of Joseph, Isaac, Adam and Michael. Father’s 1775 will named Johannes as eldest son; original probate still to inspect. A 2010 local family history separately identifies his mother as Veronica Ruchty and reports birth around 1745 on his maternal grandfather’s homestead. Her maternity remains provisional pending original evidence. Local account gives death 14 Oct 1827 and wife Anna Barbara, maiden identity unknown.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Morton Montgomery, Historical and Biographical Annals of Berks County (1909), p. 802, Deppen family",
+          "url": "https://www.pagenweb.org/~berks/oldberkssite/books/montgomery/d04.html"
+        },
+        {
+          "label": "Press and Journal, 30 June 2010, Deppen family history, eldest son John",
+          "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/80a2c4ce5f.pdf#page=9"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "deppen_christian1705": {
+      "name": "Christian Däppen (Deppen)",
+      "years": "c.1705–1781/82",
+      "place": "Mühlethurnen, Bern, Switzerland? → Womelsdorf, Pennsylvania",
+      "parents": [
+        "deppen_christian_sr_candidate",
+        "deppen_anna_boehlen_candidate"
+      ],
+      "note": "Reported Swiss baptism 20 Dec 1705 in Thurnen church records index; candidate parents Christian Däppen and Anna Böhlen. Immigrated on Princess Augusta, qualified 16 Sep 1736 in Philadelphia; Rupp’s passenger list transcription names Christian Däppen and Berks history identifies him as farmer with 1775 will probated 1782 naming eldest son Johannes. Death 1781 on memorial vs 1782 in county history. Swiss identity and earlier parentage provisional. Original 1736 oath images personally inspected by research team show his signature Christen Däppen; listed age 30 matches the candidate baptism.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Morton Montgomery, Historical and Biographical Annals of Berks County (1909), p. 802, Deppen family",
+          "url": "https://www.pagenweb.org/~berks/oldberkssite/books/montgomery/d04.html"
+        },
+        {
+          "label": "I.D. Rupp, transcribed 16 September 1736 Princess Augusta immigrant list, Library of Congress",
+          "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/collectionofthir00rupp/collectionofthir00rupp.pdf#page=31"
+        },
+        {
+          "label": "Swiss church book index, 20 December 1705, Christian and Christen Däpen",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JX-C3RZ"
+        },
+        {
+          "label": "Compiled profile with baptism index, immigration and memorial citations",
+          "url": "https://www.wikitree.com/wiki/Deppen-5"
+        },
+        {
+          "label": "Original signatures on Princess Augusta oath, 16 Sep 1736, Strassburger and Hinke facsimile vol. 43 p.157",
+          "url": "https://archive.org/details/pennsylvaniagerm43stra/page/157/mode/1up"
+        },
+        {
+          "label": "Original second oath with Christen Ruchty and Christen Däppen, vol. 43 p.160",
+          "url": "https://archive.org/details/pennsylvaniagerm43stra/page/160/mode/1up"
+        },
+        {
+          "label": "Passenger roster transcription with source pages, Richard Strassburger and William Hinke (1934)",
+          "url": "https://www.wikitree.com/wiki/Space:Princess_Augusta,_Arrived_16_September_1736"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "deppen_christian_sr_candidate": {
+      "name": "Christian Däppen (candidate)",
+      "years": "17th century",
+      "place": "Mühlethurnen, Bern, Switzerland",
+      "parents": [],
+      "note": "Candidate father of immigrant Christian from the 1705 baptism index and compiled profiles; original scan not yet inspected.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Swiss church book index, 20 December 1705, Christian and Christen Däpen",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JX-C3RZ"
+        },
+        {
+          "label": "Compiled profile with baptism index, immigration and memorial citations",
+          "url": "https://www.wikitree.com/wiki/Deppen-5"
+        },
+        {
+          "label": "Bern State Archives, church registers of Thurnen",
+          "url": "https://www.query.sta.be.ch/detail.aspx?ID=220179"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "deppen_anna_boehlen_candidate": {
+      "name": "Anna Böhlen (candidate)",
+      "years": "17th century",
+      "place": "Mühlethurnen, Bern, Switzerland",
+      "parents": [],
+      "note": "Candidate mother of immigrant Christian per compiled profile and cited baptism; original scan under investigation. The FamilySearch original-index transcription gives Anna Bölen; digital film DGS004758320 image346, but Swiss archive source image temporarily inaccessible.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Swiss church book index, 20 December 1705, Christian and Christen Däpen",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JX-C3RZ"
+        },
+        {
+          "label": "Compiled profile with baptism index, immigration and memorial citations",
+          "url": "https://www.wikitree.com/wiki/Deppen-5"
+        },
+        {
+          "label": "Bern State Archives, church registers of Thurnen",
+          "url": "https://www.query.sta.be.ch/detail.aspx?ID=220179"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "royer_maria1797": {
+      "name": "Maria (Mary) Royer Deppen",
+      "years": "1797–1862",
+      "place": "Lebanon County → Berks County, Pennsylvania",
+      "parents": [
+        "royer_john1765",
+        "lebenstein_catharina"
+      ],
+      "note": "1909 Berks history explicitly names father John Royer and her husband Samuel Deppen, death 1 Mar 1862 aged 64. Family history gives birth 14 May 1797 and identifies mother Catherine Loebenstein. Marriage to Samuel and daughter Catherine independently supported.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Morton Montgomery, Historical and Biographical Annals of Berks County (1909), p. 802, Deppen family",
+          "url": "https://www.pagenweb.org/~berks/oldberkssite/books/montgomery/d04.html"
+        },
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), index, Daniel–John–Maria Royer line",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=36"
+        },
+        {
+          "label": "Immigrant Ships Transcribers Guild, appended Royer–Lebenstein family account (conflicting details)",
+          "url": "https://www.immigrantships.net/1700/norris320515.html"
+        },
+        {
+          "label": "Chipstone Foundation, American Furniture (2011), Catharina Lebenstein’s 1789 chest, fig. 48 and primary probate references, note 23",
+          "url": "https://www.chipstone.org/article.php/619/American-Furniture-2011/From-Millbach-to-Mahantongo:-Fraktur-and-Furniture-of-the-Pennsylvania-Germans"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "royer_john1765": {
+      "name": "John Royer",
+      "years": "1765–1839",
+      "place": "Heidelberg Township, Lebanon County, PA",
+      "parents": [
+        "royer_daniel1741",
+        "kemper_catharine"
+      ],
+      "note": "Born 24 Nov 1765, died 24 July 1839 per compiled family history. Married Catharina Lebenstein in 1789. 1798 direct tax list placed her widowed mother in his household. Art historian cites original will 6 Dec 1838, recorded 18 Aug 1839, Lebanon County will book B pp.523–527; provides a strong route to primary confirmation. Father Daniel from family genealogy.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), index, Daniel–John–Maria Royer line",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=36"
+        },
+        {
+          "label": "Morton Montgomery, Historical and Biographical Annals of Berks County (1909), p. 802, Deppen family",
+          "url": "https://www.pagenweb.org/~berks/oldberkssite/books/montgomery/d04.html"
+        },
+        {
+          "label": "Immigrant Ships Transcribers Guild, appended Royer–Lebenstein family account (conflicting details)",
+          "url": "https://www.immigrantships.net/1700/norris320515.html"
+        },
+        {
+          "label": "Chipstone Foundation, American Furniture (2011), Catharina Lebenstein’s 1789 chest, fig. 48 and primary probate references, note 23",
+          "url": "https://www.chipstone.org/article.php/619/American-Furniture-2011/From-Millbach-to-Mahantongo:-Fraktur-and-Furniture-of-the-Pennsylvania-Germans"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "royer_daniel1741": {
+      "name": "Daniel Royer",
+      "years": "1741–1784",
+      "place": "Cocalico Township, Lancaster County, PA",
+      "parents": [
+        "royer_emig1707",
+        "royer_catharine1713"
+      ],
+      "note": "Born 1741, died 3 Oct 1784, reported son of Emig and Catharine. Married Catharine Kemper; family history names son John. This repeats the Emig/Catharine couple on both sides of Matilda’s pedigree.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), index, Daniel–John–Maria Royer line",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=36"
+        },
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), Emig Royer family Bible record, transcribed in 1898",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=86"
+        },
+        {
+          "label": "Compiled Royer family outline; details need original verification",
+          "url": "https://www.geocities.ws/charlescuy/royer.html"
+        },
+        {
+          "label": "Immigrant Ships Transcribers Guild, appended Royer–Lebenstein family account (conflicting details)",
+          "url": "https://www.immigrantships.net/1700/norris320515.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "kemper_catharine": {
+      "name": "Catharine Kemper Royer",
+      "years": "1745–1818",
+      "place": "Middle Creek, Lancaster County, PA",
+      "parents": [
+        "kemper_johann_heinrich_candidate",
+        "kemper_diana_rich_candidate"
+      ],
+      "note": "Born 30 Dec 1745, died 4 Apr 1818 per compiled genealogy; wife of Daniel Royer. Parent names are unverified compiled-tree leads.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Compiled Royer family outline; details need original verification",
+          "url": "https://www.geocities.ws/charlescuy/royer.html"
+        },
+        {
+          "label": "Frantz Families Kith & Kin, names Daniel Royer and Catharine Kemper as parents of Susanna",
+          "url": "https://www.frantzfamilies--kithkin.com/uploads/1/6/7/4/16741866/vol-1.pdf#page=408"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "kemper_johann_heinrich_candidate": {
+      "name": "Johann Heinrich Kemper (candidate)",
+      "years": "1696–1769",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Parent of Catharine Kemper in compiled genealogy, reportedly born 20 Apr 1696 and died 6 Apr 1769; original records not verified.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Compiled Royer family outline; details need original verification",
+          "url": "https://www.geocities.ws/charlescuy/royer.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "kemper_diana_rich_candidate": {
+      "name": "Diana Catharine Rich (candidate)",
+      "years": "18th century",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Reported mother of Catharine Kemper in compiled genealogy; name and identity remain unverified.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Compiled Royer family outline; details need original verification",
+          "url": "https://www.geocities.ws/charlescuy/royer.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "lebenstein_catharina": {
+      "name": "Catharina Loebenstein (Lebenstein) Royer",
+      "years": "1774–1828",
+      "place": "Millbach, Lebanon County, PA",
+      "parents": [
+        "lebenstein_david_jr",
+        "lebenstein_hock"
+      ],
+      "note": "Born 12 Jan 1774 to David Lebenstein Jr and Elisabeth Hock per art historical research citing original tax, probate and cemetery records. Married John Royer in 1789, had seven children; her surviving painted marriage chest bearing name and 1789 date is illustrated in figure 48 of the cited article. Other family account names her mother Catherine Hoke rather than Elisabeth; need probate and church records.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Chipstone Foundation, American Furniture (2011), Catharina Lebenstein’s 1789 chest, fig. 48 and primary probate references, note 23",
+          "url": "https://www.chipstone.org/article.php/619/American-Furniture-2011/From-Millbach-to-Mahantongo:-Fraktur-and-Furniture-of-the-Pennsylvania-Germans"
+        },
+        {
+          "label": "Immigrant Ships Transcribers Guild, appended Royer–Lebenstein family account (conflicting details)",
+          "url": "https://www.immigrantships.net/1700/norris320515.html"
+        },
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), index, Royer family",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=36"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "lebenstein_david_jr": {
+      "name": "David Lebenstein Jr.",
+      "years": "1736–1789",
+      "place": "Millbach, Lebanon County, PA",
+      "parents": [
+        "lebenstein_david_sr_candidate"
+      ],
+      "note": "Birth in 1736; tradition says born aboard the Princess Augusta. Original 1759 tax list distinguished older and younger David; historical study identifies daughter Catharina and wife Elisabeth Hock (married 1762). Dauphin County will book A pp.180–191, written 22 Aug 1789, recorded 17 Nov 1789. A family account alternatively names his father Johann Georg; David Sr is probable and not yet proven.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Chipstone Foundation, American Furniture (2011), Catharina Lebenstein’s 1789 chest, fig. 48 and primary probate references, note 23",
+          "url": "https://www.chipstone.org/article.php/619/American-Furniture-2011/From-Millbach-to-Mahantongo:-Fraktur-and-Furniture-of-the-Pennsylvania-Germans"
+        },
+        {
+          "label": "Immigrant Ships Transcribers Guild, appended Royer–Lebenstein family account (conflicting details)",
+          "url": "https://www.immigrantships.net/1700/norris320515.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "lebenstein_hock": {
+      "name": "Elisabeth (possibly Catharine) Hock Lebenstein",
+      "years": "c.1741–1810?",
+      "place": "Millbach, Lebanon County, Pennsylvania",
+      "parents": [],
+      "note": "Mother of Catharina Lebenstein in art historical research (Elisabeth Hock), married David Jr in 1762. Family account calls her Catherine Hoke and reports dates 29 Mar 1741–4 Apr 1810. 1798 direct tax record names widow Lebenstein in daughter’s household. Exact forename and dates require original records.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Chipstone Foundation, American Furniture (2011), Catharina Lebenstein’s 1789 chest, fig. 48 and primary probate references, note 23",
+          "url": "https://www.chipstone.org/article.php/619/American-Furniture-2011/From-Millbach-to-Mahantongo:-Fraktur-and-Furniture-of-the-Pennsylvania-Germans"
+        },
+        {
+          "label": "Immigrant Ships Transcribers Guild, appended Royer–Lebenstein family account (conflicting details)",
+          "url": "https://www.immigrantships.net/1700/norris320515.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "lebenstein_david_sr_candidate": {
+      "name": "David Löebenstein Sr. (probable)",
+      "years": "c.1696–before 1771",
+      "place": "Europe → Millbach, Pennsylvania",
+      "parents": [],
+      "note": "Historical research identifies a forty-year-old David Löebenstein aboard the Princess Augusta in 1736, then elder David in the 1759 Heidelberg taxation and absent by 1771. Candidate parent of David Jr.; a family account names Johann Georg instead. Do not assume resolved identity. The original oath also includes David Löwenstein; this is a plausible but not yet proven family connection.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Chipstone Foundation, American Furniture (2011), Catharina Lebenstein’s 1789 chest, fig. 48 and primary probate references, note 23",
+          "url": "https://www.chipstone.org/article.php/619/American-Furniture-2011/From-Millbach-to-Mahantongo:-Fraktur-and-Furniture-of-the-Pennsylvania-Germans"
+        },
+        {
+          "label": "Immigrant Ships Transcribers Guild, appended Royer–Lebenstein family account (conflicting details)",
+          "url": "https://www.immigrantships.net/1700/norris320515.html"
+        },
+        {
+          "label": "I.D. Rupp, transcribed 16 September 1736 Princess Augusta immigrant list, Library of Congress",
+          "url": "https://tile.loc.gov/storage-services/public/gdcmassbookdig/collectionofthir00rupp/collectionofthir00rupp.pdf#page=31"
+        },
+        {
+          "label": "Original signatures on Princess Augusta oath, 16 Sep 1736, Strassburger and Hinke facsimile vol. 43 p.157",
+          "url": "https://archive.org/details/pennsylvaniagerm43stra/page/157/mode/1up"
+        },
+        {
+          "label": "Original second oath with Christen Ruchty and Christen Däppen, vol. 43 p.160",
+          "url": "https://archive.org/details/pennsylvaniagerm43stra/page/160/mode/1up"
+        },
+        {
+          "label": "Passenger roster transcription with source pages, Richard Strassburger and William Hinke (1934)",
+          "url": "https://www.wikitree.com/wiki/Space:Princess_Augusta,_Arrived_16_September_1736"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "weigley_adam": {
+      "name": "Adam Weigley",
+      "years": "18th century",
+      "place": "Cocalico Township → Robesonia, Pennsylvania",
+      "parents": [],
+      "note": "Named father of Elizabeth in the local Deppen family history; reportedly operated the Black Horse Tavern near Robesonia. Original records needed.",
+      "sources": [
+        {
+          "label": "Press and Journal, historical Deppen family article naming Joseph’s wife and her parents",
+          "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/0e84fb563a.pdf#page=5"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "walter_eva_h": {
+      "name": "Eva H. Walter Weigley",
+      "years": "18th century",
+      "place": "Cocalico Township, Lancaster County, PA",
+      "parents": [],
+      "note": "Named mother of Elizabeth by local family history; original records pending.",
+      "sources": [
+        {
+          "label": "Press and Journal, historical Deppen family article naming Joseph’s wife and her parents",
+          "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/0e84fb563a.pdf#page=5"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "deppen_veronica_ruchti": {
+      "name": "Veronica Ruchti (probable)",
+      "years": "c.1718–before 1775",
+      "place": "Steffisburg, Bern, Switzerland? → Pennsylvania",
+      "parents": [
+        "ruchti_christian",
+        "kauffman_anna1680"
+      ],
+      "note": "Named as mother of eldest son John by a 2010 local Deppen family account. A separate historical note cites Lancaster County Deed B p.330 identifying Christian Ruchty as father-in-law of Christian Deppen. Wife Anna Kauffmann plausible mother but she is not listed among the three known baptized children; this whole maternal line is provisional. Another printed local account specifically names Anna and Veronica, wives of Hans Zimmerman and Christian Deppen, as sole heirs of Ruchty’s 1739 land. The migration project disputes whether the immigrant is Anna Kauffmann’s husband, making her maternity branch particularly uncertain.",
+      "sources": [
+        {
+          "label": "Press and Journal, 30 June 2010, Deppen family history, eldest son John",
+          "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/80a2c4ce5f.pdf#page=9"
+        },
+        {
+          "label": "Press and Journal local history cites Lancaster Deed Book B p.330 naming Ruchty as father-in-law of Deppen",
+          "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/d4073470ec.pdf#page=5"
+        },
+        {
+          "label": "Yoder Newsletter 29 (1997), Mennonite Ruchty and Deppen immigrants; marriage date internally conflicts with older genealogy",
+          "url": "https://yodernewsletter.org/ynlpdf/YNL29.pdf#page=4"
+        },
+        {
+          "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xvii, Christian Ruchti and Anna Kaufmann",
+          "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=19"
+        },
+        {
+          "label": "Press and Journal, 2010 local history reports 1739 land title, names two Ruchty heiresses",
+          "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/1ffd62d8b7.pdf#page=5"
+        },
+        {
+          "label": "Palatine Migration Project profile, references Steffisburg baptism vol.4 p.63 and disputed marriage vol.15 p.119",
+          "url": "https://www.wikitree.com/wiki/Ruchti-3"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "ruchti_christian": {
+      "name": "Christian Ruchti",
+      "years": "c.1662–after 1736",
+      "place": "Steffisburg, Bern, Switzerland → Pennsylvania",
+      "parents": [
+        "ruchti_christen_candidate",
+        "ruchti_verena_zimmermann_candidate"
+      ],
+      "note": "Mennonite immigrant reported on Princess Augusta in September 1736 with son-in-law Christian Deppen; local history cites original Lancaster Deed B p.330. Older Kauffman compilation reports that Christian Ruchti of Hornberg married Anna Kaufmann on 24 Mar 1698 (not 13 Apr 1703, which applies to her sister and Peter Ruchti), and Swiss court record in 1712 identifies Christian as her brother’s brother-in-law. Original deed and register still needed. Original signatures verify immigrant Christian Ruchty aboard same ship as Christian Däppen; age 74 in actual passenger list, consistent with 30 March 1662 Steffisburg baptism to Christen Ruchti and Verena Zimmermann in cited church book vol.4 page63. A migration-project researcher explicitly disputes the identification of the immigrant as Anna Kauffmann’s husband; the reported 24 March marriage also conflicts with index date 1699 vs printed 1698. Earlier relationships therefore all provisional.",
+      "sources": [
+        {
+          "label": "Press and Journal local history cites Lancaster Deed Book B p.330 naming Ruchty as father-in-law of Deppen",
+          "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/d4073470ec.pdf#page=5"
+        },
+        {
+          "label": "Yoder Newsletter 29 (1997), Mennonite Ruchty and Deppen immigrants; marriage date internally conflicts with older genealogy",
+          "url": "https://yodernewsletter.org/ynlpdf/YNL29.pdf#page=4"
+        },
+        {
+          "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xvii, 1698 marriage and 1712 court reference",
+          "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=19"
+        },
+        {
+          "label": "Original signatures on Princess Augusta oath, 16 Sep 1736, Strassburger and Hinke facsimile vol. 43 p.157",
+          "url": "https://archive.org/details/pennsylvaniagerm43stra/page/157/mode/1up"
+        },
+        {
+          "label": "Original second oath with Christen Ruchty and Christen Däppen, vol. 43 p.160",
+          "url": "https://archive.org/details/pennsylvaniagerm43stra/page/160/mode/1up"
+        },
+        {
+          "label": "Passenger roster transcription with source pages, Richard Strassburger and William Hinke (1934)",
+          "url": "https://www.wikitree.com/wiki/Space:Princess_Augusta,_Arrived_16_September_1736"
+        },
+        {
+          "label": "Palatine Migration Project profile, references Steffisburg baptism vol.4 p.63 and disputed marriage vol.15 p.119",
+          "url": "https://www.wikitree.com/wiki/Ruchti-3"
+        },
+        {
+          "label": "Press and Journal, 2010 local history reports 1739 land title, names two Ruchty heiresses",
+          "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/1ffd62d8b7.pdf#page=5"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "kauffman_anna1680": {
+      "name": "Anna Kaufmann (candidate mother)",
+      "years": "1680–?",
+      "place": "Steffisburg, Bern, Switzerland",
+      "parents": [
+        "kauffman_isaac1653",
+        "megerdt_elsbeth"
+      ],
+      "note": "Born 8 Feb 1680 per church records transcribed in older Kauffman history; married Christian Ruchti 24 Mar 1698. Three baptized children are listed, but Veronica does not appear among them, so the maternity bridge remains unproven. Palatine Migration Project researcher disputes whether her husband was the immigrant Ruchti at all. This is an especially provisional branch, not proof of direct descent.",
+      "sources": [
+        {
+          "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xvii, marriage and children",
+          "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=19"
+        },
+        {
+          "label": "Yoder Newsletter 29 (1997), Mennonite Ruchty and Deppen immigrants; marriage date internally conflicts with older genealogy",
+          "url": "https://yodernewsletter.org/ynlpdf/YNL29.pdf#page=4"
+        },
+        {
+          "label": "Palatine Migration Project profile, references Steffisburg baptism vol.4 p.63 and disputed marriage vol.15 p.119",
+          "url": "https://www.wikitree.com/wiki/Ruchti-3"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "kauffman_isaac1653": {
+      "name": "Isaac Kaufmann",
+      "years": "1653–?",
+      "place": "Steffisburg, Bern, Switzerland",
+      "parents": [
+        "kauffman_michael1620",
+        "brendli_anna"
+      ],
+      "note": "Born 20 Nov 1653 per older archival compilation, married Elsbeth Megerdt 18 Feb 1676. Prominent persecuted Mennonite teacher; Swiss court accounts describe official efforts to arrest him in the 1690s. The compilation cites historical official records and his signature to a 1700 reconciliation letter. Descendant Veronica’s link to Anna remains provisional.",
+      "sources": [
+        {
+          "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xv, baptism, marriage and Swiss court records",
+          "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=17"
+        },
+        {
+          "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xvi, persecution and 1700 letter",
+          "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=18"
+        },
+        {
+          "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xvii, daughter Anna",
+          "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=19"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "megerdt_elsbeth": {
+      "name": "Elsbeth Megerdt Kaufmann",
+      "years": "?–1715",
+      "place": "Steffisburg, Bern, Switzerland",
+      "parents": [],
+      "note": "Married Isaac Kaufmann 18 Feb 1676, died 1715. Older compilation records 1701 court proceedings involving her and the claims by heirs in 1715; original records and her parents not yet verified.",
+      "sources": [
+        {
+          "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xv, marriage",
+          "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=17"
+        },
+        {
+          "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xvi, court records",
+          "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=18"
+        },
+        {
+          "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xvii, inheritance claims",
+          "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=19"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "kauffman_michael1620": {
+      "name": "Michael Kaufmann",
+      "years": "c.1620–?",
+      "place": "Steffisburg, Bern, Switzerland",
+      "parents": [
+        "kauffman_niklaus1593",
+        "blank_elsi"
+      ],
+      "note": "Reported born in 1620, married Anna Brendli on 2 Oct 1646 in the printed Kauffman genealogy, son of Niklaus and Elsi. 1653 court account may implicate him in the Swiss peasants’ rebellion. Exact original baptism and records not yet inspected.",
+      "sources": [
+        {
+          "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xiii, Niklaus family",
+          "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=15"
+        },
+        {
+          "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xv, son Isaac and 1653 record",
+          "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=17"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "brendli_anna": {
+      "name": "Anna Brendli Kaufmann",
+      "years": "17th century",
+      "place": "Steffisburg, Bern, Switzerland",
+      "parents": [],
+      "note": "Reported spouse of Michael Kaufmann married 2 Oct 1646 in printed Kauffman genealogy; original marriage and parents unverified.",
+      "sources": [
+        {
+          "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xv, family of Michael Kaufmann",
+          "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=17"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "kauffman_niklaus1593": {
+      "name": "Niklaus Kaufmann",
+      "years": "1593–?",
+      "place": "Steffisburg, Bern, Switzerland",
+      "parents": [
+        "kauffman_jacob_candidate",
+        "burcki_anni_candidate"
+      ],
+      "note": "Reported born/baptized 10 Dec 1593 and married Elsi Blank 17 Jan 1617 in printed Kauffman genealogy. Father Jacob and probable mother Anni Bürcki, second wife after Christini Raber, from transcribed pedigree. No original scans inspected; relationship through Veronica remains provisional.",
+      "sources": [
+        {
+          "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xiii, Niklaus and family",
+          "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=15"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "blank_elsi": {
+      "name": "Elsi Blank Kaufmann",
+      "years": "16th–17th century",
+      "place": "Steffisburg, Bern, Switzerland",
+      "parents": [],
+      "note": "Marriage to Niklaus Kaufmann 17 Jan 1617 in older archival compilation.",
+      "sources": [
+        {
+          "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xiii, Niklaus marriage",
+          "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=15"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "kauffman_jacob_candidate": {
+      "name": "Jacob Kaufmann (candidate)",
+      "years": "16th century",
+      "place": "Steffisburg, Bern, Switzerland",
+      "parents": [],
+      "note": "Candidate father of Niklaus from printed family genealogy. Original register and earlier relationships need verification.",
+      "sources": [
+        {
+          "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xiii, family genealogy",
+          "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=15"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "burcki_anni_candidate": {
+      "name": "Anni Bürcki (candidate)",
+      "years": "16th century",
+      "place": "Steffisburg, Bern, Switzerland",
+      "parents": [],
+      "note": "Reported second wife of Jacob Kaufmann, married 11 May 1584. Probable mother of Niklaus (born 1593), but this requires original baptism and proof of identity.",
+      "sources": [
+        {
+          "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xiii, family genealogy",
+          "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=15"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "ruchti_christen_candidate": {
+      "name": "Christen Ruchti (candidate)",
+      "years": "17th century",
+      "place": "Steffisburg, Bern, Switzerland",
+      "parents": [],
+      "note": "Named parent of Christian in cited 30 Mar 1662 Steffisburg baptism, volume 4 p.63, via Palatine Migration Project profile. Identity as parent of emigrant is probable but original scan not inspected.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Palatine Migration Project profile, references Steffisburg baptism vol.4 p.63 and disputed marriage vol.15 p.119",
+          "url": "https://www.wikitree.com/wiki/Ruchti-3"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "ruchti_verena_zimmermann_candidate": {
+      "name": "Verena Zimmermann (candidate)",
+      "years": "17th century",
+      "place": "Steffisburg, Bern, Switzerland",
+      "parents": [],
+      "note": "Named parent of Christian in cited 30 Mar 1662 Steffisburg baptism, volume 4 p.63, via Palatine Migration Project profile. Identity as parent of emigrant is probable but original scan not inspected.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Palatine Migration Project profile, references Steffisburg baptism vol.4 p.63 and disputed marriage vol.15 p.119",
+          "url": "https://www.wikitree.com/wiki/Ruchti-3"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "heine_dorothea_candidate": {
+      "name": "Dorothea Heine (probable mother)",
+      "years": "1842–1939?",
+      "place": "Germany → Norwalk, Connecticut",
+      "parents": [],
+      "note": "1900 census Soundex original confirms wife of Albert Heine, born Feb 1842 in Germany, mother or stepmother of Anna (provisional). A matching cemetery memorial with death 1939 is a candidate; maiden name, immigration and maternity under investigation.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Original 1900 Connecticut census Soundex card, Albert and Dorothea Heine, ED90 sheet22 line40",
+          "url": "https://archive.org/details/soundex1900ct046/page/n1248/mode/1up"
         }
       ],
       "branch": "Clark"
@@ -10705,7 +11902,7 @@
     },
     {
       "title": "Crawford: sister located; possible Irish-born father",
-      "note": "Eliza Keath’s 1881 obituary identifies a sister Mrs. Todd. Margaret Crawford Todd’s 1905 obituary reports birth near Mount Hope in Rapho Township around July 1820. A genealogical society article identifies Thomas Crawford (1772–1860), born in Ireland, living near Mount Hope Furnace and working as an auctioneer; his land patent is independently documented. He is a plausible candidate to investigate, not yet a parent or established ancestor. Seek 1860 estate, deeds, and censuses for daughters Eliza and Margaret. The county intestate index lists Thomas Crawford in 1860, Bond Book S volume 1 page 113. The Pennsylvania Supreme Court decision Lineweaver v. Crawford (1856) documents Thomas cultivating the Rapho property since the early nineteenth century, and affirms the favorable trial verdict. This confirms his presence near the sisters’ reported birthplace, not kinship.",
+      "note": "Eliza Keath’s 1881 obituary identifies a sister Mrs. Todd. Margaret Crawford Todd’s 1905 obituary reports birth near Mount Hope in Rapho Township around July 1820. A genealogical society article identifies Thomas Crawford (1772–1860), born in Ireland, living near Mount Hope Furnace and working as an auctioneer; his land patent is independently documented. He is a plausible candidate to investigate, not yet a parent or established ancestor. Seek 1860 estate, deeds, and censuses for daughters Eliza and Margaret. The county intestate index lists Thomas Crawford in 1860, Bond Book S volume 1 page 113. The Pennsylvania Supreme Court decision Lineweaver v. Crawford (1856) documents Thomas cultivating the Rapho property since the early nineteenth century, and affirms the favorable trial verdict. This confirms his presence near the sisters’ reported birthplace, not kinship. Original Lancaster County Deed Book A9 p.593, 20 March 1861, identifies death in February 1860 intestate with no widow, nine children and eight grandchildren through deceased daughters. Administrator John Crawford sold land under Orphans’ Court order 27 Aug 1860, sale 22 Sep, confirmed 15 Oct 1860. Petition and confirmation may list heirs; no proof yet of Eliza or Margaret. Another Thomas Crawford petition #75 dated 27 Aug 1802 is a naturalization lead, identity unverified.",
       "sources": [
         {
           "label": "Lititz Record, 22 April 1881, Mrs. Peter Keath obituary",
@@ -10730,6 +11927,14 @@
         {
           "label": "Pennsylvania Supreme Court, Lineweaver v. Crawford (1856), 26 Pa. 417",
           "url": "https://openjurist.org/26/pa"
+        },
+        {
+          "label": "Lancaster County deed search: Deed Book A9, p.593, 20 Mar 1861",
+          "url": "https://searchiqs.com/palan/"
+        },
+        {
+          "label": "Lancaster naturalization index, 1802 petition no.75",
+          "url": "https://co.lancaster.pa.us/DocumentCenter/View/12326/Naturalization-Petition-Index-1800-1991#page=48"
         }
       ]
     },
@@ -10939,7 +12144,7 @@
     },
     {
       "title": "Fry–Leisey: family of John Z Fry confirmed",
-      "note": "Original 1940 and 1950 census schedules identify John Z. as son of plumber Harvey and Sarah Zinn, with an independent sibling obituary. A contemporary 1916 family genealogy identifies Harvey’s parents and maternal grandparents. Compiled pedigrees lead to Joseph Leisey, immigrant with disputed birth origin and father identity, now provisional. Verify Leisey Bible records, primary 1784 marriage, and Sarah Zinn / Iris Rice parentage.",
+      "note": "Original 1940 and 1950 census schedules identify John Z. as son of plumber Harvey and Sarah Zinn, with an independent sibling obituary. A 1928 family genealogy drawing on 1914–15 family records identifies Harvey’s parents and maternal grandparents. Compiled pedigrees lead to Joseph Leisey, immigrant with disputed birth origin and father identity, now provisional. Verify Leisey Bible records, primary 1784 marriage, and Sarah Zinn / Iris Rice parentage.",
       "sources": [
         {
           "label": "Original 1940 census, Ephrata Twp ED36-49 sheet 10A lines 6–12, Harvey Fry family",
@@ -10994,6 +12199,56 @@
         {
           "label": "Connecticut State Library death index, 1897–2001",
           "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Deaths-1897-200/psf6-3vsu"
+        }
+      ]
+    },
+    {
+      "title": "Royer–Deppen: two descents from Emig Royer and new Palatine/Suisse records",
+      "note": "Printed Royer genealogy and 1909 Berks family history identify two independent descents from Emig and Catharine through Philip and Daniel. Their descendants reportedly married as third cousins. German Palatine archive documents Sebastian Reyer’s 1707 marriage and names both spouses’ parents. Emig’s mother remains uncertain due to conflicting older family traditions; seek his original German baptism. For Swiss Deppen, verify the reported 1705 Thurnen baptism and family’s exact Swiss origin. David Lebenstein’s 1789 will (Dauphin A pp.180–191) and John Royer’s 1838 will (Lebanon B pp.523–527) are priority original records. Catharina Lebenstein’s surviving 1789 marriage chest is illustrated by Chipstone Foundation. The Ruchti–Kaufmann candidate path may reach sixteenth-century Steffisburg; older Swiss-record compilation explicitly distinguishes Anna’s 1698 marriage to Christian from sister Barbara’s 1703 marriage to Peter. Verify Veronica bridge first, and the 1705 Deppen baptism in K Mühlethurnen 6 (Bern archives presently returns error); FamilySearch index DGS004758320 image 346 gives Christen Däpen and Anna Bölen.",
+      "sources": [
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), p. 51, Philip, Catharine and Matilda",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=121"
+        },
+        {
+          "label": "Morton Montgomery, Historical and Biographical Annals of Berks County (1909), p. 802, Deppen family",
+          "url": "https://www.pagenweb.org/~berks/oldberkssite/books/montgomery/d04.html"
+        },
+        {
+          "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), p. 11, translation of Sebastian and Agnes’s 1758 will",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=77"
+        },
+        {
+          "label": "Institute for Palatine History, archival migration index: Sebastian Reyer",
+          "url": "https://migration.pfalzgeschichte.de/person/144046"
+        },
+        {
+          "label": "Institute for Palatine History, archival migration index: Agnes Flockert",
+          "url": "https://migration.pfalzgeschichte.de/person/144049"
+        },
+        {
+          "label": "Swiss church book index, 20 December 1705, Christian and Christen Däpen",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JX-C3RZ"
+        },
+        {
+          "label": "Chipstone Foundation, American Furniture (2011), Catharina Lebenstein’s 1789 chest, fig. 48 and primary probate references, note 23",
+          "url": "https://www.chipstone.org/article.php/619/American-Furniture-2011/From-Millbach-to-Mahantongo:-Fraktur-and-Furniture-of-the-Pennsylvania-Germans"
+        },
+        {
+          "label": "Press and Journal, 30 June 2010, Deppen family history, eldest son John",
+          "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/80a2c4ce5f.pdf#page=9"
+        },
+        {
+          "label": "Press and Journal local history cites Lancaster Deed Book B p.330 naming Ruchty as father-in-law of Deppen",
+          "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/d4073470ec.pdf#page=5"
+        },
+        {
+          "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xvii, Anna Kaufmann and Christian Ruchti",
+          "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=19"
+        },
+        {
+          "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xv, Isaac Kaufmann",
+          "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=17"
         }
       ]
     }

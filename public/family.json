@@ -960,7 +960,7 @@
         "josephsr",
         "jane"
       ],
-      "note": "Born March 16, 1738; died June 9, 1817. Historical research documents him as a potter in Lebanon’s colonial tax records and his 1782 move to Lititz. Married Margaret Stoehr in 1766. His memorial names his parents Joseph and Jane Hatfield; original records for that link remain unexamined. His June 1, 1738 baptism in Christ Church, Philadelphia identifies parents Joseph and Jane. The 1905 Moravian burial history identifies his mother as Jane Hatfield. 1807 York baptism lists grandfather Joseph Sturgis; 1793 Lititz funeral of George Sturgis names Joseph and Margaretha Sturgis Stöhr. His 1782 stone home still stands at 59 East Main Street, Lititz, now a private residence; the pottery shop stood across the street at 54. The baptism register also lists Cornelius with parents Joseph and Jane, corroborating his brother named in Beck’s 1905 Moravian grave register.",
+      "note": "Born March 16, 1738; died June 9, 1817. Historical research documents him as a potter in Lebanon’s colonial tax records and his 1782 move to Lititz. Married Margaret Stoehr in 1766. His memorial names his parents Joseph and Jane Hatfield; original records for that link remain unexamined. His June 1, 1738 baptism in Christ Church, Philadelphia identifies parents Joseph and Jane. The 1905 Moravian burial history identifies his mother as Jane Hatfield. 1807 York baptism lists grandfather Joseph Sturgis; 1793 Lititz funeral of George Sturgis names Joseph and Margaretha Sturgis Stöhr. His 1782 stone home still stands at 59 East Main Street, Lititz, now a private residence; the pottery shop stood across the street at 54. The baptism register also lists Cornelius with parents Joseph and Jane, corroborating his brother named in Beck’s 1905 Moravian grave register. An academic dissertation specifically identifies Joseph’s own Lebenslauf (Moravian life narrative) at Lititz Moravian Archives and Museum; not inspected and a promising target for his father’s origins.",
       "status": "supported",
       "sources": [
         {
@@ -986,6 +986,10 @@
         {
           "label": "Lititz historical walking tour: Joseph Sturgis’s 1782 house and pottery shop",
           "url": "https://lititzaudiotour.com/werner-sturgis/"
+        },
+        {
+          "label": "University of Delaware dissertation n193 identifies Joseph Sturgis Lebenslauf at Lititz Moravian Archives",
+          "url": "https://udspace.udel.edu/server/api/core/bitstreams/6400bf80-7147-470f-bf43-d52b2fde35b6/content#page=90"
         }
       ],
       "branch": "Eckert"
@@ -3190,7 +3194,7 @@
         "anthony",
         "anneevans"
       ],
-      "note": "Possible grandfather of Joseph born 1738. Compiled genealogies identify Cornelius and Elizabeth Millard as parents of Joseph Sr.; this specific link awaits original will evidence. Anthony's 1702 will names Cornelius. The heir index to Will Book B p.348 confirms Elizabeth Sturgis and Cornelius’s children as heirs, but does not identify each child by name. The catalog of an original 25 November 1703 mortgage to Henry Flower documents Cornelius Sturges at Farmers Town. It does not identify his children. The 1729 baptism of Cornelius, son of Joseph and Jane, provides suggestive naming evidence, not proof of the proposed relationship. Original Philadelphia Monthly Meeting Friends section lists burial 2nd month 15 of 1704 (April15 rather than February). Supports identity, not descent to Joseph Sr.",
+      "note": "Possible grandfather of Joseph born 1738. Compiled genealogies identify Cornelius and Elizabeth Millard as parents of Joseph Sr.; this specific link awaits original will evidence. Anthony's 1702 will names Cornelius. The heir index to Will Book B p.348 confirms Elizabeth Sturgis and Cornelius’s children as heirs, but does not identify each child by name. The catalog of an original 25 November 1703 mortgage to Henry Flower documents Cornelius Sturges at Farmers Town. It does not identify his children. The 1729 baptism of Cornelius, son of Joseph and Jane, provides suggestive naming evidence, not proof of the proposed relationship. Original Philadelphia Monthly Meeting Friends section lists burial 2nd month 15 of 1704 (April15 rather than February). Supports identity, not descent to Joseph Sr. Independent deed-derived research in Pennsylvania Genealogical Magazine vol23 p128 n152 describes Cornelius selling 100 acres to William Bubb on 7 Jun1698, and joining his father Anthony earlier that year in a conveyance of Third and High lot to Thomas Simon. This independently corroborates Anthony and Cornelius as father and son; the later Cornelius-to-Joseph Sr edge remains unproven.",
       "status": "provisional",
       "sources": [
         {
@@ -3216,6 +3220,14 @@
         {
           "label": "Original Philadelphia Friends burial book, p287 Friends section",
           "url": "https://www.philageohistory.org/rdic-images/iiif.cfm/FHL.PMM_BBur16771827.171/full/1000,/0/default.jpg"
+        },
+        {
+          "label": "Pennsylvania Genealogical Magazine vol23 p128 n152, 1698 deeds from Philadelphia Exemplification book7 p249",
+          "url": "https://genpa.org/wp-content/uploads/publications/pennsylvania-genealogical-magazine/PGM-Volume-23-Number-2.pdf#page=105"
+        },
+        {
+          "label": "Official Philadelphia probate microfilm finding aid, A–B wills 1683–1706 roll2815, p18",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Philadelphia.pdf#page=18"
         }
       ],
       "branch": "Eckert"
@@ -3254,7 +3266,7 @@
         "anthonysr",
         "sarahvinnell"
       ],
-      "note": "Welcome Society passenger list records Antony Sturgis aboard the Bristol Factor in October 1683. His 1702 will identifies son Cornelius. The surviving uncertain link is Cornelius to Joseph Sr., not the existence of Anthony. Contemporary 1690 business descriptions identify him as one of Philadelphia's first hatmakers. He acquired a large lot at the northwest corner of Third and High Streets; in 1702 his will described him as a feltmaker. A published transcription of the Bristol port book documents Anthony Strugs loading twelve felt hats, shoes, cheese, butter and other goods aboard the Bristol Factor on 26 July 1683, master Roger Drew. This independently supports his occupation and voyage; the exact arrival date is not recorded. Original Philadelphia Monthly Meeting register records burial of Anthony Sturges among non-Friends, sixth month 21 in 1702 = August 21 under contemporary Quaker calendar. Burial by Friends does not establish membership. His will dated 16 Jun 1702 was proved 22 Aug 1702, the day after his recorded burial. A Gloucester deed abstract identifies him as a Philadelphia hatter selling 200 acres at Cooper Creek to Henry Johnson on 1 Mar 1699/1700, purchased from Robert Turner in December 1699. The published Philadelphia Quaker marriage witness transcription records Anthony and Ann Sturges in 1687. A 1993 family-history society query suggests a Frenchay Monthly Meeting connection near Winterbourne, Gloucestershire, but this is not a primary source and its reported departure port conflicts with the Bristol customs record. No evidence establishes the Rusper family as his parents. The local museum’s published St Michael Winterbourne parish transcription contains Anthony, son of Christopher Sturge, baptized 21 Apr1633. Sarah wife of Christopher was buried 11 Oct1634 (not established as Anthony’s mother). The later transcript lists Joseph son of [given name omitted] Sturges and Ann baptized 3 May1667, but no explicit Anthony–Ann marriage or 1644 Anthony baptism. The 1633 Anthony is an alternative candidate to the Rusper hypothesis; estimated 1644 birth is not exact proof, and no link to the Pennsylvania immigrant has been established.",
+      "note": "Welcome Society passenger list records Antony Sturgis aboard the Bristol Factor in October 1683. His 1702 will identifies son Cornelius. The surviving uncertain link is Cornelius to Joseph Sr., not the existence of Anthony. Contemporary 1690 business descriptions identify him as one of Philadelphia's first hatmakers. He acquired a large lot at the northwest corner of Third and High Streets; in 1702 his will described him as a feltmaker. A published transcription of the Bristol port book documents Anthony Strugs loading twelve felt hats, shoes, cheese, butter and other goods aboard the Bristol Factor on 26 July 1683, master Roger Drew. This independently supports his occupation and voyage; the exact arrival date is not recorded. Original Philadelphia Monthly Meeting register records burial of Anthony Sturges among non-Friends, sixth month 21 in 1702 = August 21 under contemporary Quaker calendar. Burial by Friends does not establish membership. His will dated 16 Jun 1702 was proved 22 Aug 1702, the day after his recorded burial. A Gloucester deed abstract identifies him as a Philadelphia hatter selling 200 acres at Cooper Creek to Henry Johnson on 1 Mar 1699/1700, purchased from Robert Turner in December 1699. The published Philadelphia Quaker marriage witness transcription records Anthony and Ann Sturges in 1687. A 1993 family-history society query suggests a Frenchay Monthly Meeting connection near Winterbourne, Gloucestershire, but this is not a primary source and its reported departure port conflicts with the Bristol customs record. No evidence establishes the Rusper family as his parents. The local museum’s published St Michael Winterbourne parish transcription contains Anthony, son of Christopher Sturge, baptized 21 Apr1633. Sarah wife of Christopher was buried 11 Oct1634 (not established as Anthony’s mother). The later transcript lists Joseph son of [given name omitted] Sturges and Ann baptized 3 May1667, but no explicit Anthony–Ann marriage or 1644 Anthony baptism. The 1633 Anthony is an alternative candidate to the Rusper hypothesis; estimated 1644 birth is not exact proof, and no link to the Pennsylvania immigrant has been established. Independent deed-derived research in Pennsylvania Genealogical Magazine vol23 p128 n152 describes Cornelius selling 100 acres to William Bubb on 7 Jun1698, and joining his father Anthony earlier that year in a conveyance of Third and High lot to Thomas Simon. This independently corroborates Anthony and Cornelius as father and son; the later Cornelius-to-Joseph Sr edge remains unproven.",
       "status": "provisional",
       "sources": [
         {
@@ -3304,6 +3316,10 @@
         {
           "label": "Frenchay Village Museum transcription, Winterbourne 1644–1699",
           "url": "https://www.frenchaymuseumarchives.co.uk/Archives/Parish_Records/Winterbourne/Winterbourne_1644-1699_BapMarBur.rtf"
+        },
+        {
+          "label": "Pennsylvania Genealogical Magazine vol23 p128 n152, 1698 deeds from Philadelphia Exemplification book7 p249",
+          "url": "https://genpa.org/wp-content/uploads/publications/pennsylvania-genealogical-magazine/PGM-Volume-23-Number-2.pdf#page=105"
         }
       ],
       "branch": "Eckert"
@@ -8367,7 +8383,7 @@
       "years": "1835–1871",
       "place": "Ireland → Mahanoy City, Pennsylvania",
       "parents": [],
-      "note": "Linked as James J. Walsh’s father in the family memorial. The 1881 county history identifies Irish-born Michael Walsh, born 1835, farmer in Ireland, husband of Margaret Comber, married July 1854 and emigrated to Schuylkill County around 1870, working at Ellengowan colliery. The official 1871 mine report gives death 5 Aug 1871 with wife and seven children surviving; the county history prints 1872, apparently an error. The 1880 original Shenandoah census names widow Margaret Welsh and son James age14, corroborating the memorial and 1891 household, and his siblings Thomas, Bridget and Mary Ann. All are Irish-born and report both parents Irish-born. Together these strongly support Michael as the likely father, though he is not named in this census and a direct Irish birth, immigration, or guardianship record is still needed. Potential original target: Schuylkill Orphans’ Court minute books 1857–1922 for guardian appointments after Aug 1871; do not infer further parentage.",
+      "note": "Linked as James J. Walsh’s father in the family memorial. The 1881 county history identifies Irish-born Michael Walsh, born 1835, farmer in Ireland, husband of Margaret Comber, married July 1854 and emigrated to Schuylkill County around 1870, working at Ellengowan colliery. The official 1871 mine report gives death 5 Aug 1871 with wife and seven children surviving; the county history prints 1872, apparently an error. The 1880 original Shenandoah census names widow Margaret Welsh and son James age14, corroborating the memorial and 1891 household, and his siblings Thomas, Bridget and Mary Ann. All are Irish-born and report both parents Irish-born. Together these strongly support Michael as the likely father, though he is not named in this census and a direct Irish birth, immigration, or guardianship record is still needed. Potential original target: Schuylkill Orphans’ Court minute books 1857–1922 for guardian appointments after Aug 1871; do not infer further parentage. Original printed 1881 history pages R59–R60 visually verified: marriage July 1854, immigration 1870, and printed 1872 accident year. The contemporary mine report takes priority for 1871 death.",
       "status": "supported",
       "sources": [
         {
@@ -8401,6 +8417,14 @@
         {
           "label": "Original 1880 Pennsylvania Soundex card, Margaret Welsh and children",
           "url": "https://archive.org/details/soundex1880pa161/page/n1378/mode/1up"
+        },
+        {
+          "label": "Original 1881 Schuylkill County history, printed R59, marriage July1854",
+          "url": "https://archive.org/details/historyofschuylk00newy/page/n540/mode/1up"
+        },
+        {
+          "label": "Original 1881 Schuylkill County history, printed R60, Margaret Comber, immigration and death",
+          "url": "https://archive.org/details/historyofschuylk00newy/page/n541/mode/1up"
         }
       ],
       "branch": "Walsh"
@@ -8410,7 +8434,7 @@
       "years": "c.1837–1840–1922",
       "place": "Ireland (possible)",
       "parents": [],
-      "note": "The original 1880 federal census, Shenandoah Ward 1 ED199 p27 stamped486 lines14–18, explicitly records Irish-born widow Margaret Welsh, age43, boarding house keeper, and son James Welsh, age14, slate picker, with siblings Thomas20, Bridget18 and Mary Ann11, all born in Ireland and reporting both parents Irish-born. This corroborates James J. Walsh’s age, origin and later directory household. Margaret’s birth estimate is about 1837 in 1880, conflicting with May 1840 in 1900 and memorial. The 1881 county history identifies Michael Walsh’s spouse as Margaret Comber, married July 1854 in Ireland, and notes the family moved to Shenandoah; memorial gives marriage 1860. Exact marriage date, Irish parish and her own parents remain unproved. Original state death index gives Margaret Walsh died 26 April 1922 in Mahanoy City, certificate42466. The 1891 Shenandoah directory lists Margaret with Thomas, James and Mary. Her relationship to James is now strongly supported, not merely a memorial inference.",
+      "note": "The original 1880 federal census, Shenandoah Ward 1 ED199 p27 stamped486 lines14–18, explicitly records Irish-born widow Margaret Welsh, age43, boarding house keeper, and son James Welsh, age14, slate picker, with siblings Thomas20, Bridget18 and Mary Ann11, all born in Ireland and reporting both parents Irish-born. This corroborates James J. Walsh’s age, origin and later directory household. Margaret’s birth estimate is about 1837 in 1880, conflicting with May 1840 in 1900 and memorial. The 1881 county history identifies Michael Walsh’s spouse as Margaret Comber, married July 1854 in Ireland, and notes the family moved to Shenandoah; memorial gives marriage 1860. Exact marriage date, Irish parish and her own parents remain unproved. Original state death index gives Margaret Walsh died 26 April 1922 in Mahanoy City, certificate42466. The 1891 Shenandoah directory lists Margaret with Thomas, James and Mary. Her relationship to James is now strongly supported, not merely a memorial inference. Original printed 1881 history ppR59–R60 was visually verified; it explicitly prints July 1854 and Margaret Comber. The 1880 age43 implies birth c1837, so the reported 1854 marriage is chronologically plausible, although an original marriage record is still needed.",
       "status": "supported",
       "sources": [
         {
@@ -8444,6 +8468,14 @@
         {
           "label": "Original 1880 Pennsylvania Soundex card, Margaret Welsh and children",
           "url": "https://archive.org/details/soundex1880pa161/page/n1378/mode/1up"
+        },
+        {
+          "label": "Original 1881 Schuylkill County history, printed R59, marriage July1854",
+          "url": "https://archive.org/details/historyofschuylk00newy/page/n540/mode/1up"
+        },
+        {
+          "label": "Original 1881 Schuylkill County history, printed R60, Margaret Comber, immigration and death",
+          "url": "https://archive.org/details/historyofschuylk00newy/page/n541/mode/1up"
         }
       ],
       "branch": "Walsh"
@@ -18454,6 +18486,36 @@
         {
           "label": "Original Lititz Record, 24 Nov 1893, p3, He Was Very Old",
           "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_5085"
+        }
+      ]
+    },
+    {
+      "title": "Possible 1869 SS Minnesota Walsh family voyage (not verified)",
+      "note": "The NARA Castle Garden database and independent passenger-list transcription identify a contiguous group on the SS Minnesota, arrived New York 23 Nov 1869 from Liverpool and Queenstown: Mgt Welsh 35 matron, Cath11, Sarah9, Ths8, Bridt6, James4, infant Mary, and Cath Welsh50 matron. Thomas, Bridget, James and Mary closely match Margaret’s four children on the 1880 Shenandoah census; the 1881 county history reports immigration in 1870 and the mine inspector reports seven surviving children in 1871. But nationality is listed as Great Britain, unlike Irish-labeled passengers later in the manifest, and Michael is absent. Could be a distinct Welsh family or Irish residents embarking Liverpool. Original reel is available but specific image was not inspected; Catherine and Sarah have not been matched to the Pennsylvania family. No new nodes or confirmed migration claim.",
+      "sources": [
+        {
+          "label": "Independent passenger list transcription, SS Minnesota, 23 Nov 1869, rows115–122",
+          "url": "https://www.immigrantships.net/v27/1800v27/minnesota18691123.html"
+        },
+        {
+          "label": "National Archives Castle Garden passenger database, manifest ID31392",
+          "url": "https://catalog.archives.gov/id/229630478"
+        },
+        {
+          "label": "Original NARA microfilm M237 roll321, manifest list1317 (specific image not located)",
+          "url": "https://archive.org/details/passengerlistsof0321unit"
+        },
+        {
+          "label": "Original 1881 Schuylkill County history, printed R59, marriage July1854",
+          "url": "https://archive.org/details/historyofschuylk00newy/page/n540/mode/1up"
+        },
+        {
+          "label": "Original 1881 Schuylkill County history, printed R60, Margaret Comber, immigration and death",
+          "url": "https://archive.org/details/historyofschuylk00newy/page/n541/mode/1up"
+        },
+        {
+          "label": "Original 1880 Shenandoah census Margaret and children",
+          "url": "https://archive.org/details/populationsc18801192unit/page/n231/mode/1up"
         }
       ]
     }

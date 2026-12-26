@@ -8474,7 +8474,7 @@
         "walterhall",
         "annaheine"
       ],
-      "note": "Named as Doris’s father in her obituary; official Connecticut index records marriage to Clara McKeever on 10 August 1923 in Norwalk. Birthplace not yet documented. The 1950 original census records John Hall age 47, born Connecticut, owner of a paint business, with wife Clara, daughter Doris, son-in-law Edward Green and brother Frederick (age 50). Frederick reports father England and mother Germany; these likely also apply to John. State birth and death indices match John born 9 October 1902, died 21 April 1983 Norwalk. A local veteran history identifies a matching John (1902–1983) as brother of Walter Kenneth Hall, son of Walter Hall and Anna. The Frederick/Ray discrepancy should be resolved before considering the parents proven.",
+      "note": "Named as Doris’s father in her obituary; official Connecticut index records marriage to Clara McKeever on 10 August 1923 in Norwalk. Birthplace not yet documented. The 1950 original census records John Hall age 47, born Connecticut, owner of a paint business, with wife Clara, daughter Doris, son-in-law Edward Green and brother Frederick (age 50). Frederick reports father England and mother Germany; these likely also apply to John. State birth and death indices match John born 9 October 1902, died 21 April 1983 Norwalk. A local veteran history identifies a matching John (1902–1983) as brother of Walter Kenneth Hall, son of Walter Hall and Anna. The Frederick/Ray discrepancy should be resolved before considering the parents proven. The 1912 Alice Hall marriage notice and 1906 Walter Hall obituary corroborate the candidate Hall family and the Heine connection, but Walter’s original obituary lists four daughters and one son, unlike the later veteran history; John’s exact parent linkage remains provisional.",
       "status": "supported",
       "sources": [
         {
@@ -8504,6 +8504,14 @@
         {
           "label": "Honor Norwalk CT Veterans, Walter Kenneth Hall (1896–1918)",
           "url": "https://norwalkctheroes.org/2020/07/24/private-walter-kenneth-hall-u-s-army/"
+        },
+        {
+          "label": "Evening Sentinel, 5 Mar 1912, Alice Hall wedding attended by Kenneth Hall",
+          "url": "https://norwalkocr.com/page/15505%2FEvening_sentinel_1912-03-05_Page_1__15356.txt?s=19239&e=20703&t=Alice%2BHall"
+        },
+        {
+          "label": "Norwalk Hour, 23 July 1906, front-page obituary of Walter Hall",
+          "url": "https://books.google.com/books?id=s_koAAAAIBAJ&pg=PA1"
         }
       ],
       "branch": "Clark"
@@ -8595,7 +8603,7 @@
         "fry_harvey_leisey",
         "fry_sarah_zinn"
       ],
-      "note": "Named in obituaries of sons Thomas and John H.; Harford County, Maryland marriage index records his marriage to Iris H. Rice on 28 February 1942. Do not conflate with another John Zartman Fry (1926–2003) who had other spouses. Original 1950 census names John, 27, and wife Iris, 25, with children John Harvey, Thomas, Ellen, Martha and Timothy. His occupation is plumber. The 1940 original names John age 17, plumbing apprentice, son of Harvey L. and Sarah Fry. In 1950 Harvey and Sarah appear three households away; he owned a plumbing company. Sister Eleanor’s obituary and a genealogy citing their 1930 census corroborate the identity. Birth about 1922–23; 1996 death date from matching secondary index remains provisional.",
+      "note": "Named in obituaries of sons Thomas and John H.; Harford County, Maryland marriage index records his marriage to Iris H. Rice on 28 February 1942. Do not conflate with another John Zartman Fry (1926–2003) who had other spouses. Original 1950 census names John, 27, and wife Iris, 25, with children John Harvey, Thomas, Ellen, Martha and Timothy. His occupation is plumber. The 1940 original names John age 17, plumbing apprentice, son of Harvey L. and Sarah Fry. In 1950 Harvey and Sarah appear three households away; he owned a plumbing company. Sister Eleanor’s obituary and a genealogy citing their 1930 census corroborate the identity. Birth about 1922–23; 1996 death date from matching secondary index remains provisional. His father’s 1960 obituary directly names John Z. Fry among the children, resolving this parentage.",
       "status": "supported",
       "sources": [
         {
@@ -8629,6 +8637,10 @@
         {
           "label": "Leisey family genealogy, John Z Fry with parents Harvey and Sarah, 1930 census citation",
           "url": "https://www.leisey.family/html/d0000/g0000008.html"
+        },
+        {
+          "label": "Gospel Herald, July 1960, Harvey L. Fry obituary",
+          "url": "https://mcusa-archives.org/MennObits/60/jul1960.html"
         }
       ],
       "branch": "Fry"
@@ -9545,13 +9557,13 @@
     },
     "fry_harvey_leisey": {
       "name": "Harvey Leisey Fry",
-      "years": "1895–?",
+      "years": "1895–1960",
       "place": "East Cocalico, Lancaster County, Pennsylvania",
       "parents": [
         "fry_john_f_fry",
         "fry_ellen_leisey"
       ],
-      "note": "Plumbing contractor and father of John Z. in the 1940 census. 1950 same page shows owner of plumbing company. His daughter Eleanor’s obituary corroborates name and wife Sarah Zinn. 1916 Royer genealogy gives birth November 23, 1895 and parents John F. Fry and Ellen R. Leisey; the Leisey family database also names them with 1900 and 1910 census citations. 1940 age 40 conflicts with earlier sources and 1950 age about 54.",
+      "note": "Plumbing contractor and father of John Z. in the 1940 census. 1950 same page shows owner of plumbing company. His daughter Eleanor’s obituary corroborates name and wife Sarah Zinn. 1916 Royer genealogy gives birth November 23, 1895 and parents John F. Fry and Ellen R. Leisey; the Leisey family database also names them with 1900 and 1910 census citations. 1940 age 40 conflicts with earlier sources and 1950 age about 54. His 1960 obituary independently confirms birth 23 November 1895 in East Cocalico Township, parents John and Ellen (Leisy) Fry, wife Sara Zinn and son John Z. Fry. He died 21 May 1960 in Ephrata. The original marriage license index records Sara Zinn marrying Harvey L. Fry in 1917 (license 5524), superseding the family database’s approximate 1916 marriage.",
       "status": "supported",
       "sources": [
         {
@@ -9573,16 +9585,24 @@
         {
           "label": "Leisey family genealogy, Harvey L. Fry profile and census citations",
           "url": "https://www.leisey.family/html/d0000/g0000039.html"
+        },
+        {
+          "label": "Lancaster County original 1917 marriage license index, Sara Zinn and Harvey L. Fry, no. 5524",
+          "url": "https://co.lancaster.pa.us/DocumentCenter/View/12008/Y-Z-Bride?bidId=#page=71"
+        },
+        {
+          "label": "Gospel Herald, July 1960, Harvey L. Fry obituary",
+          "url": "https://mcusa-archives.org/MennObits/60/jul1960.html"
         }
       ],
       "branch": "Fry"
     },
     "fry_sarah_zinn": {
-      "name": "Sarah Zinn Fry",
+      "name": "Sara (Sarah) Zinn Fry",
       "years": "c.1895–?",
       "place": "Pennsylvania",
       "parents": [],
-      "note": "Wife of Harvey and mother of John documented in 1940 and 1950 censuses and Eleanor’s obituary. Birth around 1895–1896; parents unknown.",
+      "note": "Wife of Harvey and mother of John documented in 1940 and 1950 censuses and Eleanor’s obituary. Birth around 1895–1896; parents unknown. Her 1917 Lancaster County marriage license index lists her given name Sara and spouse Harvey L. Fry, license 5524; Harvey’s 1960 obituary confirms she survived him and names their son John Z.",
       "status": "supported",
       "sources": [
         {
@@ -9600,6 +9620,14 @@
         {
           "label": "Leisey family genealogy, Harvey L. Fry profile and census citations",
           "url": "https://www.leisey.family/html/d0000/g0000039.html"
+        },
+        {
+          "label": "Lancaster County original 1917 marriage license index, Sara Zinn and Harvey L. Fry, no. 5524",
+          "url": "https://co.lancaster.pa.us/DocumentCenter/View/12008/Y-Z-Bride?bidId=#page=71"
+        },
+        {
+          "label": "Gospel Herald, July 1960, Harvey L. Fry obituary",
+          "url": "https://mcusa-archives.org/MennObits/60/jul1960.html"
         }
       ],
       "branch": "Fry"
@@ -9609,7 +9637,7 @@
       "years": "1870–?",
       "place": "Lancaster County, Pennsylvania",
       "parents": [],
-      "note": "1916 Royer family book gives birth 7 June 1870, marriage 6 Nov 1894 to Ellen R. Leisey, and names son Harvey. Leisey family database identifies him in 1900 (miller) and 1920 (farmer) censuses.",
+      "note": "1916 Royer family book gives birth 7 June 1870, marriage 6 Nov 1894 to Ellen R. Leisey, and names son Harvey. Leisey family database identifies him in 1900 (miller) and 1920 (farmer) censuses. Harvey’s 1960 obituary explicitly names parents John and Ellen (Leisy) Fry.",
       "status": "supported",
       "sources": [
         {
@@ -9623,6 +9651,10 @@
         {
           "label": "Leisey family genealogy, Harvey L. Fry profile and census citations",
           "url": "https://www.leisey.family/html/d0000/g0000039.html"
+        },
+        {
+          "label": "Gospel Herald, July 1960, Harvey L. Fry obituary",
+          "url": "https://mcusa-archives.org/MennObits/60/jul1960.html"
         }
       ],
       "branch": "Fry"
@@ -9912,9 +9944,9 @@
     "walterhall": {
       "name": "Walter Hall (probable)",
       "years": "1862–1906",
-      "place": "England? → Norwalk, Connecticut",
+      "place": "England → Norwalk, Connecticut",
       "parents": [],
-      "note": "Local veteran history names Walter Hall as father of Walter Kenneth Hall and his brother John (1902–1983). State death index records death 22 July 1906 Norwalk. A June 1906 Evening Sentinel notice names Sergeant Walter Hall of Elm Grove, consistent with the 1918 burial file for Walter Kenneth. John’s brother Frederick reported his father was born England in 1950; this is a strong candidate but the parent relation is not yet independently proven.",
+      "note": "Local veteran history names Walter Hall as father of Walter Kenneth Hall and his brother John (1902–1983). State death index records death 22 July 1906 Norwalk. A June 1906 Evening Sentinel notice names Sergeant Walter Hall of Elm Grove, consistent with the 1918 burial file for Walter Kenneth. John’s brother Frederick reported his father was born England in 1950; this is a strong candidate but the parent relation is not yet independently proven. His original obituary identifies him as English-born, a South Norwalk police officer and militia sergeant, died from tuberculosis on 22 July 1906. A twin brother in England was reportedly ill with the same disease. His wife was identified as a daughter of Professor Albert Heine. The obituary reports four daughters and one son, conflicting with the later local history; John’s exact link remains provisional.",
       "status": "provisional",
       "sources": [
         {
@@ -9936,6 +9968,14 @@
         {
           "label": "Original 1950 Norwalk census, ED 1-213A, sheet 13 lines 26–30, Hall and Green household",
           "url": "https://1950census.archives.gov/search/?scheduleId=772769"
+        },
+        {
+          "label": "Norwalk Hour, 23 July 1906, front-page obituary of Walter Hall",
+          "url": "https://books.google.com/books?id=s_koAAAAIBAJ&pg=PA1"
+        },
+        {
+          "label": "Evening Sentinel, 5 Mar 1912, Alice Hall wedding attended by Kenneth Hall",
+          "url": "https://norwalkocr.com/page/15505%2FEvening_sentinel_1912-03-05_Page_1__15356.txt?s=19239&e=20703&t=Alice%2BHall"
         }
       ],
       "branch": "Clark"
@@ -9944,8 +9984,10 @@
       "name": "Anna Marie Heine Hall (probable)",
       "years": "1868–1957",
       "place": "Germany → Norwalk, Connecticut",
-      "parents": [],
-      "note": "Local veteran biography names Anna as Walter Kenneth’s mother and John’s probable mother. The original 1918 burial file confirms Mrs Anna M Hall received her son’s remains; state death index gives 12 September 1957 rather than historian’s 1967. A compiled profile gives maiden name Heine and conflicts on Walter Kenneth’s birth year; further proof needed. Frederick Hall reports mother born Germany in the 1950 census. Original 1950 Norwalk census ED 1-176 image 2 lines 15–17 identifies widowed Anna M. Hall, 82, born Germany, naturalized, residing with daughter Alice L. Allison, age 56. Her sample line reports both parents born Germany; this independently corroborates the local historian’s family and the birthplace reported by Frederick Hall. The precise John-to-Anna parent link is still provisional.",
+      "parents": [
+        "albert_heine"
+      ],
+      "note": "Local veteran biography names Anna as Walter Kenneth’s mother and John’s probable mother. The original 1918 burial file confirms Mrs Anna M Hall received her son’s remains; state death index gives 12 September 1957 rather than historian’s 1967. A compiled profile gives maiden name Heine and conflicts on Walter Kenneth’s birth year; further proof needed. Frederick Hall reports mother born Germany in the 1950 census. Original 1950 Norwalk census ED 1-176 image 2 lines 15–17 identifies widowed Anna M. Hall, 82, born Germany, naturalized, residing with daughter Alice L. Allison, age 56. Her sample line reports both parents born Germany; this independently corroborates the local historian’s family and the birthplace reported by Frederick Hall. The precise John-to-Anna parent link is still provisional. The 1912 marriage report names Alice as daughter of Mrs Marie Hall and Kenneth Hall attended the wedding. Walter’s 1906 obituary names his wife as a daughter of Professor Albert Heine; Albert’s 1911 obituary independently lists Mrs Walter Hall among his children. This strongly supports Anna’s maiden family; the segment through John remains provisional.",
       "status": "provisional",
       "sources": [
         {
@@ -9975,6 +10017,49 @@
         {
           "label": "Original image, Anna M. Hall household, lines 15–17",
           "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Connecticut/43290879-Connecticut-086011/43290879-Connecticut-086011-0002.jpg"
+        },
+        {
+          "label": "Norwalk Hour, 23 July 1906, front-page obituary of Walter Hall",
+          "url": "https://books.google.com/books?id=s_koAAAAIBAJ&pg=PA1"
+        },
+        {
+          "label": "Evening Sentinel, 4 December 1911, obituary of Professor Albert Heine",
+          "url": "https://norwalkocr.com/page/15505%2FEvening_sentinel_1911-12-04_Page_11__15353.txt?s=1304&e=2742&t=Heine"
+        },
+        {
+          "label": "Original 1911 Albert Heine obituary scan, Connecticut Digital Archive",
+          "url": "https://ctdigitalarchive.org/iiif/2/L19mb3htbC9kYXRhc3RyZWFtLzQ1MDAwMiUzQTgyODUzJTJCSlAyJTJCSlAyLjA=~ctda-prod/full/2000,/0/default.jpg"
+        },
+        {
+          "label": "Evening Sentinel, 5 Mar 1912, Alice Hall wedding attended by Kenneth Hall",
+          "url": "https://norwalkocr.com/page/15505%2FEvening_sentinel_1912-03-05_Page_1__15356.txt?s=19239&e=20703&t=Alice%2BHall"
+        }
+      ],
+      "branch": "Clark"
+    },
+    "albert_heine": {
+      "name": "Professor Albert Heine",
+      "years": "c.1833–1911",
+      "place": "Germany → Norwalk, Connecticut",
+      "parents": [],
+      "note": "South Norwalk music teacher and leader of a band and orchestra; reported age 78 at death on 3 December 1911. His daughter Mrs Walter Hall is named in his obituary, reciprocally corroborating Walter Hall’s 1906 obituary identifying his father-in-law. His wife survived but is unnamed; children also included Meinrad Heine, G. Frederick Heine, Albert J. Heine, Mrs E. B. Hyde, Mrs John Hamilton, Verna and Dora. Buried Riverside Cemetery. Anna’s 1950 census reports both parents born Germany. This documented parentage is part of a still-provisional link through John Hall.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Norwalk Hour, 23 July 1906, front-page obituary of Walter Hall",
+          "url": "https://books.google.com/books?id=s_koAAAAIBAJ&pg=PA1"
+        },
+        {
+          "label": "Evening Sentinel, 4 December 1911, obituary of Professor Albert Heine",
+          "url": "https://norwalkocr.com/page/15505%2FEvening_sentinel_1911-12-04_Page_11__15353.txt?s=1304&e=2742&t=Heine"
+        },
+        {
+          "label": "Original 1911 Albert Heine obituary scan, Connecticut Digital Archive",
+          "url": "https://ctdigitalarchive.org/iiif/2/L19mb3htbC9kYXRhc3RyZWFtLzQ1MDAwMiUzQTgyODUzJTJCSlAyJTJCSlAyLjA=~ctda-prod/full/2000,/0/default.jpg"
+        },
+        {
+          "label": "Evening Sentinel, 6 December 1911, Professor Albert Heine funeral notice",
+          "url": "https://norwalkocr.com/page/15505%2FEvening_sentinel_1911-12-06_Page_5__36770.txt?s=1270&e=2951&t=Heine"
         }
       ],
       "branch": "Clark"

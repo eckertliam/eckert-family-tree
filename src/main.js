@@ -119,8 +119,14 @@ async function startArchive() {
       for (const tab of document.querySelectorAll(".view-tab")) {
         tab.setAttribute("aria-pressed", String(tab.dataset.view === view));
       }
-      if (view === "tree") treeCtrl?.onShow();
-      if (view === "map") mapCtrl?.onShow();
+      if (view === "tree") {
+        mapCtrl?.onHide?.();
+        treeCtrl?.onShow();
+      } else if (view === "map") {
+        mapCtrl?.onShow();
+      } else {
+        mapCtrl?.onHide?.();
+      }
     }
 
     treeCtrl = initTree(archive, {

@@ -163,7 +163,7 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
     lineageArcs,
     personPlace,
     getSubtreeIds,
-    availableEras,
+    yearRange,
   } = archive;
 
   const container = document.getElementById("mapCanvas");
@@ -174,27 +174,44 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
   const arcsToggleBtn = document.getElementById("mapArcsToggle");
   const projToggleBtn = document.getElementById("mapProjectionToggle");
   const branchSelect = document.getElementById("mapBranch");
-  const eraSelect = document.getElementById("mapEra");
   const regionButtonsEl = document.getElementById("mapRegionButtons");
+
+  // Timeline Scrubber DOM
+  const timelinePlayBtn = document.getElementById("timelinePlay");
+  const timelineLabel = document.getElementById("timelineLabel");
+  const timelineSub = document.getElementById("timelineSub");
+  const timelineSlider = document.getElementById("timelineSlider");
+  const timelineHistogram = document.getElementById("timelineHistogram");
+  const timelineTicks = document.getElementById("timelineTicks");
+  const timelineResetBtn = document.getElementById("timelineReset");
 
   unplacedCountEl.textContent = String(unmapped.length);
   if (!unmapped.length) document.getElementById("mapUnplacedBtn").hidden = true;
 
-  // Populate Era selector dynamically from actual centuries present in family.json
-  function buildEraOptions() {
-    eraSelect.replaceChildren();
-    const allOpt = document.createElement("option");
-    allOpt.value = "all";
-    allOpt.textContent = "All eras";
-    eraSelect.append(allOpt);
-    for (const era of availableEras) {
-      const opt = document.createElement("option");
-      opt.value = era;
-      opt.textContent = era;
-      eraSelect.append(opt);
+  const TL_MIN = yearRange.min;
+  const TL_MAX = Math.max(yearRange.min + 10, yearRange.max);
+  const TL_STEP = 10;
+  const TL_HALF_WINDOW = 40; // +/- 40 years (80-year cohort in Era slice mode)
+
+  timelineSlider.min = String(TL_MIN);
+  timelineSlider.max = String(TL_MAX);
+  timelineSlider.step = String(TL_STEP);
+  timelineSlider.value = String(TL_MAX);
+
+  // Build century tick labels dynamically across TL_MIN..TL_MAX
+  function buildTimelineTicks() {
+    timelineTicks.replaceChildren();
+    const span = Math.max(1, TL_MAX - TL_MIN);
+    const firstCentury = Math.ceil(TL_MIN / 100) * 100;
+    for (let y = firstCentury; y <= TL_MAX; y += 100) {
+      const pct = ((y - TL_MIN) / span) * 100;
+      if (pct < 4 || pct > 96) continue;
+      const tick = el("span", "timeline-tick", String(y));
+      tick.style.left = `${pct.toFixed(1)}%`;
+      timelineTicks.append(tick);
     }
   }
-  buildEraOptions();
+  buildTimelineTicks();
 
   // Populate Side / Subtree selector dynamically from root's parents, grandparents, and archive.branches
   function buildBranchOptions(customAnchorId = null) {
@@ -211,7 +228,6 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
 
     addOption(branchSelect, "all", "Whole family");
 
-    // Parent sides (e.g. paternal / maternal sides)
     const rootParents = parentsOf(root);
     if (rootParents.length) {
       const sideGroup = document.createElement("optgroup");
@@ -223,7 +239,6 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
       branchSelect.append(sideGroup);
     }
 
-    // Grandparent lines that aren't already in branches
     const branchIdSet = new Set((branches || []).map((b) => b.id));
     const grandparents = rootParents
       .flatMap((pid) => parentsOf(pid))
@@ -238,7 +253,6 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
       branchSelect.append(gpGroup);
     }
 
-    // Declared / inferred family branches
     const validBranches = (branches || []).filter((b) => people[b.id] && !seenIds.has(b.id));
     if (validBranches.length) {
       const brGroup = document.createElement("optgroup");
@@ -249,7 +263,6 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
       branchSelect.append(brGroup);
     }
 
-    // Custom ancestor subtree triggered from any profile in the Pedigree tree
     if (customAnchorId && people[customAnchorId] && !seenIds.has(customAnchorId)) {
       const customGroup = document.createElement("optgroup");
       customGroup.label = "Selected lineage";
@@ -259,7 +272,6 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
   }
   buildBranchOptions();
 
-  // Group any list of placeGroups by their data-derived geographic region/country/state
   function summarizeRegions(groups) {
     const byRegion = new Map();
     for (const g of groups) {
@@ -272,7 +284,6 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
     return [...byRegion.values()].sort((a, b) => b.count - a.count || a.label.localeCompare(b.label));
   }
 
-  // Build top region quick-jump buttons dynamically from the top regions present in the dataset
   const topRegions = summarizeRegions(placeGroups).slice(0, 4);
 
   function buildRegionButtons() {
@@ -294,8 +305,11 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
 
   const state = {
     subtreeAnchor: "all",
-    era: "all",
     confidence: "all",
+    timelineActive: false,
+    timelineYear: TL_MAX,
+    timelineMode: "cumulative", // "cumulative" | "window"
+    playing: false,
     showArcs: true,
     isGlobe: false,
     currentRegion: "all",
@@ -313,6 +327,7 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
   let activeMarkers = [];
   let hoverPopup = null;
   let fallbackCtrl = null;
+  let playTimer = null;
 
   const isMobile = () => window.matchMedia("(max-width: 860px)").matches;
 
@@ -336,13 +351,24 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
     return getSubtreeIds(state.subtreeAnchor);
   }
 
-  function entryAllowed(e, allowedSet = getAllowedSubtreeSet()) {
-    if (allowedSet && !allowedSet.has(e.id)) return false;
-    if (state.era !== "all" && e.era !== state.era) return false;
-    if (state.confidence === "supported" && e.status === "provisional") return false;
-    if (state.confidence === "confirmed" && e.status !== "confirmed") return false;
-    if (state.confidence === "provisional" && e.status !== "provisional") return false;
+  function passesBaseFilters(item, allowedSet = getAllowedSubtreeSet()) {
+    if (allowedSet && !allowedSet.has(item.id)) return false;
+    if (state.confidence === "supported" && item.status === "provisional") return false;
+    if (state.confidence === "confirmed" && item.status !== "confirmed") return false;
+    if (state.confidence === "provisional" && item.status !== "provisional") return false;
     return true;
+  }
+
+  function passesTimeline(year) {
+    if (!state.timelineActive) return true;
+    if (year == null) return false;
+    if (state.timelineMode === "cumulative") return year <= state.timelineYear;
+    return year >= state.timelineYear - TL_HALF_WINDOW && year <= state.timelineYear + TL_HALF_WINDOW;
+  }
+
+  function entryAllowed(e, allowedSet = getAllowedSubtreeSet()) {
+    if (!passesBaseFilters(e, allowedSet)) return false;
+    return passesTimeline(e.year);
   }
 
   function getActiveGroups() {
@@ -357,13 +383,127 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
     const allowedSet = getAllowedSubtreeSet();
     return lineageArcs.filter((arc) => {
       if (allowedSet && (!allowedSet.has(arc.parentId) || !allowedSet.has(arc.childId))) return false;
-      if (state.era !== "all" && arc.era !== state.era) return false;
       if (state.confidence === "supported" && arc.status === "provisional") return false;
       if (state.confidence === "confirmed" && arc.status !== "confirmed") return false;
       if (state.confidence === "provisional" && arc.status !== "provisional") return false;
+      if (!passesTimeline(arc.year)) return false;
       return true;
     });
   }
+
+  // Render mini density histogram behind the timeline slider (dynamically reflects current branch & evidence filter)
+  const HIST_BUCKETS = 30;
+  function renderTimelineHistogram() {
+    const allowedSet = getAllowedSubtreeSet();
+    const counts = new Array(HIST_BUCKETS).fill(0);
+    const span = Math.max(1, TL_MAX - TL_MIN);
+
+    for (const g of placeGroups) {
+      for (const e of g.entries) {
+        if (!passesBaseFilters(e, allowedSet) || e.year == null) continue;
+        const idx = Math.min(HIST_BUCKETS - 1, Math.max(0, Math.floor(((e.year - TL_MIN) / span) * HIST_BUCKETS)));
+        counts[idx]++;
+      }
+    }
+    const maxCount = Math.max(1, ...counts);
+    timelineHistogram.replaceChildren();
+    for (let i = 0; i < HIST_BUCKETS; i++) {
+      const bucketYear = TL_MIN + ((i + 0.5) / HIST_BUCKETS) * span;
+      const active = passesTimeline(bucketYear);
+      const bar = el("span", `tl-bar${active ? " active" : ""}`);
+      const hPct = counts[i] === 0 ? 8 : Math.max(18, Math.round((counts[i] / maxCount) * 100));
+      bar.style.height = `${hPct}%`;
+      timelineHistogram.append(bar);
+    }
+  }
+
+  function updateTimelineUI() {
+    timelineSlider.value = String(state.timelineYear);
+    timelineResetBtn.hidden = !state.timelineActive;
+
+    const playIcon = timelinePlayBtn.querySelector(".icon-play");
+    const pauseIcon = timelinePlayBtn.querySelector(".icon-pause");
+    if (playIcon && pauseIcon) {
+      playIcon.hidden = state.playing;
+      pauseIcon.hidden = !state.playing;
+    }
+    timelinePlayBtn.setAttribute("aria-pressed", String(state.playing));
+    timelinePlayBtn.setAttribute("aria-label", state.playing ? "Pause timeline animation" : "Play timeline animation");
+
+    if (!state.timelineActive) {
+      timelineLabel.textContent = "All time";
+      timelineSub.textContent = `${TL_MIN}–${TL_MAX} · Drag or Play`;
+    } else if (state.timelineMode === "cumulative") {
+      timelineLabel.textContent = `Through ${state.timelineYear}`;
+      timelineSub.textContent = `Cumulative from ${TL_MIN}`;
+    } else {
+      const lo = Math.max(TL_MIN, state.timelineYear - TL_HALF_WINDOW);
+      const hi = Math.min(TL_MAX, state.timelineYear + TL_HALF_WINDOW);
+      timelineLabel.textContent = `${lo}–${hi}`;
+      timelineSub.textContent = "80-year cohort";
+    }
+
+    for (const btn of document.querySelectorAll("[data-tl-mode]")) {
+      btn.setAttribute("aria-pressed", String(btn.dataset.tlMode === state.timelineMode));
+    }
+    renderTimelineHistogram();
+  }
+
+  function stopPlayback() {
+    if (playTimer) {
+      clearInterval(playTimer);
+      playTimer = null;
+    }
+    if (state.playing) {
+      state.playing = false;
+      updateTimelineUI();
+      renderDrawer();
+    }
+  }
+
+  function startPlayback() {
+    stopPlayback();
+    // Find earliest dated ancestor in current scope so playback starts right where history begins
+    const allowedSet = getAllowedSubtreeSet();
+    let firstYear = TL_MIN;
+    const datedYears = [];
+    for (const g of placeGroups) {
+      for (const e of g.entries) {
+        if (passesBaseFilters(e, allowedSet) && e.year != null) datedYears.push(e.year);
+      }
+    }
+    if (datedYears.length) {
+      firstYear = Math.max(TL_MIN, Math.floor(Math.min(...datedYears) / TL_STEP) * TL_STEP);
+    }
+
+    if (!state.timelineActive || state.timelineYear >= TL_MAX) {
+      state.timelineYear = firstYear;
+    }
+    state.timelineActive = true;
+    state.playing = true;
+    state.selectedGroups = [];
+    updateTimelineUI();
+    updateArcsSource();
+    renderClusters();
+
+    playTimer = setInterval(() => {
+      const next = state.timelineYear + TL_STEP;
+      if (next >= TL_MAX) {
+        state.timelineYear = TL_MAX;
+        updateTimelineUI();
+        updateArcsSource();
+        renderClusters();
+        stopPlayback();
+        return;
+      }
+      state.timelineYear = next;
+      updateTimelineUI();
+      updateArcsSource();
+      renderClusters();
+    }, 240);
+  }
+
+  updateTimelineUI();
 
   function updateSummaryPill(active) {
     const peopleTotal = active.reduce((sum, g) => sum + g.entries.length, 0);
@@ -621,6 +761,7 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
   }
 
   function refreshData() {
+    updateTimelineUI();
     updateArcsSource();
     renderClusters();
     renderDrawer();
@@ -628,8 +769,9 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
 
   // Dynamic Camera Framing
   function getMapPadding() {
-    const dockH = document.getElementById("mapTopDock")?.getBoundingClientRect().height || 92;
-    return { top: Math.round(dockH + 34), bottom: 78, left: 56, right: 56 };
+    const topH = document.getElementById("mapTopDock")?.getBoundingClientRect().height || 92;
+    const botH = document.querySelector(".map-bottom-dock")?.getBoundingClientRect().height || 132;
+    return { top: Math.round(topH + 30), bottom: Math.round(botH + 26), left: 56, right: 56 };
   }
 
   function fitGroupsImmediate(groups) {
@@ -1088,6 +1230,7 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
   // Control Bindings
   // =========================================================================
   branchSelect.addEventListener("change", (e) => {
+    stopPlayback();
     state.subtreeAnchor = e.target.value;
     state.selectedGroups = [];
     refreshData();
@@ -1096,14 +1239,53 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
     if (active.length) flyToGroups(active, 7.4);
   });
 
-  eraSelect.addEventListener("change", (e) => {
-    state.era = e.target.value;
+  document.getElementById("mapConfidence").addEventListener("change", (e) => {
+    stopPlayback();
+    state.confidence = e.target.value;
     state.selectedGroups = [];
     refreshData();
   });
 
-  document.getElementById("mapConfidence").addEventListener("change", (e) => {
-    state.confidence = e.target.value;
+  timelinePlayBtn.addEventListener("click", () => {
+    if (state.playing) stopPlayback();
+    else startPlayback();
+  });
+
+  timelineSlider.addEventListener("input", () => {
+    stopPlayback();
+    state.timelineYear = Number(timelineSlider.value);
+    state.timelineActive = true;
+    state.selectedGroups = [];
+    updateTimelineUI();
+    updateArcsSource();
+    renderClusters();
+  });
+
+  timelineSlider.addEventListener("change", () => {
+    renderDrawer();
+  });
+
+  for (const btn of document.querySelectorAll("[data-tl-mode]")) {
+    btn.addEventListener("click", () => {
+      const next = btn.dataset.tlMode;
+      if (next === state.timelineMode) return;
+      state.timelineMode = next;
+      if (!state.timelineActive) {
+        state.timelineActive = true;
+        // Start Era slice near the midpoint of the family's history so it immediately shows something meaningful
+        if (next === "window") {
+          state.timelineYear = Math.round(((TL_MIN + TL_MAX) / 2) / TL_STEP) * TL_STEP;
+        }
+      }
+      state.selectedGroups = [];
+      refreshData();
+    });
+  }
+
+  timelineResetBtn.addEventListener("click", () => {
+    stopPlayback();
+    state.timelineActive = false;
+    state.timelineYear = TL_MAX;
     state.selectedGroups = [];
     refreshData();
   });
@@ -1156,16 +1338,18 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
 
   function focusPerson(personId) {
     ensureInitialized();
+    stopPlayback();
     const entry = personPlace.get(personId);
     if (!entry) return;
     if (!entryAllowed(entry)) {
       state.subtreeAnchor = "all";
-      state.era = "all";
+      state.timelineActive = false;
+      state.timelineYear = TL_MAX;
       state.confidence = "all";
       buildBranchOptions();
       branchSelect.value = "all";
-      eraSelect.value = "all";
       document.getElementById("mapConfidence").value = "all";
+      updateTimelineUI();
     }
     const active = getActiveGroups();
     const group = active.find((g) => g.key === entry.match.key);
@@ -1177,6 +1361,7 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
 
   function filterToSubtree(anchorId) {
     ensureInitialized();
+    stopPlayback();
     if (!people[anchorId]) return;
     buildBranchOptions(anchorId);
     state.subtreeAnchor = anchorId;
@@ -1194,6 +1379,7 @@ export function initMap(archive, { onShowInTree, onOpenLightbox, onDrawerBackdro
 
   return {
     onShow: ensureInitialized,
+    onHide: stopPlayback,
     focusPerson,
     filterToSubtree,
     closeMobileDrawer: () => {

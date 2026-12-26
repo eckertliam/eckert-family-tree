@@ -1476,7 +1476,7 @@
         "daniel_will_elder",
         "anna_maria_will"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. The old cemetery’s German gravestone transcription gives birth 6 September 1774, death 28 October 1846. 1795 HSP indexed marriage identifies father Daniel; 1804 Weid petition identifies Daniel Jr husband of Elisabeth; original 1811 will identifies son Daniel Jr. Anna Maria is probable mother. County 1846 intestacy index Bond Book M vol1 p211.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. The old cemetery’s German gravestone transcription gives birth 6 September 1774, death 28 October 1846. 1795 HSP indexed marriage identifies father Daniel; 1804 Weid petition identifies Daniel Jr husband of Elisabeth; original 1811 will identifies son Daniel Jr. Anna Maria is probable mother. County 1846 intestacy index Bond Book M vol1 p211. A cemetery index independently reports the same 6 Sep 1774 birth and 28 Oct 1846 death. A Lancaster death record for Samuel Will (1796–1853) names Daniel Will and Elizabeth as parents and a 1807 Reading baptism lists Sally, daughter of Daniel Will and Elizabeth. They are plausible children of an age-compatible couple in Berks, but these same-name relationships are not established.",
       "status": "supported",
       "sources": [
         {
@@ -1518,6 +1518,18 @@
         {
           "label": "1846 county intestate index",
           "url": "https://www.co.lancaster.pa.us/DocumentCenter/View/21196/W-Intestate?bidId=#page=14"
+        },
+        {
+          "label": "FamilySearch cemetery index, Daniel Will",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:8WH7-46W2"
+        },
+        {
+          "label": "Lancaster County 1853 death register p116",
+          "url": "https://lancastercountyparks.org/DocumentCenter/View/11792/Death-Registrations-1852-1855?bidId=#page=116"
+        },
+        {
+          "label": "First Reformed Reading baptisms p75",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/FirstReformed-Reading-Berks-_1-6.pdf#page=72"
         }
       ],
       "branch": "Eckert"
@@ -1530,7 +1542,7 @@
         "peter_weid",
         "catharine_weid"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. Old cemetery gravestone transcription confirms spelling Weith; recorded age 46 years 8 months 28 days at death 10 August 1821 implies 13 November 1774 birth, notwithstanding inconsistent printed/OCR birth year. Parents unidentified. 1795 marriage identifies father Peter Waeyd; 1804 estate petition confirms daughter Elizabeth wife Daniel Will Jr and widow Catharine, probable mother.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. Old cemetery gravestone transcription confirms spelling Weith; recorded age 46 years 8 months 28 days at death 10 August 1821 implies 13 November 1774 birth, notwithstanding inconsistent printed/OCR birth year. 1795 marriage identifies father Peter Waeyd; 1804 estate petition confirms daughter Elizabeth wife Daniel Will Jr and widow Catharine, probable mother. The independent cemetery index gives 13 Nov 1774, consistent with the German stone transcription and death age; an alternate memorial date is less convincing.",
       "status": "supported",
       "sources": [
         {
@@ -1556,6 +1568,10 @@
         {
           "label": "Berks Orphans Court petition, 9 Nov1804 p16, GSP transcript",
           "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/Berks-County-Orphans-Court-Records-Sept.1803-Feb.-1806_ocr.pdf#page=4"
+        },
+        {
+          "label": "FamilySearch cemetery index, Elisabeth Will",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:8WH7-46ZM"
         }
       ],
       "branch": "Eckert"
@@ -2204,8 +2220,11 @@
       "name": "Johann Michael Geiselman",
       "years": "1719–1784",
       "place": "Shrewsbury, York County, PA",
-      "parents": [],
-      "note": "Memorial states he arrived in Philadelphia in 1738 on the Thistle; passenger-list identification still to be corroborated. Rupp’s published official passenger-list transcription names Johann Michael Geisselmann aboard the Thistle, arriving Philadelphia September 19, 1738. European birthplace remains unresolved.",
+      "parents": [
+        "geisel_hans_michael_1679",
+        "geisel_margaretha_krantz"
+      ],
+      "note": "Memorial states he arrived in Philadelphia in 1738 on the Thistle; passenger-list identification still to be corroborated. Rupp’s published official passenger-list transcription names Johann Michael Geisselmann aboard the Thistle, arriving Philadelphia September 19, 1738. European birthplace remains unresolved. A promising German baptism index records Johann Michael Geiselmann on 15 Aug 1719, son of Hans Michel and Maria Margaretha, at Beihingen, Württemberg. A fellow 1738 Thistle passenger, Martin Mansperger, is independently linked by compiled family sources to Beihingen am Neckar and York County, PA, making the identification plausible. Some index place metadata alternates Beihingen in Nagold and Beihingen am Neckar in Ludwigsburg; the latter is a probable locality, not proved. All earlier German parent links in this pedigree are provisional until the transatlantic identity is confirmed.",
       "status": "supported",
       "sources": [
         {
@@ -2219,6 +2238,26 @@
         {
           "label": "1895 Pennsylvania Archives, Lititz Moravian marriage register, p.143",
           "url": "https://cdn.website-editor.net/020d9c979f77483189db333592c7de7f/files/uploaded/Record%2520of%2520Pennsylvania%2520marriages%2520prior%2520to%25201810..pdf#page=155"
+        },
+        {
+          "label": "German baptism index, Johann Michael Geiselmann, 15 Aug 1719",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:NCS8-9G4"
+        },
+        {
+          "label": "Rupp passenger-list transcription, ship Thistle, 19 Sep 1738",
+          "url": "https://korns.org/misc/30_000_Immigrants_to_Pennsylvania_1727-1776.pdf#page=146"
+        },
+        {
+          "label": "Mansperger family reconstruction, Beihingen birth",
+          "url": "https://www.genealogieonline.nl/mansperger-nilson-family-tree/I4540.php"
+        },
+        {
+          "label": "Baden-Württemberg state heritage encyclopedia, Freiberg-Beihingen",
+          "url": "https://www.leo-bw.de/en/detail-gis/-/Detail/details/ORT/labw_ortslexikon/1165/Freiberg-Beihingen"
+        },
+        {
+          "label": "Archion catalog, Beihingen am Neckar Lutheran parish register 1693–1793",
+          "url": "https://www.archion.de/en/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-wuerttemberg/dekanat-ludwigsburg/beihingen-am-neckar/74166"
         }
       ],
       "branch": "Eckert"
@@ -2428,7 +2467,7 @@
         "georgeroth",
         "dorotheahoerdt"
       ],
-      "note": "Elizabeth's FamilySearch profile identifies Ludwig and Eva as parents, with matching spouse Peter, dates and place. The 1790 federal census records Lodwick Rode in Brecknock Township. The Lancaster baptism compilation gives daughter Eva, born June 28, 1787, to Ludwig and Eva. His profile references a May 28, 1782 marriage at Manheim and a Revolutionary War roster (Ludwick Rode); original identity links need corroboration.",
+      "note": "Elizabeth's FamilySearch profile identifies Ludwig and Eva as parents, with matching spouse Peter, dates and place. The 1790 federal census records Lodwick Rode in Brecknock Township. The Lancaster baptism compilation gives daughter Eva, born June 28, 1787, to Ludwig and Eva. His profile references a May 28, 1782 marriage at Manheim and a Revolutionary War roster (Ludwick Rode); original identity links need corroboration. Humphrey’s church-derived birth index names Ludwig and Eva as parents of Regina born 20 Oct 1791 and an unnamed child born 3 Apr 1794, both from source 4, consistent with their daughter Eva 1787. Another unnamed Roth baptism on 21 May 1786 in that source cannot establish Elizabeth’s parents. The same source code appears to be the Muddy Creek Lutheran/Reformed register; the original register is not publicly digitized.",
       "status": "supported",
       "sources": [
         {
@@ -2454,6 +2493,14 @@
         {
           "label": "Published Pennsylvania Revolutionary soldier list",
           "url": "https://www.americanwars.org/pa-american-revolution/pennsylvania-soldiers-in-the-revolution-p-r.htm"
+        },
+        {
+          "label": "Humphrey Lancaster County births p298, Roth entries",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/LancasterCountyBirths_Muller_Schweikard_252-325.pdf#page=47"
+        },
+        {
+          "label": "Muddy Creek church register catalog RG054",
+          "url": "https://archivesspace.erlibrary-archives.org/repositories/2/resources/2392"
         }
       ],
       "branch": "Eckert"
@@ -2466,12 +2513,20 @@
         "martinfrey",
         "sarabeck"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation.",
-      "status": "supported",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. Her proposed parentage is uncertain. A 1767 birth record names Martin Frey and Eliza Sarah as parents of Catharine Barbara, but the Ensminger history gives the death of Martin’s first wife Susanna Catharina as 1767, conflicting with Eva’s reported birth in 1762 to his later wife. No direct record yet proves Eva’s parents.",
+      "status": "provisional",
       "sources": [
         {
           "label": "Family memorial and linked records",
           "url": "https://www.findagrave.com/memorial/231250807/eva-roth"
+        },
+        {
+          "label": "Humphrey Lancaster County births p101, Frey entries",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Doll-Henick_72-145-1.pdf#page=30"
+        },
+        {
+          "label": "Published Ensminger family history p44",
+          "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/44/80/01/2020448001/2020448001.pdf#page=60"
         }
       ],
       "branch": "Eckert"
@@ -2484,7 +2539,7 @@
         "henrichfrey",
         "dorothearummel"
       ],
-      "note": "The published Ensminger family history names Martin, born October 29, 1724, as a son of Heinrich Frey and Dorothy Rummel. His memorial gives 1722 and 1806 death; dates conflict. It records his marriage to Susanna Catharine Ensminger in 1742; Sara Elizabeth Beck was a later wife according to family memorial records. His sister Maria Barbara appears in the Stoehr branch.",
+      "note": "The published Ensminger family history names Martin, born October 29, 1724, as a son of Heinrich Frey and Dorothy Rummel. His memorial gives 1722 and 1806 death; dates conflict. It records his marriage to Susanna Catharine Ensminger in 1742; Sara Elizabeth Beck was a later wife according to family memorial records. His sister Maria Barbara appears in the Stoehr branch. The birth index names Martin and Eliza Sarah as parents of Catharine Barbara, born 10 Feb 1767. The Ensminger family history reports first wife Susanna Catharina died 1767, in tension with this record and proposed daughter Eva’s birth in 1762. The supposed daughter Elizabeth Mary born 16 Feb 1763 is recorded as child of Henry and Elizabeth, not Martin. Cemetery inscriptions record November 1722 birth and 1806 death.",
       "status": "supported",
       "sources": [
         {
@@ -2498,6 +2553,18 @@
         {
           "label": "Published Ensminger family history, p.17 (Library of Congress)",
           "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/44/80/01/2020448001/2020448001.pdf#page=33"
+        },
+        {
+          "label": "Humphrey Lancaster County births p101, Frey entries",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Doll-Henick_72-145-1.pdf#page=30"
+        },
+        {
+          "label": "Published Ensminger family history p44",
+          "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/44/80/01/2020448001/2020448001.pdf#page=60"
+        },
+        {
+          "label": "Lancaster historic cemetery inscriptions",
+          "url": "https://genealogytrails.com/penn/lancaster/cemeteries/cemetery_inscriptions.html"
         }
       ],
       "branch": "Eckert"
@@ -2507,12 +2574,20 @@
       "years": "1734–1818",
       "place": "Denver, PA",
       "parents": [],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. Birth index corroborates Martin Frey and Eliza Sarah as parents of a child in 1767; it does not directly establish this Elisabeth as Eva’s mother. Cemetery transcription gives Elizabeth birth 19 Jul 1734 and death 27 Jan 1818; maiden surname and maternity remain provisional.",
       "status": "supported",
       "sources": [
         {
           "label": "Family memorial and linked records",
           "url": "https://www.findagrave.com/memorial/107683766/sara_elizabeth-frey"
+        },
+        {
+          "label": "Humphrey Lancaster County births p101, Frey entries",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Doll-Henick_72-145-1.pdf#page=30"
+        },
+        {
+          "label": "Lancaster historic cemetery inscriptions",
+          "url": "https://genealogytrails.com/penn/lancaster/cemeteries/cemetery_inscriptions.html"
         }
       ],
       "branch": "Eckert"
@@ -3548,7 +3623,7 @@
       "years": "c.1875–?",
       "place": "Galicia, Austria-Hungary → Reinerton, PA",
       "parents": [],
-      "note": "The 1920 original census records Michael, 45, wife Katie, 42, and daughter Annie age seven. The 1930 original census lists Michael and Kathryn with Anna age 17 and identifies birthplace Poland-Galicia and language Ukrainian; Michael immigrated in 1907. Naturalized and worked in coal mining. Historical Galicia is today divided between Poland and Ukraine; exact village still unknown. The 1940 Porter Township census index appears to list the same household under the spelling Demelto, with John (born c.1901). Other Demelko families in Reinerton include Ukrainian-born Petrunela (Beatrice) Demelko Denkowicz; relationship not yet determined. Their manifests and naturalization petitions may identify a shared village. The Rychly family history corroborates his spouse and settlement, spelling the surname Domelko. His own birthplace remains unknown; Bila is tied to the wife’s family, not proof of his birthplace. Anna’s obituary confirms father Michael. 1950 census corroborates Michael and Catharine in Porter Township; possible Social Security birth 19 Aug 1873 not yet established.",
+      "note": "The 1920 original census records Michael, 45, wife Katie, 42, and daughter Annie age seven. The 1930 original census lists Michael and Kathryn with Anna age 17 and identifies birthplace Poland-Galicia and language Ukrainian; Michael immigrated in 1907. Naturalized and worked in coal mining. Historical Galicia is today divided between Poland and Ukraine; exact village still unknown. The 1940 Porter Township census index appears to list the same household under the spelling Demelto, with John (born c.1901). Other Demelko families in Reinerton include Ukrainian-born Petrunela (Beatrice) Demelko Denkowicz; relationship not yet determined. Their manifests and naturalization petitions may identify a shared village. The Rychly family history corroborates his spouse and settlement, spelling the surname Domelko. His own birthplace remains unknown; Bila is tied to the wife’s family, not proof of his birthplace. Anna’s obituary confirms father Michael. 1950 census corroborates Michael and Catharine in Porter Township; possible Social Security birth 19 Aug 1873 not yet established. Enlarged original 1920 census citizenship columns show Michael as Pa (first papers filed) and Katie, John, Margaret and Walter as Al (aliens). No naturalization year entered. State archives index roll 15816 (Naturalization Index Books and declarations, 1906–1941/1989) is a concrete source target, but actual index entries have not been verified.",
       "status": "confirmed",
       "sources": [
         {
@@ -3594,6 +3669,10 @@
         {
           "label": "Possible NUMIDENT",
           "url": "https://www.familysearch.org/ark:/61903/1:1:6K9L-RVRB?lang=en"
+        },
+        {
+          "label": "Pennsylvania State Archives Schuylkill County records inventory, naturalization roll 15816 p23",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Schuylkill.pdf#page=23"
         }
       ],
       "branch": "Walsh"
@@ -3606,7 +3685,7 @@
         "pawlorychly",
         "varvarawojtuik"
       ],
-      "note": "1920 and 1930 original census scans identify Katie/Kathryn as Anna's mother. In 1930 her birthplace and parents’ birthplace were Poland-Galicia, her native language Ukrainian, and her immigration year 1912. Exact birthplace remains unverified. Anna’s obituary names mother Catherine Rychley, and daughter’s marriage index gives Kate Reichley, confirming maiden surname variants. A separate Rychly descendant’s family history names Katherine Rychly, born about 1879, married to Michael Domelko, settling in Reinerton and immigrating in 1912—the same spouse, residence and immigration year as the independent census documents. Proposed parents remain plausible but not directly verified. Her family lived in Bila near Ternopil (not Bila near Chortkiv). Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional. Maiden surname independently corroborated, parentage remains provisional. Official Ellis Island collateral records independently corroborate Bila migration: Selwester and Kosc on Roon 1910 Ruthenian, Kosc last residence Bila Tarnipol Galicia; Paranka 1914 lists Biala Galicia. Not direct proof of Katherine’s parents. Original 1910 Roon passenger ledger rows21–22 independently records Selwester and Kosc Rychly, married Ruthenian Austrians, nearest-relative wives at Bila Tarnopol, destination Tower City PA. Wife names and US contact handwriting ambiguous; not proof of Katherine’s own parentage. The original 1914 Kronprinz Wilhelm manifest (Bremen 23 June, New York 30 June) names Konstanty Rychlyj age 27, wife Marya age 29, daughter Anna age 4 and Paranka age 14. Konstanty’s nearest relative is father Pawel Rychlyj, Biala p. Tarnopol, Galicia. The continuation lists his US contact as brother Sylwester Rychlyj in Minneapolis, Minnesota; all four are bound for Minneapolis, with Paranka joining her parents there. This independently proves Pawel’s fatherhood of these brothers and ties the family to Bila. Katherine’s own sibling relationship still requires direct evidence.",
+      "note": "1920 and 1930 original census scans identify Katie/Kathryn as Anna's mother. In 1930 her birthplace and parents’ birthplace were Poland-Galicia, her native language Ukrainian, and her immigration year 1912. Exact birthplace remains unverified. Anna’s obituary names mother Catherine Rychley, and daughter’s marriage index gives Kate Reichley, confirming maiden surname variants. A separate Rychly descendant’s family history names Katherine Rychly, born about 1879, married to Michael Domelko, settling in Reinerton and immigrating in 1912—the same spouse, residence and immigration year as the independent census documents. Proposed parents remain plausible but not directly verified. Her family lived in Bila near Ternopil (not Bila near Chortkiv). Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional. Maiden surname independently corroborated, parentage remains provisional. Official Ellis Island collateral records independently corroborate Bila migration: Selwester and Kosc on Roon 1910 Ruthenian, Kosc last residence Bila Tarnipol Galicia; Paranka 1914 lists Biala Galicia. Not direct proof of Katherine’s parents. Original 1910 Roon passenger ledger rows21–22 independently records Selwester and Kosc Rychly, married Ruthenian Austrians, nearest-relative wives at Bila Tarnopol, destination Tower City PA. Wife names and US contact handwriting ambiguous; not proof of Katherine’s own parentage. The original 1914 Kronprinz Wilhelm manifest (Bremen 23 June, New York 30 June) names Konstanty Rychlyj age 27, wife Marya age 29, daughter Anna age 4 and Paranka age 14. Konstanty’s nearest relative is father Pawel Rychlyj, Biala p. Tarnopol, Galicia. The continuation lists his US contact as brother Sylwester Rychlyj in Minneapolis, Minnesota; all four are bound for Minneapolis, with Paranka joining her parents there. This independently proves Pawel’s fatherhood of these brothers and ties the family to Bila. Katherine’s own sibling relationship still requires direct evidence. Enlarged original 1920 census citizenship columns show Michael as Pa (first papers filed) and Katie, John, Margaret and Walter as Al (aliens). No naturalization year entered. State archives index roll 15816 (Naturalization Index Books and declarations, 1906–1941/1989) is a concrete source target, but actual index entries have not been verified.",
       "status": "confirmed",
       "sources": [
         {
@@ -3688,6 +3767,10 @@
         {
           "label": "Original 1914 Kronprinz Wilhelm manifest continuation, frame603",
           "url": "https://archive.org/details/passengercrewlis2341unit/page/n603/mode/1up"
+        },
+        {
+          "label": "Pennsylvania State Archives Schuylkill County records inventory, naturalization roll 15816 p23",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Schuylkill.pdf#page=23"
         }
       ],
       "branch": "Walsh"
@@ -4620,7 +4703,7 @@
         "keimfather",
         "margaretkeim"
       ],
-      "note": "Helen’s 1926 marriage index gives mother Mary Keim; 1920 census identifies Mary M. Flanagan in same household, with George M. Keim also present. Her 1930 census gives PA birthplace. Edward’s 1920 census names brother-in-law George M. Keim (Mary’s brother), whose parents were both born in Germany. George’s 1900 census identifies widowed mother Margaret Keim (born Oct 1845 in Germany, immigrated 1867). Local parish history also records Mary Keim Flanagan died in 1938, though exact date not checked. The 1880 census names Mary aged seven as daughter of John and Margaret Keim. Her maiden name is also independently recorded in the Pennsylvania birth index. Her obituary appeared 10 Dec 1938, Pottsville Republican p.5; the parish history summarizes it and identifies husband Edward, stage manager, and son Edward, policeman.",
+      "note": "Helen’s 1926 marriage index gives mother Mary Keim; 1920 census identifies Mary M. Flanagan in same household, with George M. Keim also present. Her 1930 census gives PA birthplace. Edward’s 1920 census names brother-in-law George M. Keim (Mary’s brother), whose parents were both born in Germany. George’s 1900 census identifies widowed mother Margaret Keim (born Oct 1845 in Germany, immigrated 1867). Local parish history also records Mary Keim Flanagan died in 1938, though exact date not checked. The 1880 census names Mary aged seven as daughter of John and Margaret Keim. Her maiden name is also independently recorded in the Pennsylvania birth index. Her obituary appeared 10 Dec 1938, Pottsville Republican p.5; the parish history summarizes it and identifies husband Edward, stage manager, and son Edward, policeman. The 1880 original census records Bavaria, rather than just Germany, as the birthplace of her two parents and their parents.",
       "status": "supported",
       "sources": [
         {
@@ -4666,6 +4749,10 @@
         {
           "label": "Pottsville Republican obituary 10 Dec 1938, p.5 (access restricted)",
           "url": "https://www.newspapers.com/image/449585690/"
+        },
+        {
+          "label": "Original 1880 Pottsville census, ED222 sheet380B lines25–30",
+          "url": "https://archive.org/details/populationsc18801193unit/page/n246/mode/1up"
         }
       ],
       "branch": "Walsh"
@@ -7473,8 +7560,8 @@
     "keimfather": {
       "name": "John Keim",
       "years": "c.1837–1895",
-      "place": "Germany → Yorkville, Schuylkill County, Pennsylvania",
-      "note": "The 1880 Pottsville census explicitly names daughter Mary age seven and father John, born about 1837 in Germany, a laborer. John and Margretta Kime were also enumerated in Yorkville in 1870. Cemetery record gives death 1895. The precise German birthplace is unknown. The 1891 published substitute for the 1890 census records John Keim, age 56, laborer, in Pottsville Middle Ward; household includes Margaret, Barbara, Frances and George, age five. His reported age suggests birth around 1834 (earlier census approx. 1837). The 1889 original directory lists John and Anthony A. Keim, both laborers, at 1446 W Norwegian St; the 1891 substitute census gives same address for John and Margaret household. Anthony is a potential relative, not yet established son. 1871–72 directory lists John Kime laborer Market St Yorkville, which may be same person but not confirmed by relatives.",
+      "place": "Kingdom of Bavaria (historical region) → Yorkville, Schuylkill County, Pennsylvania",
+      "note": "The 1880 Pottsville census explicitly names daughter Mary age seven and father John, born about 1837 in Germany, a laborer. John and Margretta Kime were also enumerated in Yorkville in 1870. Cemetery record gives death 1895. The precise German birthplace is unknown. The 1891 published substitute for the 1890 census records John Keim, age 56, laborer, in Pottsville Middle Ward; household includes Margaret, Barbara, Frances and George, age five. His reported age suggests birth around 1834 (earlier census approx. 1837). The 1889 original directory lists John and Anthony A. Keim, both laborers, at 1446 W Norwegian St; the 1891 substitute census gives same address for John and Margaret household. Anthony is a potential relative, not yet established son. 1871–72 directory lists John Kime laborer Market St Yorkville, which may be same person but not confirmed by relatives. The original 1880 census image explicitly records Bavaria as birthplace of both John and Margaret and of both parents of each. It is a documented regional origin, not a specific town; the historical kingdom included territories outside modern Bavaria such as the Rhine Palatinate. The 1870 Yorkville household lists only John and Margretta, weakening the 1867 passenger candidate with an infant (not excluded). In 1880 son Anthony age 10, Mary age 7, Barbara 3 and Fannie 2 are listed.",
       "parents": [],
       "status": "supported",
       "sources": [
@@ -7521,6 +7608,18 @@
         {
           "label": "Original Boyd 1871–72 Pottsville directory p146, John Kime candidate",
           "url": "https://archive.org/details/boydsdirectoryof1871whar/page/146/mode/1up"
+        },
+        {
+          "label": "Original 1880 Pottsville census, ED222 sheet380B lines25–30",
+          "url": "https://archive.org/details/populationsc18801193unit/page/n246/mode/1up"
+        },
+        {
+          "label": "1870 Yorkville census index, John and Margretta Kime",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZT3-MQM"
+        },
+        {
+          "label": "1880 census index, household of John Keim",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWVH-Y1G"
         }
       ],
       "branch": "Walsh"
@@ -7528,8 +7627,8 @@
     "margaretkeim": {
       "name": "Margaret Keim",
       "years": "1845–1919",
-      "place": "Germany → Pottsville, Pennsylvania",
-      "note": "George M. Keim, Edward Flanagan’s brother-in-law, is named as her son in 1900. Born October 11 1845 Germany, immigrated 1867, died Jan 18 1919 Pottsville, Yorkville Cemetery. Strongly supports her as Mary's mother; maiden surname still under investigation. The 1880 census independently establishes her in the John and Margaret household with daughter Mary; 1870 calls her Margretta Kime. The original state death index lists Margaret Keim dying Jan 13, 1919, Pottsville, certificate #7473, rather than the memorial’s Jan 18 date. The original certificate is the best target for her maiden name and parents. The 1891 directory independently places Margaret with John, Barbara, Frances and George (5). It does not specify the relationships among household members. The 1891 directory address matches the 1889 original listing for John and Anthony Keim; this independently confirms household location, not Anthony relation. Possible SS New York arrival from Bremen on 24 June 1867: Margth Keim age24 with same-named infant aged 10 months, no husband aboard. Her age and arrival year are close to Margaret’s reported details but no evidence this is the same person; check 1870 census for daughter Margaret born in Germany in 1866. A separate 1854 Westphalian couple is inconsistent with the known 1867 immigration claim.",
+      "place": "Kingdom of Bavaria (historical region) → Pottsville, Pennsylvania",
+      "note": "George M. Keim, Edward Flanagan’s brother-in-law, is named as her son in 1900. Born October 11 1845 Germany, immigrated 1867, died Jan 18 1919 Pottsville, Yorkville Cemetery. Strongly supports her as Mary's mother; maiden surname still under investigation. The 1880 census independently establishes her in the John and Margaret household with daughter Mary; 1870 calls her Margretta Kime. The original state death index lists Margaret Keim dying Jan 13, 1919, Pottsville, certificate #7473, rather than the memorial’s Jan 18 date. The original certificate is the best target for her maiden name and parents. The 1891 directory independently places Margaret with John, Barbara, Frances and George (5). It does not specify the relationships among household members. The 1891 directory address matches the 1889 original listing for John and Anthony Keim; this independently confirms household location, not Anthony relation. Possible SS New York arrival from Bremen on 24 June 1867: Margth Keim age24 with same-named infant aged 10 months, no husband aboard. Her age and arrival year are close to Margaret’s reported details but no evidence this is the same person; check 1870 census for daughter Margaret born in Germany in 1866. A separate 1854 Westphalian couple is inconsistent with the known 1867 immigration claim. The original 1880 census image explicitly records Bavaria as birthplace of both John and Margaret and of both parents of each. It is a documented regional origin, not a specific town; the historical kingdom included territories outside modern Bavaria such as the Rhine Palatinate. The 1870 Yorkville household lists only John and Margretta, weakening the 1867 passenger candidate with an infant (not excluded). In 1880 son Anthony age 10, Mary age 7, Barbara 3 and Fannie 2 are listed.",
       "parents": [],
       "status": "supported",
       "sources": [
@@ -7576,6 +7675,10 @@
         {
           "label": "Passenger list transcription, SS New York, Bremen to NY 24 June 1867, Margth Keim age24 and infant age10 months, passengers 424–425",
           "url": "https://immigrantships.net/v12/1800v12/newyork18670624_02.html"
+        },
+        {
+          "label": "Original 1880 Pottsville census, ED222 sheet380B lines25–30",
+          "url": "https://archive.org/details/populationsc18801193unit/page/n246/mode/1up"
         }
       ],
       "branch": "Walsh"
@@ -14179,6 +14282,126 @@
           "url": "https://bathbmd.org.uk/birthsearch.php"
         }
       ]
+    },
+    "geisel_hans_michael_1679": {
+      "name": "Hans Michael Geiselmann",
+      "years": "bap.1679–1729",
+      "place": "Beihingen am Neckar (probable), Württemberg, Germany",
+      "parents": [
+        "geisel_johannes_1651",
+        "geisel_margaretha_unknown"
+      ],
+      "note": "Candidate father of Johann Michael, named in 1719 baptism. The German baptism index identifies Hans Michel as son of Johannes and Margaretha on 14 May 1679. Marriage 3 May 1707 to Margaretha Krantz identifies father Johannes; death 8 Dec and burial 10 Dec 1729. The German family is documented in indexed registers but the Pennsylvania immigrant identity and exact Beihingen locality are not yet conclusively established.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "German baptism index, Johann Michael Geiselmann, 15 Aug 1719",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:NCS8-9G4"
+        },
+        {
+          "label": "German baptism index, Johann Michel Geiselmann, 14 May 1679",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:NCSZ-B6X"
+        },
+        {
+          "label": "German marriage index, Hans Michel Geiselmann and Margaretha Krantz, 3 May 1707",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:N6HG-DF6"
+        },
+        {
+          "label": "German burial index, Hans Michael Geiselmann, 10 Dec 1729",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:J4MR-LXQ"
+        },
+        {
+          "label": "Baden-Württemberg state heritage encyclopedia, Freiberg-Beihingen",
+          "url": "https://www.leo-bw.de/en/detail-gis/-/Detail/details/ORT/labw_ortslexikon/1165/Freiberg-Beihingen"
+        },
+        {
+          "label": "Archion catalog, Beihingen am Neckar Lutheran parish register 1693–1793",
+          "url": "https://www.archion.de/en/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-wuerttemberg/dekanat-ludwigsburg/beihingen-am-neckar/74166"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "geisel_margaretha_krantz": {
+      "name": "Maria Margaretha Krantz",
+      "years": "fl.1707–1719",
+      "place": "Beihingen am Neckar (probable), Württemberg, Germany",
+      "parents": [
+        "krantz_johannes"
+      ],
+      "note": "Candidate mother of Johann Michael, named Maria Margaretha in 1719 baptism. The marriage index names bride Margaretha Krantz, daughter of Johannes Krantz, marrying Hans Michel Geiselmann 3 May 1707. Exact birth and death unverified; immigrant bridge provisional.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "German baptism index, Johann Michael Geiselmann, 15 Aug 1719",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:NCS8-9G4"
+        },
+        {
+          "label": "German marriage index, Hans Michel Geiselmann and Margaretha Krantz, 3 May 1707",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:N6HG-DF6"
+        },
+        {
+          "label": "German marriage index, Margaretha Krantz, father Johannes",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:N6HG-DF8"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "geisel_johannes_1651": {
+      "name": "Johannes Geiselmann",
+      "years": "c.1651–1717",
+      "place": "Beihingen am Neckar (probable), Württemberg, Germany",
+      "parents": [],
+      "note": "Named as father of Hans Michel in the 1679 baptism and 1707 marriage index. A Johannes Geisselmann buried 10 Aug 1717 in Beihingen has a compatible approximate birth year of 1651; this death identification is probable, not certain. His own parentage is unverified; do not infer earlier names from compiled trees.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "German baptism index, Johann Michel Geiselmann, 14 May 1679",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:NCSZ-B6X"
+        },
+        {
+          "label": "German marriage index, Hans Michel Geiselmann and Margaretha Krantz, 3 May 1707",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:N6HG-DF6"
+        },
+        {
+          "label": "German burial index, Johannes Geisselmann, 10 Aug 1717",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:J4MR-223"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "geisel_margaretha_unknown": {
+      "name": "Margaretha Geiselmann (maiden name unknown)",
+      "years": "fl.1679",
+      "place": "Beihingen am Neckar (probable), Württemberg, Germany",
+      "parents": [],
+      "note": "Named as mother of Hans Michel in the 1679 baptism index. Her maiden name and further ancestry are unverified; identity of the Pennsylvania descendant remains provisional.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "German baptism index, Johann Michel Geiselmann, 14 May 1679",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:NCSZ-B6X"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "krantz_johannes": {
+      "name": "Johannes Krantz",
+      "years": "fl.1707",
+      "place": "Beihingen am Neckar (probable), Württemberg, Germany",
+      "parents": [],
+      "note": "Named in the German marriage index as father of Margaretha Krantz. No further dates, spouse or parents established.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "German marriage index, Hans Michel Geiselmann and Margaretha Krantz, 3 May 1707",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:N6HG-DF6"
+        },
+        {
+          "label": "German marriage index, Margaretha Krantz, father Johannes",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:N6HG-DF8"
+        }
+      ],
+      "branch": "Eckert"
     }
   },
   "root": "vera",
@@ -14527,7 +14750,7 @@
     },
     {
       "title": "Possible Walsh ancestral county: Galway, Ireland",
-      "note": "Bridget E. Walsh Simmons, a proposed sibling of James J. Walsh, was explicitly recorded as born in Galway, Ireland, on a Philadelphia birth record for her child. Her migration year in later censuses (1869) matches James’s. The sibling relationship has not yet been independently verified, so County Galway remains a possible family origin, not a mapped birthplace for James. Bridget's memorial names the same parents and brother James J Walsh; obituary corroborates maiden surname and spouse. Direct birth record says Galway but the sibling link remains independently unproved.",
+      "note": "Bridget E. Walsh Simmons, a proposed sibling of James J. Walsh, was explicitly recorded as born in Galway, Ireland, on a Philadelphia birth record for her child. Her migration year in later censuses (1869) matches James’s. The sibling relationship has not yet been independently verified, so County Galway remains a possible family origin, not a mapped birthplace for James. Bridget's memorial names the same parents and brother James J Walsh; obituary corroborates maiden surname and spouse. Direct birth record says Galway but the sibling link remains independently unproved. Original 1891 Shenandoah directory lists William Simmons 33, wife Bridget, children William 5, Mike 3 and Berdie. The 1900 census confirms this couple (Bridget born May 1862 Ireland, immigration 1869, married about 1884) and the 1908 birth index explicitly reports mother Bridget Welsh Simmons, age 45, born Galway, Ireland, father William Simmons age 51. This verifies Bridget’s birthplace and US identity; her kinship with James is still unproved.",
       "sources": [
         {
           "label": "Philadelphia birth record naming Bridget’s birthplace Galway",
@@ -14544,6 +14767,14 @@
         {
           "label": "Bridget Simmons memorial and obituary",
           "url": "https://www.findagrave.com/memorial/115704722/bridget_e-simmons/photo#view-photo=325054779"
+        },
+        {
+          "label": "1891 Schuylkill directory, Shenandoah Third Ward p865",
+          "url": "https://archive.org/details/directoryofeleve0000eesh/page/865/mode/1up"
+        },
+        {
+          "label": "1908 Philadelphia birth index, Nathelia Simmons",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:QP7R-XGZ5"
         }
       ]
     },
@@ -14643,7 +14874,7 @@
     },
     {
       "title": "English White collateral family and Galician naturalization records",
-      "note": "1916 Schuylkill history identifies John White, English-born, and Elizabeth Farr, Welsh-born. Their son Job Samuel has rare same name; list excludes Liam's Job. Collateral possibility only. County naturalization indexes 1906–1989 may document Michael Demelko's exact birth village; no indexed entry verified.",
+      "note": "1916 Schuylkill history identifies John White, English-born, and Elizabeth Farr, Welsh-born. Their son Job Samuel has rare same name; list excludes Liam's Job. Collateral possibility only. County naturalization indexes 1906–1989 may document Michael Demelko's exact birth village; no indexed entry verified. Original 1920 census shows Michael Pa (first papers filed), Katie and oldest children Al. Schuylkill archives naturalization and declaration indexes are on roll 15816; original entries remain unlocated.",
       "sources": [
         {
           "label": "1916 Schuylkill County history, vol II part 70",
@@ -14652,6 +14883,10 @@
         {
           "label": "PA state archives naturalization indexes",
           "url": "https://www.phmc.state.pa.us/BAH/DAM/rg/rg47m.htm"
+        },
+        {
+          "label": "Pennsylvania State Archives Schuylkill County records inventory, naturalization roll 15816 p23",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Schuylkill.pdf#page=23"
         }
       ]
     },
@@ -15639,7 +15874,7 @@
     },
     {
       "title": "Job White: promising but unproven 1851 Somerset infant",
-      "note": "Camerton St Peter baptism register #557, 8 June 1851, names mother Eliza White and no father. 1851 census shows Job age one month as grandson in James White (49, miner), Ann White (44) household in Camerton, Somerset. Coal-miner background and birth timing match Pennsylvania records. Several other Job White candidates survived in Britain in later censuses; exact NARA childhood passenger name not found. Need migration or US death/naturalization record before identifying parents. No Camerton ancestors attached yet. 1893 marriage index names father James; 1870 Wiconisco census and 1880 mother relationship identify James and Ann, now attached. The 1851 Camerton grandparents are not established as same family. 1870 census James born c1802, Ann c1805, Bertha c1850 England, Amanda c1859 PA and Henry Collicot c1846 England. Matching Camerton 1851 ages James49, Ann44, Ann B1 and grandson Job1 month make candidate very strong. Possible Bethia Ann White birth June quarter1850 Clutton vol11 p112. Camerton James/Anne Beven married 1825; 1831 Eliza baptism names them, 1803 James baptism names John/Elizabeth; 1797 John White/Elizabeth Green married Camerton. These English links remain provisional, not attached until migration or siblings confirm identity. NY index 1855 Job White b1852 is plausible but manifest not recovered. Original 1870 census confirms household. Rare Bertha later Bethia A Prout, maiden White, born Mar1850 in England, immigration1854, plus funeral names Job. Bath local civil index explicitly names Bethia Ann White mother maiden BEVAN, 1850 Midsomer Norton MSN/7/393, and Job White no maiden name 1851 MSN/8/195, matching 1825 marriage and unmarried Eliza baptism. Very strong Camerton candidate. Provisional grandparents of the possible English James shown John White and Elizabeth Green; distinguish US social parent roles from possible biological mother Eliza.",
+      "note": "Camerton St Peter baptism register #557, 8 June 1851, names mother Eliza White and no father. 1851 census shows Job age one month as grandson in James White (49, miner), Ann White (44) household in Camerton, Somerset. Coal-miner background and birth timing match Pennsylvania records. Several other Job White candidates survived in Britain in later censuses; exact NARA childhood passenger name not found. Need migration or US death/naturalization record before identifying parents. No Camerton ancestors attached yet. 1893 marriage index names father James; 1870 Wiconisco census and 1880 mother relationship identify James and Ann, now attached. The 1851 Camerton grandparents are not established as same family. 1870 census James born c1802, Ann c1805, Bertha c1850 England, Amanda c1859 PA and Henry Collicot c1846 England. Matching Camerton 1851 ages James49, Ann44, Ann B1 and grandson Job1 month make candidate very strong. Possible Bethia Ann White birth June quarter1850 Clutton vol11 p112. Camerton James/Anne Beven married 1825; 1831 Eliza baptism names them, 1803 James baptism names John/Elizabeth; 1797 John White/Elizabeth Green married Camerton. These English links remain provisional, not attached until migration or siblings confirm identity. NY index 1855 Job White b1852 is plausible but manifest not recovered. Original 1870 census confirms household. Rare Bertha later Bethia A Prout, maiden White, born Mar1850 in England, immigration1854, plus funeral names Job. Bath local civil index explicitly names Bethia Ann White mother maiden BEVAN, 1850 Midsomer Norton MSN/7/393, and Job White no maiden name 1851 MSN/8/195, matching 1825 marriage and unmarried Eliza baptism. Very strong Camerton candidate. Provisional grandparents of the possible English James shown John White and Elizabeth Green; distinguish US social parent roles from possible biological mother Eliza. Somerset catalogue returns Bath affiliation order indexes for Eliza White (Padfield) in 1851, entry 25, and Eliza White (Goolding) in 1854, entry 71, archive Q/RCB/2. Original orders are onsite-only, with no identified child or proven connection to the Camerton mother. Neither individual is attached as a parent. NARA Castle Garden dataset searches found no matching childhood Job/variant; this is inconclusive due to incomplete indexes.",
       "sources": [
         {
           "label": "FreeCEN transcription of 1851 census, Camerton HO107/1939A folio527 p4 household13",
@@ -15776,12 +16011,24 @@
         {
           "label": "Bath local register index: Bethia Ann White, Bevan mother, MSN/7/393; Job White no maiden name MSN/8/195",
           "url": "https://bathbmd.org.uk/birthsearch.php"
+        },
+        {
+          "label": "Somerset archives Q/RCB/2, Bath 1851 affiliation order index, entry 25",
+          "url": "https://somerset-cat.swheritage.org.uk/records/91fa8726-3d70-cffd-4e62-faacec88c6d3?snippet=238ebe30-69f3-47a9-8b98-da7a5215f980&indexId=2d22b76b-302c-45c3-bba6-844868dce946"
+        },
+        {
+          "label": "Somerset archives Q/RCB/2, Bath 1854 affiliation order index, entry 71",
+          "url": "https://somerset-cat.swheritage.org.uk/records/91fa8726-3d70-cffd-4e62-faacec88c6d3?snippet=412c9c1d-c8e7-434d-8040-641b64e5a544&indexId=2d22b76b-302c-45c3-bba6-844868dce946"
+        },
+        {
+          "label": "NARA Castle Garden passenger index collection",
+          "url": "https://catalog.archives.gov/id/229630476"
         }
       ]
     },
     {
-      "title": "Keim passenger research: 1867 ship candidate, not a confirmed origin",
-      "note": "NARA German passenger index names a possible 1867 Margaret Keim with infant daughter, matching approximate age and year. Independent ship list transcription reports infant age ten months. No spouse aboard; candidate match not established. An older same-surname couple on 6 Jan 1854 sailed from Westphalia, incompatible with 1867 without evidence of repeated migration. Seek original 1870 Pottsville/Yorkville census to test the possible daughter and death certificate of Margaret (1919 #7473) for maiden name.",
+      "title": "Keim: Bavaria documented in 1880; 1867 ship candidate unresolved",
+      "note": "NARA German passenger index names a possible 1867 Margaret Keim with infant daughter, matching approximate age and year. Independent ship list transcription reports infant age ten months. No spouse aboard; candidate match not established. An older same-surname couple on 6 Jan 1854 sailed from Westphalia, incompatible with 1867 without evidence of repeated migration. Seek original 1870 Pottsville/Yorkville census to test the possible daughter and death certificate of Margaret (1919 #7473) for maiden name. Original 1880 census lines 25–30 name Bavaria explicitly as both spouses’ birthplace and the birthplace of all four parents. The historical Kingdom of Bavaria included the Rhine Palatinate; exact town is not yet known. The 1870 household contains no infant daughter, weakening but not ruling out the 1867 passenger possibility. Schuylkill Historical Society holds St John the Baptist German Catholic baptism index 1842–1926 (POT9A) and marriage index 1843–1993 (POT9C); these may identify the maiden name. No digital images are listed.",
       "sources": [
         {
           "label": "Passenger list transcription, SS New York, Bremen to NY 24 June 1867, Margth Keim age24 and infant age10 months, passengers 424–425",
@@ -15790,6 +16037,68 @@
         {
           "label": "NARA Castle Garden German arrivals dataset",
           "url": "https://catalog.archives.gov/id/229630477"
+        },
+        {
+          "label": "Original 1880 Pottsville census, ED222 sheet380B lines25–30",
+          "url": "https://archive.org/details/populationsc18801193unit/page/n246/mode/1up"
+        },
+        {
+          "label": "1870 Yorkville census index, John and Margretta Kime",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZT3-MQM"
+        },
+        {
+          "label": "1880 census index, household of John Keim",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWVH-Y1G"
+        },
+        {
+          "label": "Schuylkill County Historical Society church and cemetery holdings inventory",
+          "url": "https://www.schuylkillhistory.org/s/Church-and-Cemetery-Records-Inventory.xlsx"
+        }
+      ]
+    },
+    {
+      "title": "Geiselmann: proposed Württemberg origins and 1738 Thistle immigration",
+      "note": "Free German church-register indexes identify a Johann Michael Geiselmann baptized 15 Aug 1719, son of Hans Michel and Maria Margaretha. Hans Michel was baptized 14 May 1679 to Johannes and Margaretha, and in 1707 married Margaretha Krantz, daughter of Johannes. A candidate Johannes was buried 1717. The 1738 Thistle passenger list includes both Johann Michael Geisselmann and Martin Mansperger; the latter is attributed to Beihingen am Neckar and York County by family sources. This supports but does not prove the identity or exact place of the Lancaster/York immigrant. Earlier relationships are a documented German family candidate, not confirmed descent. Original Beihingen church books are cataloged but gated. No earlier speculative ancestor was attached.",
+      "sources": [
+        {
+          "label": "German baptism index, Johann Michael Geiselmann, 15 Aug 1719",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:NCS8-9G4"
+        },
+        {
+          "label": "German baptism index, Johann Michel Geiselmann, 14 May 1679",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:NCSZ-B6X"
+        },
+        {
+          "label": "German marriage index, Hans Michel Geiselmann and Margaretha Krantz, 3 May 1707",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:N6HG-DF6"
+        },
+        {
+          "label": "German marriage index, Margaretha Krantz, father Johannes",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:N6HG-DF8"
+        },
+        {
+          "label": "German burial index, Hans Michael Geiselmann, 10 Dec 1729",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:J4MR-LXQ"
+        },
+        {
+          "label": "German burial index, Johannes Geisselmann, 10 Aug 1717",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:J4MR-223"
+        },
+        {
+          "label": "Rupp passenger-list transcription, ship Thistle, 19 Sep 1738",
+          "url": "https://korns.org/misc/30_000_Immigrants_to_Pennsylvania_1727-1776.pdf#page=146"
+        },
+        {
+          "label": "Mansperger family reconstruction, Beihingen birth",
+          "url": "https://www.genealogieonline.nl/mansperger-nilson-family-tree/I4540.php"
+        },
+        {
+          "label": "Baden-Württemberg state heritage encyclopedia, Freiberg-Beihingen",
+          "url": "https://www.leo-bw.de/en/detail-gis/-/Detail/details/ORT/labw_ortslexikon/1165/Freiberg-Beihingen"
+        },
+        {
+          "label": "Archion catalog, Beihingen am Neckar Lutheran parish register 1693–1793",
+          "url": "https://www.archion.de/en/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-wuerttemberg/dekanat-ludwigsburg/beihingen-am-neckar/74166"
         }
       ]
     }

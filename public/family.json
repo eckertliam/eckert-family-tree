@@ -1036,7 +1036,7 @@
         "cornelius",
         "elizabethmillard"
       ],
-      "note": "Father of Joseph (1738), named in Christ Church baptism and Moravian church history. A matching burial record dates his death to 1746/47. His possible parents Cornelius and Elizabeth Millard still require a primary record for this particular bridge. Only his name and marriage partner Jane are supported by the 1738 child’s baptism and later grave history. The identification with the same-named man born about 1703 and buried in 1746/47 remains unproven; the Cornelius/Millard parentage is a provisional candidate chain. Published Christ Church baptism transcription p88 names Joseph and Jane parents of Cornelius (4 Mar1729 age8 months) and Joseph (1 Jun1738 age3 months). The naming is circumstantial, not proof of the elder Cornelius as his father.",
+      "note": "Father of Joseph (1738), named in Christ Church baptism and Moravian church history. A matching burial record dates his death to 1746/47. His possible parents Cornelius and Elizabeth (possibly Millard) still require a primary record for this particular bridge. Only his name and marriage partner Jane are supported by the 1738 child’s baptism and later grave history. The identification with the same-named man born about 1703 and buried in 1746/47 remains unproven; the Cornelius/Elizabeth parentage is a provisional candidate chain. Published Christ Church baptism transcription p88 names Joseph and Jane parents of Cornelius (4 Mar1729 age8 months) and Joseph (1 Jun1738 age3 months). The naming is circumstantial, not proof of the elder Cornelius as his father. The presumed wife/mother Elizabeth was named in Cornelius’s estate, but the compiled identity as the Elizabeth Millard baptized 11 September 1672 in Huntspill is wrong: the child was buried there 1 October 1672. Her maiden name and parents remain unknown; the proposed connection to Joseph Sr is still provisional.",
       "status": "provisional",
       "sources": [
         {
@@ -1062,6 +1062,14 @@
         {
           "label": "Published Christ Church baptism transcription p88, Joseph and Jane with sons Cornelius and Joseph",
           "url": "https://upload.wikimedia.org/wikipedia/commons/8/82/Records_of_Christ_church%2C_Philadelphia._Baptisms%2C_1709-1760_%28IA_recordsofchristc00phil%29.pdf#page=92"
+        },
+        {
+          "label": "Huntspill parish baptism register transcription, 11 Sep 1672",
+          "url": "https://www.durtnall.org.uk/Huntspill/BAPTISMS%201654-1712%20%28resumed%29.htm"
+        },
+        {
+          "label": "Huntspill parish burial register transcription, 1 Oct 1672",
+          "url": "https://www.durtnall.org.uk/Huntspill/BURIALS%201654-1712.htm"
         }
       ],
       "branch": "Eckert"
@@ -1392,7 +1400,7 @@
       "years": "1814–1881",
       "place": "Penryn, PA",
       "parents": [],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. Her original obituary identifies a surviving sister Mrs. Todd of Lititz and reports death on Wednesday, 20 April 1881, with burial at White Oak. Margaret (Crawford) Todd, wife of Ralph Todd, is a strong match: her 1905 obituary reports birth near Mount Hope, Rapho Township, and age 85 years, 5 months, 12 days at death on 23 December 1905 (implied birth 11 July 1820). This creates a new avenue to identify their parents. David’s obituary names his parents Peter and Eliza Crawford Keath. Thomas names brother Michael, whose obituary identifies David as brother; corroborates Thomas parentage. The original 1880 federal census Penn Township, ED121, 2 June, p4 lists Michael Keath aged28 (line11), Thomas Keath aged36 (line37), each born Pennsylvania and each reporting both parents born Pennsylvania, in separate households. On p5 David Keath aged29, coachmaker, household41/45 (line29), also reports Pennsylvania birth for both parents. This is substantially stronger contemporary evidence for Pennsylvania birthplace than the later 1930 obituary saying Peter’s native home was Switzerland. These reports do not name Peter’s parents and do not prove the Balthasar–Buffenmoyer connection.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. Her original obituary identifies a surviving sister Mrs. Todd of Lititz and reports death on Wednesday, 20 April 1881, with burial at White Oak. Margaret (Crawford) Todd, wife of Ralph Todd, is a strong match: her 1905 obituary reports birth near Mount Hope, Rapho Township, and age 85 years, 5 months, 12 days at death on 23 December 1905 (implied birth 11 July 1820). This creates a new avenue to identify their parents. David’s obituary names his parents Peter and Eliza Crawford Keath. Thomas names brother Michael, whose obituary identifies David as brother; corroborates Thomas parentage. The original 1880 federal census Penn Township, ED121, 2 June, p4 lists Michael Keath aged28 (line11), Thomas Keath aged36 (line37), each born Pennsylvania and each reporting both parents born Pennsylvania, in separate households. On p5 David Keath aged29, coachmaker, household41/45 (line29), also reports Pennsylvania birth for both parents. This is substantially stronger contemporary evidence for Pennsylvania birthplace than the later 1930 obituary saying Peter’s native home was Switzerland. These reports do not name Peter’s parents and do not prove the Balthasar–Buffenmoyer connection. A promising but unproved possible father is Thomas Crawford (1772–1860 according to descendant research), born Ireland, near Mount Hope Furnace in Rapho Township. A contemporary court report, Lineweaver v Crawford, 26 Pa. 417 (1856), states he began settling his 124-acre Rapho farm in 1815, while the appellate opinion gives 1821; both document continuous residence through 1856. A 1859 patent and 1862 land conveyance are indexed in local research. The same locality as Margaret Crawford Todd’s reported birth is suggestive, but the records do not name either daughter. No parent attached.",
       "status": "supported",
       "sources": [
         {
@@ -1426,6 +1434,18 @@
         {
           "label": "Original 1880 Penn Township census ED121 p5 David",
           "url": "https://archive.org/details/10thcensus1140unit/page/n727/mode/1up"
+        },
+        {
+          "label": "South Central Pennsylvania Genealogical Society newsletter May/June 2019 p2, tax citations",
+          "url": "https://www.scpgs.org/uploads/1/3/3/5/133585819/nl_mayjun_2019_.pdf#page=2"
+        },
+        {
+          "label": "Published Supreme Court report, Lineweaver v Crawford, 26 Pa 417 (1856)",
+          "url": "https://calculators.law/caselaw/decisions/0y48q7aMNzxK/lineweaver-v-crawford"
+        },
+        {
+          "label": "Greiner land research, Map 4 and patent H55 p41",
+          "url": "https://greinergenealogy.com/Greiner/ui51.htm"
         }
       ],
       "branch": "Eckert"
@@ -2716,7 +2736,7 @@
         "johanneichjr",
         "mariabarbaraeich"
       ],
-      "note": "Certified parish extracts identify Johann Georg, born April 16, 1704 in Ittlingen, son of Johann Eichelberger Jr. and Maria Barbara. The 1733 Hope passenger list identifies Hans Jerg Eichelberger, aged 29, matching the baptism. A similarly named 1693 birth is distinct.",
+      "note": "Certified parish extracts identify Johann Georg, born April 16, 1704 in Ittlingen, son of Johann Eichelberger Jr. and Maria Barbara. The 1733 Hope passenger list identifies Hans Jerg Eichelberger, aged 29, matching the baptism. A similarly named 1693 birth is distinct. The 1901 historical sketch’s printed pastor’s extracts identify two Johann Georg baptisms, in 1693 to Jakob and Anna Catharina and in 1704 to Johann Jr and Maria Barbara. The pastor could not establish which man married Juliana and favored the 1693 candidate for the Juliana family, but called it inference. The 1733 passenger list age 29 fits the 1704 baptism; any attribution of the other man’s spouse and children to this immigrant requires separate evidence.",
       "status": "supported",
       "sources": [
         {
@@ -2734,6 +2754,10 @@
         {
           "label": "Family memorial and linked records",
           "url": "https://www.findagrave.com/memorial/37053228/johann_hans_george-eichelberger"
+        },
+        {
+          "label": "Ittlingen pastor extracts, historical sketch 1901 p11–13",
+          "url": "https://archive.org/details/historicalsketch00eich/page/11/mode/1up"
         }
       ],
       "branch": "Eckert"
@@ -3282,7 +3306,7 @@
         "anthony",
         "anneevans"
       ],
-      "note": "Possible grandfather of Joseph born 1738. Compiled genealogies identify Cornelius and Elizabeth Millard as parents of Joseph Sr.; this specific link awaits original will evidence. Anthony's 1702 will names Cornelius. The heir index to Will Book B p.348 confirms Elizabeth Sturgis and Cornelius’s children as heirs, but does not identify each child by name. The catalog of an original 25 November 1703 mortgage to Henry Flower documents Cornelius Sturges at Farmers Town. It does not identify his children. The 1729 baptism of Cornelius, son of Joseph and Jane, provides suggestive naming evidence, not proof of the proposed relationship. Original Philadelphia Monthly Meeting Friends section lists burial 2nd month 15 of 1704 (April15 rather than February). Supports identity, not descent to Joseph Sr. Independent deed-derived research in Pennsylvania Genealogical Magazine vol23 p128 n152 describes Cornelius selling 100 acres to William Bubb on 7 Jun1698, and joining his father Anthony earlier that year in a conveyance of Third and High lot to Thomas Simon. This independently corroborates Anthony and Cornelius as father and son; the later Cornelius-to-Joseph Sr edge remains unproven. Published heir index specifically lists children of Cornelius collectively and Elizabeth, but no individual name Joseph. His possible own child Joseph is not yet established.",
+      "note": "Possible grandfather of Joseph born 1738. Compiled genealogies identify Cornelius and Elizabeth (possibly Millard) as parents of Joseph Sr.; this specific link awaits original will evidence. Anthony's 1702 will names Cornelius. The heir index to Will Book B p.348 confirms Elizabeth Sturgis and Cornelius’s children as heirs, but does not identify each child by name. The catalog of an original 25 November 1703 mortgage to Henry Flower documents Cornelius Sturges at Farmers Town. It does not identify his children. The 1729 baptism of Cornelius, son of Joseph and Jane, provides suggestive naming evidence, not proof of the proposed relationship. Original Philadelphia Monthly Meeting Friends section lists burial 2nd month 15 of 1704 (April15 rather than February). Supports identity, not descent to Joseph Sr. Independent deed-derived research in Pennsylvania Genealogical Magazine vol23 p128 n152 describes Cornelius selling 100 acres to William Bubb on 7 Jun1698, and joining his father Anthony earlier that year in a conveyance of Third and High lot to Thomas Simon. This independently corroborates Anthony and Cornelius as father and son; the later Cornelius-to-Joseph Sr edge remains unproven. Published heir index specifically lists children of Cornelius collectively and Elizabeth, but no individual name Joseph. His possible own child Joseph is not yet established. The presumed wife/mother Elizabeth was named in Cornelius’s estate, but the compiled identity as the Elizabeth Millard baptized 11 September 1672 in Huntspill is wrong: the child was buried there 1 October 1672. Her maiden name and parents remain unknown; the proposed connection to Joseph Sr is still provisional.",
       "status": "provisional",
       "sources": [
         {
@@ -3324,19 +3348,24 @@
         {
           "label": "Philadelphia published 1702 will abstract explicitly naming Cornelius son of Anthony",
           "url": "https://genealogytrails.com/penn/philadelphia/will_abstracts.html"
+        },
+        {
+          "label": "Huntspill parish baptism register transcription, 11 Sep 1672",
+          "url": "https://www.durtnall.org.uk/Huntspill/BAPTISMS%201654-1712%20%28resumed%29.htm"
+        },
+        {
+          "label": "Huntspill parish burial register transcription, 1 Oct 1672",
+          "url": "https://www.durtnall.org.uk/Huntspill/BURIALS%201654-1712.htm"
         }
       ],
       "branch": "Eckert"
     },
     "elizabethmillard": {
-      "name": "Elizabeth Millard",
-      "years": "c.1672–?",
-      "place": "England / Philadelphia",
-      "parents": [
-        "thomasmillard",
-        "elizabethcox"
-      ],
-      "note": "Possible wife of Cornelius, named in compiled genealogies; the descent link remains unverified. The heir index independently confirms that Elizabeth was named in Cornelius’s estate. The family genealogy proposes her parents Thomas Millard and Elizabeth Cox (not confirmed). The Colonial Society centennial register lists Samuel Booth Sturgis as a descendant of Thomas Millard, in Philadelphia before 1696 and deceased before 1738. This suggests a documented Sturgis–Millard family connection, but the actual lineage application is necessary to verify Elizabeth and Cornelius.",
+      "name": "Elizabeth Sturgis (maiden name unproven)",
+      "years": "17th–18th century",
+      "place": "Philadelphia, Pennsylvania",
+      "parents": [],
+      "note": "Elizabeth was named as an heir in Cornelius Sturgis's 1704 estate. Their proposed son Joseph is not documented by the heir index. The McNees genealogy identifies her as Elizabeth Millard baptized in Huntspill, Somerset, on 11 September 1672, daughter of Thomas Millard and Elizabeth Cox. Huntspill parish transcriptions show that the infant Elizabetha, daughter of Thomas and Elizabeth, was baptized on that date and buried 1 October 1672. Thus the exact identity is excluded and the Thomas Millard/Elizabeth Cox parent assignments are removed. Her maiden surname Millard remains a hypothesis, not established by her own marriage record. A separate Colonial Society of Pennsylvania ancestor roll lists Thomas Millard as an ancestor of Samuel Booth Sturgis but does not provide the lineage, so a different Sturgis–Millard connection is still possible.",
       "status": "provisional",
       "sources": [
         {
@@ -3350,6 +3379,14 @@
         {
           "label": "Colonial Society of Pennsylvania Centennial Register, Thomas Millard ancestor roll p176",
           "url": "https://colonialsocietypa.org/wp-content/uploads/2021/12/CSPA-Centenial-Register-Roll-of-Ancestors.pdf#page=176"
+        },
+        {
+          "label": "Huntspill parish baptism register transcription, 11 Sep 1672",
+          "url": "https://www.durtnall.org.uk/Huntspill/BAPTISMS%201654-1712%20%28resumed%29.htm"
+        },
+        {
+          "label": "Huntspill parish burial register transcription, 1 Oct 1672",
+          "url": "https://www.durtnall.org.uk/Huntspill/BURIALS%201654-1712.htm"
         }
       ],
       "branch": "Eckert"
@@ -4569,7 +4606,7 @@
       "years": "1562–1619",
       "place": "Niederhallwil / Seengen, Aargau",
       "parents": [],
-      "note": "Compiled genealogy only; no historical records attached to FamilySearch profile.",
+      "note": "Compiled genealogy only; no historical records attached to FamilySearch profile. An online pedigree names During Meyer and Adelheid Hemmig as her parents, but its sole citation is a user-submitted Ancestry tree and no contemporary record is supplied. This is not adequate to attach them.",
       "status": "provisional",
       "sources": [
         {
@@ -4579,6 +4616,10 @@
         {
           "label": "Aargau State Archives: Seengen church register series, 1539–1875",
           "url": "https://www.ag.ch/staatsarchiv/suche/detail.aspx?ID=107158"
+        },
+        {
+          "label": "Compiled pedigree, explicitly cites a user-submitted tree only",
+          "url": "https://www.our-royal-titled-noble-and-commoner-ancestors.com/p6167.htm"
         }
       ],
       "branch": "Eckert"
@@ -4588,7 +4629,7 @@
       "years": "1504–1556",
       "place": "Egliswil / Seengen, Aargau",
       "parents": [],
-      "note": "Compiled genealogy cites family research by Harvey Coe/Henry Kline Hullinger. Reported marriage c.1529 predates parish books that begin in 1539. The still-earlier 1400s sequence is listed separately as a lead, not as a verified family chain.",
+      "note": "Compiled genealogy cites family research by Harvey Coe/Henry Kline Hullinger. Reported marriage c.1529 predates parish books that begin in 1539. The still-earlier 1400s sequence is listed separately as a lead, not as a verified family chain. Aargau State Archives holds Reinhold Bosch’s local Seetal genealogical research, Holliger files NL.A-0016/0047 and /0048. These are specific archival leads, not examined records, and no pre-1500 ancestry is attached.",
       "status": "provisional",
       "sources": [
         {
@@ -4602,6 +4643,14 @@
         {
           "label": "Aargau State Archives: Seengen church register series, 1539–1875",
           "url": "https://www.ag.ch/staatsarchiv/suche/detail.aspx?ID=107158"
+        },
+        {
+          "label": "Official Aargau archive Bosch Holliger family research part 1",
+          "url": "https://www.ag.ch/staatsarchiv/suche/detail.aspx?ID=121614"
+        },
+        {
+          "label": "Official Aargau archive Bosch Holliger family research part 2",
+          "url": "https://www.ag.ch/staatsarchiv/suche/detail.aspx?ID=121615"
         }
       ],
       "branch": "Eckert"
@@ -5237,12 +5286,28 @@
       "years": "17th–18th century",
       "place": "Ittlingen, Germany",
       "parents": [],
-      "note": "Named on the 1704 Ittlingen baptism record of son Johann Georg; a Johann Senior is documented as a baptism sponsor in 1675 but relationship is not established.",
+      "note": "Named on the 1704 Ittlingen baptism record of son Johann Georg; a Johann Senior is documented as a baptism sponsor in 1675 but relationship is not established. A published transcription of the original Ittlingen citizenship records (Generallandesarchiv Karlsruhe GLAK 69/Gemmingen-Gemmingen Akte 543, pp254–255) records Hans Eichelberger from a glassworks in Bern territory in 1664, Jacob Eilleberger admitted in 1679, and Hanns Aichelberger in 1684. This provides a concrete Swiss-migration lead for the local family, but does not identify these persons as relatives or establish the relationship between Johann Senior and Junior. No earlier parent attached. One possible location of the glassworks is Glashütten, now in Murgenthal, Aargau, historically Bern territory, in Wynau parish until 1824. Wynau baptism and marriage registers start in 1598. The historical geography is independently documented, but the unnamed glassworks in the Ittlingen entry has not been uniquely identified.",
       "status": "supported",
       "sources": [
         {
           "label": "Certified Ittlingen parish extracts printed in historical family sketch, pp. 11–13",
           "url": "https://upload.wikimedia.org/wikipedia/commons/0/01/Historical_sketch_of_Philip_Frederick_Eichelberger_who_came_from_Ittlingen%2C_Germany%2C_in_1728_%28IA_historicalsketch00eich%29.pdf#page=21"
+        },
+        {
+          "label": "Wollmershäuser, archival transcription of Ittlingen citizenship records, pp254–255, GLAK 69/Gemmingen-Gemmingen Akte 543",
+          "url": "https://regionalia.blb-karlsruhe.de/frontdoor/deliver/index/docId/26227/file/BLB_Wollmershaeuser_Zufallsfunde.pdf#page=4"
+        },
+        {
+          "label": "Historical Dictionary of Switzerland, Wynau parish and Glashütten",
+          "url": "https://hls-dhs-dss.ch/de/articles/000208/2012-10-24/"
+        },
+        {
+          "label": "Historical Dictionary of Switzerland, Murgenthal under Bern",
+          "url": "https://hls-dhs-dss.ch/de/articles/001818/2010-09-02/"
+        },
+        {
+          "label": "Wynau parish register study, 1598 start",
+          "url": "https://www.e-periodica.ch/cntmng?pid=oag-001%3A1985%3A28%3A%3A316#page=2"
         }
       ],
       "branch": "Eckert"
@@ -5391,40 +5456,6 @@
         {
           "label": "Zürich State Archives Knonau marriage 7 Jan1579 E III64.1 EDB6",
           "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=2019277"
-        }
-      ],
-      "branch": "Eckert"
-    },
-    "thomasmillard": {
-      "name": "Thomas Millard Sr.",
-      "years": "1642–after 1700",
-      "place": "Warwickshire, England → Philadelphia",
-      "parents": [],
-      "note": "Possible father of Elizabeth according to compiled genealogy; reported marriage to Elizabeth Cox on 30 May 1670. Original marriage or Quaker record needs verification. The Colonial Society centennial register lists Samuel Booth Sturgis as a descendant of Thomas Millard, in Philadelphia before 1696 and deceased before 1738. This suggests a documented Sturgis–Millard family connection, but the actual lineage application is necessary to verify Elizabeth and Cornelius.",
-      "status": "provisional",
-      "sources": [
-        {
-          "label": "McNees compiled family genealogy",
-          "url": "https://mcneesgenealogy.com/g0/p629.htm"
-        },
-        {
-          "label": "Colonial Society of Pennsylvania Centennial Register, Thomas Millard ancestor roll p176",
-          "url": "https://colonialsocietypa.org/wp-content/uploads/2021/12/CSPA-Centenial-Register-Roll-of-Ancestors.pdf#page=176"
-        }
-      ],
-      "branch": "Eckert"
-    },
-    "elizabethcox": {
-      "name": "Elizabeth Cox",
-      "years": "17th century",
-      "place": "England",
-      "parents": [],
-      "note": "Possible mother of Elizabeth Millard according to compiled genealogy; her identity is not independently verified.",
-      "status": "provisional",
-      "sources": [
-        {
-          "label": "McNees compiled family genealogy",
-          "url": "https://mcneesgenealogy.com/g0/p629.htm"
         }
       ],
       "branch": "Eckert"
@@ -9152,11 +9183,15 @@
         "hansquickel",
         "margarettquickel"
       ],
-      "note": "Compiled genealogy names father of Jost and child of Hans and Margarett; unverified.",
+      "note": "Compiled genealogy names father of Jost and child of Hans and Margarett; unverified. Swope’s compiled Quickel genealogy gives death 27 Jan 1649/50 and marriage 11 Nov 1640 to Anna, but original registers were not independently examined.",
       "sources": [
         {
           "label": "1825 will of Catharine Herchelroth, Book P, transcribed",
           "url": "https://familytree.pmhahn.com/p62.htm"
+        },
+        {
+          "label": "Swope compiled Quickel lineage",
+          "url": "https://cynthiaswope.com/withinthevines/quickel.html"
         }
       ],
       "status": "provisional",
@@ -9182,11 +9217,19 @@
       "years": "c.1575–?",
       "place": "Nieder-Ramstadt, Hesse, Germany",
       "parents": [],
-      "note": "Earliest proposed Quickel ancestor in compiled Hahn lineage, unverified original pre-1700 parish records.",
+      "note": "Earliest proposed Quickel ancestor in compiled Hahn lineage, unverified original pre-1700 parish records. A compiled Greiner genealogy specifies IGI92 Germany p477616 for the reported 1606 Nieder-Ramstadt marriage, a possible shared family submission rather than an inspected marriage entry. Hessen State Archives E10 2543 identifies Peter Quick as a mill leaseholder in Nieder-Ramstadt in 1569, documenting the local surname but not a relationship to Hans. No earlier parent is attached.",
       "sources": [
         {
           "label": "1825 will of Catharine Herchelroth, Book P, transcribed",
           "url": "https://familytree.pmhahn.com/p62.htm"
+        },
+        {
+          "label": "Greiner compiled genealogy, IGI92 reference",
+          "url": "https://greinergenealogy.com/Greiner/p21.htm"
+        },
+        {
+          "label": "Hessen archive official 1569 mill lease finding aid",
+          "url": "https://arcinsys.hessen.de/arcinsys/showArchivalDescriptionDetails?archivalDescriptionId=190375"
         }
       ],
       "status": "provisional",
@@ -18831,6 +18874,32 @@
         {
           "label": "British Library Egerton MS3118 f293b",
           "url": "https://searcharchives.bl.uk/catalog/040-001985255"
+        }
+      ]
+    },
+    {
+      "title": "Excluded Huntspill Millard baptism: Sturgis maternal identity",
+      "note": "McNees assigns the wife of Cornelius Sturgis to the Elizabeth Millard baptized 11 September 1672 at Huntspill, Somerset. The parish burial transcript records that infant, daughter of Thomas, buried on 1 October 1672. Therefore Thomas Millard Sr. and Elizabeth Cox are detached, and the Philadelphia wife is called Elizabeth Sturgis (maiden name unproven). The separate Colonial Society roll names a Thomas Millard ancestor of Samuel Booth Sturgis without the lineage; this could indicate a different connection. A Pennsylvania Magazine of History and Biography study cites contemporary court records of Thomas Millard of Philadelphia building a mill in 1687 and litigating payment in 1688, but names no daughter. The Warwickshire marriage and any Philadelphia Thomas identity need independent evidence.",
+      "sources": [
+        {
+          "label": "McNees compiled identity",
+          "url": "https://mcneesgenealogy.com/g0/p629.htm"
+        },
+        {
+          "label": "Huntspill parish baptism register transcription, 11 Sep 1672",
+          "url": "https://www.durtnall.org.uk/Huntspill/BAPTISMS%201654-1712%20%28resumed%29.htm"
+        },
+        {
+          "label": "Huntspill parish burial register transcription, 1 Oct 1672",
+          "url": "https://www.durtnall.org.uk/Huntspill/BURIALS%201654-1712.htm"
+        },
+        {
+          "label": "Colonial Society roll p176, independent applicant ancestry lead",
+          "url": "https://colonialsocietypa.org/wp-content/uploads/2021/12/CSPA-Centenial-Register-Roll-of-Ancestors.pdf#page=176"
+        },
+        {
+          "label": "Bristol history (PMHB), p489, contemporary court citations",
+          "url": "https://journals.psu.edu/pmhb/article/download/42790/42511/42629#page=6"
         }
       ]
     }

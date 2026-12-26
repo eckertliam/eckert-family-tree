@@ -9,6 +9,7 @@ import {
   shortPlace,
   validStatus,
 } from "./data.js";
+import { renderFanChart } from "./fan.js";
 
 const NS = "http://www.w3.org/2000/svg";
 const CARD_W = 204;
@@ -48,20 +49,29 @@ export function initTree(archive, { onShowOnMap, onMapBranch, onOpenLightbox, on
   const minimapCanvas = document.getElementById("treeMinimap");
   const minimapWrap = document.getElementById("minimapWrap");
   const minimapShowBtn = document.getElementById("minimapShowBtn");
+  const fanTooltip = document.getElementById("fanTooltip");
+  const treeExpandControls = document.getElementById("treeExpandControls");
+  const fanControls = document.getElementById("fanControls");
 
   const stage = el("div", "graph-stage");
   const svg = document.createElementNS(NS, "svg");
   svg.classList.add("graph-links");
   svg.setAttribute("aria-hidden", "true");
+  const fanSvg = document.createElementNS(NS, "svg");
+  fanSvg.classList.add("fan-svg");
+  fanSvg.setAttribute("aria-label", "Radial fan pedigree chart");
+  fanSvg.style.display = "none";
   const cardsLayer = el("div", "graph-cards");
-  stage.append(svg, cardsLayer);
+  stage.append(svg, fanSvg, cardsLayer);
   viewport.prepend(stage);
 
   const state = {
     selected: root,
     focus: root,
     open: new Set(),
-    orientation: "vertical", // "vertical" | "horizontal"
+    orientation: "vertical", // "vertical" | "horizontal" | "fan"
+    fanDepth: 7,
+    fanColorMode: "branch", // "branch" | "evidence"
     confidenceFilter: "all", // "all" | "supported" | "confirmed"
     drawerOpen: true,
     minimapVisible: true,
@@ -70,6 +80,7 @@ export function initTree(archive, { onShowOnMap, onMapBranch, onOpenLightbox, on
   const camera = { x: 0, y: 0, k: 1 };
   let animRaf = null;
   let visible = [];
+  let fanVisibleIds = new Set();
   let byId = new Map();
   let worldBounds = { left: 0, right: CARD_W, top: 0, bottom: CARD_H };
   let initialized = false;
@@ -494,7 +505,7 @@ export function initTree(archive, { onShowOnMap, onMapBranch, onOpenLightbox, on
 
   function renderGenRuler() {
     genRuler.replaceChildren();
-    if (!visible.length) return;
+    if (state.orientation === "fan" || !visible.length) return;
     const focusBaseGen = (depths.get(state.focus) || 0) + 1;
     const byDepth = new Map();
     for (const n of visible) {
@@ -525,7 +536,7 @@ export function initTree(archive, { onShowOnMap, onMapBranch, onOpenLightbox, on
   // Interactive Canvas 2D Minimap
   let minimapMetrics = null;
   function drawMinimap() {
-    if (!state.minimapVisible || !minimapCanvas || isMobile()) return;
+    if (state.orientation === "fan" || !state.minimapVisible || !minimapCanvas || isMobile()) return;
     const ctx = minimapCanvas.getContext("2d");
     if (!ctx) return;
     const cw = minimapCanvas.width;
@@ -604,10 +615,62 @@ export function initTree(archive, { onShowOnMap, onMapBranch, onOpenLightbox, on
     drawMinimap();
   });
 
+  function positionFanTooltip(clientX, clientY) {
+    const area = viewport.getBoundingClientRect();
+    const tw = fanTooltip.offsetWidth || 210;
+    const th = fanTooltip.offsetHeight || 72;
+    let x = clientX - area.left + 14;
+    let y = clientY - area.top - th - 12;
+    if (x + tw > area.width - 12) x = clientX - area.left - tw - 14;
+    if (x < 12) x = 12;
+    if (y < 12) y = clientY - area.top + 18;
+    fanTooltip.style.left = `${x}px`;
+    fanTooltip.style.top = `${y}px`;
+  }
+
+  function handleFanHover(info) {
+    if (!info) {
+      fanTooltip.hidden = true;
+      return;
+    }
+    if (info.moveOnly) {
+      if (!fanTooltip.hidden) positionFanTooltip(info.clientX, info.clientY);
+      return;
+    }
+    fanTooltip.replaceChildren();
+    const head = el("div", "fan-tt-head");
+    head.append(el("strong", "", info.person.name), makeBadge(info.person.status));
+    fanTooltip.append(head);
+    const meta = [info.rel, `Gen ${info.gen}`, asText(info.person.years)].filter(Boolean).join(" · ");
+    fanTooltip.append(el("div", "fan-tt-meta", meta));
+    if (info.place) fanTooltip.append(el("div", "fan-tt-place", info.place));
+    fanTooltip.append(el("div", "fan-tt-hint", "Click for profile · Double-click to center fan"));
+    fanTooltip.hidden = false;
+    positionFanTooltip(info.clientX, info.clientY);
+  }
+
+  function syncModeChrome() {
+    const isFan = state.orientation === "fan";
+    treeExpandControls.hidden = isFan;
+    fanControls.hidden = !isFan;
+    svg.style.display = isFan ? "none" : "";
+    cardsLayer.style.display = isFan ? "none" : "";
+    fanSvg.style.display = isFan ? "block" : "none";
+    if (isFan) {
+      minimapWrap.hidden = true;
+      minimapShowBtn.hidden = true;
+    } else {
+      minimapWrap.hidden = !state.minimapVisible;
+      minimapShowBtn.hidden = state.minimapVisible;
+      fanTooltip.hidden = true;
+    }
+  }
+
   function updateFocusUI() {
     const focusName = state.focus === root ? "Whole family" : `${people[state.focus].name}’s ancestry`;
     document.getElementById("focusLabel").textContent = focusName;
-    const uniqueCount = new Set(visible.map((n) => n.id)).size;
+    const uniqueCount =
+      state.orientation === "fan" ? fanVisibleIds.size : new Set(visible.map((n) => n.id)).size;
     document.getElementById("visibleCount").textContent = `${uniqueCount} visible`;
     for (const btn of branchBar.querySelectorAll("[data-focus]")) {
       btn.setAttribute("aria-pressed", String(btn.dataset.focus === state.focus));
@@ -615,6 +678,37 @@ export function initTree(archive, { onShowOnMap, onMapBranch, onOpenLightbox, on
   }
 
   function renderTree() {
+    syncModeChrome();
+    if (state.orientation === "fan") {
+      visible = [];
+      byId = new Map();
+      const result = renderFanChart({
+        svgEl: fanSvg,
+        archive,
+        focusId: state.focus,
+        selectedId: state.selected,
+        maxGens: state.fanDepth,
+        colorMode: state.fanColorMode,
+        filteredParents,
+        onSelect: (id) => select(id, true),
+        onFocus: (id) => {
+          fanTooltip.hidden = true;
+          focusBranch(id);
+        },
+        onHover: handleFanHover,
+      });
+      fanVisibleIds = result.visibleIds;
+      worldBounds = result.bounds;
+      updateFocusUI();
+      if (!initialized) {
+        initialized = true;
+        fitGraph(false);
+      } else {
+        applyTransform();
+      }
+      return;
+    }
+
     makeGraph();
     svg.replaceChildren();
     cardsLayer.replaceChildren();
@@ -647,6 +741,10 @@ export function initTree(archive, { onShowOnMap, onMapBranch, onOpenLightbox, on
   }
 
   function updateSelectionHighlights() {
+    if (state.orientation === "fan") {
+      renderTree();
+      return;
+    }
     const activeSet = getActiveLineageSet();
     const hasLineageFocus = state.selected !== state.focus && activeSet.size > 1;
     for (const nodeEl of cardsLayer.querySelectorAll(".graph-node")) {
@@ -913,7 +1011,6 @@ export function initTree(archive, { onShowOnMap, onMapBranch, onOpenLightbox, on
 
   function jump(id, openDrawer = true) {
     if (!people[id]) return;
-    // If confidence filter hides this person, relax filter automatically
     if (!statusAllowed(id)) {
       state.confidenceFilter = "all";
       document.getElementById("treeConfidence").value = "all";
@@ -921,6 +1018,20 @@ export function initTree(archive, { onShowOnMap, onMapBranch, onOpenLightbox, on
     if (!contains(state.focus, id)) state.focus = root;
     const p = pathFrom(state.focus, id);
     if (!p) return;
+
+    if (state.orientation === "fan") {
+      // If target is deeper than the current fan rings, shift focus closer so the person sits clearly inside the fan
+      if (p.length > state.fanDepth) {
+        state.focus = p[Math.max(0, p.length - 3)];
+      }
+      state.selected = id;
+      renderTree();
+      fitGraph(true);
+      renderDetail();
+      if (openDrawer) setDrawerOpen(true);
+      return;
+    }
+
     p.slice(0, -1).forEach((k) => state.open.add(k));
     renderTree();
     centerNode(id, 0.9, true);
@@ -1139,6 +1250,26 @@ export function initTree(archive, { onShowOnMap, onMapBranch, onOpenLightbox, on
       }
       renderTree();
       fitGraph(true);
+    });
+  }
+
+  document.getElementById("fanDepth").addEventListener("change", (e) => {
+    state.fanDepth = Number(e.target.value) || 7;
+    if (state.orientation === "fan") {
+      renderTree();
+      fitGraph(true);
+    }
+  });
+
+  for (const btn of document.querySelectorAll("[data-fan-color]")) {
+    btn.addEventListener("click", () => {
+      const next = btn.dataset.fanColor;
+      if (next === state.fanColorMode) return;
+      state.fanColorMode = next;
+      for (const b of document.querySelectorAll("[data-fan-color]")) {
+        b.setAttribute("aria-pressed", String(b.dataset.fanColor === next));
+      }
+      if (state.orientation === "fan") renderTree();
     });
   }
 

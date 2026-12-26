@@ -100,14 +100,32 @@
           </div>
 
           <div class="floating-bar" role="toolbar" aria-label="Tree layout controls">
-            <div class="segmented-mini" role="group" aria-label="Tree orientation">
+            <div class="segmented-mini" role="group" aria-label="Tree view mode">
               <button type="button" id="orientVertical" data-orient="vertical" aria-pressed="true" title="Vertical pedigree (ancestors above)">Vertical</button>
               <button type="button" id="orientHorizontal" data-orient="horizontal" aria-pressed="false" title="Horizontal pedigree (left to right)">Horizontal</button>
+              <button type="button" id="orientFan" data-orient="fan" aria-pressed="false" title="Radial fan chart showing multiple generations at once">Fan</button>
             </div>
             <div class="bar-divider" aria-hidden="true"></div>
-            <button type="button" id="expandOne" class="ctrl-btn" title="Reveal one more generation of visible ancestors">+1 Gen</button>
-            <button type="button" id="expandAll" class="ctrl-btn" title="Expand all recorded ancestors in view">Expand all</button>
-            <button type="button" id="collapseAll" class="ctrl-btn" title="Collapse back to focus">Collapse</button>
+            <div id="treeExpandControls" class="inline-controls">
+              <button type="button" id="expandOne" class="ctrl-btn" title="Reveal one more generation of visible ancestors">+1 Gen</button>
+              <button type="button" id="expandAll" class="ctrl-btn" title="Expand all recorded ancestors in view">Expand all</button>
+              <button type="button" id="collapseAll" class="ctrl-btn" title="Collapse back to focus">Collapse</button>
+            </div>
+            <div id="fanControls" class="inline-controls" hidden>
+              <label class="inline-select" title="Number of generations shown in the fan">
+                <span class="sr-only">Generations</span>
+                <select id="fanDepth" aria-label="Fan chart generation depth">
+                  <option value="5">5 gens</option>
+                  <option value="6">6 gens</option>
+                  <option value="7" selected>7 gens</option>
+                  <option value="8">8 gens</option>
+                </select>
+              </label>
+              <div class="segmented-mini" role="group" aria-label="Fan color encoding">
+                <button type="button" id="fanColorBranch" data-fan-color="branch" aria-pressed="true" title="Color wedges by family branch">Branch</button>
+                <button type="button" id="fanColorEvidence" data-fan-color="evidence" aria-pressed="false" title="Color wedges by evidence level">Evidence</button>
+              </div>
+            </div>
             <button type="button" id="homeBtn" class="ctrl-btn" title="Reset to starting person">Reset</button>
           </div>
         </div>
@@ -115,6 +133,8 @@
         <div id="treeViewport" class="tree-viewport" tabindex="0" aria-label="Interactive family tree canvas. Drag to pan, scroll or pinch to zoom, arrow keys pan, plus and minus zoom, F fits view.">
           <div id="treeGenRuler" class="gen-ruler" aria-hidden="true"></div>
         </div>
+
+        <div id="fanTooltip" class="fan-tooltip" role="tooltip" hidden></div>
 
         <div class="floating-bar floating-bottom-left">
           <div class="status-pill">
@@ -170,12 +190,6 @@
               </select>
             </label>
             <label class="inline-select">
-              <span class="sr-only">Era filter</span>
-              <select id="mapEra" aria-label="Filter map by historical era">
-                <option value="all">All eras</option>
-              </select>
-            </label>
-            <label class="inline-select">
               <span class="sr-only">Evidence level filter</span>
               <select id="mapConfidence" aria-label="Filter map by evidence level">
                 <option value="all">All evidence</option>
@@ -196,26 +210,53 @@
 
         <div id="mapCanvas" class="map-canvas" tabindex="0" aria-label="Interactive WebGL origins map"></div>
 
-        <div class="floating-bar floating-bottom-left map-legend-bar">
-          <div class="status-pill">
-            <strong id="mappedSummary">—</strong>
-          </div>
-          <div class="legend-inline" aria-label="Map evidence legend">
-            <span class="legend-item"><i class="leg-dot confirmed"></i>Confirmed</span>
-            <span class="legend-item"><i class="leg-dot supported"></i>Supported</span>
-            <span class="legend-item"><i class="leg-dot provisional"></i>Provisional</span>
-            <span class="legend-item"><i class="leg-dot mixed"></i>Mixed</span>
-          </div>
-          <button type="button" id="mapUnplacedBtn" class="ctrl-btn subtle-btn" title="View ancestors with unknown or unmapped locations">
-            Unmapped · <span id="mapUnplacedCount">0</span>
-          </button>
-        </div>
+        <div class="map-bottom-dock">
+          <div class="timeline-bar" id="atlasTimeline" role="region" aria-label="Historical timeline scrubber">
+            <button type="button" id="timelinePlay" class="timeline-play-btn" aria-label="Play timeline animation" aria-pressed="false" title="Play timeline through history">
+              <svg class="icon-play" viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true"><path d="M4.2 2.8 13 8l-8.8 5.2z"/></svg>
+              <svg class="icon-pause" viewBox="0 0 16 16" width="13" height="13" fill="currentColor" aria-hidden="true" hidden><rect x="3.5" y="2.8" width="3.2" height="10.4" rx=".8"/><rect x="9.3" y="2.8" width="3.2" height="10.4" rx=".8"/></svg>
+            </button>
 
-        <div class="floating-bottom-right">
-          <div class="zoom-dock map-zoom-dock" role="group" aria-label="Map zoom controls">
-            <button type="button" id="mapZoomOut" aria-label="Zoom out" title="Zoom out">−</button>
-            <button type="button" id="mapZoomIn" aria-label="Zoom in" title="Zoom in">+</button>
-            <button type="button" id="mapFit" aria-label="Reset map view" title="Fit transatlantic view">Reset</button>
+            <div class="timeline-readout">
+              <strong id="timelineLabel">All time</strong>
+              <span id="timelineSub" class="timeline-sub">Drag or press Play</span>
+            </div>
+
+            <div class="timeline-track-wrap">
+              <div id="timelineHistogram" class="timeline-histogram" aria-hidden="true"></div>
+              <input type="range" id="timelineSlider" class="timeline-slider" min="1500" max="2000" step="10" value="2000" aria-label="Filter map by year">
+              <div class="timeline-ticks" id="timelineTicks" aria-hidden="true"></div>
+            </div>
+
+            <div class="segmented-mini timeline-mode" role="group" aria-label="Timeline mode">
+              <button type="button" id="tlModeCumulative" data-tl-mode="cumulative" aria-pressed="true" title="Show all ancestors recorded up through the selected year">Up to year</button>
+              <button type="button" id="tlModeWindow" data-tl-mode="window" aria-pressed="false" title="Show ancestors within an 80-year window around the selected year">Era slice</button>
+            </div>
+
+            <button type="button" id="timelineReset" class="ctrl-btn subtle-btn" hidden title="Show all years">All time</button>
+          </div>
+
+          <div class="map-bottom-row">
+            <div class="floating-bar map-legend-bar">
+              <div class="status-pill">
+                <strong id="mappedSummary">—</strong>
+              </div>
+              <div class="legend-inline" aria-label="Map evidence legend">
+                <span class="legend-item"><i class="leg-dot confirmed"></i>Confirmed</span>
+                <span class="legend-item"><i class="leg-dot supported"></i>Supported</span>
+                <span class="legend-item"><i class="leg-dot provisional"></i>Provisional</span>
+                <span class="legend-item"><i class="leg-dot mixed"></i>Mixed</span>
+              </div>
+              <button type="button" id="mapUnplacedBtn" class="ctrl-btn subtle-btn" title="View ancestors with unknown or unmapped locations">
+                Unmapped · <span id="mapUnplacedCount">0</span>
+              </button>
+            </div>
+
+            <div class="zoom-dock map-zoom-dock" role="group" aria-label="Map zoom controls">
+              <button type="button" id="mapZoomOut" aria-label="Zoom out" title="Zoom out">−</button>
+              <button type="button" id="mapZoomIn" aria-label="Zoom in" title="Zoom in">+</button>
+              <button type="button" id="mapFit" aria-label="Reset map view" title="Fit all places">Reset</button>
+            </div>
           </div>
         </div>
 

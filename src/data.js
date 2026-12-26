@@ -394,11 +394,12 @@ export function buildArchiveIndex(family, gazetteer) {
     return { ...found.g, raw: rawStr, multiple: rawStr !== first, first };
   }
 
-  // Precompute matched places, eras, and parent->child geographic arcs
+  // Precompute matched places, years, eras, and parent->child geographic arcs
   const personPlace = new Map();
   const groupMap = new Map();
   const unmapped = [];
   const eraSet = new Set();
+  const allMappedYears = [];
 
   for (const [id, statusScore] of pathConfidence) {
     if (id === root) continue;
@@ -406,13 +407,15 @@ export function buildArchiveIndex(family, gazetteer) {
     const match = matchPlace(p.place);
     const status = statusScore === 2 ? "confirmed" : statusScore === 1 ? "supported" : "provisional";
     const branch = getBranchKey(p);
+    const year = parseFirstYear(p.years);
     const era = parseCenturyKey(p.years);
     if (era) eraSet.add(era);
-    const entry = { id, p, status, branch, era, match };
+    const entry = { id, p, status, branch, year, era, match };
     if (!match) {
       unmapped.push(entry);
       continue;
     }
+    if (year != null) allMappedYears.push(year);
     personPlace.set(id, entry);
     let g = groupMap.get(match.key);
     if (!g) {
@@ -424,6 +427,12 @@ export function buildArchiveIndex(family, gazetteer) {
 
   const placeGroups = [...groupMap.values()].sort((a, b) => a.label.localeCompare(b.label));
   const availableEras = [...eraSet].sort((a, b) => parseInt(a, 10) - parseInt(b, 10));
+  const yearRange = allMappedYears.length
+    ? {
+        min: Math.floor(Math.min(...allMappedYears) / 10) * 10,
+        max: Math.ceil(Math.max(...allMappedYears) / 10) * 10,
+      }
+    : { min: 1500, max: 2000 };
 
   // Build parent -> child geographic lineage arcs between distinct mapped coordinates
   const lineageArcs = [];
@@ -434,7 +443,8 @@ export function buildArchiveIndex(family, gazetteer) {
       if (!parEntry) continue;
       const dist = Math.hypot(parEntry.match.lon - childEntry.match.lon, parEntry.match.lat - childEntry.match.lat);
       if (dist < 0.15) continue;
-      const key = `${parEntry.match.key}>>${childEntry.match.key}>>${parEntry.branch}>>${parEntry.status}`;
+      const arcYear = childEntry.year ?? parEntry.year ?? null;
+      const key = `${parEntry.match.key}>>${childEntry.match.key}>>${parEntry.branch}>>${parEntry.status}>>${arcYear ?? ""}`;
       if (arcSeen.has(key)) continue;
       arcSeen.add(key);
       lineageArcs.push({
@@ -447,6 +457,9 @@ export function buildArchiveIndex(family, gazetteer) {
         branch: parEntry.branch,
         color: getBranchColor(parEntry.branch).accent,
         status: parEntry.status,
+        year: arcYear,
+        parentYear: parEntry.year,
+        childYear: childEntry.year,
         era: parEntry.era,
       });
     }
@@ -476,6 +489,7 @@ export function buildArchiveIndex(family, gazetteer) {
     getBranchKey,
     getBranchColor,
     availableEras,
+    yearRange,
     matchPlace,
     personPlace,
     placeGroups,

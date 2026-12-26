@@ -7,7 +7,7 @@ window.FAMILY = {
       "parents": [
         "joel"
       ],
-      "note": "Starting point. This tree focuses on Liam’s father’s ancestry; his mother’s branch is intentionally outside the scope.",
+      "note": "Vera’s father, confirmed by Liam. Includes his father Joel’s Eckert–Walsh ancestry; Liam’s own maternal branch remains out of scope per his original request.",
       "status": "confirmed",
       "sources": [],
       "branch": "Direct"
@@ -947,7 +947,7 @@ window.FAMILY = {
       "years": "",
       "place": "Colonial Pennsylvania",
       "parents": [],
-      "note": "Christ Church register names Jane as mother of Joseph; 1905 Moravian history identifies her maiden name as Hatfield.",
+      "note": "Christ Church register names Jane as mother of Joseph; 1905 Moravian history identifies her maiden name as Hatfield. Her parents are still unknown. George Hatfield is a candidate to investigate (a 1722/23 will and Jane’s son George baptized 1736 are possible leads, not sufficient evidence). A different unmarried Jane Hatfield occurred in Hannah Hudson’s 1743 will, proved 1759. Avoid combining these individuals without proof.",
       "status": "supported",
       "sources": [
         {
@@ -961,6 +961,10 @@ window.FAMILY = {
         {
           "label": "1905 Moravian Graveyards history, part 5",
           "url": "https://ldsgenealogy.com/PA/books/The-Moravian-Graveyards-of-Lititz-Pa-1744-1905-part-5.htm"
+        },
+        {
+          "label": "Published family history including Hannah Hudson will",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/1/1e/The_ancestry_of_Rosalie_Morris_Johnson%2C_daughter_of_George_Calvert_Morris_and_Elizabeth_Kuhn%2C_his_wife_%28IA_ancestryofrosali00lcjohn%29.pdf#page=135"
         }
       ],
       "branch": "Eckert"
@@ -1600,12 +1604,20 @@ window.FAMILY = {
         "danbrub",
         "elisabethbucher"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. A 1951 Phares Gibble genealogy lists John (1810–1883), son of Daniel and Elizabeth Bucher. Ezra Eby’s 1889 family history confirms John married Molly Bomberger and identifies Daniel and Elizabeth as his parents.",
       "status": "supported",
       "sources": [
         {
           "label": "Family memorial and linked records",
           "url": "https://www.findagrave.com/memorial/104603811/john-brubaker"
+        },
+        {
+          "label": "Phares Gibble, Brubaker genealogy 1951, searchable text, A-486",
+          "url": "https://archive.org/stream/historygenealogy00gibb/historygenealogy00gibb_djvu.txt"
+        },
+        {
+          "label": "Ezra Eby, 1889 biographical history of the Eby family, p.7",
+          "url": "https://www.seekingmyroots.com/members/files/G002106.pdf#page=9"
         }
       ],
       "branch": "Eckert"
@@ -2625,7 +2637,7 @@ window.FAMILY = {
         "anthony",
         "anneevans"
       ],
-      "note": "Possible grandfather of Joseph born 1738. Compiled genealogies identify Cornelius and Elizabeth Millard as parents of Joseph Sr.; this specific link awaits original will evidence. Anthony's 1702 will names Cornelius. The heir index to Will Book B p.348 confirms Elizabeth Sturgis and Cornelius’s children as heirs, but does not identify each child by name.",
+      "note": "Possible grandfather of Joseph born 1738. Compiled genealogies identify Cornelius and Elizabeth Millard as parents of Joseph Sr.; this specific link awaits original will evidence. Anthony's 1702 will names Cornelius. The heir index to Will Book B p.348 confirms Elizabeth Sturgis and Cornelius’s children as heirs, but does not identify each child by name. The catalog of an original 25 November 1703 mortgage to Henry Flower documents Cornelius Sturges at Farmers Town. It does not identify his children. The 1729 baptism of Cornelius, son of Joseph and Jane, provides suggestive naming evidence, not proof of the proposed relationship.",
       "status": "provisional",
       "sources": [
         {
@@ -2643,6 +2655,10 @@ window.FAMILY = {
         {
           "label": "Philadelphia Will Book B p.348 heir index",
           "url": "https://www.sampubco.com/wills/pa/paphila-heir-s01.htm"
+        },
+        {
+          "label": "Swarthmore Friends Historical Library original mortgage, Cornelius Sturges, 25 Nov. 1703",
+          "url": "https://archives.tricolib.brynmawr.edu/archival_objects/f8dea9f0d7db46f9fc5dfb55b8ea5773"
         }
       ],
       "branch": "Eckert"
@@ -2677,7 +2693,7 @@ window.FAMILY = {
         "anthonysr",
         "sarahvinnell"
       ],
-      "note": "Welcome Society passenger list records Antony Sturgis aboard the Bristol Factor in October 1683. His 1702 will identifies son Cornelius. The surviving uncertain link is Cornelius to Joseph Sr., not the existence of Anthony. Contemporary 1690 business descriptions identify him as one of Philadelphia's first hatmakers. He acquired a large lot at the northwest corner of Third and High Streets; in 1702 his will described him as a feltmaker.",
+      "note": "Welcome Society passenger list records Antony Sturgis aboard the Bristol Factor in October 1683. His 1702 will identifies son Cornelius. The surviving uncertain link is Cornelius to Joseph Sr., not the existence of Anthony. Contemporary 1690 business descriptions identify him as one of Philadelphia's first hatmakers. He acquired a large lot at the northwest corner of Third and High Streets; in 1702 his will described him as a feltmaker. A published transcription of the Bristol port book documents Anthony Strugs loading twelve felt hats, shoes, cheese, butter and other goods aboard the Bristol Factor on 26 July 1683, master Roger Drew. This independently supports his occupation and voyage; the exact arrival date is not recorded.",
       "status": "provisional",
       "sources": [
         {
@@ -2699,6 +2715,10 @@ window.FAMILY = {
         {
           "label": "Pennsylvania Genealogical Magazine, p.102",
           "url": "https://genpa.org/wp-content/uploads/publications/pennsylvania-genealogical-magazine/PGM-Volume-23-Number-2.pdf#page=79"
+        },
+        {
+          "label": "Pennsylvania Genealogical Magazine vol.24, p.89: 1683 Bristol customs port book E190/114/6/1",
+          "url": "https://genpa.org/wp-content/uploads/2017/08/Pennsylvania_1683_Ships.pdf"
         }
       ],
       "branch": "Eckert"
@@ -4067,13 +4087,13 @@ window.FAMILY = {
     },
     "flanniganilfather": {
       "name": "Edward J. Flanagan",
-      "years": "1871–1951",
+      "years": "c.1864/1871–1951",
       "place": "Illinois → Pottsville, Pennsylvania",
       "parents": [
         "edwardfather",
         "edwardmother"
       ],
-      "note": "The 1926 marriage index names him as Helen's father; 1910 and 1920 censuses locate the family in Pottsville, daughter Helen L. in 1920. Her 1930 census says her father was born in Illinois. Born March 28 1871 in Illinois, died June 30 1951 in Pottsville, buried Yorkville Cemetery. His 1920 census lists father born Ireland and mother Pennsylvania.",
+      "note": "The 1926 marriage index names him as Helen's father; 1910 and 1920 censuses locate the family in Pottsville, daughter Helen L. in 1920. Her 1930 census says her father was born in Illinois. Born March 28 1871 in Illinois, died June 30 1951 in Pottsville, buried Yorkville Cemetery. His 1920 census lists father born Ireland and mother Pennsylvania. A July 28, 1951 Billboard obituary identifies Edward J. Flanagan as a veteran theater worker, first at the Academy of Music in the late 1880s, later the Slater, and for 37 years at the Hippodrome until it closed in 1950. Mary Keim’s 1938 obituary summary independently identifies her husband as the Hippodrome stage manager, making this a strong match. However, Billboard gives age 87 and death July 6 (birth about 1864), whereas the state death index lists June 30, 1951 and the burial index gives a 1871 birth. Preserve the discrepancy rather than assume the birth and death dates. The 1891 Port Carbon directory names a 24-year-old Edward J. Flanagan with Margaret, Joseph J., and Thomas; this is a candidate household only. An alternate 1889–90 Palo Alto household includes Edward Flanagan and Edward Jr. Neither identifies Helen’s father conclusively.",
       "status": "supported",
       "sources": [
         {
@@ -4099,6 +4119,26 @@ window.FAMILY = {
         {
           "label": "1920 U.S. census, George M. Keim listed as brother-in-law of Edward Flanagan",
           "url": "https://www.familysearch.org/ark:/61903/1:1:M6YB-1BL"
+        },
+        {
+          "label": "Billboard, 28 July 1951, printed p.48: Edward J. Flanagan obituary",
+          "url": "https://danny.cdyn.com/pdfZ/Billboard%201951-07-28.pdf#page=44"
+        },
+        {
+          "label": "Pennsylvania original death index, Edward J. Flanagan, Pottsville, certificate 54549",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1951/D-51%20E-G.pdf#page=83"
+        },
+        {
+          "label": "Mary Queen of Peace parish history, 1938 Mary Keim Flanagan death notice",
+          "url": "https://maryqpeace.org/history/1930-1939/"
+        },
+        {
+          "label": "1891 Directory of Eleventh Census, Port Carbon, p.587",
+          "url": "https://archive.org/details/directoryofeleve0000eesh/page/587/mode/1up"
+        },
+        {
+          "label": "Boyd’s 1889–90 Pottsville directory, p.118 (search Edward Flanagan)",
+          "url": "https://archive.org/stream/boydspottsvilled0000whar_h4b0/boydspottsvilled0000whar_h4b0_djvu.txt"
         }
       ],
       "branch": "Walsh"
@@ -6574,7 +6614,7 @@ window.FAMILY = {
         "hansmartinbucher",
         "elisabethbom1705"
       ],
-      "note": "Born Sept 6 1755, died Sept 1804. Son of Hans Martin Bucher and Elizabeth Bomberger; married Elizabeth Eby c.1780. Family histories name daughter Elizabeth married Daniel Brubacher. Militia rolls and 1798 federal tax entries document his residence and large farm north of Lititz.",
+      "note": "Born Sept 6 1755, died Sept 1804. Son of Hans Martin Bucher and Elizabeth Bomberger; married Elizabeth Eby c.1780. Family histories name daughter Elizabeth married Daniel Brubacher. Militia rolls and 1798 federal tax entries document his residence and large farm north of Lititz. DAR record A203361 lists Joseph Bucher’s Pennsylvania militia service.",
       "status": "supported",
       "sources": [
         {
@@ -6584,6 +6624,10 @@ window.FAMILY = {
         {
           "label": "1884 Brubacher Genealogy in America, pp.19–20",
           "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/The_Brubacher_genealogy_in_America_%28IA_brubachergenealo1884brub%29.pdf#page=24"
+        },
+        {
+          "label": "DAR Genealogical Research System, ancestor A203361",
+          "url": "https://services.dar.org/public/dar_research/search_adb/?action=full&p_id=A203361"
         }
       ],
       "branch": "Eckert"
@@ -6704,12 +6748,12 @@ window.FAMILY = {
     },
     "christianebysr": {
       "name": "Christian Eby Sr.",
-      "years": "1698–1756",
+      "years": "1698? / c.1704–1756",
       "place": "Switzerland? → Hammer Creek, PA",
       "parents": [
         "theodoruseby"
       ],
-      "note": "Born 12 Feb 1698 in Switzerland according to 1889 family history (other research suggests Palatinate). Son of Theodorus, married Elizabeth Mayer; family settled on a 236-acre tract on Hammer Creek by 1735.",
+      "note": "Born 12 Feb 1698 in Switzerland according to 1889 family history (other research suggests Palatinate). Son of Theodorus, married Elizabeth Mayer; family settled on a 236-acre tract on Hammer Creek by 1735. The original family Bible identifies Christian as Durst’s son; Christian’s handwritten marriage entry records marriage to Elisabeth Mayerin on 26 April 1730. Andreas’s 1806 entry reports Christian died 15 September 1756 in his 52nd year, suggesting a birth around 1704–05, conflicting with the compiled 1698 birth date.",
       "status": "supported",
       "sources": [
         {
@@ -6723,6 +6767,14 @@ window.FAMILY = {
         {
           "label": "Global Anabaptist Mennonite Encyclopedia, Christian Eby Jr.",
           "url": "https://gameo.org/index.php?title=Eby%2C_Christian_%281734-1807%29"
+        },
+        {
+          "label": "LancasterHistory original 1596 Eby family Bible and provenance",
+          "url": "https://www.lancasterhistory.org/exhibitions/digital-exhibitions/eby-bible/"
+        },
+        {
+          "label": "LancasterHistory digitized pages and transcriptions of the Eby family Bible",
+          "url": "https://embed.culturalspot.org/embedv2/story/FQUxvsba0Q-XLQ"
         }
       ],
       "branch": "Eckert"
@@ -6757,7 +6809,7 @@ window.FAMILY = {
       "parents": [
         "jacobeby"
       ],
-      "note": "The Mennonite encyclopedia reports Swiss origins and migration to the Palatinate in 1704 and Lancaster in 1715; family Bible and early land records exist. The older history names father Bishop Jacob Eby, but newer research proposes Andreas Aebi of Sumiswald and baptism in 1666. Dates and parentage controversial; no mother identified.",
+      "note": "The Mennonite encyclopedia reports Swiss origins and migration to the Palatinate in 1704 and Lancaster in 1715; family Bible and early land records exist. The older history names father Bishop Jacob Eby, but newer research proposes Andreas Aebi of Sumiswald and baptism in 1666. Dates and parentage controversial; no mother identified. The original 1596 family Bible carried by the immigrant survives at LancasterHistory. Andreas Eby’s 1806 family genealogy in it identifies Durst and his son Christian; it reports Durst died in Pennsylvania in 1727 in his 63rd year, implying birth about 1664–65. The proposed father Bishop Jacob Eby is family tradition, not proven by the Bible.",
       "status": "supported",
       "sources": [
         {
@@ -6771,6 +6823,14 @@ window.FAMILY = {
         {
           "label": "Compiled alternative parentage for Durs Aebi",
           "url": "https://sites.rootsmagic.com/NewcomerAncestors/individual.php?p=11231"
+        },
+        {
+          "label": "LancasterHistory original 1596 Eby family Bible and provenance",
+          "url": "https://www.lancasterhistory.org/exhibitions/digital-exhibitions/eby-bible/"
+        },
+        {
+          "label": "LancasterHistory digitized pages and transcriptions of the Eby family Bible",
+          "url": "https://embed.culturalspot.org/embedv2/story/FQUxvsba0Q-XLQ"
         }
       ],
       "branch": "Eckert"
@@ -8241,9 +8301,1060 @@ window.FAMILY = {
         }
       ],
       "branch": "Eckert"
+    },
+    "vera": {
+      "name": "Vera Eckert",
+      "years": "",
+      "place": "",
+      "parents": [
+        "liam",
+        "kristina"
+      ],
+      "note": "Starting person; her parents are confirmed by Liam.",
+      "status": "confirmed",
+      "sources": [],
+      "branch": "Direct"
+    },
+    "kristina": {
+      "name": "Kristina Eckert (née Clark)",
+      "years": "",
+      "place": "",
+      "parents": [
+        "lukeclark",
+        "staceyclark"
+      ],
+      "note": "Vera’s mother and Liam’s wife; maiden name and parents confirmed by Liam. Her grandmother’s obituary independently corroborates the relationships.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "label": "Nancy J. Fry, 2024 obituary, Stradling Funeral Home",
+          "url": "https://www.legacy.com/us/obituaries/name/nancy-fry-obituary?id=55725405"
+        }
+      ],
+      "branch": "Direct"
+    },
+    "lukeclark": {
+      "name": "Luke Clark",
+      "years": "",
+      "place": "",
+      "parents": [
+        "ronclark",
+        "nancygreenbachman"
+      ],
+      "note": "Kristina’s father; parents Ron and Nancy were identified by Liam. Doris Green’s obituary lists Luke as her grandson.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "label": "Nancy J. Fry, 2024 obituary, Stradling Funeral Home",
+          "url": "https://www.legacy.com/us/obituaries/name/nancy-fry-obituary?id=55725405"
+        },
+        {
+          "label": "Doris Marie Hall Green, 2021 obituary, Hartford Courant",
+          "url": "https://www.legacy.com/us/obituaries/hartfordcourant/name/doris-green-obituary?id=31776391"
+        }
+      ],
+      "branch": "Clark"
+    },
+    "staceyclark": {
+      "name": "Stacey Clark (née Fry)",
+      "years": "",
+      "place": "",
+      "parents": [
+        "philipfry",
+        "nancyfry"
+      ],
+      "note": "Kristina’s mother; maiden name confirmed by Liam. Nancy Fry’s obituary identifies Stacey as her daughter with Philip.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "label": "Nancy J. Fry, 2024 obituary, Stradling Funeral Home",
+          "url": "https://www.legacy.com/us/obituaries/name/nancy-fry-obituary?id=55725405"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "ronclark": {
+      "name": "Ron Clark",
+      "years": "",
+      "place": "",
+      "parents": [],
+      "note": "Father of Luke, confirmed by Liam. Given name as supplied; further parentage and origins are still being researched.",
+      "status": "confirmed",
+      "sources": [],
+      "branch": "Clark"
+    },
+    "nancygreenbachman": {
+      "name": "Nancy Green Clark Bachman",
+      "years": "",
+      "place": "",
+      "parents": [
+        "edwardgreen",
+        "dorisgreen"
+      ],
+      "note": "Liam confirms Luke’s mother is Nancy. Doris Green’s obituary names daughter Nancy Bachman and grandchildren Luke and Amber Clark, strongly corroborating this identity. Her father Edward is inferred from Doris’s marriage and family context pending independent parent record.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Doris Marie Hall Green, 2021 obituary, Hartford Courant",
+          "url": "https://www.legacy.com/us/obituaries/hartfordcourant/name/doris-green-obituary?id=31776391"
+        },
+        {
+          "label": "Connecticut State Library marriage index (Hall–McKeever, 10 Aug 1923; Green–Hall, 2 Jul 1949)",
+          "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Marriages-1897-/fy7b-hj53"
+        }
+      ],
+      "branch": "Clark"
+    },
+    "edwardgreen": {
+      "name": "Edward N. Green",
+      "years": "",
+      "place": "Connecticut, USA",
+      "parents": [],
+      "note": "Husband of Doris Marie Hall; Connecticut marriage index records their wedding 2 July 1949 in Norwalk. Probable father of Nancy, pending her birth or a specific parentage record.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Doris Marie Hall Green, 2021 obituary, Hartford Courant",
+          "url": "https://www.legacy.com/us/obituaries/hartfordcourant/name/doris-green-obituary?id=31776391"
+        },
+        {
+          "label": "Connecticut State Library marriage index (Hall–McKeever, 10 Aug 1923; Green–Hall, 2 Jul 1949)",
+          "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Marriages-1897-/fy7b-hj53"
+        }
+      ],
+      "branch": "Clark"
+    },
+    "dorisgreen": {
+      "name": "Doris Marie Hall Green",
+      "years": "1926–2021",
+      "place": "Norwalk, Connecticut, USA",
+      "parents": [
+        "johnhall",
+        "claramckeever"
+      ],
+      "note": "Born 10 April 1926; died 6 December 2021. Obituary identifies parents John Hall and Clara McKeever, daughter Nancy Bachman, and grandson Luke Clark.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Doris Marie Hall Green, 2021 obituary, Hartford Courant",
+          "url": "https://www.legacy.com/us/obituaries/hartfordcourant/name/doris-green-obituary?id=31776391"
+        },
+        {
+          "label": "Connecticut State Library marriage index (Hall–McKeever, 10 Aug 1923; Green–Hall, 2 Jul 1949)",
+          "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Marriages-1897-/fy7b-hj53"
+        }
+      ],
+      "branch": "Clark"
+    },
+    "johnhall": {
+      "name": "John Hall",
+      "years": "",
+      "place": "Norwalk, Connecticut, USA",
+      "parents": [],
+      "note": "Named as Doris’s father in her obituary; official Connecticut index records marriage to Clara McKeever on 10 August 1923 in Norwalk. Birthplace not yet documented.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Doris Marie Hall Green, 2021 obituary, Hartford Courant",
+          "url": "https://www.legacy.com/us/obituaries/hartfordcourant/name/doris-green-obituary?id=31776391"
+        },
+        {
+          "label": "Connecticut State Library marriage index (Hall–McKeever, 10 Aug 1923; Green–Hall, 2 Jul 1949)",
+          "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Marriages-1897-/fy7b-hj53"
+        }
+      ],
+      "branch": "Clark"
+    },
+    "claramckeever": {
+      "name": "Clara H. McKeever Hall",
+      "years": "d.1986",
+      "place": "Norwalk, Connecticut, USA",
+      "parents": [],
+      "note": "Named as Doris’s mother in her obituary. Connecticut marriage index records marriage to John Hall on 10 August 1923 in Norwalk; birthplace unknown. Connecticut death index records her death on 28 March 1986 in Norwalk, also named as Clara H. McKeever Hall in the Norwalk Library newspaper obituary index (March 28 p6, March 29 p6 and April 1 p6).",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Doris Marie Hall Green, 2021 obituary, Hartford Courant",
+          "url": "https://www.legacy.com/us/obituaries/hartfordcourant/name/doris-green-obituary?id=31776391"
+        },
+        {
+          "label": "Connecticut State Library marriage index (Hall–McKeever, 10 Aug 1923; Green–Hall, 2 Jul 1949)",
+          "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Marriages-1897-/fy7b-hj53"
+        },
+        {
+          "label": "Connecticut State Library death index",
+          "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Deaths-1897-200/psf6-3vsu"
+        },
+        {
+          "label": "Norwalk Library obituary index, printed page 134",
+          "url": "https://norwalklib.org/Archive/ViewFile/Item/77#page=134"
+        }
+      ],
+      "branch": "Clark"
+    },
+    "philipfry": {
+      "name": "Philip L. Fry",
+      "years": "",
+      "place": "",
+      "parents": [
+        "johnzfry",
+        "irishrice"
+      ],
+      "note": "Stacey’s father according to Nancy Fry obituary; his brother Thomas’s obituary names their parents John Z. Fry and Iris H. Rice.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Nancy J. Fry, 2024 obituary, Stradling Funeral Home",
+          "url": "https://www.legacy.com/us/obituaries/name/nancy-fry-obituary?id=55725405"
+        },
+        {
+          "label": "Thomas A. Fry, 2024 obituary",
+          "url": "https://www.stradlingfuneralhome.com/memorials/thomas-fry/5381697/"
+        },
+        {
+          "label": "John H. Fry, 2022 obituary",
+          "url": "https://www.stradlingfuneralhome.com/memorials/john-fry/4869355"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "nancyfry": {
+      "name": "Nancy J. Wise Fry",
+      "years": "c.1955–2024",
+      "place": "Ephrata, Pennsylvania",
+      "parents": [
+        "jacobwisejr",
+        "arlenesnyder"
+      ],
+      "note": "Born in Ephrata, died 27 July 2024, age 69. Obituary identifies husband Philip Fry and parents Jacob Wise Jr. and Arlene Snyder; also names daughter Stacey and granddaughter Kristina.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Nancy J. Fry, 2024 obituary, Stradling Funeral Home",
+          "url": "https://www.legacy.com/us/obituaries/name/nancy-fry-obituary?id=55725405"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "johnzfry": {
+      "name": "John Z. Fry",
+      "years": "",
+      "place": "Ephrata, Pennsylvania",
+      "parents": [],
+      "note": "Named in obituaries of sons Thomas and John H.; Harford County, Maryland marriage index records his marriage to Iris H. Rice on 28 February 1942. Do not conflate with another John Zartman Fry (1926–2003) who had other spouses.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Thomas A. Fry, 2024 obituary",
+          "url": "https://www.stradlingfuneralhome.com/memorials/thomas-fry/5381697/"
+        },
+        {
+          "label": "John H. Fry, 2022 obituary",
+          "url": "https://www.stradlingfuneralhome.com/memorials/john-fry/4869355"
+        },
+        {
+          "label": "Historical Society of Harford County, Maryland, marriage index, 28 Feb 1942",
+          "url": "https://hshccatalog.org/uploads/MarriageCertificateIndex1930-1945.pdf#page=129"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "irishrice": {
+      "name": "Iris H. Rice Fry",
+      "years": "d. by 2020",
+      "place": "Ephrata, Pennsylvania",
+      "parents": [],
+      "note": "Named as mother in obituaries of sons Thomas and John H. Harford County, Maryland marriage index records marriage to John Z. Fry on 28 February 1942. Lancaster estate notice appeared November 2020.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Thomas A. Fry, 2024 obituary",
+          "url": "https://www.stradlingfuneralhome.com/memorials/thomas-fry/5381697/"
+        },
+        {
+          "label": "John H. Fry, 2022 obituary",
+          "url": "https://www.stradlingfuneralhome.com/memorials/john-fry/4869355"
+        },
+        {
+          "label": "Historical Society of Harford County, Maryland, marriage index, 28 Feb 1942",
+          "url": "https://hshccatalog.org/uploads/MarriageCertificateIndex1930-1945.pdf#page=129"
+        },
+        {
+          "label": "Lancaster Law Review, 13 November 2020, estate of Iris H. Fry",
+          "url": "https://www.palegalads.org/journals/pdf/829_CCLJLancaster_Nov_13_book.pdf#page=3"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "jacobwisejr": {
+      "name": "Jacob Wise Jr.",
+      "years": "1926?–2017",
+      "place": "Ephrata, Pennsylvania",
+      "parents": [
+        "fry_jacob_w_wise",
+        "fry_luella_griffith"
+      ],
+      "note": "Named as father of Nancy Fry; Arlene Snyder’s obituary states he died in 2017 and they were married 66 years. His exact birth date awaits primary record. Sister Esther Mae Wise Martin’s obituary names parents Jacob and Luella Griffith Wise and identifies Jacob Jr. with wife Arlene. The proposed 1926 birth year comes from a public compiled pedigree.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Nancy J. Fry, 2024 obituary, Stradling Funeral Home",
+          "url": "https://www.legacy.com/us/obituaries/name/nancy-fry-obituary?id=55725405"
+        },
+        {
+          "label": "Arlene L. Snyder Wise, 2025 obituary",
+          "url": "https://www.groffeckenroth.com/obituaries/arlene-wise"
+        },
+        {
+          "label": "Mennonite Archives, Esther Mae Wise Martin obituary, 2013",
+          "url": "https://mcusa-archives.org/mennobits/Lazarus/2013/LP%202013%20M.html"
+        },
+        {
+          "label": "Public family tree, Jacob W Wise",
+          "url": "https://www.ancestry.com/genealogy/records/jacob-w-wise-24-r2ltd0"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "arlenesnyder": {
+      "name": "Arlene L. Snyder Wise",
+      "years": "1930–2025",
+      "place": "Ephrata, Pennsylvania",
+      "parents": [
+        "earlsnyder",
+        "hettiemeyers"
+      ],
+      "note": "Born 10 June 1930, died 24 January 2025. Obituary identifies her parents Earl Snyder and Hettie Myers, husband Jacob Wise Jr. and daughter Nancy Fry.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Arlene L. Snyder Wise, 2025 obituary",
+          "url": "https://www.groffeckenroth.com/obituaries/arlene-wise"
+        },
+        {
+          "label": "Nancy J. Fry, 2024 obituary, Stradling Funeral Home",
+          "url": "https://www.legacy.com/us/obituaries/name/nancy-fry-obituary?id=55725405"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "earlsnyder": {
+      "name": "Earl Snyder",
+      "years": "",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "Named as Arlene’s father in her obituary; exact dates and parentage pending.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Arlene L. Snyder Wise, 2025 obituary",
+          "url": "https://www.groffeckenroth.com/obituaries/arlene-wise"
+        },
+        {
+          "label": "Lloyd Snyder obituary, 2013, names parents and sister Arlene",
+          "url": "https://www.genealogybuff.com/pa/lancaster/webbbs_config.pl/noframes/read/176"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "hettiemeyers": {
+      "name": "Hettie Myers Snyder",
+      "years": "",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "Named as Arlene’s mother in her obituary; maiden surname Myers, exact dates and parentage pending.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Arlene L. Snyder Wise, 2025 obituary",
+          "url": "https://www.groffeckenroth.com/obituaries/arlene-wise"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_jacob_w_wise": {
+      "name": "Jacob W. Wise",
+      "years": "1903–1967?",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [
+        "fry_jacob_g_wise",
+        "fry_sarah_weaver"
+      ],
+      "note": "Daughter’s obituary verifies him as her father. Dates and older parentage rely on compiled tree and cemetery derivative; these links remain provisional.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Mennonite Archives, Esther Mae Wise Martin obituary, 2013",
+          "url": "https://mcusa-archives.org/mennobits/Lazarus/2013/LP%202013%20M.html"
+        },
+        {
+          "label": "Public family tree, Jacob W Wise",
+          "url": "https://www.ancestry.com/genealogy/records/jacob-w-wise-24-r2ltd0"
+        },
+        {
+          "label": "Cemetery memorial derivative, Sarah Auker Weaver Wise",
+          "url": "https://peoplelegacy.com/sarah_auker_weaver_wise-0Q680V"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_luella_griffith": {
+      "name": "Luella Elizabeth Griffith Wise",
+      "years": "1905–1982?",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [
+        "fry_martin_griffith",
+        "fry_susie_martin"
+      ],
+      "note": "Daughter’s obituary names her. A 1966 newspaper obituary names Louella wife of Jacob W. Wise as daughter of Martin Griffith. The first wife Susie Martin is a probable but unproven mother; dates from compiled pedigree.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Mennonite Archives, Esther Mae Wise Martin obituary, 2013",
+          "url": "https://mcusa-archives.org/mennobits/Lazarus/2013/LP%202013%20M.html"
+        },
+        {
+          "label": "Lebanon Daily News, 19 September 1966, Martin Griffith obituary",
+          "url": "https://newspaperarchive.com/lebanon-daily-news-sep-19-1966-p-1/"
+        },
+        {
+          "label": "Public family tree, Jacob W Wise",
+          "url": "https://www.ancestry.com/genealogy/records/jacob-w-wise-24-r2ltd0"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_martin_griffith": {
+      "name": "Martin Griffith",
+      "years": "c.1885–1966",
+      "place": "Pennsylvania",
+      "parents": [
+        "fry_john_griffith",
+        "fry_elizabeth_cramer"
+      ],
+      "note": "1966 newspaper obituary names daughter Louella Wise and parents John Griffith and Elizabeth Cramer.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Lebanon Daily News, 19 September 1966, Martin Griffith obituary",
+          "url": "https://newspaperarchive.com/lebanon-daily-news-sep-19-1966-p-1/"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_susie_martin": {
+      "name": "Susie Martin Griffith",
+      "years": "d.1947",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Martin Griffith’s first wife, probable but unverified mother of Luella.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Lebanon Daily News, 19 September 1966, Martin Griffith obituary",
+          "url": "https://newspaperarchive.com/lebanon-daily-news-sep-19-1966-p-1/"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_john_griffith": {
+      "name": "John Griffith",
+      "years": "",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Named as Martin’s father in his 1966 obituary.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Lebanon Daily News, 19 September 1966, Martin Griffith obituary",
+          "url": "https://newspaperarchive.com/lebanon-daily-news-sep-19-1966-p-1/"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_elizabeth_cramer": {
+      "name": "Elizabeth Cramer Griffith",
+      "years": "",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Named as Martin’s mother in his 1966 obituary.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Lebanon Daily News, 19 September 1966, Martin Griffith obituary",
+          "url": "https://newspaperarchive.com/lebanon-daily-news-sep-19-1966-p-1/"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_jacob_g_wise": {
+      "name": "Jacob Groff Wise",
+      "years": "1875–1923",
+      "place": "Lancaster County, PA",
+      "parents": [
+        "fry_jacob_g_wise_sr",
+        "fry_anna_groff"
+      ],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Public compiled Jacob Groff Wise profile",
+          "url": "https://www.ancestry.mx/genealogy/records/jacob-groff-wise-24-3gdv6r"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_jacob_g_wise_sr": {
+      "name": "Jacob Groff Wise",
+      "years": "1848–1925",
+      "place": "Lancaster County, PA",
+      "parents": [],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Public compiled Jacob Groff Wise profile",
+          "url": "https://www.ancestry.mx/genealogy/records/jacob-groff-wise-24-3gdv6r"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_anna_groff": {
+      "name": "Anna Sensenig Groff",
+      "years": "1843–1919",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Public compiled Jacob Groff Wise profile",
+          "url": "https://www.ancestry.mx/genealogy/records/jacob-groff-wise-24-3gdv6r"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_sarah_weaver": {
+      "name": "Sarah Auker Weaver Wise",
+      "years": "1874–1940",
+      "place": "Lancaster County, PA",
+      "parents": [
+        "fry_jacob_b_weaver",
+        "fry_susanna_auker"
+      ],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Cemetery memorial derivative, Sarah Auker Weaver Wise",
+          "url": "https://peoplelegacy.com/sarah_auker_weaver_wise-0Q680V"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_jacob_b_weaver": {
+      "name": "Jacob Brubaker Weaver",
+      "years": "1844–1915",
+      "place": "Pennsylvania",
+      "parents": [
+        "fry_david_b_weaver",
+        "fry_elizabeth_b_brubacher"
+      ],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "FamilySearch profile David Buckwalter Weaver",
+          "url": "https://ancestors.familysearch.org/en/LHND-96R/david-weaver-1820-1895"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_susanna_auker": {
+      "name": "Susanna Rupp Auker Weaver",
+      "years": "1844–1919",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Cemetery memorial derivative, Sarah Auker Weaver Wise",
+          "url": "https://peoplelegacy.com/sarah_auker_weaver_wise-0Q680V"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_david_b_weaver": {
+      "name": "David Buckwalter Weaver",
+      "years": "1820–1895",
+      "place": "Lancaster / Juniata County, PA",
+      "parents": [
+        "fry_joseph_s_weaver",
+        "fry_sarah_buckwalter"
+      ],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "FamilySearch profile David Buckwalter Weaver",
+          "url": "https://ancestors.familysearch.org/en/LHND-96R/david-weaver-1820-1895"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_joseph_s_weaver": {
+      "name": "Joseph Stauffer Weaver",
+      "years": "c.1793–?",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "FamilySearch profile David Buckwalter Weaver",
+          "url": "https://ancestors.familysearch.org/en/LHND-96R/david-weaver-1820-1895"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_sarah_buckwalter": {
+      "name": "Sarah Salome Buckwalter",
+      "years": "c.1796–?",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "FamilySearch profile David Buckwalter Weaver",
+          "url": "https://ancestors.familysearch.org/en/LHND-96R/david-weaver-1820-1895"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_elizabeth_b_brubacher": {
+      "name": "Elizabeth Blosser Brubacher",
+      "years": "1821–1890",
+      "place": "Lancaster / Juniata County, PA",
+      "parents": [
+        "fry_jacob_h_brubacher",
+        "fry_mary_blosser"
+      ],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "FamilySearch profile Elizabeth Blosser Brubacher",
+          "url": "https://ancestors.familysearch.org/en/LZL3-RTY/elizabeth-blosser-brubaker-1821-1890"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_jacob_h_brubacher": {
+      "name": "Jacob Hess Brubacher",
+      "years": "1788–1854",
+      "place": "Lancaster / Snyder County, PA",
+      "parents": [
+        "fry_john_e_brubacher",
+        "fry_veronica_hess"
+      ],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "FamilySearch profile Jacob Hess Brubacher",
+          "url": "https://ancestors.familysearch.org/en/LV3Y-G17/jacob-brubaker-1788-1854"
+        },
+        {
+          "label": "Compiled genealogy citing family Bible",
+          "url": "https://durrellbowman.com/genealogy/"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_mary_blosser": {
+      "name": "Mary Elizabeth Blosser",
+      "years": "1789–1830",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "FamilySearch profile Jacob Hess Brubacher",
+          "url": "https://ancestors.familysearch.org/en/LV3Y-G17/jacob-brubaker-1788-1854"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_john_e_brubacher": {
+      "name": "John Eshelman Brubacher",
+      "years": "1758–1831",
+      "place": "Lancaster / Juniata County, PA",
+      "parents": [
+        "fry_abraham_brubacher_1731",
+        "fry_magdalena_eshleman"
+      ],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Compiled genealogy citing family Bible",
+          "url": "https://durrellbowman.com/genealogy/"
+        },
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I78082.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_veronica_hess": {
+      "name": "Veronica Hess",
+      "years": "1758–1841",
+      "place": "Pennsylvania",
+      "parents": [
+        "fry_john_hess",
+        "fry_susanna_landis"
+      ],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I78082.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_john_hess": {
+      "name": "John Hess",
+      "years": "",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I78082.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_susanna_landis": {
+      "name": "Susanna Landis",
+      "years": "",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I78082.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_abraham_brubacher_1731": {
+      "name": "Abraham Brubacher",
+      "years": "1731–1811",
+      "place": "Ibersheim, Palatinate → Lancaster County, PA",
+      "parents": [
+        "fry_abram_brubacher_1695",
+        "fry_maria_herr"
+      ],
+      "note": "Immigrated on the St Andrew, 9 Sep 1749; Mennonite preacher and schoolteacher. Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "German Palatinate history institute migration database",
+          "url": "https://migration.pfalzgeschichte.de/person/24567"
+        },
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I92160.htm"
+        },
+        {
+          "label": "Published research on the 1749 passenger list",
+          "url": "https://frantzdigitizedlibrary.com/wp-content/uploads/2017/04/rosemarys-files-part-four.pdf#page=31"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_magdalena_eshleman": {
+      "name": "Magdalena Eshleman",
+      "years": "c.1737–1785",
+      "place": "Pennsylvania",
+      "parents": [
+        "fry_daniel_eshleman",
+        "fry_elizabeth_brubaker"
+      ],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I92160.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_daniel_eshleman": {
+      "name": "Daniel Eshleman",
+      "years": "",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I92160.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_elizabeth_brubaker": {
+      "name": "Elizabeth Brubaker",
+      "years": "",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I92160.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_abram_brubacher_1695": {
+      "name": "Abram M. Brubaker",
+      "years": "c.1695–1753",
+      "place": "Ibersheim, Palatinate",
+      "parents": [
+        "fry_hans_bruppacher_1658"
+      ],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I159114.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_maria_herr": {
+      "name": "Maria Herr",
+      "years": "d.1756",
+      "place": "Ibersheim, Palatinate",
+      "parents": [],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I159114.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_hans_bruppacher_1658": {
+      "name": "Hans Bruppacher",
+      "years": "c.1658–after 1709",
+      "place": "Alsace → Ibersheim, Palatinate",
+      "parents": [
+        "fry_hans_heinrich_1627",
+        "fry_elisabeth_rusterholz"
+      ],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I158943.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_hans_heinrich_1627": {
+      "name": "Hans Heinrich Bruppacher",
+      "years": "1627–after 1662",
+      "place": "Hirzel, Zürich → Ibersheim, Palatinate",
+      "parents": [
+        "fry_petter_1596",
+        "fry_anna_pfister"
+      ],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I158941.htm"
+        },
+        {
+          "label": "University of Michigan-hosted transcription of Swiss church and household records",
+          "url": "https://websites.umich.edu/~bobwolfe/gen/mn/m5264x5265.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_elisabeth_rusterholz": {
+      "name": "Elisabeth Rusterholz",
+      "years": "b.1620",
+      "place": "Switzerland",
+      "parents": [
+        "fry_jacob_rusterholz",
+        "fry_susanna_vorster"
+      ],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I158943.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_jacob_rusterholz": {
+      "name": "Jacob Rusterholz",
+      "years": "",
+      "place": "Switzerland",
+      "parents": [],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I158943.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_susanna_vorster": {
+      "name": "Susanna Vorster",
+      "years": "",
+      "place": "Switzerland",
+      "parents": [],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I158943.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_petter_1596": {
+      "name": "Petter Bruppacher",
+      "years": "1596–c.1668",
+      "place": "Wädenswil, Zürich → Alsace → Ibersheim",
+      "parents": [
+        "fry_petter_1566",
+        "fry_marg_negeli"
+      ],
+      "note": "Compiled Mennonite research describes an Anabaptist imprisoned in 1637 and migration to Alsace and the Palatinate. Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I11616.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_anna_pfister": {
+      "name": "Anna Pfister",
+      "years": "d.1639",
+      "place": "Hirzel, Zürich",
+      "parents": [],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I11616.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_petter_1566": {
+      "name": "Petter Brubacher",
+      "years": "bap.1566",
+      "place": "Wädenswil, Zürich",
+      "parents": [
+        "fry_rutschli_1540",
+        "fry_anna_wis"
+      ],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I23232.htm"
+        },
+        {
+          "label": "University of Michigan-hosted transcription of Swiss church and household records",
+          "url": "https://websites.umich.edu/~bobwolfe/gen/mn/m5264x5265.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_marg_negeli": {
+      "name": "Margaretha Negeli",
+      "years": "",
+      "place": "Wädenswil, Zürich",
+      "parents": [],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I11616.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_rutschli_1540": {
+      "name": "Rutschli Brubacher",
+      "years": "c.1540–?",
+      "place": "Wädenswil, Zürich",
+      "parents": [],
+      "note": "Possible earlier father is speculative and not attached. Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I46464.htm"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_anna_wis": {
+      "name": "Anna Wis",
+      "years": "",
+      "place": "Wädenswil, Zürich",
+      "parents": [],
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I46464.htm"
+        }
+      ],
+      "branch": "Fry"
     }
   },
-  "root": "liam",
+  "root": "vera",
   "leads": [
     {
       "title": "Casper Eckard — colonial Pennsylvania, 1738",
@@ -8970,6 +10081,138 @@ window.FAMILY = {
           "url": "https://archive.org/details/naturalizationso24grea/page/97/mode/1up"
         }
       ]
+    },
+    {
+      "title": "Flanagan: career obituary and competing households",
+      "note": "Edward J. Flanagan’s theater obituary strongly matches Mary Keim’s husband and says he was 87, died July 6, 1951, whereas death index certificate 54549 records June 30. Age suggests c.1864. The 1891 Port Carbon Edward J. aged 24, household Margaret, Joseph J. (18), Thomas (11), and the 1889–90 Palo Alto Edward Jr. household are candidates, not proven. Seek certificate or contemporary local obituary and earlier census.",
+      "sources": [
+        {
+          "label": "Billboard, 28 July 1951, printed p.48: Edward J. Flanagan obituary",
+          "url": "https://danny.cdyn.com/pdfZ/Billboard%201951-07-28.pdf#page=44"
+        },
+        {
+          "label": "Pennsylvania original death index, Edward J. Flanagan, Pottsville, certificate 54549",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1951/D-51%20E-G.pdf#page=83"
+        },
+        {
+          "label": "Mary Queen of Peace parish history, 1938 Mary Keim Flanagan death notice",
+          "url": "https://maryqpeace.org/history/1930-1939/"
+        },
+        {
+          "label": "1891 Directory of Eleventh Census, Port Carbon, p.587",
+          "url": "https://archive.org/details/directoryofeleve0000eesh/page/587/mode/1up"
+        },
+        {
+          "label": "Boyd’s 1889–90 Pottsville directory, p.118 (search Edward Flanagan)",
+          "url": "https://archive.org/stream/boydspottsvilled0000whar_h4b0/boydspottsvilled0000whar_h4b0_djvu.txt"
+        }
+      ]
+    },
+    {
+      "title": "Sturgis: 1683 Bristol port customs and 1703 mortgage",
+      "note": "Anthony Strugs loaded felt hats and other goods aboard Bristol Factor on 26 July 1683 according to the Bristol port book transcription. The 1703 Cornelius Sturges mortgage survives at Swarthmore. These support identities and migration, not the missing parent link between elder Joseph and Cornelius.",
+      "sources": [
+        {
+          "label": "Pennsylvania Genealogical Magazine vol.24, p.89: 1683 Bristol customs port book E190/114/6/1",
+          "url": "https://genpa.org/wp-content/uploads/2017/08/Pennsylvania_1683_Ships.pdf"
+        },
+        {
+          "label": "Swarthmore Friends Historical Library original mortgage, Cornelius Sturges, 25 Nov. 1703",
+          "url": "https://archives.tricolib.brynmawr.edu/archival_objects/f8dea9f0d7db46f9fc5dfb55b8ea5773"
+        }
+      ]
+    },
+    {
+      "title": "Clark and Fry: two documented grandmothers",
+      "note": "Nancy Fry’s 2024 obituary connects the Fry/Wise/Snyder branch to Kristina and Vera. Doris Green’s 2021 obituary connects Luke to Doris Hall Green of Norwalk, Connecticut. Liam confirms Luke’s father Ron and mother Nancy; naming and family records strongly corroborate Nancy Green Bachman. Research Ron’s parentage and the Hall, McKeever and Green lines.",
+      "sources": [
+        {
+          "label": "Nancy J. Fry, 2024 obituary, Stradling Funeral Home",
+          "url": "https://www.legacy.com/us/obituaries/name/nancy-fry-obituary?id=55725405"
+        },
+        {
+          "label": "Doris Marie Hall Green, 2021 obituary, Hartford Courant",
+          "url": "https://www.legacy.com/us/obituaries/hartfordcourant/name/doris-green-obituary?id=31776391"
+        },
+        {
+          "label": "Connecticut State Library marriage index (Hall–McKeever, 10 Aug 1923; Green–Hall, 2 Jul 1949)",
+          "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Marriages-1897-/fy7b-hj53"
+        }
+      ]
+    },
+    {
+      "title": "Fry/Rice: 1942 marriage in Maryland",
+      "note": "Two sibling obituaries confirm John Z. Fry and Iris H. Rice as Philip’s parents; Harford County, Maryland marriage index reports their 28 February 1942 wedding. Iris’s estate notice appeared November 2020. Identify both parents in pre-marriage census records; beware the other John Zartman Fry of Clay Township.",
+      "sources": [
+        {
+          "label": "Thomas A. Fry, 2024 obituary",
+          "url": "https://www.stradlingfuneralhome.com/memorials/thomas-fry/5381697/"
+        },
+        {
+          "label": "John H. Fry, 2022 obituary",
+          "url": "https://www.stradlingfuneralhome.com/memorials/john-fry/4869355"
+        },
+        {
+          "label": "Historical Society of Harford County, Maryland, marriage index, 28 Feb 1942",
+          "url": "https://hshccatalog.org/uploads/MarriageCertificateIndex1930-1945.pdf#page=129"
+        },
+        {
+          "label": "Lancaster Law Review, 13 November 2020, estate of Iris H. Fry",
+          "url": "https://www.palegalads.org/journals/pdf/829_CCLJLancaster_Nov_13_book.pdf#page=3"
+        }
+      ]
+    },
+    {
+      "title": "Fry/Wise/Weaver: provisional Swiss Brubacher line",
+      "note": "Obituaries establish the Wise–Griffith family through Jacob Wise Jr. Compiled trees and cemetery memorials propose a nineteenth-century Weaver–Brubacher bridge, followed by a cited Mennonite pedigree to Swiss church records at Wädenswil (Petter baptized in 1566) and probable parents Rutschli Brubacher and Anna Wis. The older European records may be strong in their own right, but the entire link to Vera is still provisional.",
+      "sources": [
+        {
+          "label": "Mennonite Archives, Esther Mae Wise Martin obituary, 2013",
+          "url": "https://mcusa-archives.org/mennobits/Lazarus/2013/LP%202013%20M.html"
+        },
+        {
+          "label": "Public family tree, Jacob W Wise",
+          "url": "https://www.ancestry.com/genealogy/records/jacob-w-wise-24-r2ltd0"
+        },
+        {
+          "label": "Cemetery memorial derivative, Sarah Auker Weaver Wise",
+          "url": "https://peoplelegacy.com/sarah_auker_weaver_wise-0Q680V"
+        },
+        {
+          "label": "FamilySearch profile David Buckwalter Weaver",
+          "url": "https://ancestors.familysearch.org/en/LHND-96R/david-weaver-1820-1895"
+        },
+        {
+          "label": "FamilySearch profile Elizabeth Blosser Brubacher",
+          "url": "https://ancestors.familysearch.org/en/LZL3-RTY/elizabeth-blosser-brubaker-1821-1890"
+        },
+        {
+          "label": "Referenced Mennonite genealogy (compiled research)",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I46464.htm"
+        },
+        {
+          "label": "University of Michigan-hosted transcription of Swiss church and household records",
+          "url": "https://websites.umich.edu/~bobwolfe/gen/mn/m5264x5265.htm"
+        }
+      ]
+    }
+  ],
+  "branches": [
+    {
+      "id": "terry",
+      "label": "Eckert branch"
+    },
+    {
+      "id": "kathryn",
+      "label": "Walsh branch"
+    },
+    {
+      "id": "lukeclark",
+      "label": "Clark branch"
+    },
+    {
+      "id": "staceyclark",
+      "label": "Fry branch"
     }
   ]
 };

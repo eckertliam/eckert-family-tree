@@ -13,6 +13,33 @@ const el=(tag,cls,txt)=>{const a=document.createElement(tag);if(cls)a.className=
 const asText=v=>Array.isArray(v)?v.join(" – "):v==null?"":String(v);
 const parents=id=>(people[id]?.parents||[]).filter(x=>people[x] && x!==id);
 const state={selected:root,focus:root,open:new Set(),lastFocused:null};
+const rootName=asText(people[root].name),rootShort=rootName.split(/\s+/)[0]||"root";
+$("archiveTitle").textContent=rootName+"’s Family Tree";
+document.title=rootName+"’s Family Tree";
+$("home").textContent="Back to "+rootShort;
+function branchName(id){
+  const p=people[id],b=asText(p.branch);
+  if(b&&!/^(direct|family|unknown)$/i.test(b))return b;
+  const name=asText(p.name), maiden=name.match(/(?:née|nee|born)\s+([^\s,)]+)/i);
+  return maiden?.[1]||asText(p.maidenName)||name.split(/\s+/).at(-1)||"Family";
+}
+function findBranchAnchors(id,seen=new Set()){
+  if(seen.has(id))return [];seen.add(id);
+  const p=people[id],branch=asText(p.branch),ps=parents(id);
+  if(!ps.length||(branch&&!/^(direct|family|unknown)$/i.test(branch)))return [id];
+  return ps.flatMap(k=>findBranchAnchors(k,seen));
+}
+const focusIds=parents(root).flatMap(id=>(parents(id).length?parents(id):[id]).flatMap(k=>findBranchAnchors(k)));
+const shortcuts=F.branches?.filter(b=>people[b.id])||[...new Set(focusIds)].map(id=>({id,label:branchName(id)+" branch"}));
+const makeShortcut=(id,label)=>{const b=el("button","",label);b.type="button";b.dataset.focus=id;b.setAttribute("aria-pressed",String(id===root));$("branchBar").append(b);};
+makeShortcut(root,"Whole tree");shortcuts.forEach(b=>makeShortcut(b.id,b.label||branchName(b.id)+" branch"));
+// On a phone, two generations keep cards comfortably readable; the branch
+// shortcuts and parent + buttons reveal all grandparents in one tap.
+function openInitial(){
+  state.open.clear();state.open.add(root);
+  if(parents(root).length<2||!window.matchMedia("(max-width:750px)").matches)parents(root).forEach(id=>state.open.add(id));
+}
+
 const paths=new Map(), depths=new Map();
 function mapTree(id,path=[]){
   if(path.includes(id))return;
@@ -22,7 +49,7 @@ function mapTree(id,path=[]){
   if(path.length<40)parents(id).forEach(k=>mapTree(k,p));
 }
 mapTree(root);
-for(const [id,path] of paths)if(path.length<=2 && parents(id).length)state.open.add(id);
+openInitial();
 $("statCount").textContent=paths.size;
 $("statGen").textContent=Math.max(1,...depths.values());
 const births=[...paths.keys()].filter(id=>paths.get(id).every(key=>validStatus(people[key].status)!=="provisional")).map(id=>asText(people[id].years).match(/\b(1[0-9]{3}|20[0-9]{2})\b/)?.[0]).filter(Boolean).map(Number);
@@ -100,8 +127,8 @@ function personCard(n){
   button.append(el("div","person-name",p.name));
   const meta=el("div","person-meta");
   if(p.years)meta.append(el("span","card-years",asText(p.years)));
-  else if(id===root)meta.append(el("span","card-years","You"));
-  else if(id==="joel")meta.append(el("span","card-years","Your father"));
+  else if(id===root)meta.append(el("span","card-years","Starting person"));
+  else if(parents(root).includes(id))meta.append(el("span","card-years","Parent"));
   meta.append(badge(p.status));button.append(meta);
   if(n.repeat)button.append(el("div","repeat-note","Shared ancestor"));
   button.addEventListener("click",()=>select(id,true));
@@ -127,7 +154,7 @@ function personCard(n){
   return holder;
 }
 function updateFocusUI(){
-  $("focusLabel").textContent=state.focus===root?"All paternal ancestry":people[state.focus].name+"'s ancestry";
+  $("focusLabel").textContent=state.focus===root?"All family ancestry":people[state.focus].name+"'s ancestry";
   for(const b of document.querySelectorAll("[data-focus]"))b.setAttribute("aria-pressed",String(b.dataset.focus===state.focus));
   $("visibleCount").textContent=new Set(visible.map(n=>n.id)).size+" visible";
 }
@@ -145,8 +172,7 @@ function focusBranch(id){
   renderTree();fitGraph();select(id,false);closeProfile();
 }
 function initialFocus(){
-  state.focus=root;state.open.clear();
-  state.open.add(root);parents(root).forEach(p=>state.open.add(p));
+  state.focus=root;openInitial();
   renderTree();fitGraph();select(root,false);closeProfile();
 }
 function contains(branch,id){

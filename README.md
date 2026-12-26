@@ -1,4 +1,4 @@
-# Eckert & Walsh Family Tree
+# Eckert–Walsh–Clark–Fry Family Tree
 
 A private family history archive with an interactive pedigree, supporting records, an origins map, and research leads. This repository is a self-contained snapshot of the hosted website: no build step, no API keys, and no JavaScript dependencies.
 
@@ -7,8 +7,8 @@ A private family history archive with an interactive pedigree, supporting record
 You need Python 3 (no extra packages).
 
 ```sh
-git clone <your-private-repository-url>
-cd <repository-name>
+git clone git@github.com:eckertliam/eckert-family-tree.git
+cd eckert-family-tree
 python3 -m http.server 8000 --bind 127.0.0.1 --directory public
 ```
 

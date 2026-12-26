@@ -147,3 +147,10 @@ window.ORIGIN_GAZETTEER.push(
 );
 
 window.ORIGIN_GAZETTEER.push(["ingolstadt in unterfranken|ingolstadt im unterfranken","Ingolstadt in Unterfranken, Giebelstadt, Bavaria, Germany",49.662222,9.9275,"Town"]);
+window.ORIGIN_GAZETTEER.push(
+["norwalk, connecticut|norwalk","Norwalk, Connecticut, USA",41.1176,-73.4079,"Town"],
+["middletown, connecticut","Middletown, Connecticut, USA",41.5623,-72.6506,"Town"],
+["connecticut","Connecticut, USA",41.60,-72.70,"State"],
+["wädenswil|wadenswil","Wädenswil, Zürich, Switzerland",47.226,8.673,"Town"],
+["hirzel","Hirzel, Zürich, Switzerland",47.216,8.605,"Town"]
+);

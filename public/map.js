@@ -48,7 +48,7 @@ function matchPlace(raw){
   if(!found)return null;
   return {...found.g,raw:asText(raw),multiple:asText(raw)!==first,first};
 }
-// Compute best confidence along an entire connection path from Liam. A person's
+// Compute best confidence along an entire connection path from the starting person. A person's
 // own supported record is not a supported lineage if the intervening link is unproved.
 const best=new Map([[F.root,2]]), pending=[F.root];
 for(let i=0;i<pending.length;i++){

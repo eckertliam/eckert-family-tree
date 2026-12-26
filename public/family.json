@@ -365,7 +365,7 @@
         "ludwigroth",
         "evafrey"
       ],
-      "note": "Born January 13, 1786. Family memorial identifies Eva Frey as mother; her own FamilySearch profile identifies both Ludwig Roth and Eva Frey and her spouse Peter Eckert, consistent with dates. Original baptism not yet located. The indexed 1902 county death entry for Michael Eckert names Peter and Eliz. Eckert as his parents.",
+      "note": "Born January 13, 1786. Family memorial identifies Eva Frey as mother; her own FamilySearch profile identifies both Ludwig Roth and Eva Frey and her spouse Peter Eckert, consistent with dates. Original baptism not yet located. The indexed 1902 county death entry for Michael Eckert names Peter and Eliz. Eckert as his parents. Her photographed gravestone explicitly identifies Elizabeth as wife of Peter Eckert, born 13 Jan 1786, died 29 Sep 1858, aged 72 years 8 months 16 days. The stone does not give a maiden surname or parents. Searches of the surviving newspaper OCR around her death and a later son George’s obituary did not identify her parents. The Roth parentage remains provisional.",
       "status": "supported",
       "sources": [
         {
@@ -387,6 +387,10 @@
         {
           "label": "FamilySearch indexed Pennsylvania county death record for Michael Eckert",
           "url": "https://www.familysearch.org/ark:/61903/1:1:H5XM-RRPZ"
+        },
+        {
+          "label": "Photographed original gravestone Elizabeth wife of Peter Eckert, exact birth and death",
+          "url": "https://www.findagrave.com/memorial/26404911/elizabeth-eckert#view-photo=119746191"
         }
       ],
       "branch": "Eckert"
@@ -4578,13 +4582,13 @@
       "branch": "Eckert"
     },
     "lechlerdaughter": {
-      "name": "Unnamed daughter of Lorenz Lechler",
+      "name": "Unnamed Lechler (possible daughter of Lorenz)",
       "years": "16th century",
       "place": "Heidelberg / Speyer, Germany",
       "parents": [
         "lorenzlechler"
       ],
-      "note": "Cramer's 1624 oration names the Lechler family as Balthasar's maternal grandmother's family; Hubach's art history documents that master architect Lorenz Lechler's daughter married Heinrich Gut. Her first name has not been established.",
+      "note": "Balthasar Hofmann’s near-contemporary account, quoted by Hubach (2002 p202 n75) from Crollius 1768 pp118–125, identifies his maternal grandfather Heinrich Gut and says his grandmother originated from the Lechler family. It does not name her father. Hubach explicitly proposes a daughter of Lorenz the Elder as most likely on chronological grounds, not as demonstrated parentage. His other 2002 essay p45 states the proposed relationship but cites the inferential paper. Her given name is not established. The Lorenz parent edge and earlier bridge from Liam remain provisional.",
       "status": "provisional",
       "sources": [
         {
@@ -4594,6 +4598,10 @@
         {
           "label": "Heidelberg University, Hubach 2002 scholarly article, p.10",
           "url": "https://archiv.ub.uni-heidelberg.de/artdok/2492/1/Hubach_Hans_Seyfer_Familie_Freunde_Kollegen_2002.pdf#page=10"
+        },
+        {
+          "label": "Hubach 2002, Heidelberg Schloss, p202 n75; quotes Hofmann family account, Lorenz identification explicitly conjectural",
+          "url": "https://archiv.ub.uni-heidelberg.de/artdok/2493/1/Hubach_Kurfuerst_Ottheinrichs_neuer_hofbaw_in_Heidelberg_2002.pdf#page=12"
         }
       ],
       "branch": "Eckert"
@@ -4606,7 +4614,7 @@
         "casparlechler",
         "barbaralechler"
       ],
-      "note": "Master architect, appointed chief Palatine master builder and artillery master in 1503. Authored a building manual in 1516. Hubach documents the marriage of his daughter to Heinrich Gut; potential parents Caspar and Barbara are explicitly qualified as conjectural. The bridge from Liam through Dithmar remains unverified. The scholarly Deutsche Biographie describes Caspar as a possible relative, not a proven parent of Lorenz. Hubach’s identification is conjectural.",
+      "note": "Master architect appointed chief Palatine master builder and artillery master in 1503; authored a building manual in 1516. The relationship to Heinrich Gut’s unnamed wife’s Lechler family is a scholarly chronological conjecture, not direct documentation of a daughter. Hubach also explicitly calls Caspar and Barbara his probable (conjectural) parents; Deutsche Biographie describes Caspar as a possible relative, not a proven parent. All three parent-child links and the bridge from Liam through Dithmar remain provisional.",
       "status": "provisional",
       "sources": [
         {
@@ -4616,6 +4624,10 @@
         {
           "label": "Deutsche Biographie historical lexicon, Lorenz Lechler",
           "url": "https://www.deutsche-biographie.de/sfz49604.html?language=de"
+        },
+        {
+          "label": "Hubach 2002, Heidelberg Schloss, p202 n75; quotes Hofmann family account, Lorenz identification explicitly conjectural",
+          "url": "https://archiv.ub.uni-heidelberg.de/artdok/2493/1/Hubach_Kurfuerst_Ottheinrichs_neuer_hofbaw_in_Heidelberg_2002.pdf#page=12"
         }
       ],
       "branch": "Eckert"
@@ -7567,7 +7579,7 @@
       "years": "d. 1761",
       "place": "Manor Township, Lancaster County, PA",
       "parents": [],
-      "note": "Named in 1903 annals as father of Elizabeth, wife of Christian Bomberger. The will dated 16 Jan 1756, proved 12 June 1761, names wife Anna and sons John, Jacob and Abraham. County annals separately establish daughter Elizabeth. A county history reports 1717 immigration. A published translation of the 1733 Helmhof estate names Anna wife of Jacob Hochstetter in Pennsylvania; this is stronger direct evidence than older indirect surname suggestions. Exact identity remains probable rather than proved by the original image.",
+      "note": "Named in 1903 annals as father of Elizabeth, wife of Christian Bomberger. The will dated 16 Jan 1756, proved 12 June 1761, names wife Anna and sons John, Jacob and Abraham. County annals separately establish daughter Elizabeth. A county history reports 1717 immigration. A published translation of the 1733 Helmhof estate names Anna wife of Jacob Hochstetter in Pennsylvania; this is stronger direct evidence than older indirect surname suggestions. Exact identity remains probable rather than proved by the original image. A published abstract of the 6 Dec 1749 deathbed probate affidavit of Oswald Hostetter names Jacob Hosteter and Mary Hosteter as witnesses together; county probate index verifies Oswald’s estate 1749, Will A1 p181. The witness identity and exact relationships need original record verification. The Pennsylvania collateral cluster corroborates the 1733 estate translation, not direct proof of Jacob’s wife’s maiden name.",
       "status": "supported",
       "sources": [
         {
@@ -7581,6 +7593,22 @@
         {
           "label": "Published translation of 1733 Helmhof estate division, cited by Schenk profile",
           "url": "https://www.wikitree.com/wiki/Schenk-7"
+        },
+        {
+          "label": "Lancaster County official 1749 probate index Oswald Hostetter Will A1 p181",
+          "url": "https://prison.co.lancaster.pa.us/DocumentCenter/View/21132/H-Mc-Will-Index?bidId=#page=79"
+        },
+        {
+          "label": "Published translation of 1732 emigration letter and abstract of 1749 affidavit, Oswald Hostetter research",
+          "url": "https://gw.geneanet.org/ssmith?lang=de&n=hostettler&p=oswald"
+        },
+        {
+          "label": "Lancaster County Historical Society 1916 account citing 1740 deed and Oswald family",
+          "url": "https://www.lancasterhistory.org/images/stories/JournalArticles/vol20no3pp75_91_443956.pdf#page=2"
+        },
+        {
+          "label": "PA State Archives certified copied survey RG17.114 Book A46 p223, Oswald Hochsteter, 1748 survey",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r17-114CopiedSurveyBooks/Book%20%20A1-A89/Book%20A-46/Book%20A-46%20pg%20448.pdf"
         }
       ],
       "branch": "Eckert"
@@ -7592,7 +7620,7 @@
       "parents": [
         "host_schenk_hans_1664"
       ],
-      "note": "Named as mother of Elizabeth in 1903 Lancaster County annals; maiden name unverified. Different compiled histories give conflicting maiden surnames Lorenz, Schenk, and Kreider; no choice has been established. A much stronger maiden-name candidate comes from a published translation of Hans Schenck’s 14 February 1733 Helmhof estate division, explicitly naming his daughter Anna, wife of Jacob Hochstetter, who emigrated to Pennsylvania. A 1731 census independently names Hans and Jacob Schenk and Oswald Hofstetter in nearby Hasselbach. The original 1733 estate image was not inspected, so this is strong probable rather than certain, and identification of her father as the Swiss-born Hans baptized 1664 remains provisional. The original-derived November1731 congregation list printed by Müller p209 names Hans and Jakob Schenk, Oswald Hofstetter and Kaspar Rasy in Hasselbach and Christian Schenk and congregation minister Heinrich Kündig at Grumbach. The names and associates agree with the 1733 estate translation, independently corroborating the family cluster. This does not establish the identification of Hans with the 1664 Swiss baptism.",
+      "note": "Named as mother of Elizabeth in 1903 Lancaster County annals; maiden name unverified. Different compiled histories give conflicting maiden surnames Lorenz, Schenk, and Kreider; no choice has been established. A much stronger maiden-name candidate comes from a published translation of Hans Schenck’s 14 February 1733 Helmhof estate division, explicitly naming his daughter Anna, wife of Jacob Hochstetter, who emigrated to Pennsylvania. A 1731 census independently names Hans and Jacob Schenk and Oswald Hofstetter in nearby Hasselbach. The original 1733 estate image was not inspected, so this is strong probable rather than certain, and identification of her father as the Swiss-born Hans baptized 1664 remains provisional. The original-derived November1731 congregation list printed by Müller p209 names Hans and Jakob Schenk, Oswald Hofstetter and Kaspar Rasy in Hasselbach and Christian Schenk and congregation minister Heinrich Kündig at Grumbach. The names and associates agree with the 1733 estate translation, independently corroborating the family cluster. This does not establish the identification of Hans with the 1664 Swiss baptism. Additional independent collateral corroboration: the 10 May 1732 Hasselbach letter catalog identifies Oswalt Hochstetter and Heinrich Kündich, who also represented heirs in the 1733 estate division. The translated letter reports Oswald, wife and four children received travel funds, consistent with the ship Samuel passenger family in August 1732. A state-certified 1748 Warwick land survey, on a 3 Jan 1733 warrant, shows Oswald’s land adjoining Michael Shank on two sides. These records strengthen the transatlantic family cluster, but the original estate remains uninspected and the Swiss identification unresolved.",
       "status": "supported",
       "sources": [
         {
@@ -7618,6 +7646,26 @@
         {
           "label": "Ernst Müller 1895 Geschichte der bernischen Täufer, p209, primary-list transcription",
           "url": "https://www.e-rara.ch/download/pdf/27894458.pdf#page=17"
+        },
+        {
+          "label": "Amsterdam archive SAA 565.A 2280.01 Hasselbach letter, 10 May 1732, official catalog",
+          "url": "https://stars.library.ucf.edu/printmigrationnetwork-doopsgezinde-565a/738/"
+        },
+        {
+          "label": "PA State Archives certified copied survey RG17.114 Book A46 p223, Oswald Hochsteter, 1748 survey",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r17-114CopiedSurveyBooks/Book%20%20A1-A89/Book%20A-46/Book%20A-46%20pg%20448.pdf"
+        },
+        {
+          "label": "PA State Archives original Lancaster warrant register, Hestator Oswald",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r17-88WarrantRegisters/LancasterPages/Lancaster85.pdf#page=1"
+        },
+        {
+          "label": "Published translation of 1732 emigration letter and abstract of 1749 affidavit, Oswald Hostetter research",
+          "url": "https://gw.geneanet.org/ssmith?lang=de&n=hostettler&p=oswald"
+        },
+        {
+          "label": "Davis 1994 p35, Oswald Hostetter immigration and warrants",
+          "url": "https://occgs.com/projects/rescue/locations/pennsylvania/VARIOUS%20Counties-MISC.pdf#page=21"
         }
       ],
       "branch": "Eckert"
@@ -15484,7 +15532,7 @@
         "host_schenk_michael_1639",
         "host_stauffer_anna_1643"
       ],
-      "note": "The 1733 Helmhof estate translation names daughter Anna, wife of Jacob Hochstetter, in Pennsylvania. Independently transcribed 1731 Hasselbach census names Hans Schenk with neighboring Jacob and Oswald Hofstetter. Swiss baptism index and Davis research identify a Hans baptized 4 Dec1664 at Eggiwil, son of Michael Schenk and Anna Stauffer. Davis proposed but did not prove the identity between the two men. Exact spouse unknown. The ancestry connection to the Pennsylvania Hostetter family remains conditional on the identification of the Swiss-born Hans with the 1733 Helmhof testator. The original-derived November1731 congregation list printed by Müller p209 names Hans and Jakob Schenk, Oswald Hofstetter and Kaspar Rasy in Hasselbach and Christian Schenk and congregation minister Heinrich Kündig at Grumbach. The names and associates agree with the 1733 estate translation, independently corroborating the family cluster. This does not establish the identification of Hans with the 1664 Swiss baptism.",
+      "note": "The 1733 Helmhof estate translation names daughter Anna, wife of Jacob Hochstetter, in Pennsylvania. Independently transcribed 1731 Hasselbach census names Hans Schenk with neighboring Jacob and Oswald Hofstetter. Swiss baptism index and Davis research identify a Hans baptized 4 Dec1664 at Eggiwil, son of Michael Schenk and Anna Stauffer. Davis proposed but did not prove the identity between the two men. Exact spouse unknown. The ancestry connection to the Pennsylvania Hostetter family remains conditional on the identification of the Swiss-born Hans with the 1733 Helmhof testator. The original-derived November1731 congregation list printed by Müller p209 names Hans and Jakob Schenk, Oswald Hofstetter and Kaspar Rasy in Hasselbach and Christian Schenk and congregation minister Heinrich Kündig at Grumbach. The names and associates agree with the 1733 estate translation, independently corroborating the family cluster. This does not establish the identification of Hans with the 1664 Swiss baptism. Independent 1732 Hasselbach emigration letter names Oswalt Hochstetter and is signed by Heinrich Kündich, consistent with persons in the 1733 Helmhof estate. The PA certified 1748 survey identifies Oswald’s Warwick property (warrant 3 Jan 1733) adjoining Michael Shank on two sides. This corroborates the movement of the Hasselbach family cluster into Pennsylvania, not the identification of this Hans with the 1664 Swiss baptism.",
       "status": "provisional",
       "sources": [
         {
@@ -15522,6 +15570,26 @@
         {
           "label": "Ernst Müller 1895 Geschichte der bernischen Täufer, p209, primary-list transcription",
           "url": "https://www.e-rara.ch/download/pdf/27894458.pdf#page=17"
+        },
+        {
+          "label": "Amsterdam archive SAA 565.A 2280.01 Hasselbach letter, 10 May 1732, official catalog",
+          "url": "https://stars.library.ucf.edu/printmigrationnetwork-doopsgezinde-565a/738/"
+        },
+        {
+          "label": "PA State Archives certified copied survey RG17.114 Book A46 p223, Oswald Hochsteter, 1748 survey",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r17-114CopiedSurveyBooks/Book%20%20A1-A89/Book%20A-46/Book%20A-46%20pg%20448.pdf"
+        },
+        {
+          "label": "PA State Archives original Lancaster warrant register, Hestator Oswald",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r17-88WarrantRegisters/LancasterPages/Lancaster85.pdf#page=1"
+        },
+        {
+          "label": "Published translation of 1732 emigration letter and abstract of 1749 affidavit, Oswald Hostetter research",
+          "url": "https://gw.geneanet.org/ssmith?lang=de&n=hostettler&p=oswald"
+        },
+        {
+          "label": "Davis 1994 p35, Oswald Hostetter immigration and warrants",
+          "url": "https://occgs.com/projects/rescue/locations/pennsylvania/VARIOUS%20Counties-MISC.pdf#page=21"
         }
       ],
       "branch": "Eckert"

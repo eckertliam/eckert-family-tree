@@ -1914,7 +1914,7 @@
         "danbrub",
         "elisabethbucher"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. A 1951 Phares Gibble genealogy lists John (1810–1883), son of Daniel and Elizabeth Bucher. Ezra Eby’s 1889 family history confirms John married Molly Bomberger and identifies Daniel and Elizabeth as his parents.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. A 1951 Phares Gibble genealogy lists John (1810–1883), son of Daniel and Elizabeth Bucher. Ezra Eby’s 1889 family history confirms John married Molly Bomberger and identifies Daniel and Elizabeth as his parents. The 1883 Lancaster County history p867 explicitly identifies him as son of Daniel, and says he purchased 50 acres from uncle John; brother Daniel moved to Heidelberg, sister Ann married Michael Graybill. This provides independent corroboration.",
       "status": "supported",
       "sources": [
         {
@@ -1928,6 +1928,10 @@
         {
           "label": "Ezra Eby, 1889 biographical history of the Eby family, p.7",
           "url": "https://www.seekingmyroots.com/members/files/G002106.pdf#page=9"
+        },
+        {
+          "label": "Ellis and Evans 1883 Lancaster County history p867, John son of Daniel",
+          "url": "https://blockbefore.com/pa/history-lancaster-county-1883-024-text-lancaster-pa.html"
         }
       ],
       "branch": "Eckert"
@@ -1965,18 +1969,34 @@
     },
     "danbrub": {
       "name": "Daniel Bomberger Brubacher",
-      "years": "1784–1863",
+      "years": "1783/84–1863",
       "place": "Lancaster County, PA",
       "parents": [
         "johannesbrub",
         "elisabethbom"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation.",
+      "note": "The 1884 Brubacher family history and Gibble 1951 p61 A-171 name Daniel as son of John and Elizabeth Bomberger and husband of Elizabeth Bucher. Gibble and later research citing Landis 1977 p14 give born 12 July 1783 and died 21 Jan 1863; the family memorial gives 1784. Record both dates pending an original birth or gravestone reconciliation. 1883 county history p867 independently identifies younger John as Daniel’s son.",
       "status": "supported",
       "sources": [
         {
           "label": "Family memorial and linked records",
           "url": "https://www.findagrave.com/memorial/22658437/daniel_bomberger-brubacher"
+        },
+        {
+          "label": "Jacob N Brubacher family genealogy 1884 pp7–8, 10–11, 13–14",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/The_Brubacher_genealogy_in_America_%28IA_brubachergenealo1884brub%29.pdf#page=11"
+        },
+        {
+          "label": "Phares Gibble 1951 genealogy A-8, A-56, A-171, A-486 and p61",
+          "url": "https://archive.org/stream/historygenealogy00gibb/historygenealogy00gibb_djvu.txt"
+        },
+        {
+          "label": "Ellis and Evans 1883 Lancaster County history p867, John son of Daniel",
+          "url": "https://blockbefore.com/pa/history-lancaster-county-1883-024-text-lancaster-pa.html"
+        },
+        {
+          "label": "Marshall research citing Landis 1977 p14",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I77874.htm"
         }
       ],
       "branch": "Eckert"
@@ -2015,7 +2035,7 @@
         "danielbrub",
         "veronica"
       ],
-      "note": "FamilySearch profile also identifies Daniel and Veronica as parents and references Johannes's will.",
+      "note": "FamilySearch profile also identifies Daniel and Veronica as parents and references Johannes's will. Independent family histories (1884 Brubacher pp7–8, Gibble 1951 A-56) identify John son of Daniel and daughter of Michael Dohner, and his wife Elisabeth Bomberger. County official probate index locates 1828 John Brubacher Sr will P1 p272, original not inspected.",
       "status": "supported",
       "sources": [
         {
@@ -2025,6 +2045,18 @@
         {
           "label": "FamilySearch profile and will references",
           "url": "https://ancestors.familysearch.org/de/LZD3-76G"
+        },
+        {
+          "label": "Jacob N Brubacher family genealogy 1884 pp7–8, 10–11, 13–14",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/The_Brubacher_genealogy_in_America_%28IA_brubachergenealo1884brub%29.pdf#page=11"
+        },
+        {
+          "label": "Phares Gibble 1951 genealogy A-8, A-56, A-171, A-486 and p61",
+          "url": "https://archive.org/stream/historygenealogy00gibb/historygenealogy00gibb_djvu.txt"
+        },
+        {
+          "label": "Official Lancaster probate index, 1828 John Brubacher Sr, Will P1 p272",
+          "url": "https://prison.co.lancaster.pa.us/DocumentCenter/View/21131/A-G-Will-Index?bidId=#page=83"
         }
       ],
       "branch": "Eckert"
@@ -2055,7 +2087,7 @@
         "hansbrub",
         "anna_brubaker_second"
       ],
-      "note": "Jane Evans Best’s 1993 source-cited reconstruction gives birth 1735 and death 21 April 1762, marriage to Veronica Dohner, and assigns him to Hans Brubaker’s second wife Annelly (Anna, unknown maiden name). 1748 will names surviving second wife and younger children. Prior candidate for his mother, Anna Ernst, is thought to have died before 1730; retained as a historical first wife, not a direct ancestor. Maternity still provisional.",
+      "note": "Jane Evans Best’s 1993 source-cited reconstruction gives birth 1735 and death 21 April 1762, marriage to Veronica Dohner, and assigns him to Hans Brubaker’s second wife Annelly (Anna, unknown maiden name). 1748 will names surviving second wife and younger children. Prior candidate for his mother, Anna Ernst, is thought to have died before 1730; retained as a historical first wife, not a direct ancestor. Maternity still provisional. The 1884 Brubacher pp7–8 independently names Daniel son of immigrant John and his wife daughter of Michael Doner; the widow is described as remarrying Peter Eby, pp10–11. Official county probate index confirms Daniel estate 1762 without a will page; Gibble 1951 A-8 names his wife Veronica Dohner and son John born 1759. Does not establish his mother.",
       "status": "supported",
       "sources": [
         {
@@ -2085,6 +2117,18 @@
         {
           "label": "Source-cited Brubaker family reconstruction, distinguishes first and second wives",
           "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I12133.htm"
+        },
+        {
+          "label": "Jacob N Brubacher family genealogy 1884 pp7–8, 10–11, 13–14",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/The_Brubacher_genealogy_in_America_%28IA_brubachergenealo1884brub%29.pdf#page=11"
+        },
+        {
+          "label": "Phares Gibble 1951 genealogy A-8, A-56, A-171, A-486 and p61",
+          "url": "https://archive.org/stream/historygenealogy00gibb/historygenealogy00gibb_djvu.txt"
+        },
+        {
+          "label": "Official Lancaster probate index Daniel Brubacher 1762 (estate, no will page)",
+          "url": "https://prison.co.lancaster.pa.us/DocumentCenter/View/21131/A-G-Will-Index?bidId=#page=58"
         }
       ],
       "branch": "Eckert"
@@ -2097,7 +2141,7 @@
         "michaeldohner",
         "magdalenadohner"
       ],
-      "note": "Memorial is a cenotaph and notes uncertainty in birth year. FamilySearch calls her Veronica Maudlin Dohner. Published Brubaker family history explicitly gives father Michael Dohner of Elizabeth Township; other compiled accounts identify his wife Magdalena, Swiss-background migrants from southern Germany.",
+      "note": "Memorial is a cenotaph and notes uncertainty in birth year. FamilySearch calls her Veronica Maudlin Dohner. Published Brubaker family history explicitly gives father Michael Dohner of Elizabeth Township; other compiled accounts identify his wife Magdalena, Swiss-background migrants from southern Germany. Gibble 1951 A-8 calls wife Veronica Dohner; 1884 Brubacher pp7–8 names only a daughter of Michael Doner and pp10–11 recount widow remarriage to Peter Eby. Marshall’s later cited research calls the same woman Anna Downer (1731–1817), with the same spouses and offspring. The given name, dates, and precise maternal parentage remain unresolved; do not treat the alternate as a separate mother without proof.",
       "status": "supported",
       "sources": [
         {
@@ -2119,6 +2163,18 @@
         {
           "label": "Brickerville family history describes Michael Doner and Magdalena",
           "url": "https://doczz.net/doc/3956991/10-brickerville"
+        },
+        {
+          "label": "Jacob N Brubacher family genealogy 1884 pp7–8, 10–11, 13–14",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/9/93/The_Brubacher_genealogy_in_America_%28IA_brubachergenealo1884brub%29.pdf#page=11"
+        },
+        {
+          "label": "Phares Gibble 1951 genealogy A-8, A-56, A-171, A-486 and p61",
+          "url": "https://archive.org/stream/historygenealogy00gibb/historygenealogy00gibb_djvu.txt"
+        },
+        {
+          "label": "Marshall research citing Davis, Gibble and Landis, variant mother name",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I77870.htm"
         }
       ],
       "branch": "Eckert"
@@ -3476,7 +3532,7 @@
         "peterstoehr",
         "annasteier"
       ],
-      "note": "FamilySearch cites German records; a 2001 Rumbach genealogy independently records the couple. Earlier parentage remains provisional. 1724 marriage directly identifies Hans Stöhr weaver of Rumbach as Nicolaus’s father; probable same family as Johannes, not independently proven by baptism of Johannes.",
+      "note": "FamilySearch cites German records; a 2001 Rumbach genealogy independently records the couple. Earlier parentage remains provisional. 1724 marriage directly identifies Hans Stöhr weaver of Rumbach as Nicolaus’s father; probable same family as Johannes, not independently proven by baptism of Johannes. The official Rheinland-Pfälzische Bibliographie catalog identifies Dennis Kastens’s 2007 Stoehr family genealogy (37 leaves), potentially a precise research target because he also transcribed the Rumbach church register. No free text inspected, so no parentage upgrade.",
       "status": "supported",
       "sources": [
         {
@@ -3494,6 +3550,10 @@
         {
           "label": "Original Nicolaus Stöhr 1724 marriage register scan120",
           "url": "https://archives67.alsace.eu/ark:/78665/1992542/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1992542%2Fcanvas%2F0%2F120"
+        },
+        {
+          "label": "Official RLP bibliography, Kastens 2007 Stoehr descendants 1600–1900",
+          "url": "https://rpb.lbz-rlp.de/107t103113"
         }
       ],
       "branch": "Eckert"
@@ -4992,7 +5052,7 @@
         "edwardfather",
         "edwardmother"
       ],
-      "note": "The 1926 marriage index names him as Helen's father; 1910 and 1920 censuses locate the family in Pottsville, daughter Helen L. in 1920. Her 1930 census says her father was born in Illinois. Born March 28 1871 in Illinois, died June 30 1951 in Pottsville, buried Yorkville Cemetery. His 1920 census lists father born Ireland and mother Pennsylvania. A July 28, 1951 Billboard obituary identifies Edward J. Flanagan as a veteran theater worker, first at the Academy of Music in the late 1880s, later the Slater, and for 37 years at the Hippodrome until it closed in 1950. Mary Keim’s 1938 obituary summary independently identifies her husband as the Hippodrome stage manager, making this a strong match. However, Billboard gives age 87 and death July 6 (birth about 1864), whereas the state death index lists June 30, 1951 and the burial index gives a 1871 birth. Preserve the discrepancy rather than assume the birth and death dates. The 1891 Port Carbon directory names a 24-year-old Edward J. Flanagan with Margaret, Joseph J., and Thomas; this is a candidate household only. An alternate 1889–90 Palo Alto household includes Edward Flanagan and Edward Jr. Neither identifies Helen’s father conclusively. The 1900 census in Palo Alto records John Flanigan born Illinois Dec 1873 to Irish father and Pennsylvania-born mother, with his father Edward born Aug 1839 Ireland and moulder, corresponding to the John and Edward Sr in the 1891 directory with Edward Jr age20. This greatly strengthens the identification of elder Edward as probable father (still provisional). The original 1880 Illinois Soundex index card records Edward Flannigan age42, Ireland, wife Susan32 Pennsylvania, sons Edward Jr9 and John7 Illinois; Murphysboro Township, Jackson County. This matches the later 1891/1900 records and Edward Jr’s birth and parental birthplaces; actual enumerator schedule volume27 ED40 sheet39 line24 is targeted. The actual federal census schedule of 25 Jun1880 corroborates Soundex: Edward (42), foundry worker, born Ireland to Irish-born parents; wife Susan (32), born Pennsylvania to Pennsylvania-born parents; sons Edward Jr9 and John7, both Illinois-born, father Ireland and mother Pennsylvania. Later Pennsylvania references match the distinctive occupations and birthplace pattern. Susan’s maiden name and Edward Sr’s exact Irish place remain unknown.",
+      "note": "The 1926 marriage index names him as Helen's father; 1910 and 1920 censuses locate the family in Pottsville, daughter Helen L. in 1920. Her 1930 census says her father was born in Illinois. Born March 28 1871 in Illinois, died June 30 1951 in Pottsville, buried Yorkville Cemetery. His 1920 census lists father born Ireland and mother Pennsylvania. A July 28, 1951 Billboard obituary identifies Edward J. Flanagan as a veteran theater worker, first at the Academy of Music in the late 1880s, later the Slater, and for 37 years at the Hippodrome until it closed in 1950. Mary Keim’s 1938 obituary summary independently identifies her husband as the Hippodrome stage manager, making this a strong match. However, Billboard gives age 87 and death July 6 (birth about 1864), whereas the state death index lists June 30, 1951 and the burial index gives a 1871 birth. Preserve the discrepancy rather than assume the birth and death dates. The 1891 Port Carbon directory names a 24-year-old Edward J. Flanagan with Margaret, Joseph J., and Thomas; this is a candidate household only. An alternate 1889–90 Palo Alto household includes Edward Flanagan and Edward Jr. Neither identifies Helen’s father conclusively. The 1900 census in Palo Alto records John Flanigan born Illinois Dec 1873 to Irish father and Pennsylvania-born mother, with his father Edward born Aug 1839 Ireland and moulder, corresponding to the John and Edward Sr in the 1891 directory with Edward Jr age20. This greatly strengthens the identification of elder Edward as probable father (still provisional). The original 1880 Illinois Soundex index card records Edward Flannigan age42, Ireland, wife Susan32 Pennsylvania, sons Edward Jr9 and John7 Illinois; Murphysboro Township, Jackson County. This matches the later 1891/1900 records and Edward Jr’s birth and parental birthplaces; actual enumerator schedule volume27 ED40 sheet39 line24 is targeted. The actual federal census schedule of 25 Jun1880 corroborates Soundex: Edward (42), foundry worker, born Ireland to Irish-born parents; wife Susan (32), born Pennsylvania to Pennsylvania-born parents; sons Edward Jr9 and John7, both Illinois-born, father Ireland and mother Pennsylvania. Later Pennsylvania references match the distinctive occupations and birthplace pattern. Susan’s maiden name and Edward Sr’s exact Irish place remain unknown. St Andrew Catholic parish Murphysboro Jackson County Illinois began 1868, and its Diocese collection has parish books 1868–1956, encompassing Edward Jr and brother John’s likely birth years. Original baptism records not freely inspected; parish identity remains a target, not an established birthplace.",
       "status": "supported",
       "sources": [
         {
@@ -5054,6 +5114,14 @@
         {
           "label": "Original 1880 federal census, Murphysboro Township Jackson County Illinois ED40 p39 lines24–27",
           "url": "https://archive.org/details/10thcensus0215unit/page/n45/mode/1up"
+        },
+        {
+          "label": "St Andrew Catholic parish history Murphysboro",
+          "url": "https://www.standrewmboro.org/"
+        },
+        {
+          "label": "Belleville Diocese parish record collection holdings",
+          "url": "https://accessgenealogy.com/illinois/illinois-diocese-belleville-catholic-parish-records-1695-1956.htm"
         }
       ],
       "branch": "Walsh"
@@ -9331,7 +9399,7 @@
         "adamgieg",
         "juliannagieg"
       ],
-      "note": "Born 12 December 1734 to Adam and Julianna per published church transcription; 1754 Phoenix passenger list. A 1762 New Holland baptism names him and wife Rosina. Whether he fathered Balthasar Keath c.1769 remains unresolved; his brother Johann Balthasar is the alternate candidate. Death year is from a compiled tree.",
+      "note": "Born 12 December 1734 to Adam and Julianna per published church transcription; 1754 Phoenix passenger list. A 1762 New Holland baptism names him and wife Rosina. Whether he fathered Balthasar Keath c.1769 remains unresolved; his brother Johann Balthasar is the alternate candidate. Death year is from a compiled tree. The archival-derived 1754 emigration list identifies him as Adam Gieg and Juliane Schuchert’s son age20; explicitly says older brother Johann Balthasar was already in America a year. This supports the family but not the parent of later Balthasar Keath.",
       "status": "provisional",
       "sources": [
         {
@@ -9345,6 +9413,10 @@
         {
           "label": "Alternative parentage: Johann Balthasar Gieg and Catherine",
           "url": "https://www.genealogieonline.nl/de/broersma-family-tree/I14968.php"
+        },
+        {
+          "label": "PGM vol36 p309, Ella Gieg’s Darmstadt archival emigration list, 1754 family",
+          "url": "https://genpa.org/wp-content/uploads/publications/pennsylvania-genealogical-magazine/PGM-Volume-36-No-4-289-315.pdf#page=21"
         }
       ],
       "branch": "Eckert"
@@ -9376,7 +9448,7 @@
         "jacobgiech1681",
         "annahotz"
       ],
-      "note": "Published German parish transcription names Adam as parent of Hieronymus and his brother Johann Balthasar. 1754 Phoenix passenger list names Adam and Hieronymus. An Adam Gieg will proved June 1783 names second wife Elizabeth and sons Michael and Baltzer; compiled pedigrees give 12 June 1706 birth. Link to Liam depends on unresolved Keath parentage. The county’s original will index confirms Adam Geig in 1783, Will Book D vol. 1 p. 299; German translation Y-2-237.",
+      "note": "Published German parish transcription names Adam as parent of Hieronymus and his brother Johann Balthasar. 1754 Phoenix passenger list names Adam and Hieronymus. An Adam Gieg will proved June 1783 names second wife Elizabeth and sons Michael and Baltzer; compiled pedigrees give 12 June 1706 birth. Link to Liam depends on unresolved Keath parentage. The county’s original will index confirms Adam Geig in 1783, Will Book D vol. 1 p. 299; German translation Y-2-237. The article’s separate p309 postscript cites Ella Gieg’s Hessian archival emigrant list: Adam of Höchst born 12 July 1706 (rather than 12 June in the compiled pedigree), wife Juliane Schuchert, children Hieronymus20, Johann Michael17, Johann Adam16, Maria Katharina12, Johann Ludwig7, Johann Jakob2; son Johann Balthasar already in America one year. This independently corroborates the immigrant family but not Adam’s own parents or which brother fathered later Balthasar Keath.",
       "status": "provisional",
       "sources": [
         {
@@ -9394,16 +9466,20 @@
         {
           "label": "Lancaster County original will index, Adam Geig",
           "url": "https://co.lancaster.pa.us/DocumentCenter/View/21131#page=265"
+        },
+        {
+          "label": "PGM vol36 p309, Ella Gieg’s Darmstadt archival emigration list, 1754 family",
+          "url": "https://genpa.org/wp-content/uploads/publications/pennsylvania-genealogical-magazine/PGM-Volume-36-No-4-289-315.pdf#page=21"
         }
       ],
       "branch": "Eckert"
     },
     "juliannagieg": {
-      "name": "Anna Juliana (Schuchert?) Giech",
+      "name": "Anna Juliana (Juliane) Schuchert Giech",
       "years": "early 18th century",
       "place": "Höchst im Odenwald, Hesse → Pennsylvania",
       "parents": [],
-      "note": "Julianna named as mother in published parish transcription for both possible fathers. Schuchert maiden name is from compiled FamilySearch and other pedigrees. Exact dates and maiden name not independently verified.",
+      "note": "Mother of Hieronymus and Balthasar according to the published Höchst parish transcription. The p309 postscript independently quotes Ella Gieg’s Darmstadt archival emigration list naming Juliane Schuchert, wife of Adam, and their children, corroborating her maiden name. Exact birth/death and her own parents remain unverified; her place in Liam’s tree depends on the provisional later Balthasar Keath link.",
       "status": "provisional",
       "sources": [
         {
@@ -9413,6 +9489,10 @@
         {
           "label": "FamilySearch compiled Johann Ludwig Giech profile",
           "url": "https://ancestors.familysearch.org/en/2Z33-CMW/johann-ludwig-giech-1747-1816"
+        },
+        {
+          "label": "PGM vol36 p309, Ella Gieg’s Darmstadt archival emigration list, 1754 family",
+          "url": "https://genpa.org/wp-content/uploads/publications/pennsylvania-genealogical-magazine/PGM-Volume-36-No-4-289-315.pdf#page=21"
         }
       ],
       "branch": "Eckert"
@@ -18516,6 +18596,48 @@
         {
           "label": "Original 1880 Shenandoah census Margaret and children",
           "url": "https://archive.org/details/populationsc18801192unit/page/n231/mode/1up"
+        }
+      ]
+    },
+    {
+      "title": "Camerton John White and possible Clutton White/Crosse ancestry (not attached)",
+      "note": "The 1851 Camerton census lists John White age74, married, parish clerk born Clutton, with nephew Charles White8. Camerton adult John burial 20 Feb1853 age75 and the only compatible Clutton baptism 29 Dec1776, son of William White and Jane, match age. William White and Jane Crofse/Crosse married 12 Apr1774 in Clutton. But James White’s 1803 baptism names John and Elizabeth of Camerton, and 1797 John/Elizabeth Green marriage calls John coalminer. If Charles baptized 27 Feb1842 son of David and Sarah is the same boy, David’s probable 1805 baptism to John and Elisabeth implies Charles is grandson, not nephew. Possible remarriages in 1823 or 1835 after an Elizabeth burial age46 in 1823 are not proven. British Library catalog holds parish clerk John White letters to Rev Skinner 1835–36, not digitally inspected. Preserve these as candidate records, not a demonstrated connection to James or Liam.",
+      "sources": [
+        {
+          "label": "1851 Camerton census, John White parish clerk",
+          "url": "https://www.freecen.org.uk/search_records/697c8640b18f7c1f1ec7fffd/john-white-1851-somerset-camerton-1777-"
+        },
+        {
+          "label": "Camerton burial John White 20 Feb1853 age75",
+          "url": "https://www.freereg.org.uk/search_records/68502d40865574058a387dc0/john-white-burial-somerset-camerton-1853-02-20"
+        },
+        {
+          "label": "Clutton baptism John White 1776, William and Jane",
+          "url": "https://www.freereg.org.uk/search_records/68505f14865574058a4a6689/john-white-baptism-somerset-clutton-1776-12-29"
+        },
+        {
+          "label": "Clutton marriage William White and Jane Crosse 1774",
+          "url": "https://www.freereg.org.uk/search_records/685060dd865574058a4b28de/william-white-jane-crofse-marriage-somerset-clutton-1774-04-12"
+        },
+        {
+          "label": "Camerton baptism Charles White 1842",
+          "url": "https://www.freereg.org.uk/search_records/68502c6b865574058a382aa1/charles-white-baptism-somerset-camerton-1842-02-27"
+        },
+        {
+          "label": "Camerton baptism David White 1805",
+          "url": "https://www.freereg.org.uk/search_records/68502c34865574058a380567/david-white-baptism-somerset-camerton-1805-04-15"
+        },
+        {
+          "label": "British Library Egerton MS3108 f228, John White parish clerk",
+          "url": "https://searcharchives.bl.uk/catalog/040-001985245"
+        },
+        {
+          "label": "British Library Egerton MS3115 f203",
+          "url": "https://searcharchives.bl.uk/catalog/040-001985252"
+        },
+        {
+          "label": "British Library Egerton MS3118 f293b",
+          "url": "https://searcharchives.bl.uk/catalog/040-001985255"
         }
       ]
     }

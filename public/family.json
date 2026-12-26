@@ -2706,14 +2706,13 @@
     },
     "evafrey": {
       "name": "Eva Frey Roth",
-      "years": "1762–1826",
+      "years": "c.1755–1762?–1826",
       "place": "Schaefferstown, PA",
       "parents": [
-        "martinfrey",
-        "sarabeck"
+        "martinfrey"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. Her proposed parentage is uncertain. A 1767 birth record names Martin Frey and Eliza Sarah as parents of Catharine Barbara, but the Ensminger history gives the death of Martin’s first wife Susanna Catharina as 1767, conflicting with Eva’s reported birth in 1762 to his later wife. No direct record yet proves Eva’s parents.",
-      "status": "provisional",
+      "note": "Martin Frey’s 1806 will is reported to name Eve, wife of Ludwig Roth, among his heirs; the linked original will transcription was unavailable. Independently, the 1894 Lancaster County biography names Mrs. Eve Rote as his daughter. This strongly supports the paternal relationship. Her birth date and mother are unresolved: the biography attributes Eve to the second wife Miss Beck but misassigns other children; the Ensminger history identifies Mary Eva born October 1755 as the first wife Susanna Catharina Ensminger’s child. Humphrey’s church-derived index documents an unnamed daughter of Martin in October 1755, not a named Eva. No direct evidence yet establishes which woman was Ludwig Roth’s wife. Sara Elizabeth Beck has been removed as an attached ancestor pending proof.",
+      "status": "supported",
       "sources": [
         {
           "label": "Family memorial and linked records",
@@ -2726,6 +2725,22 @@
         {
           "label": "Published Ensminger family history p44",
           "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/44/80/01/2020448001/2020448001.pdf#page=60"
+        },
+        {
+          "label": "Palatine Migration Project profile citing Martin Frey’s 1806 will, heir list",
+          "url": "https://www.wikitree.com/wiki/Frey-436"
+        },
+        {
+          "label": "1894 Lancaster County portrait and biographical record, p.540",
+          "url": "https://ldsgenealogy.com/PA/books/Portrait-and-biographical-record-of-Lancaster-County-Pennsylvania-containing-biographical-sketches-of-prominent-and-representative-citizens-part-67.htm"
+        },
+        {
+          "label": "Humphrey Lancaster County births, p.102, unnamed daughter October 1755",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Doll-Henick_72-145-1.pdf#page=32"
+        },
+        {
+          "label": "Muddy Creek Reformed church record, 1767 and 1769 baptisms",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/Muddy-Creek-Reformed-Congregation-East-Cocalico-Township-Lancaster-County-PA-Church-Record-Volume-I-1743-1770_ocr.pdf#page=27"
         }
       ],
       "branch": "Eckert"
@@ -2738,7 +2753,7 @@
         "henrichfrey",
         "dorothearummel"
       ],
-      "note": "The published Ensminger family history names Martin, born October 29, 1724, as a son of Heinrich Frey and Dorothy Rummel. His memorial gives 1722 and 1806 death; dates conflict. It records his marriage to Susanna Catharine Ensminger in 1742; Sara Elizabeth Beck was a later wife according to family memorial records. His sister Maria Barbara appears in the Stoehr branch. The birth index names Martin and Eliza Sarah as parents of Catharine Barbara, born 10 Feb 1767. The Ensminger family history reports first wife Susanna Catharina died 1767, in tension with this record and proposed daughter Eva’s birth in 1762. The supposed daughter Elizabeth Mary born 16 Feb 1763 is recorded as child of Henry and Elizabeth, not Martin. Cemetery inscriptions record November 1722 birth and 1806 death.",
+      "note": "The published Ensminger family history names Martin, born October 29, 1724, as a son of Heinrich Frey and Dorothy Rummel. His memorial gives 1722 and 1806 death; dates conflict. It records his marriage to Susanna Catharine Ensminger in 1742; Sara Elizabeth Beck was a later wife according to family memorial records. His sister Maria Barbara appears in the Stoehr branch. The birth index names Martin and Eliza Sarah as parents of Catharine Barbara, born 10 Feb 1767. The Ensminger family history reports first wife Susanna Catharina died 1767, in tension with this record and proposed daughter Eva’s birth in 1762. The supposed daughter Elizabeth Mary born 16 Feb 1763 is recorded as child of Henry and Elizabeth, not Martin. Cemetery inscriptions record November 1722 birth and 1806 death. His 1806 will is reported to identify daughter Eve as wife of Ludwig Roth, independently corroborated by the 1894 county biography. Eve’s maternity remains unresolved.",
       "status": "supported",
       "sources": [
         {
@@ -2764,29 +2779,22 @@
         {
           "label": "Lancaster historic cemetery inscriptions",
           "url": "https://genealogytrails.com/penn/lancaster/cemeteries/cemetery_inscriptions.html"
-        }
-      ],
-      "branch": "Eckert"
-    },
-    "sarabeck": {
-      "name": "Sara Elizabeth Beck",
-      "years": "1734–1818",
-      "place": "Denver, PA",
-      "parents": [],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. Birth index corroborates Martin Frey and Eliza Sarah as parents of a child in 1767; it does not directly establish this Elisabeth as Eva’s mother. Cemetery transcription gives Elizabeth birth 19 Jul 1734 and death 27 Jan 1818; maiden surname and maternity remain provisional.",
-      "status": "supported",
-      "sources": [
-        {
-          "label": "Family memorial and linked records",
-          "url": "https://www.findagrave.com/memorial/107683766/sara_elizabeth-frey"
         },
         {
-          "label": "Humphrey Lancaster County births p101, Frey entries",
-          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Doll-Henick_72-145-1.pdf#page=30"
+          "label": "Palatine Migration Project profile citing Martin Frey’s 1806 will, heir list",
+          "url": "https://www.wikitree.com/wiki/Frey-436"
         },
         {
-          "label": "Lancaster historic cemetery inscriptions",
-          "url": "https://genealogytrails.com/penn/lancaster/cemeteries/cemetery_inscriptions.html"
+          "label": "1894 Lancaster County portrait and biographical record, p.540",
+          "url": "https://ldsgenealogy.com/PA/books/Portrait-and-biographical-record-of-Lancaster-County-Pennsylvania-containing-biographical-sketches-of-prominent-and-representative-citizens-part-67.htm"
+        },
+        {
+          "label": "Humphrey Lancaster County births, p.102, unnamed daughter October 1755",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Doll-Henick_72-145-1.pdf#page=32"
+        },
+        {
+          "label": "Muddy Creek Reformed church record, 1767 and 1769 baptisms",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/Muddy-Creek-Reformed-Congregation-East-Cocalico-Township-Lancaster-County-PA-Church-Record-Volume-I-1743-1770_ocr.pdf#page=27"
         }
       ],
       "branch": "Eckert"
@@ -8016,7 +8024,7 @@
       "years": "c.1700–1760",
       "place": "Ban de la Roche, Alsace → Brickerville, PA",
       "parents": [],
-      "note": "Named as Catharine Bricker’s father in 1884 family genealogy and Mennonite encyclopedia. German/Swiss Anabaptist origins are debated; research cites children’s baptism registers at Rothau and Fouday in Alsace, 1732 Plaisance immigration and PA property deeds. Settlement later became Brickerville. Wife at Catharine’s birth may have been second spouse; maternity not verified. A 24 May1754 Lancaster deed, book D p382, acknowledged 12 Jun1756, names Peter Bricker and wife Elizabeth as sellers of Cocalico land to Teetrick Gaglin. His 1760 will, probated1761 Book A vol1 p398, also names wife Elizabeth. This establishes his spouse at the time, not the maternity of Catharine born1743.",
+      "note": "Named as Catharine Bricker’s father in 1884 family genealogy and Mennonite encyclopedia. German/Swiss Anabaptist origins are debated; research cites children’s baptism registers at Rothau and Fouday in Alsace, 1732 Plaisance immigration and PA property deeds. Settlement later became Brickerville. Wife at Catharine’s birth may have been second spouse; maternity not verified. A 24 May1754 Lancaster deed, book D p382, acknowledged 12 Jun1756, names Peter Bricker and wife Elizabeth as sellers of Cocalico land to Teetrick Gaglin. His 1760 will, probated1761 Book A vol1 p398, also names wife Elizabeth. This establishes his spouse at the time, not the maternity of Catharine born1743. French regional church-derived histories identify Peter Bruegger and Christine Gylgen in five child baptisms (1723–1728) in Alsace. The 1732 passenger list reproduces Peter Biker aged 32, Christian Bricker female aged 29, and daughters Anna Barbara and Elizabeth. Together these strengthen the immigrant identity, but Christine and the later Pennsylvania wife Elizabeth should not be assumed identical or presumed Catharine’s mother.",
       "status": "supported",
       "sources": [
         {
@@ -8042,6 +8050,22 @@
         {
           "label": "Lancaster County Magazine quotes Peter Bricker 1760 will",
           "url": "https://lancastercountymag.com/recycling-the-past/"
+        },
+        {
+          "label": "French local history summarizing Alsace church records",
+          "url": "https://fr.geneawiki.com/wiki/67066_-_La_Broque?mobileaction=toggle_view_desktop"
+        },
+        {
+          "label": "Amish-Mennonite family register appendix, p.139",
+          "url": "https://tcghs.org/wp-content/uploads/2020/03/Amish-Mennonites-Appendix.pdf#page=139"
+        },
+        {
+          "label": "Pennsylvania Folklife, Swiss Mennonite names, reproduces 1732 passenger family",
+          "url": "https://birkey.org/wp-content/uploads/Swiss-Mennonite-Family-Names-Pennsylvania-Folklife-Vol-26-No-5.pdf#page=10"
+        },
+        {
+          "label": "Rupp immigrant passenger list",
+          "url": "https://digital.libraries.psu.edu/digital/api/collection/digitalbks4/id/1306/download#page=92"
         }
       ],
       "branch": "Eckert"
@@ -18148,6 +18172,66 @@
         {
           "label": "1615 conflicting Signau contract transcription",
           "url": "https://gw.geneanet.org/geriweiss?lang=en&n=stauffer&oc=17&p=anna"
+        }
+      ]
+    },
+    {
+      "title": "Eva Frey Roth: competing maternal identities (not attached)",
+      "note": "Sara Elizabeth Beck (1734–1818), later wife of Martin Frey, was previously attached. The 1894 county biography assigns Eve to Miss Beck but has chronological errors. The Ensminger family history instead names Mary Eva born October 1755 as the child of Susanna Catharina Ensminger. The church-derived index records an unnamed daughter born October 1755 to Martin, and 1767 and 1769 church baptisms establish Martin and Sarah Elisabeth as parents of other children. Neither candidate mother is proven; do not attach either until a named baptism or other original evidence links Eve Roth to her mother. Named in linked family memorials; original civil or church records may provide further confirmation. Birth index corroborates Martin Frey and Eliza Sarah as parents of a child in 1767; it does not directly establish this Elisabeth as Eva’s mother. Cemetery transcription gives Elizabeth birth 19 Jul 1734 and death 27 Jan 1818; maiden surname and maternity remain provisional.",
+      "sources": [
+        {
+          "label": "Family memorial and linked records",
+          "url": "https://www.findagrave.com/memorial/107683766/sara_elizabeth-frey"
+        },
+        {
+          "label": "Humphrey Lancaster County births p101, Frey entries",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Doll-Henick_72-145-1.pdf#page=30"
+        },
+        {
+          "label": "Lancaster historic cemetery inscriptions",
+          "url": "https://genealogytrails.com/penn/lancaster/cemeteries/cemetery_inscriptions.html"
+        },
+        {
+          "label": "1894 Lancaster County portrait and biographical record, p.540",
+          "url": "https://ldsgenealogy.com/PA/books/Portrait-and-biographical-record-of-Lancaster-County-Pennsylvania-containing-biographical-sketches-of-prominent-and-representative-citizens-part-67.htm"
+        },
+        {
+          "label": "Humphrey Lancaster County births, p.102, unnamed daughter October 1755",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Doll-Henick_72-145-1.pdf#page=32"
+        },
+        {
+          "label": "Muddy Creek Reformed church record, 1767 and 1769 baptisms",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/Muddy-Creek-Reformed-Congregation-East-Cocalico-Township-Lancaster-County-PA-Church-Record-Volume-I-1743-1770_ocr.pdf#page=27"
+        },
+        {
+          "label": "Ensminger family history p.44",
+          "url": "https://tile.loc.gov/storage-services/master/gdc/gdcebookspublic/20/20/44/80/01/2020448001/2020448001.pdf#page=60"
+        }
+      ]
+    },
+    {
+      "title": "Peter Bricker’s possible Frutigen, Switzerland origins",
+      "note": "A family-register research discussion reports Peter Brügger baptized 18 February 1700 at Frutigen, son of Peter Brügger and Margaretha Rösti of Wengi, later marked emigrated to America. The date matches the Pennsylvania immigrant’s age on the 1732 ship list. It is an attractive candidate, but the original Frutigen emigration and church records have not been inspected. The Swiss parents are not attached; the Alsace spouse Christine Gylgen and Pennsylvania spouse Elizabeth do not independently establish Catharine’s maternity.",
+      "sources": [
+        {
+          "label": "French local history summarizing Alsace church records",
+          "url": "https://fr.geneawiki.com/wiki/67066_-_La_Broque?mobileaction=toggle_view_desktop"
+        },
+        {
+          "label": "Amish-Mennonite family register appendix, p.139",
+          "url": "https://tcghs.org/wp-content/uploads/2020/03/Amish-Mennonites-Appendix.pdf#page=139"
+        },
+        {
+          "label": "Pennsylvania Folklife, Swiss Mennonite names, reproduces 1732 passenger family",
+          "url": "https://birkey.org/wp-content/uploads/Swiss-Mennonite-Family-Names-Pennsylvania-Folklife-Vol-26-No-5.pdf#page=10"
+        },
+        {
+          "label": "Rupp immigrant passenger list",
+          "url": "https://digital.libraries.psu.edu/digital/api/collection/digitalbks4/id/1306/download#page=92"
+        },
+        {
+          "label": "Frutigen family register research discussion",
+          "url": "https://www.geneal-forum.com/phpbb/phpBB3/viewtopic.php?f=129&t=26267"
         }
       ]
     }

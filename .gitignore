@@ -1,0 +1,17 @@
+# Local/editor state
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+*.swp
+__pycache__/
+*.pyc
+.venv/
+node_modules/
+
+# Local credentials or deployment settings (never needed by this static site)
+.env
+.env.*
+*.pem
+*.key
+.openai/

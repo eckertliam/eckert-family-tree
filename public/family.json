@@ -1617,7 +1617,7 @@
         "jacobspatz",
         "estherwenrich"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. The cemetery transcription gives Sept 7 1768 and March 4 1819 (age 51), and names Magdalena Fritz as his wife (married 1791). Other compiled sources date death to 1848/49. Geneanet compiled pedigree proposes John Jacob Spatz and Maria Esther Wenrich as parents; not independently verified.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. The cemetery transcription gives Sept 7 1768 and March 4 1819 (age 51), and names Magdalena Fritz as his wife (married 1791). Other compiled sources date death to 1848/49. Geneanet compiled pedigree proposes John Jacob Spatz and Maria Esther Wenrich as parents; not independently verified. Jacob Spatz’s 1795 administration names eldest son David and son-in-law William Michael (widow Hester renounced). Hain’s register shows Conrad and Magdalena sponsoring William Michel’s daughter Elizabeth in May1793, Jacob and Esther sponsoring Frederick Michel’s daughter April1792, and Conrad’s daughter Elizabeth sponsored by William and Elizabeth in May1792 (surname missing). These family sponsorships support the proposed link without proving Conrad’s parentage. A competing Conrad, son of older Conrad and Elizabeth Fisher, is documented in 1958 research; keep proposed parents provisional.",
       "status": "supported",
       "sources": [
         {
@@ -1635,6 +1635,22 @@
         {
           "label": "Daughter Maria Magdalena’s 1804 church baptism transcript",
           "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/FirstReformed-Reading-Berks-_1-6.pdf#page=53"
+        },
+        {
+          "label": "Berks estate administration, Jacob Spatz of Heidelberg, 13 Mar1795",
+          "url": "https://berks.pagenweb.org/oldberkssite/wills/Admins1791-1795.html"
+        },
+        {
+          "label": "Hain’s Church register transcription, 1792–1794 baptisms",
+          "url": "https://berks.pagenweb.org/oldberkssite/books/HainsChurch/Hains4d.html"
+        },
+        {
+          "label": "Hain’s Church register transcription, 1792–1795 baptisms",
+          "url": "https://berks.pagenweb.org/oldberkssite/books/HainsChurch/Hains4e.html"
+        },
+        {
+          "label": "1958 Some early lineages of Berks County, p266 competing Conrad Spatz",
+          "url": "https://ldsgenealogy.com/PA/books/Some-early-lineages-of-Berks-County-Pa-Clauser-Klauser-Hicks-Hix-and-associated-lines-part-15.htm"
         }
       ],
       "branch": "Eckert"
@@ -2059,7 +2075,7 @@
         "jacobhostetter",
         "annahostetter"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. 1903 Lancaster County annals name her parents Jacob and Anna and husband Christian Bomberger.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. 1903 Lancaster County annals name her parents Jacob and Anna and husband Christian Bomberger. The 1903 Lancaster history identifies Elizabeth as daughter of Jacob and Anna, and a source-cited 1733 German estate division names Anna, wife of Jacob Hochstetter in Pennsylvania, daughter of Hans Schenck. This makes Schenk the strongest candidate for Elizabeth’s mother’s maiden name while the original estate image remains inaccessible.",
       "status": "supported",
       "sources": [
         {
@@ -2069,6 +2085,14 @@
         {
           "label": "Family memorial and linked records",
           "url": "https://www.findagrave.com/memorial/82386865/elizabeth-bomberger"
+        },
+        {
+          "label": "Published translation of 1733 Helmhof estate division, cited by Schenk profile",
+          "url": "https://www.wikitree.com/wiki/Schenk-7"
+        },
+        {
+          "label": "Lancaster County heirs deed 1 Oct1761, book Z pp173–175 (image citation)",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSFB-1QDM-Z?i=91&cat=224489"
         }
       ],
       "branch": "Eckert"
@@ -4637,7 +4661,7 @@
         "edwardfather",
         "edwardmother"
       ],
-      "note": "The 1926 marriage index names him as Helen's father; 1910 and 1920 censuses locate the family in Pottsville, daughter Helen L. in 1920. Her 1930 census says her father was born in Illinois. Born March 28 1871 in Illinois, died June 30 1951 in Pottsville, buried Yorkville Cemetery. His 1920 census lists father born Ireland and mother Pennsylvania. A July 28, 1951 Billboard obituary identifies Edward J. Flanagan as a veteran theater worker, first at the Academy of Music in the late 1880s, later the Slater, and for 37 years at the Hippodrome until it closed in 1950. Mary Keim’s 1938 obituary summary independently identifies her husband as the Hippodrome stage manager, making this a strong match. However, Billboard gives age 87 and death July 6 (birth about 1864), whereas the state death index lists June 30, 1951 and the burial index gives a 1871 birth. Preserve the discrepancy rather than assume the birth and death dates. The 1891 Port Carbon directory names a 24-year-old Edward J. Flanagan with Margaret, Joseph J., and Thomas; this is a candidate household only. An alternate 1889–90 Palo Alto household includes Edward Flanagan and Edward Jr. Neither identifies Helen’s father conclusively. The 1900 census in Palo Alto records John Flanigan born Illinois Dec 1873 to Irish father and Pennsylvania-born mother, with his father Edward born Aug 1839 Ireland and moulder, corresponding to the John and Edward Sr in the 1891 directory with Edward Jr age20. This greatly strengthens the identification of elder Edward as probable father (still provisional).",
+      "note": "The 1926 marriage index names him as Helen's father; 1910 and 1920 censuses locate the family in Pottsville, daughter Helen L. in 1920. Her 1930 census says her father was born in Illinois. Born March 28 1871 in Illinois, died June 30 1951 in Pottsville, buried Yorkville Cemetery. His 1920 census lists father born Ireland and mother Pennsylvania. A July 28, 1951 Billboard obituary identifies Edward J. Flanagan as a veteran theater worker, first at the Academy of Music in the late 1880s, later the Slater, and for 37 years at the Hippodrome until it closed in 1950. Mary Keim’s 1938 obituary summary independently identifies her husband as the Hippodrome stage manager, making this a strong match. However, Billboard gives age 87 and death July 6 (birth about 1864), whereas the state death index lists June 30, 1951 and the burial index gives a 1871 birth. Preserve the discrepancy rather than assume the birth and death dates. The 1891 Port Carbon directory names a 24-year-old Edward J. Flanagan with Margaret, Joseph J., and Thomas; this is a candidate household only. An alternate 1889–90 Palo Alto household includes Edward Flanagan and Edward Jr. Neither identifies Helen’s father conclusively. The 1900 census in Palo Alto records John Flanigan born Illinois Dec 1873 to Irish father and Pennsylvania-born mother, with his father Edward born Aug 1839 Ireland and moulder, corresponding to the John and Edward Sr in the 1891 directory with Edward Jr age20. This greatly strengthens the identification of elder Edward as probable father (still provisional). The original 1880 Illinois Soundex index card records Edward Flannigan age42, Ireland, wife Susan32 Pennsylvania, sons Edward Jr9 and John7 Illinois; Murphysboro Township, Jackson County. This matches the later 1891/1900 records and Edward Jr’s birth and parental birthplaces; actual enumerator schedule volume27 ED40 sheet39 line24 is targeted.",
       "status": "supported",
       "sources": [
         {
@@ -4691,6 +4715,10 @@
         {
           "label": "Original 1900 Palo Alto census n772 rows42–49",
           "url": "https://archive.org/details/12thcensusofpopu1484unit/page/n772/mode/1up"
+        },
+        {
+          "label": "Original 1880 Illinois Soundex census index, T746 roll41 frame1892, Murphysboro Township",
+          "url": "https://archive.org/details/soundex1880il041/page/n1892/mode/1up"
         }
       ],
       "branch": "Walsh"
@@ -5610,8 +5638,11 @@
       "name": "Maria Rieth",
       "years": "18th–19th century",
       "place": "Berks County, PA",
-      "parents": [],
-      "note": "Named in published register transcription as mother of Christian Henrich; married Hermanus May 12 1799. Original church marriage transcript names Hermanus Zerben and Maria Rith May12 1799. Candidate baptism Anna Maria daughter Samuel and Christina Rieth Oct9 1782 fits age and locality but not established.",
+      "parents": [
+        "rieth_samuel",
+        "rieth_christina_roth"
+      ],
+      "note": "Named in published register transcription as mother of Christian Henrich; married Hermanus May 12 1799. Original church marriage transcript names Hermanus Zerben and Maria Rith May12 1799. Candidate baptism Anna Maria daughter Samuel and Christina Rieth Oct9 1782 fits age and locality but not established. Original-derived Stouchsburg register records Anna Maria Rid born 9 Oct1782, baptized 25 Dec1782 to Samuel Rid and Christina. Their 22 Sep1778 marriage explicitly names both fathers. A competing Anna Maria Rieth born 22 Dec1783 to Peter and Elisabeth in Lancaster also fits the period; therefore the identification of the 1782 child as Maria, wife of Hermanus Zerbe, remains provisional.",
       "status": "provisional",
       "sources": [
         {
@@ -5633,6 +5664,18 @@
         {
           "label": "Possible Maria Rieth baptism",
           "url": "https://ldsgenealogy.com/PA/books/Blue-book-of-Schuylkill-County-who-was-who-and-why-in-interior-eastern-Pennsylvania-in-Colonial-days-history-of-representative-families-part-18.htm"
+        },
+        {
+          "label": "Christ Lutheran Stouchsburg baptism transcript, Anna Maria Rid born 9 Oct1782, bpt25 Dec1782",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/ChristLutheran-Stouchsburg-Berks_Baptismal_6-10.pdf#page=28"
+        },
+        {
+          "label": "Christ Lutheran Stouchsburg marriage register transcript, 22 Sep1778 Samuel Rith and Christina Roth, naming fathers",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/ChristLutheran-Stouchsburg-Berks.pdf#page=17"
+        },
+        {
+          "label": "Lancaster birth transcript, alternate Anna Maria Rieth candidate, 1783",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/LancasterCountyBirths_Muller_Schweikard_252-325.pdf#page=39"
         }
       ],
       "branch": "Walsh"
@@ -5645,7 +5688,7 @@
         "johnzerbe",
         "evalisabeth"
       ],
-      "note": "Published county genealogy gives birth c.1739 and baptized 1740, versus Berks baptism transcription for Benjamin 12 Sep 1745 identifying father Johanne and mother Eva Lisabeth. Dates and identity need reconciliation. Humphrey church birth transcription explicitly names Benjamin Zerwe as father of Hermanus and brother Benjamin. The upstream link and farther ancestry to Liam remain provisional.",
+      "note": "Published county genealogy gives birth c.1739 and baptized 1740, versus Berks baptism transcription for Benjamin 12 Sep 1745 identifying father Johanne and mother Eva Lisabeth. Dates and identity need reconciliation. Humphrey church birth transcription explicitly names Benjamin Zerwe as father of Hermanus and brother Benjamin. The upstream link and farther ancestry to Liam remain provisional. Rev J. W. Early’s original-derived Bern Reformed church register transcript printed p39 explicitly records Sept 12 baptism of Benjamin Zerbe, parents John and Eva Elizabeth, sponsor Anna Mary Hege or Pfegin. Chronology across the printed pages is mixed; calendar year remains disputed. This independently supports the parent pair but not identification with competing Johann Japhet Zerbe profiles. The original copied survey B-1 p190 records the 1736 John Servy warrant and 1786 resurvey of 232 acres 64 perches in Tulpehocken/Heidelberg in right of John Servy, with separate Benjamin, John, Christian Servy, John Klinger, and George Forhrer tracts. Benjamin’s allotment is 31 acres 63 perches. This corroborates the county history property account, but the survey does not explicitly state kinship. The Blue Book cites a 1788 deed B10 p332 from John to son Benjamin; original deed image not yet obtained. Humphrey’s Berks births transcript p384 explicitly dates the baptism to 12 Sep1745; therefore this is the most specific indexed date, notwithstanding the county history’s 1740.",
       "status": "provisional",
       "sources": [
         {
@@ -5663,6 +5706,22 @@
         {
           "label": "1916 Blue Book earlier family and baptism extracts",
           "url": "https://ldsgenealogy.com/PA/books/Blue-book-of-Schuylkill-County-who-was-who-and-why-in-interior-eastern-Pennsylvania-in-Colonial-days-history-of-representative-families-part-20.htm"
+        },
+        {
+          "label": "Rev J.W. Early, Bern Reformed Church baptism records, published GSP Vol V p39",
+          "url": "https://archive.org/details/publicationsofgev5gene/page/n94/mode/1up"
+        },
+        {
+          "label": "Original PHMC copied survey B-1 p190, 1736 warrant/1786 resurvey, Zerbe/Servy tracts",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r17-114copiedsurveybooks/Books%20B1-B23/Book%20B-01/Book%20B01%20382.pdf"
+        },
+        {
+          "label": "Original copied survey reverse, return 23 Apr1788",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r17-114copiedsurveybooks/Books%20B1-B23/Book%20B-01/Book%20B01%20383.pdf"
+        },
+        {
+          "label": "1916 Blue Book citing Berks deeds B10 p332, B9 p185",
+          "url": "https://ldsgenealogy.com/PA/books/Blue-book-of-Schuylkill-County-who-was-who-and-why-in-interior-eastern-Pennsylvania-in-Colonial-days-history-of-representative-families-part-16.htm"
         }
       ],
       "branch": "Walsh"
@@ -5684,12 +5743,12 @@
     },
     "johnzerbe": {
       "name": "John Zerbe, the miller",
-      "years": "c.1709–1796",
-      "place": "New York / Tulpehocken, PA",
+      "years": "c.1703/09–1796",
+      "place": "Kettenbach, Nassau (candidate) → Tulpehocken, Pennsylvania",
       "parents": [
         "lorentzzerbe"
       ],
-      "note": "Identified in county history as son of Lorentz. Birth year and spouse sequence disputed; the Blue Book names first wife Eva and second Elizabeth.",
+      "note": "Identified in county history as son of Lorentz. Birth year and spouse sequence disputed; the Blue Book names first wife Eva and second Elizabeth. Rev J. W. Early’s original-derived Bern Reformed church register transcript printed p39 explicitly records Sept 12 baptism of Benjamin Zerbe, parents John and Eva Elizabeth, sponsor Anna Mary Hege or Pfegin. Chronology across the printed pages is mixed; calendar year remains disputed. This independently supports the parent pair but not identification with competing Johann Japhet Zerbe profiles. The original copied survey B-1 p190 records the 1736 John Servy warrant and 1786 resurvey of 232 acres 64 perches in Tulpehocken/Heidelberg in right of John Servy, with separate Benjamin, John, Christian Servy, John Klinger, and George Forhrer tracts. Benjamin’s allotment is 31 acres 63 perches. This corroborates the county history property account, but the survey does not explicitly state kinship. The Blue Book cites a 1788 deed B10 p332 from John to son Benjamin; original deed image not yet obtained. A contemporary Heidelberg Moravian family register transcript gives a Johannes Zerbe from Kettebach in Nassau, born 21 Jun1703, baptized 24 Jun by Johann Daniel Ott, first wife Elisabeth died 2 Dec1749, remarried 11 Feb1750 widow Maria Elisabeth née Niewench; children named Johann Jacob, Leonhard, Christina and Christian. This is a strong candidate for the Berks miller given names Leonhard and Christian in associated evidence. Other sources give birth year 1705 or 1709 and conflict on original parentage. Exact identity and proposed father Lorentz remain provisional; no alternative father attached.",
       "status": "provisional",
       "sources": [
         {
@@ -5699,6 +5758,26 @@
         {
           "label": "Genealogical Society of Pennsylvania, Berks County Baptisms, p.57",
           "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Berks_County_Births_Snider-Zweysich-Misc_328-393.pdf#page=57"
+        },
+        {
+          "label": "Rev J.W. Early, Bern Reformed Church baptism records, published GSP Vol V p39",
+          "url": "https://archive.org/details/publicationsofgev5gene/page/n94/mode/1up"
+        },
+        {
+          "label": "Original PHMC copied survey B-1 p190, 1736 warrant/1786 resurvey, Zerbe/Servy tracts",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r17-114copiedsurveybooks/Books%20B1-B23/Book%20B-01/Book%20B01%20382.pdf"
+        },
+        {
+          "label": "Original copied survey reverse, return 23 Apr1788",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r17-114copiedsurveybooks/Books%20B1-B23/Book%20B-01/Book%20B01%20383.pdf"
+        },
+        {
+          "label": "1916 Blue Book citing Berks deeds B10 p332, B9 p185",
+          "url": "https://ldsgenealogy.com/PA/books/Blue-book-of-Schuylkill-County-who-was-who-and-why-in-interior-eastern-Pennsylvania-in-Colonial-days-history-of-representative-families-part-16.htm"
+        },
+        {
+          "label": "Heidelberg Moravian family history register transcript, Johannes Zerbe, p9",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/Moravian_Church_Record.pdf#page=11"
         }
       ],
       "branch": "Walsh"
@@ -5708,7 +5787,7 @@
       "years": "18th century",
       "place": "Berks County, PA",
       "parents": [],
-      "note": "Possible mother of Benjamin from 1745 baptism and county history; spouse names differ by source.",
+      "note": "Possible mother of Benjamin from 1745 baptism and county history; spouse names differ by source. Rev J. W. Early’s original-derived Bern Reformed church register transcript printed p39 explicitly records Sept 12 baptism of Benjamin Zerbe, parents John and Eva Elizabeth, sponsor Anna Mary Hege or Pfegin. Chronology across the printed pages is mixed; calendar year remains disputed. This independently supports the parent pair but not identification with competing Johann Japhet Zerbe profiles.",
       "status": "provisional",
       "sources": [
         {
@@ -5718,6 +5797,10 @@
         {
           "label": "Genealogical Society of Pennsylvania, Berks County Baptisms, p.57",
           "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Berks_County_Births_Snider-Zweysich-Misc_328-393.pdf#page=57"
+        },
+        {
+          "label": "Rev J.W. Early, Bern Reformed Church baptism records, published GSP Vol V p39",
+          "url": "https://archive.org/details/publicationsofgev5gene/page/n94/mode/1up"
         }
       ],
       "branch": "Walsh"
@@ -6071,7 +6154,7 @@
         "lorentzspatz",
         "annakirchen"
       ],
-      "note": "Possible father of Conrad per family genealogy; estate index confirms a Jacob Spatz of Heidelberg in 1795. Compiled histories name parents Lorentz Spatz and Anna Maria Kirchenbauer and wife Maria Esther Wenrich.",
+      "note": "Possible father of Conrad per family genealogy; estate index confirms a Jacob Spatz of Heidelberg in 1795. Compiled histories name parents Lorentz Spatz and Anna Maria Kirchenbauer and wife Maria Esther Wenrich. The 1795 estate administration lists son David and son-in-law William Michael, widow Hester renouncing. Baptism sponsorships connect Conrad and Magdalena to the Michel family; relationship to Jacob remains probable, not proven. Published oath lists name Jacob Patz on Phoenix, 28 Aug1750, and a Lorentz Spatz on Two Brothers. These are immigrant candidates only; same-name father/son distinctions need original German baptism verification.",
       "status": "provisional",
       "sources": [
         {
@@ -6089,6 +6172,22 @@
         {
           "label": "Berks County estates index, Jacob Spatz",
           "url": "https://berks.pagenweb.org/oldberkssite/wills/Wills-EstatesIndex.htm"
+        },
+        {
+          "label": "Berks estate administration, Jacob Spatz of Heidelberg, 13 Mar1795",
+          "url": "https://berks.pagenweb.org/oldberkssite/wills/Admins1791-1795.html"
+        },
+        {
+          "label": "Hain’s Church register transcription, 1792–1794 baptisms",
+          "url": "https://berks.pagenweb.org/oldberkssite/books/HainsChurch/Hains4d.html"
+        },
+        {
+          "label": "Hain’s Church register transcription, 1792–1795 baptisms",
+          "url": "https://berks.pagenweb.org/oldberkssite/books/HainsChurch/Hains4e.html"
+        },
+        {
+          "label": "Published Pennsylvania immigrant oath transcripts, p326",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Names_of_foreigners_who_took_the_oath_of_allegiance_to_the_province_and_state_of_Pennsylvania%2C_1727-1775%2C_with_the_foreign_arrivals%2C_1786-1808_%28IA_namesofforeigner00eglew%29.pdf#page=326"
         }
       ],
       "branch": "Eckert"
@@ -6101,7 +6200,7 @@
         "mathiaswenrich",
         "judithschauer"
       ],
-      "note": "Possible mother of Conrad; the 1784 will codicil of Mathias Wenrich expressly names his daughter Esther and her husband Jacob Spatz. Reported birth July 25 1731, baptized July 29 at Little Tulpehocken Church.",
+      "note": "Possible mother of Conrad; the 1784 will codicil of Mathias Wenrich expressly names his daughter Esther and her husband Jacob Spatz. Reported birth July 25 1731, baptized July 29 at Little Tulpehocken Church. Independent Berks baptism index records Esther born 25 Jul1731 to Mathias Wenderich and unnamed wife. A published will transcription explicitly names Esther wife of Jacob Spatz and directs inheritance to her and her heirs; codicil 29 Oct1784 repeats relationship. The still-uncertain bridge is to Conrad, not Esther’s relationship to Mathias.",
       "status": "provisional",
       "sources": [
         {
@@ -6119,6 +6218,14 @@
         {
           "label": "Wenrich family history reproducing 1784 will codicil",
           "url": "https://bristol-library.org/wp-content/uploads/FF-Kettenring-Small.pdf#page=64"
+        },
+        {
+          "label": "GSP Berks County births, Esther Wenderich 25 Jul1731, p43",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Berks_County_Births_Snider-Zweysich-Misc_328-393.pdf#page=43"
+        },
+        {
+          "label": "Wenrich family history reproducing Mathias will, p63",
+          "url": "https://bristol-library.org/wp-content/uploads/FF-Kettenring-Small.pdf#page=63"
         }
       ],
       "branch": "Eckert"
@@ -6169,7 +6276,7 @@
         "balthazarwenrich",
         "magdalenawenrich"
       ],
-      "note": "His will and codicil identify daughter Esther wife of Jacob Spatz. Compiled family records identify his immigrant parents Balthazar and Maria Elisabeth Magdalena, still unverified for him.",
+      "note": "His will and codicil identify daughter Esther wife of Jacob Spatz. Compiled family records identify his immigrant parents Balthazar and Maria Elisabeth Magdalena, still unverified for him. Independent Berks baptism index records Esther born 25 Jul1731 to Mathias Wenderich and unnamed wife. A published will transcription explicitly names Esther wife of Jacob Spatz and directs inheritance to her and her heirs; codicil 29 Oct1784 repeats relationship. The still-uncertain bridge is to Conrad, not Esther’s relationship to Mathias.",
       "status": "provisional",
       "sources": [
         {
@@ -6187,6 +6294,14 @@
         {
           "label": "Compiled Wenrich family card",
           "url": "https://billhusler.com/Private/Penny%27s%20Family/wc09/wc09_179.html"
+        },
+        {
+          "label": "GSP Berks County births, Esther Wenderich 25 Jul1731, p43",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Berks_County_Births_Snider-Zweysich-Misc_328-393.pdf#page=43"
+        },
+        {
+          "label": "Wenrich family history reproducing Mathias will, p63",
+          "url": "https://bristol-library.org/wp-content/uploads/FF-Kettenring-Small.pdf#page=63"
         }
       ],
       "branch": "Eckert"
@@ -7045,7 +7160,7 @@
       "years": "d. 1761",
       "place": "Manor Township, Lancaster County, PA",
       "parents": [],
-      "note": "Named in 1903 annals as father of Elizabeth, wife of Christian Bomberger. The will dated 16 Jan 1756, proved 12 June 1761, names wife Anna and sons John, Jacob and Abraham. County annals separately establish daughter Elizabeth. A county history reports 1717 immigration.",
+      "note": "Named in 1903 annals as father of Elizabeth, wife of Christian Bomberger. The will dated 16 Jan 1756, proved 12 June 1761, names wife Anna and sons John, Jacob and Abraham. County annals separately establish daughter Elizabeth. A county history reports 1717 immigration. A published translation of the 1733 Helmhof estate names Anna wife of Jacob Hochstetter in Pennsylvania; this is stronger direct evidence than older indirect surname suggestions. Exact identity remains probable rather than proved by the original image.",
       "status": "supported",
       "sources": [
         {
@@ -7055,16 +7170,22 @@
         {
           "label": "Lancaster County will abstracts, Jacob Hostetter Manor Twp, Y-2-283",
           "url": "https://genealogytrails.com/penn/lancaster/will_abstracts.html"
+        },
+        {
+          "label": "Published translation of 1733 Helmhof estate division, cited by Schenk profile",
+          "url": "https://www.wikitree.com/wiki/Schenk-7"
         }
       ],
       "branch": "Eckert"
     },
     "annahostetter": {
-      "name": "Anna Hostetter",
+      "name": "Anna Schenk Hostetter (probable maiden name)",
       "years": "18th century",
       "place": "Lancaster County, PA",
-      "parents": [],
-      "note": "Named as mother of Elizabeth in 1903 Lancaster County annals; maiden name unverified. Different compiled histories give conflicting maiden surnames Lorenz, Schenk, and Kreider; no choice has been established.",
+      "parents": [
+        "host_schenk_hans_1664"
+      ],
+      "note": "Named as mother of Elizabeth in 1903 Lancaster County annals; maiden name unverified. Different compiled histories give conflicting maiden surnames Lorenz, Schenk, and Kreider; no choice has been established. A much stronger maiden-name candidate comes from a published translation of Hans Schenck’s 14 February 1733 Helmhof estate division, explicitly naming his daughter Anna, wife of Jacob Hochstetter, who emigrated to Pennsylvania. A 1731 census independently names Hans and Jacob Schenk and Oswald Hofstetter in nearby Hasselbach. The original 1733 estate image was not inspected, so this is strong probable rather than certain, and identification of her father as the Swiss-born Hans baptized 1664 remains provisional.",
       "status": "supported",
       "sources": [
         {
@@ -7074,6 +7195,18 @@
         {
           "label": "Lancaster County will abstracts, Jacob Hostetter Manor Twp, Y-2-283",
           "url": "https://genealogytrails.com/penn/lancaster/will_abstracts.html"
+        },
+        {
+          "label": "Published translation of 1733 Helmhof estate division, cited by Schenk profile",
+          "url": "https://www.wikitree.com/wiki/Schenk-7"
+        },
+        {
+          "label": "Original-derived 1731 census, Müller Geschichte der bernischen Täufer p209",
+          "url": "https://www.e-rara.ch/bes_1/content/pagetext/15463307"
+        },
+        {
+          "label": "Lancaster County heirs deed 1 Oct1761, book Z pp173–175 (image citation)",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSFB-1QDM-Z?i=91&cat=224489"
         }
       ],
       "branch": "Eckert"
@@ -7532,7 +7665,7 @@
       "name": "Edward Flanagan Sr. (probable)",
       "years": "1839–after 1900",
       "place": "Ireland → Palo Alto, Schuylkill County, Pennsylvania",
-      "note": "Edward J. Flanagan’s 1920 census gives father born Ireland, mother Pennsylvania. The 1891 Palo Alto census-directory lists iron moulder Edward 52 with son-like Edward B.J. 20 and John H.18. The original 1900 census records John Flanigan born December 1873 Illinois, father Ireland, mother Pennsylvania, and his widowed father Edward born August 1839 Ireland, moulder. John and Edward Jr share Illinois birth and both parent birthplaces, and the household matches 1891 by siblings and West Bacon location. Strong candidate, but no direct parentage record for adult Edward Jr yet. The 1891 Susanna D. is not necessarily Jr’s biological mother; do not attach her. 1908 state death index candidate Edward of Palo Alto unconfirmed.",
+      "note": "Edward J. Flanagan’s 1920 census gives father born Ireland, mother Pennsylvania. The 1891 Palo Alto census-directory lists iron moulder Edward 52 with son-like Edward B.J. 20 and John H.18. The original 1900 census records John Flanigan born December 1873 Illinois, father Ireland, mother Pennsylvania, and his widowed father Edward born August 1839 Ireland, moulder. John and Edward Jr share Illinois birth and both parent birthplaces, and the household matches 1891 by siblings and West Bacon location. Strong candidate, but no direct parentage record for adult Edward Jr yet. The 1891 Susanna D. is not necessarily Jr’s biological mother; do not attach her. 1908 state death index candidate Edward of Palo Alto unconfirmed. The original 1880 Illinois Soundex index card records Edward Flannigan age42, Ireland, wife Susan32 Pennsylvania, sons Edward Jr9 and John7 Illinois; Murphysboro Township, Jackson County. This matches the later 1891/1900 records and Edward Jr’s birth and parental birthplaces; actual enumerator schedule volume27 ED40 sheet39 line24 is targeted.",
       "parents": [],
       "status": "provisional",
       "sources": [
@@ -7563,15 +7696,19 @@
         {
           "label": "PA death index candidate #67867",
           "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1908/D08%20E-F-G.pdf#page=133"
+        },
+        {
+          "label": "Original 1880 Illinois Soundex census index, T746 roll41 frame1892, Murphysboro Township",
+          "url": "https://archive.org/details/soundex1880il041/page/n1892/mode/1up"
         }
       ],
       "branch": "Walsh"
     },
     "edwardmother": {
-      "name": "Edward Flanagan’s mother (name unknown)",
-      "years": "19th century",
-      "place": "Pennsylvania",
-      "note": "Edward J. Flanagan’s 1920 census reports his mother born in Pennsylvania.",
+      "name": "Susan Flanagan (probable mother)",
+      "years": "c.1848–?",
+      "place": "Pennsylvania → Murphysboro Township, Illinois",
+      "note": "Edward J. Flanagan’s 1920 census reports his mother born in Pennsylvania. Original 1880 Illinois Soundex index card names Susan age32, born Pennsylvania, wife of Edward Flannigan age42 Ireland, with Edward Jr age9 and John age7 born Illinois. Exact name, age and birth states match later Pennsylvania family; Susan is the probable mother, although a stepmother relationship is not excluded.",
       "parents": [],
       "status": "supported",
       "sources": [
@@ -7586,6 +7723,10 @@
         {
           "label": "1920 U.S. census, Pottsville, Helen L. Flanagan and family",
           "url": "https://www.familysearch.org/ark:/61903/1:1:M6YB-1BX"
+        },
+        {
+          "label": "Original 1880 Illinois Soundex census index, T746 roll41 frame1892, Murphysboro Township",
+          "url": "https://archive.org/details/soundex1880il041/page/n1892/mode/1up"
         }
       ],
       "branch": "Walsh"
@@ -14455,7 +14596,7 @@
         "clark_walter_r_duncan",
         "clark_dorothy_beasley"
       ],
-      "note": "Born Robert W. Duncan, 27 Feb 1933, in Colorado Springs. Original Shoshone Agency census 1 Apr 1933, p25, entry258, names him as son of Walter R. Duncan and Dorothy L. Duncan (Beasley). The 1940 and 1950 Colorado census indexes list Robert W. Clark with Emil and Edna Clark. His 1999 obituary gives exact same birth date and birthplace and names his son Ron; Emil’s 1997 obituary also names Robert W. Clark as his son. Colorado Springs cemetery register gives full name Robert William Clark. This evidence corroborates the family account of adoption by Emil Clark. The pedigree here shows biological parents; Emil E. Clark (1911–1997) and Edna V. Clark (d.1966) were his adoptive household, not his biological parents. Original court adoption decree not yet obtained. Emil’s livestock and rodeo involvement is independently corroborated by his listing on the ProRodeo Hall of Fame Wall of Honor (not necessarily an induction). Historical Shoshone census records establish his enrollment at the time, not the current citizenship of descendants. Duplicate evidence for the same name and precise birth date makes this a strong identification. Whether the Ron named in the obituary is Luke’s father is strongly supported by family testimony and Colorado connection; exact civil parentage remains unverified.",
+      "note": "Born Robert W. Duncan, 27 Feb 1933, in Colorado Springs. Original Shoshone Agency census 1 Apr 1933, p25, entry258, names him as son of Walter R. Duncan and Dorothy L. Duncan (Beasley). The 1940 and 1950 Colorado census indexes list Robert W. Clark with Emil and Edna Clark. His 1999 obituary gives exact same birth date and birthplace and names his son Ron; Emil’s 1997 obituary also names Robert W. Clark as his son. Colorado Springs cemetery register gives full name Robert William Clark. This evidence corroborates the family account of adoption by Emil Clark. The pedigree here shows biological parents; Emil E. Clark (1911–1997) and Edna V. Clark (d.1966) were his adoptive household, not his biological parents. Original court adoption decree not yet obtained. Emil’s livestock and rodeo involvement is independently corroborated by his listing on the ProRodeo Hall of Fame Wall of Honor (not necessarily an induction). Historical Shoshone census records establish his enrollment at the time, not the current citizenship of descendants. Duplicate evidence for the same name and precise birth date makes this a strong identification. Whether the Ron named in the obituary is Luke’s father is strongly supported by family testimony and Colorado connection; exact civil parentage remains unverified. Colorado marriage index shows Emil E. Clark married Edna Duncan on 29 Dec1932 in El Paso County, license19425, before Robert’s 1933 birth. This independently links Emil to the Duncan surname, but Edna’s relationship to Walter and the older Robert remains unknown. A 2013 Clark Ranch history documents Emil’s horse and cattle ranch in Divide, Colorado.",
       "status": "supported",
       "sources": [
         {
@@ -14485,18 +14626,30 @@
         {
           "label": "Professional Rodeo Hall of Fame Wall of Honor, Emil Clark 1911–1997",
           "url": "https://www.prorodeohalloffame.com/wp-content/uploads/2019/01/WOH-Names.pdf#page=3"
+        },
+        {
+          "label": "Colorado marriage index Emil E. Clark and Edna Duncan, 29 Dec1932, license19425",
+          "url": "https://history.denverlibrary.org/sites/history/files/COMARR.pdf#page=3679"
+        },
+        {
+          "label": "Colorado marriage index reciprocal Edna Duncan entry, printed p5594",
+          "url": "https://history.denverlibrary.org/sites/history/files/COMARR.pdf#page=5604"
+        },
+        {
+          "label": "Historical account of Clark Ranch, Ute Country News, Dec2013 p3",
+          "url": "https://utecountrynews.com/archives/2013/december-2013.pdf#page=3"
         }
       ],
       "branch": "Clark"
     },
     "clark_walter_r_duncan": {
-      "name": "Walter R. Duncan",
+      "name": "Walter Bliss Duncan (rolls: Walter R.)",
       "years": "1911–1938",
       "place": "Wind River Shoshone Agency, Wyoming / Colorado Springs, Colorado",
       "parents": [
         "clark_robert_duncan_1889"
       ],
-      "note": "The 1926 original Shoshone Agency census lists Walter born 1911 with father Robert. The 1930 original agency census lists Walter R. age19, son of Robert, both residing in Colorado Springs. The 1933 original census lists Walter R. as head, married to Dorothy L. Beasley, and baby Robert W. as their son. Walter’s Crystal Valley Cemetery sexton record gives 1911–1938, interment 31 Aug 1938, and names Emil Clark as next of kin, a direct corroboration of the connection between the Duncan and Clark families. Walter’s mother and precise death circumstances remain unverified.",
+      "note": "The 1926 original Shoshone Agency census lists Walter born 1911 with father Robert. The 1930 original agency census lists Walter R. age19, son of Robert, both residing in Colorado Springs. The 1933 original census lists Walter R. as head, married to Dorothy L. Beasley, and baby Robert W. as their son. Walter’s Crystal Valley Cemetery sexton record gives 1911–1938, interment 31 Aug 1938, and names Emil Clark as next of kin, a direct corroboration of the connection between the Duncan and Clark families. Walter’s mother and precise death circumstances remain unverified. The El Paso County marriage-license index records Walter B. Duncan and Dorothy L. Beasley, 16 Aug1930, license18247, with reciprocal entries. The B middle initial differs from R in the tribal rolls, possibly a transcription discrepancy; the exact spouse, surname, timing and place make the marriage a strong match. The Colorado divorce index independently names Dorothy Leona Duncan and Walter Bliss Duncan, El Paso District Court decree 10 Oct1935, docket20123. This expands their full names, supports the marriage identification, and places their divorce before Walter’s 1938 death. The tribal census records Walter’s middle initial as R, whereas the civil records indicate B; no direct decree image has been obtained.",
       "status": "confirmed",
       "sources": [
         {
@@ -14514,21 +14667,45 @@
         {
           "label": "Crystal Valley Cemetery sexton records, Walter Duncan, next of kin Emil Clark",
           "url": "https://www.tombstone-inscriptions.ppgs.org/dcrystal.htm"
+        },
+        {
+          "label": "Colorado marriage index, Dorothy L. Beasley and Walter B. Duncan, 16 Aug1930, El Paso license18247",
+          "url": "https://history.denverlibrary.org/sites/history/files/COMARR.pdf#page=1318"
+        },
+        {
+          "label": "Colorado marriage index reciprocal Duncan entry, printed p5605",
+          "url": "https://history.denverlibrary.org/sites/history/files/COMARR.pdf#page=5615"
+        },
+        {
+          "label": "Colorado divorce decree index, Dorothy Leona Duncan v Walter Bliss Duncan, 10 Oct1935, docket20123",
+          "url": "https://history.denverlibrary.org/sites/history/files/1861-1941_CO_Divorces_0.pdf#page=475"
         }
       ],
       "branch": "Clark"
     },
     "clark_dorothy_beasley": {
-      "name": "Dorothy L. Beasley Duncan",
+      "name": "Dorothy Leona Beasley Duncan",
       "years": "fl.1933",
       "place": "Colorado Springs, Colorado",
       "parents": [],
-      "note": "1933 original Wind River Shoshone Agency census lists Dorothy L. Duncan (Beasley, Dorothy L.), wife of Walter R. and mother in the household with son Robert W. She was noted as non-enrolled in that historical record. Her dates, parents, and later life remain to be verified.",
+      "note": "1933 original Wind River Shoshone Agency census lists Dorothy L. Duncan (Beasley, Dorothy L.), wife of Walter R. and mother in the household with son Robert W. She was noted as non-enrolled in that historical record. Her dates, parents, and later life remain to be verified. Colorado marriage-license index independently records Dorothy L. Beasley marrying Walter B. Duncan on 16 Aug1930 in El Paso County, license18247. The groom initial differs from the tribal census R, but the exact bride and place strongly match. No original license image inspected. The Colorado divorce index independently names Dorothy Leona Duncan and Walter Bliss Duncan, El Paso District Court decree 10 Oct1935, docket20123. This expands their full names, supports the marriage identification, and places their divorce before Walter’s 1938 death. The tribal census records Walter’s middle initial as R, whereas the civil records indicate B; no direct decree image has been obtained.",
       "status": "confirmed",
       "sources": [
         {
           "label": "Original 1933 Wind River Shoshone Indian census, M595 roll504 frame29, p25, entries257–258",
           "url": "https://archive.org/details/indiancensusroll504unit/page/n29/mode/1up"
+        },
+        {
+          "label": "Colorado marriage index, Dorothy L. Beasley and Walter B. Duncan, 16 Aug1930, El Paso license18247",
+          "url": "https://history.denverlibrary.org/sites/history/files/COMARR.pdf#page=1318"
+        },
+        {
+          "label": "Colorado marriage index reciprocal Duncan entry, printed p5605",
+          "url": "https://history.denverlibrary.org/sites/history/files/COMARR.pdf#page=5615"
+        },
+        {
+          "label": "Colorado divorce decree index, Dorothy Leona Duncan v Walter Bliss Duncan, 10 Oct1935, docket20123",
+          "url": "https://history.denverlibrary.org/sites/history/files/1861-1941_CO_Divorces_0.pdf#page=475"
         }
       ],
       "branch": "Clark"
@@ -14537,8 +14714,10 @@
       "name": "Robert Duncan",
       "years": "c.1889–?",
       "place": "Wind River Shoshone Agency, Wyoming / Colorado Springs, Colorado",
-      "parents": [],
-      "note": "The 1926 original Shoshone Agency Indian census records Robert born 1889, head of household, and son Walter born 1911. The 1930 original census records Robert age40, married, head and Walter R. age19, son, both residing Colorado Springs. Walter’s 1933 census ID agrees with his 1930 entry. This documents the paternal Duncan lineage through historical Shoshone agency records. Parents, full birth and death dates, and spouse still unverified.",
+      "parents": [
+        "clark_annie_duncan"
+      ],
+      "note": "The 1926 original Shoshone Agency Indian census records Robert born 1889, head of household, and son Walter born 1911. The 1930 original census records Robert age40, married, head and Walter R. age19, son, both residing Colorado Springs. Walter’s 1933 census ID agrees with his 1930 entry. This documents the paternal Duncan lineage through historical Shoshone agency records. Parents, full birth and death dates, and spouse still unverified. The 26 July1904 original agency census establishes Robert age15 as son of Annie Duncan alongside his siblings Francis, William, Clyde and Eva. Father still unidentified.",
       "status": "confirmed",
       "sources": [
         {
@@ -14556,6 +14735,14 @@
         {
           "label": "Original 1933 Wind River Shoshone Indian census, M595 roll504 frame29, p25, entries257–258",
           "url": "https://archive.org/details/indiancensusroll504unit/page/n29/mode/1up"
+        },
+        {
+          "label": "Original Shoshoni Agency census, 26 Jul1904, roll499 frame305, entries176–181",
+          "url": "https://archive.org/details/indiancensusroll499unit/page/n305/mode/1up"
+        },
+        {
+          "label": "Original 1904 Shoshoni census annual heading, roll499 frame299",
+          "url": "https://archive.org/details/indiancensusroll499unit/page/n299/mode/1up"
         }
       ],
       "branch": "Clark"
@@ -14755,6 +14942,276 @@
         }
       ],
       "branch": "Eckert"
+    },
+    "clark_annie_duncan": {
+      "name": "Annie Duncan",
+      "years": "c.1866–?",
+      "place": "Wind River Shoshone Agency, Wyoming",
+      "parents": [],
+      "note": "The original Shoshoni Agency census of 26 July 1904 explicitly shows Annie Duncan, 38, head of household, and Robert, 15, relationship son, along with his siblings Francis, William, Clyde and Eva. This confirms the mother of the elder Robert Duncan. The record establishes the historical tribal census family, not present-day citizenship of descendants. Annie’s maiden name, husband, parents and exact dates remain unverified.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "label": "Original Shoshoni Agency census, 26 Jul1904, roll499 frame305, entries176–181",
+          "url": "https://archive.org/details/indiancensusroll499unit/page/n305/mode/1up"
+        },
+        {
+          "label": "Original 1904 Shoshoni census annual heading, roll499 frame299",
+          "url": "https://archive.org/details/indiancensusroll499unit/page/n299/mode/1up"
+        }
+      ],
+      "branch": "Clark"
+    },
+    "host_schenk_hans_1664": {
+      "name": "Hans Schenk",
+      "years": "bap.1664–c.1732/33",
+      "place": "Eggiwil, Bern, Switzerland (candidate) → Hasselbach / Helmhof, Germany",
+      "parents": [
+        "host_schenk_michael_1639",
+        "host_stauffer_anna_1643"
+      ],
+      "note": "The 1733 Helmhof estate translation names daughter Anna, wife of Jacob Hochstetter, in Pennsylvania. Independently transcribed 1731 Hasselbach census names Hans Schenk with neighboring Jacob and Oswald Hofstetter. Swiss baptism index and Davis research identify a Hans baptized 4 Dec1664 at Eggiwil, son of Michael Schenk and Anna Stauffer. Davis proposed but did not prove the identity between the two men. Exact spouse unknown. The ancestry connection to the Pennsylvania Hostetter family remains conditional on the identification of the Swiss-born Hans with the 1733 Helmhof testator.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Published translation of 1733 Helmhof estate division, cited by Schenk profile",
+          "url": "https://www.wikitree.com/wiki/Schenk-7"
+        },
+        {
+          "label": "Davis, Pennsylvania Mennonite Heritage Jan1994 p29, Eggiwil and refugee records",
+          "url": "https://occgs.com/projects/rescue/locations/pennsylvania/VARIOUS%20Counties-MISC.pdf#page=15"
+        },
+        {
+          "label": "Davis, Pennsylvania Mennonite Heritage Jan1994 p33, Hasselbach proposed identity",
+          "url": "https://occgs.com/projects/rescue/locations/pennsylvania/VARIOUS%20Counties-MISC.pdf#page=19"
+        },
+        {
+          "label": "Original-derived 1731 census, Müller Geschichte der bernischen Täufer p209",
+          "url": "https://www.e-rara.ch/bes_1/content/pagetext/15463307"
+        },
+        {
+          "label": "Indexed 1664 Hans Schenk baptism, Eggiwil",
+          "url": "https://familysearch.org/ark:/61903/1:1:66JD-CGK2"
+        },
+        {
+          "label": "Bern State Archive Eggiwil baptism register, p97",
+          "url": "https://www.query.sta.be.ch/Dateien/18/D94687.pdf#page=97"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "host_schenk_michael_1639": {
+      "name": "Michael Schenk Jr.",
+      "years": "c.1639–after 1672",
+      "place": "Eggiwil, Bern, Switzerland → Ibersheim, Palatinate",
+      "parents": [
+        "host_schenk_michael_1590"
+      ],
+      "note": "Davis’s 1994 source-cited research gives birth 1639 at Hinten, marriage 21 Sep1660 to Anna Stauffer and son Hans baptized 1664. The January1672 refugee list independently documents him as son of Michael aged81, with wife and four children. His mother is disputed; do not attach Anna Stauffer Sr or Barbli Risser without direct evidence. The ancestry connection to the Pennsylvania Hostetter family remains conditional on the identification of the Swiss-born Hans with the 1733 Helmhof testator.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Richard W. Davis, Pennsylvania Mennonite Heritage Jan1994 p28, Swiss parish records",
+          "url": "https://occgs.com/projects/rescue/locations/pennsylvania/VARIOUS%20Counties-MISC.pdf#page=14"
+        },
+        {
+          "label": "Davis, Pennsylvania Mennonite Heritage Jan1994 p29, Eggiwil and refugee records",
+          "url": "https://occgs.com/projects/rescue/locations/pennsylvania/VARIOUS%20Counties-MISC.pdf#page=15"
+        },
+        {
+          "label": "Original-derived 1672 refugee list, Müller pp202–203",
+          "url": "https://www.e-rara.ch/bes_1/content/pagetext/15463300"
+        },
+        {
+          "label": "Original-derived 1672 refugee list continued, Müller p203",
+          "url": "https://www.e-rara.ch/bes_1/content/pagetext/15463301"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "host_stauffer_anna_1643": {
+      "name": "Anna Stauffer",
+      "years": "c.1643–c.1707",
+      "place": "Eggiwil, Bern, Switzerland → Ibersheim, Palatinate",
+      "parents": [
+        "host_stauffer_hans",
+        "host_neuenschwander_madlena"
+      ],
+      "note": "Davis’s church-derived research names parents Hans Stauffer and Madlena Neuenschwander, marriage to Michael Jr in 1660 and four children; her family was among the Anabaptists expelled in October1671. Money left to her brother in 1707 suggests but does not prove death that year. The ancestry connection to the Pennsylvania Hostetter family remains conditional on the identification of the Swiss-born Hans with the 1733 Helmhof testator.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Davis, Pennsylvania Mennonite Heritage Jan1994 p29, Eggiwil and refugee records",
+          "url": "https://occgs.com/projects/rescue/locations/pennsylvania/VARIOUS%20Counties-MISC.pdf#page=15"
+        },
+        {
+          "label": "Original-derived 1672 refugee list, Müller pp202–203",
+          "url": "https://www.e-rara.ch/bes_1/content/pagetext/15463300"
+        },
+        {
+          "label": "Original-derived 1672 refugee list continued, Müller p203",
+          "url": "https://www.e-rara.ch/bes_1/content/pagetext/15463301"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "host_schenk_michael_1590": {
+      "name": "Michael Schenk Sr.",
+      "years": "bap.1590–after Jan1672",
+      "place": "Signau / Eggiwil, Bern, Switzerland → Ibersheim, Palatinate",
+      "parents": [
+        "host_schenk_ulrich",
+        "host_rytzz_annali"
+      ],
+      "note": "Davis cites Signau church record of baptism 22 June1590, parents Ulrich Schenk and Annali Rytz. He married Anna Stauffer baptized 1602, but her maternity of Michael Jr is not established. The refugee list January1672 at Ibersheim explicitly records him aged81 and his son Michael Jr aged32. Exiled from Switzerland in 1671. The ancestry connection to the Pennsylvania Hostetter family remains conditional on the identification of the Swiss-born Hans with the 1733 Helmhof testator.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Richard W. Davis, Pennsylvania Mennonite Heritage Jan1994 p28, Swiss parish records",
+          "url": "https://occgs.com/projects/rescue/locations/pennsylvania/VARIOUS%20Counties-MISC.pdf#page=14"
+        },
+        {
+          "label": "Original-derived 1672 refugee list, Müller pp202–203",
+          "url": "https://www.e-rara.ch/bes_1/content/pagetext/15463300"
+        },
+        {
+          "label": "Original-derived 1672 refugee list continued, Müller p203",
+          "url": "https://www.e-rara.ch/bes_1/content/pagetext/15463301"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "host_schenk_ulrich": {
+      "name": "Ulrich Schenk",
+      "years": "fl.1590",
+      "place": "Signau / Eggiwil, Bern, Switzerland",
+      "parents": [],
+      "note": "Named as father of Michael Sr. in the Signau baptism of 22 June1590 cited by Davis. Earlier dates and parents unverified. The ancestry connection to the Pennsylvania Hostetter family remains conditional on the identification of the Swiss-born Hans with the 1733 Helmhof testator.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Richard W. Davis, Pennsylvania Mennonite Heritage Jan1994 p28, Swiss parish records",
+          "url": "https://occgs.com/projects/rescue/locations/pennsylvania/VARIOUS%20Counties-MISC.pdf#page=14"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "host_rytzz_annali": {
+      "name": "Annali Rytz",
+      "years": "fl.1590",
+      "place": "Signau / Eggiwil, Bern, Switzerland",
+      "parents": [],
+      "note": "Named as mother of Michael Sr. in the Signau baptism of 22 June1590 cited by Davis. Earlier dates and parents unverified. The ancestry connection to the Pennsylvania Hostetter family remains conditional on the identification of the Swiss-born Hans with the 1733 Helmhof testator.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Richard W. Davis, Pennsylvania Mennonite Heritage Jan1994 p28, Swiss parish records",
+          "url": "https://occgs.com/projects/rescue/locations/pennsylvania/VARIOUS%20Counties-MISC.pdf#page=14"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "host_stauffer_hans": {
+      "name": "Hans Stauffer",
+      "years": "fl.1643",
+      "place": "Eggiwil, Bern, Switzerland",
+      "parents": [],
+      "note": "Davis identifies him as father of Anna Stauffer, wife of Michael Schenk Jr. The same article names persecuted Anabaptist preacher Christian Stauffer as Anna’s grandfather, imprisoned Thun in 1644 and exiled in 1671; exact intermediate relationship requires further source verification. The ancestry connection to the Pennsylvania Hostetter family remains conditional on the identification of the Swiss-born Hans with the 1733 Helmhof testator.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Davis, Pennsylvania Mennonite Heritage Jan1994 p29, Eggiwil and refugee records",
+          "url": "https://occgs.com/projects/rescue/locations/pennsylvania/VARIOUS%20Counties-MISC.pdf#page=15"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "host_neuenschwander_madlena": {
+      "name": "Madlena Neuenschwander",
+      "years": "fl.1643",
+      "place": "Eggiwil, Bern, Switzerland",
+      "parents": [],
+      "note": "Named by Davis from Eggiwil records as mother of Anna Stauffer, wife of Michael Schenk Jr. Her parents and dates are unverified. The ancestry connection to the Pennsylvania Hostetter family remains conditional on the identification of the Swiss-born Hans with the 1733 Helmhof testator.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Davis, Pennsylvania Mennonite Heritage Jan1994 p29, Eggiwil and refugee records",
+          "url": "https://occgs.com/projects/rescue/locations/pennsylvania/VARIOUS%20Counties-MISC.pdf#page=15"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "rieth_samuel": {
+      "name": "Samuel Rieth (Rith)",
+      "years": "fl.1778–1786",
+      "place": "Tulpehocken, Berks County, PA",
+      "parents": [
+        "rieth_caspar"
+      ],
+      "note": "The 22 Sep1778 church marriage transcript names Samuel Rith son of Caspar Rith of Tulpehocken and bride Christina Roth daughter of Philip Roth of Bethel. Their daughter Anna Maria in 1782 is a plausible but unverified candidate for Hermanus Zerbe’s wife.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Christ Lutheran Stouchsburg marriage register transcript, 22 Sep1778 Samuel Rith and Christina Roth, naming fathers",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/ChristLutheran-Stouchsburg-Berks.pdf#page=17"
+        },
+        {
+          "label": "Christ Lutheran Stouchsburg baptism transcript, Anna Maria Rid born 9 Oct1782, bpt25 Dec1782",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/ChristLutheran-Stouchsburg-Berks_Baptismal_6-10.pdf#page=28"
+        }
+      ],
+      "branch": "Walsh"
+    },
+    "rieth_christina_roth": {
+      "name": "Christina Roth",
+      "years": "fl.1778–1786",
+      "place": "Bethel / Tulpehocken, Berks County, PA",
+      "parents": [
+        "rieth_philip_roth"
+      ],
+      "note": "The 1778 Stouchsburg marriage transcript explicitly names her father Philip Roth of Bethel; 1782 baptism names Christina as mother of Anna Maria. The descent connection remains provisional.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Christ Lutheran Stouchsburg marriage register transcript, 22 Sep1778 Samuel Rith and Christina Roth, naming fathers",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/ChristLutheran-Stouchsburg-Berks.pdf#page=17"
+        },
+        {
+          "label": "Christ Lutheran Stouchsburg baptism transcript, Anna Maria Rid born 9 Oct1782, bpt25 Dec1782",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/ChristLutheran-Stouchsburg-Berks_Baptismal_6-10.pdf#page=28"
+        }
+      ],
+      "branch": "Walsh"
+    },
+    "rieth_caspar": {
+      "name": "Caspar Rieth (Rith)",
+      "years": "fl.1778",
+      "place": "Tulpehocken, Berks County, PA",
+      "parents": [],
+      "note": "Named as father of Samuel on the 1778 marriage register transcript. Multiple Caspar Riths lived in the area; precise birth and parentage not established.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Christ Lutheran Stouchsburg marriage register transcript, 22 Sep1778 Samuel Rith and Christina Roth, naming fathers",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/ChristLutheran-Stouchsburg-Berks.pdf#page=17"
+        }
+      ],
+      "branch": "Walsh"
+    },
+    "rieth_philip_roth": {
+      "name": "Philip Roth",
+      "years": "fl.1778",
+      "place": "Bethel, Berks County, PA",
+      "parents": [],
+      "note": "Named as father of Christina Roth in her 1778 marriage transcript. Exact dates and parents remain unverified.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Christ Lutheran Stouchsburg marriage register transcript, 22 Sep1778 Samuel Rith and Christina Roth, naming fathers",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/ChristLutheran-Stouchsburg-Berks.pdf#page=17"
+        }
+      ],
+      "branch": "Walsh"
     }
   },
   "root": "vera",
@@ -16457,7 +16914,7 @@
     },
     {
       "title": "Duncan–Clark: documented Wind River Shoshone ancestry and adoption",
-      "note": "The 1933 original Shoshone Agency census p25 entry258 names Robert W. Duncan, born 27 February 1933, son of Walter R. Duncan and Dorothy L. Beasley, living in Colorado Springs. The 1930 original reservation census establishes Walter as son of Robert Duncan, approximately 1889. Later census indexes and Colorado Springs obituaries identify Robert W. Clark as the son of Emil Clark and Edna Clark, with the exact same birth date and place; Emil’s obituary names Robert and Robert’s obituary names his son Ron. Cemetery records for Walter identify Emil Clark as next of kin. These independently support the family’s adoption account and strongly establish the Shoshone Duncan ancestral line. The actual adoption decree is not yet obtained; historical enrollment is not a statement of current tribal citizenship. Emil is honored on the ProRodeo Hall of Fame Wall of Honor, confirming the family’s rodeo connection.",
+      "note": "The 1933 original Shoshone Agency census p25 entry258 names Robert W. Duncan, born 27 February 1933, son of Walter R. Duncan and Dorothy L. Beasley, living in Colorado Springs. The 1930 original reservation census establishes Walter as son of Robert Duncan, approximately 1889. Later census indexes and Colorado Springs obituaries identify Robert W. Clark as the son of Emil Clark and Edna Clark, with the exact same birth date and place; Emil’s obituary names Robert and Robert’s obituary names his son Ron. Cemetery records for Walter identify Emil Clark as next of kin. These independently support the family’s adoption account and strongly establish the Shoshone Duncan ancestral line. The actual adoption decree is not yet obtained; historical enrollment is not a statement of current tribal citizenship. Emil is honored on the ProRodeo Hall of Fame Wall of Honor, confirming the family’s rodeo connection. The 1904 original Shoshoni census proves elder Robert’s mother Annie Duncan, age38. Colorado statewide marriage indexes record the likely 1930 Walter Duncan–Dorothy Beasley marriage (middle initial B rather than R), and Emil E. Clark marrying Edna Duncan on 29 Dec1932. Edna’s precise relationship to the Duncan family remains unresolved. Colorado divorce index identifies Dorothy Leona and Walter Bliss Duncan, decree 10 Oct1935; court docket20123. This supplies exact names and corroborates the marriage; the original decree has not been inspected.",
       "sources": [
         {
           "label": "Original 1933 Wind River Shoshone Indian census, M595 roll504 frame29, p25, entries257–258",
@@ -16506,6 +16963,38 @@
         {
           "label": "Bureau of Indian Affairs, Wind River Agency",
           "url": "https://www.bia.gov/regional-offices/rocky-mountain/wind-river-agency"
+        },
+        {
+          "label": "Original Shoshoni Agency census, 26 Jul1904, roll499 frame305, entries176–181",
+          "url": "https://archive.org/details/indiancensusroll499unit/page/n305/mode/1up"
+        },
+        {
+          "label": "Original 1904 Shoshoni census annual heading, roll499 frame299",
+          "url": "https://archive.org/details/indiancensusroll499unit/page/n299/mode/1up"
+        },
+        {
+          "label": "Colorado marriage index, Dorothy L. Beasley and Walter B. Duncan, 16 Aug1930, El Paso license18247",
+          "url": "https://history.denverlibrary.org/sites/history/files/COMARR.pdf#page=1318"
+        },
+        {
+          "label": "Colorado marriage index reciprocal Duncan entry, printed p5605",
+          "url": "https://history.denverlibrary.org/sites/history/files/COMARR.pdf#page=5615"
+        },
+        {
+          "label": "Colorado marriage index Emil E. Clark and Edna Duncan, 29 Dec1932, license19425",
+          "url": "https://history.denverlibrary.org/sites/history/files/COMARR.pdf#page=3679"
+        },
+        {
+          "label": "Colorado marriage index reciprocal Edna Duncan entry, printed p5594",
+          "url": "https://history.denverlibrary.org/sites/history/files/COMARR.pdf#page=5604"
+        },
+        {
+          "label": "Historical account of Clark Ranch, Ute Country News, Dec2013 p3",
+          "url": "https://utecountrynews.com/archives/2013/december-2013.pdf#page=3"
+        },
+        {
+          "label": "Colorado divorce decree index, Dorothy Leona Duncan v Walter Bliss Duncan, 10 Oct1935, docket20123",
+          "url": "https://history.denverlibrary.org/sites/history/files/1861-1941_CO_Divorces_0.pdf#page=475"
         }
       ]
     },
@@ -16556,6 +17045,48 @@
         {
           "label": "Source-cited Werner Stamm nephew reconstruction",
           "url": "https://www.werelate.org/wiki/Person%3AWerner_Stamm_%281%29"
+        }
+      ]
+    },
+    {
+      "title": "Hostetter–Schenk: candidate Swiss Anabaptist ancestry to 1590",
+      "note": "A published translation of the 1733 Helmhof probate explicitly names Anna, wife of Jacob Hochstetter of Pennsylvania, as daughter of Hans Schenck. The original image is not available publicly. An independently transcribed 1731 Hasselbach census supports the family cluster. Davis’s 1994 source-cited Swiss church research traces a plausible Hans baptized 4 Dec1664, son of Michael Jr and Anna Stauffer; the 1672 refugee list independently confirms Michael Jr as son of Michael Sr, whose 1590 baptism names Ulrich Schenk and Annali Rytz. Swiss Anabaptist exile in 1671 is directly documented. The matching identity of Hans of Helmhof to the Swiss-born man is a provisional bridge, as is the Anna/Hostetter identification until the original estate can be inspected.",
+      "sources": [
+        {
+          "label": "Published translation of 1733 Helmhof estate division, cited by Schenk profile",
+          "url": "https://www.wikitree.com/wiki/Schenk-7"
+        },
+        {
+          "label": "Richard W. Davis, Pennsylvania Mennonite Heritage Jan1994 p28, Swiss parish records",
+          "url": "https://occgs.com/projects/rescue/locations/pennsylvania/VARIOUS%20Counties-MISC.pdf#page=14"
+        },
+        {
+          "label": "Davis, Pennsylvania Mennonite Heritage Jan1994 p29, Eggiwil and refugee records",
+          "url": "https://occgs.com/projects/rescue/locations/pennsylvania/VARIOUS%20Counties-MISC.pdf#page=15"
+        },
+        {
+          "label": "Davis, Pennsylvania Mennonite Heritage Jan1994 p33, Hasselbach proposed identity",
+          "url": "https://occgs.com/projects/rescue/locations/pennsylvania/VARIOUS%20Counties-MISC.pdf#page=19"
+        },
+        {
+          "label": "Original-derived 1731 census, Müller Geschichte der bernischen Täufer p209",
+          "url": "https://www.e-rara.ch/bes_1/content/pagetext/15463307"
+        },
+        {
+          "label": "Original-derived 1672 refugee list, Müller pp202–203",
+          "url": "https://www.e-rara.ch/bes_1/content/pagetext/15463300"
+        },
+        {
+          "label": "Original-derived 1672 refugee list continued, Müller p203",
+          "url": "https://www.e-rara.ch/bes_1/content/pagetext/15463301"
+        },
+        {
+          "label": "Indexed 1664 Hans Schenk baptism, Eggiwil",
+          "url": "https://familysearch.org/ark:/61903/1:1:66JD-CGK2"
+        },
+        {
+          "label": "Bern State Archive Eggiwil baptism register, p97",
+          "url": "https://www.query.sta.be.ch/Dateien/18/D94687.pdf#page=97"
         }
       ]
     }

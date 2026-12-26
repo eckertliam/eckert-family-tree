@@ -1221,7 +1221,7 @@
         "peterkeath",
         "elizacrawford"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. 1913 obituary names son Frank and brothers Michael and Samuel; Michael and David’s obituaries name Peter as father, David’s names Eliza Crawford as mother. Thomas operated Penryn general store.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. 1913 obituary names son Frank and brothers Michael and Samuel; Michael and David’s obituaries name Peter as father, David’s names Eliza Crawford as mother. Thomas operated Penryn general store. The 1883 county history names Thomas Keath as Penn Township supervisor in 1879 and 1882, and describes the Keaths as one of the older Pennsylvania-German families of the township. The history does not name the family immigrant or identify Peter’s parents.",
       "status": "supported",
       "sources": [
         {
@@ -1243,6 +1243,10 @@
         {
           "label": "1945 Frank obituary",
           "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_24699"
+        },
+        {
+          "label": "History of Lancaster County 1883, Penn Township",
+          "url": "https://ldsgenealogy.com/PA/books/History-of-Lancaster-County-Pennsylvania-with-biographical-sketches-of-many-of-its-prominent-men-part-105.htm"
         }
       ],
       "branch": "Eckert"
@@ -2988,7 +2992,7 @@
         "hansfrey1583",
         "annahohn"
       ],
-      "note": "Published and compiled histories identify Gregor/Gregorius as Jacob Frey's father. FamilySearch lists his birth in Knonau, Zürich, and parents Hans Heinrich Frey and Anna Höhn. The original Swiss parish register confirms his 29 August 1610 baptism and parents Hans Heinrich Fry and Anna Höhn (from Wädenswil); the 1633 Knonau marriage names Elisabeth Ringer, with a later 1638 record to Verena Oberdorfer; exact identity and maternity remain to be established. Konstantin Huber’s historical study citing the 1656 Swiss absentee parish register documents Goris Frei of Knonau, formerly an innkeeper in Maur, emigrating with wife and four children, buying a farm at Hochhausen am Neckar; he remained Reformed. His eldest daughter Catharina resisted conversion for marriage, and daughter Regina was born in Hochhausen. This independently supports the emigrant's identity, but does not name Jacob or his wife. The original Wingen 1684 marriage directly names Gregorius as Jacob’s father; age at death matches the Swiss baptism closely, supporting the identity, although the spouse and exact migration bridge remain provisional. Original Wingen register records Gregorius Frey citizen of village, died 10 March 1687, buried 12 March, aged 76. This is closely consistent with the original Knonau 29 Aug1610 baptism. Zürich State Archives indexed original marriage 7 Feb1638 in Hausen am Albis p282 names Gorius Frei of Knonau and Verena Oberdorfer of Hedingen; earlier 14 Aug1633 marriage lists Gorius and Elisabeth Ringer. These are consistent with a second marriage, but identifying Verena as Jacob’s mother still requires his own baptism or other explicit evidence.",
+      "note": "Published and compiled histories identify Gregor/Gregorius as Jacob Frey's father. FamilySearch lists his birth in Knonau, Zürich, and parents Hans Heinrich Frey and Anna Höhn. The original Swiss parish register confirms his 29 August 1610 baptism and parents Hans Heinrich Fry and Anna Höhn (from Wädenswil); the 1633 Knonau marriage names Elisabeth Ringer, with a later 1638 record to Verena Oberdorfer; exact identity and maternity remain to be established. Konstantin Huber’s historical study citing the 1656 Swiss absentee parish register documents Goris Frei of Knonau, formerly an innkeeper in Maur, emigrating with wife and four children, buying a farm at Hochhausen am Neckar; he remained Reformed. His eldest daughter Catharina resisted conversion for marriage, and daughter Regina was born in Hochhausen. This independently supports the emigrant's identity, but does not name Jacob or his wife. The original Wingen 1684 marriage directly names Gregorius as Jacob’s father; age at death matches the Swiss baptism closely, supporting the identity, although the spouse and exact migration bridge remain provisional. Original Wingen register records Gregorius Frey citizen of village, died 10 March 1687, buried 12 March, aged 76. This is closely consistent with the original Knonau 29 Aug1610 baptism. Zürich State Archives indexed original marriage 7 Feb1638 in Hausen am Albis p282 names Gorius Frei of Knonau and Verena Oberdorfer of Hedingen; earlier 14 Aug1633 marriage lists Gorius and Elisabeth Ringer. These are consistent with a second marriage, but identifying Verena as Jacob’s mother still requires his own baptism or other explicit evidence. Maur parish registers before 1725 are lost, but 1634–49 parish household censuses survive (E II700.68); these may identify his family before emigration. Hochhausen am Neckar church register 1602–1750 survives, but no free digital access obtained.",
       "status": "supported",
       "sources": [
         {
@@ -3038,6 +3042,18 @@
         {
           "label": "Official Zürich marriage register E III64.1 14 Aug1633 Gorius and Elisabeth",
           "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=2019365"
+        },
+        {
+          "label": "Maur local historical account, lost parish registers",
+          "url": "https://www.maur.ch/public/upload/assets/2872/Ausgabe%2038%20Woche%2046%20vom%2013.%20November%202020.pdf#page=3"
+        },
+        {
+          "label": "Zürich archives Maur 1634–49 household censuses E II700.68 (research target)",
+          "url": "https://suche.staatsarchiv.djiktzh.ch/detail.aspx?ID=335054"
+        },
+        {
+          "label": "Archion Hochhausen am Neckar church register catalog (not examined)",
+          "url": "https://www.archion.de/de/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-baden/hochhausen-a-n/216053"
         }
       ],
       "branch": "Eckert"
@@ -7283,7 +7299,7 @@
         "hieronymusgieg_candidate",
         "rosina_candidate"
       ],
-      "note": "Probable father of Peter, named in compiled tree. Schaefferstown church register names Balthasar and Maria as spouses and baptism sponsors. Competing genealogies name different fathers (Hieronymus Keith vs Johann Balthasar Gieg); avoid merging them until a primary record is found. New evidence shows both competing father candidates were brothers, born to (Hans) Adam and Julianna Giech in Höchst im Odenwald, Germany, in 1733 and 1734. The 1753 Neptune and 1754 Phoenix passenger lists corroborate their immigration. The Hieronymus/Rosina hypothesis is provisional; it could instead be his brother Johann Balthasar and Catherine, or a different family. The tree displays Hieronymus and Rosina as ONE provisional working hypothesis, not an established or preferred conclusion; the alternate Johann Balthasar/Catherine hypothesis shares the same paternal grandparents. If neither hypothesis is true, the entire upstream branch is disconnected. The descendants’ link must be proven before treating this as established ancestry. The original 1800 census lists Baltzer Gise (age 26–44; born about 1756–1774), directly after Henry, David, and Matthias Buffenmeyer. Three boys under 10 appear in his household. Lancaster County’s probate index records Balthaser Keith in 1842 and an administration account in the 1844–1847 docket, suggesting his death was by 1842 rather than the previously compiled 1844 date. These are promising original records, but the exact identity and parentage require probate packet review.",
+      "note": "Probable father of Peter, named in compiled tree. Schaefferstown church register names Balthasar and Maria as spouses and baptism sponsors. Competing genealogies name different fathers (Hieronymus Keith vs Johann Balthasar Gieg); avoid merging them until a primary record is found. New evidence shows both competing father candidates were brothers, born to (Hans) Adam and Julianna Giech in Höchst im Odenwald, Germany, in 1733 and 1734. The 1753 Neptune and 1754 Phoenix passenger lists corroborate their immigration. The Hieronymus/Rosina hypothesis is provisional; it could instead be his brother Johann Balthasar and Catherine, or a different family. The tree displays Hieronymus and Rosina as ONE provisional working hypothesis, not an established or preferred conclusion; the alternate Johann Balthasar/Catherine hypothesis shares the same paternal grandparents. If neither hypothesis is true, the entire upstream branch is disconnected. The descendants’ link must be proven before treating this as established ancestry. The original 1800 census lists Baltzer Gise (age 26–44; born about 1756–1774), directly after Henry, David, and Matthias Buffenmeyer. Three boys under 10 appear in his household. Lancaster County’s probate index records Balthaser Keith in 1842 and an administration account in the 1844–1847 docket, suggesting his death was by 1842 rather than the previously compiled 1844 date. These are promising original records, but the exact identity and parentage require probate packet review. Actual administration account is indexed in Lancaster Miscellaneous Docket 1844–1847 p84, State Archives roll2339. This settlement date explains the later 1844 death estimate; original bond index dated 1842 shows death no later than 1842. The account itself is not examined; still no evidence Peter was an heir.",
       "status": "provisional",
       "sources": [
         {
@@ -7329,6 +7345,10 @@
         {
           "label": "Lancaster County original intestate index p7, Balthasar Keith 1842 Bond Book K vol1 p279",
           "url": "https://www.co.lancaster.pa.us/DocumentCenter/View/11866/K-Intestate-Index?bidId=#page=7"
+        },
+        {
+          "label": "Official PA State Archives Lancaster inventory p27, docket roll2339",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Lancaster.pdf#page=27"
         }
       ],
       "branch": "Eckert"
@@ -15828,10 +15848,13 @@
     },
     "correll_moses_schnetzler": {
       "name": "Moses Schnetzler",
-      "years": "fl. 1715–1723",
+      "years": "1685?–after 1723",
       "place": "Gächlingen, Schaffhausen, Switzerland",
-      "parents": [],
-      "note": "Named as parent of Magdalena in both her 28 Feb 1723 Swiss baptism in the Gächlingen parish copy and her original 1798 York Moravian funeral record. Exact dates, parents and migration history remain unverified. The original contemporaneous Neunkirch mixed parish register p95, 28 Feb1723, Gächlingen baptism, names Magdalena, parents Moses Schnetzler and Elisabetha Wannerin; witnesses Sebastian Vögelin and Magdalena Murbachin. This is the original behind the later copy and matches the Pennsylvania funeral. Original Neunkirch mixed parish marriage register viewer589 records Moses Schnetzler and Elisabetha Wannerin of Schleitheim marrying on 11 Nov1715 in Gächlingen.",
+      "parents": [
+        "correll_hans_jacob_schnetzler_candidate",
+        "correll_anna_erzinger_candidate"
+      ],
+      "note": "Named as parent of Magdalena in both her 28 Feb 1723 Swiss baptism in the Gächlingen parish copy and her original 1798 York Moravian funeral record. Exact dates, parents and migration history remain unverified. The original contemporaneous Neunkirch mixed parish register p95, 28 Feb1723, Gächlingen baptism, names Magdalena, parents Moses Schnetzler and Elisabetha Wannerin; witnesses Sebastian Vögelin and Magdalena Murbachin. This is the original behind the later copy and matches the Pennsylvania funeral. Original Neunkirch mixed parish marriage register viewer589 records Moses Schnetzler and Elisabetha Wannerin of Schleitheim marrying on 11 Nov1715 in Gächlingen. The contemporaneous Neunkirch parish register 1-23/1, viewer225, records a Gächlingen baptism 30 Aug1685, Moses son of Hans Jacob Schnetzler and Anna (surname apparently Erzinger), witnesses Marx Vögeli and Elisabeth Müller. The uncommon given name, identical village and plausible age 30 at the established 1715 marriage make this a strong candidate identification, but the marriage does not independently name his parents. Retain the candidate ancestry as provisional.",
       "status": "confirmed",
       "sources": [
         {
@@ -15849,6 +15872,14 @@
         {
           "label": "Original Neunkirch marriage register 1-23/2 viewer589",
           "url": "https://klio.sh.ch/records/63800cb2f7b1499f864128e582313fb1/45bc39af52d2f0025a97961bfb7ccbbb/preview?context=%2Frecords%2F63800cb2f7b1499f864128e582313fb1&options=%7B%22pages%22%3A%5B588%2C589%5D%2C%22pan%22%3A%7B%22x%22%3A1.235%2C%22y%22%3A0.945%7D%2C%22zoom%22%3A0.959%7D"
+        },
+        {
+          "label": "Original Neunkirch baptism register 1-23/1 viewer225, 30 Aug1685",
+          "url": "https://klio.sh.ch/records/2cdb69c4b57e4ac091200dd98f69e95e/c69e65e985622df0f7733333be8431da/preview?context=%2Frecords%2F2cdb69c4b57e4ac091200dd98f69e95e&options=%7B%22pages%22%3A%5B224%2C225%5D%2C%22pan%22%3A%7B%22x%22%3A1.273%2C%22y%22%3A0.798%7D%2C%22zoom%22%3A0.959%7D"
+        },
+        {
+          "label": "Historical study confirms Neunkirch baptism register gap 1653–1663",
+          "url": "https://klettgau-historia.de/downloads/henrici--albicastro-herkunft-d.-barockmusikers.pdf#page=10"
         }
       ],
       "branch": "Eckert"
@@ -15858,7 +15889,7 @@
       "years": "fl. 1715–1723",
       "place": "Schleitheim → Gächlingen, Schaffhausen, Switzerland",
       "parents": [],
-      "note": "Named as parent of Magdalena in both her 28 Feb 1723 Swiss baptism in the Gächlingen parish copy and her original 1798 York Moravian funeral record. Exact dates, parents and migration history remain unverified. The original contemporaneous Neunkirch mixed parish register p95, 28 Feb1723, Gächlingen baptism, names Magdalena, parents Moses Schnetzler and Elisabetha Wannerin; witnesses Sebastian Vögelin and Magdalena Murbachin. This is the original behind the later copy and matches the Pennsylvania funeral. Original Neunkirch mixed parish marriage register viewer589 records Moses Schnetzler and Elisabetha Wannerin of Schleitheim marrying on 11 Nov1715 in Gächlingen.",
+      "note": "Named as parent of Magdalena in both her 28 Feb 1723 Swiss baptism in the Gächlingen parish copy and her original 1798 York Moravian funeral record. Exact dates, parents and migration history remain unverified. The original contemporaneous Neunkirch mixed parish register p95, 28 Feb1723, Gächlingen baptism, names Magdalena, parents Moses Schnetzler and Elisabetha Wannerin; witnesses Sebastian Vögelin and Magdalena Murbachin. This is the original behind the later copy and matches the Pennsylvania funeral. Original Neunkirch mixed parish marriage register viewer589 records Moses Schnetzler and Elisabetha Wannerin of Schleitheim marrying on 11 Nov1715 in Gächlingen. A Schleitheim 1695 Elisabeth Wanner daughter of Jacob and Barbara was subsequently recorded marrying Hans Häusli in 1726 and dying in 1756. Without evidence of earlier marriage or widowhood, that baptism is not safely attributable to our Elisabeth. No parent assignment is made.",
       "status": "confirmed",
       "sources": [
         {
@@ -15876,6 +15907,10 @@
         {
           "label": "Original Neunkirch marriage register 1-23/2 viewer589",
           "url": "https://klio.sh.ch/records/63800cb2f7b1499f864128e582313fb1/45bc39af52d2f0025a97961bfb7ccbbb/preview?context=%2Frecords%2F63800cb2f7b1499f864128e582313fb1&options=%7B%22pages%22%3A%5B588%2C589%5D%2C%22pan%22%3A%7B%22x%22%3A1.235%2C%22y%22%3A0.945%7D%2C%22zoom%22%3A0.959%7D"
+        },
+        {
+          "label": "Schleitheim parish register catalog (research target)",
+          "url": "https://klio.sh.ch/records/d44c30219d3f40c8a0c8782d066fd1c7"
         }
       ],
       "branch": "Eckert"
@@ -15906,6 +15941,36 @@
         {
           "label": "Palatinate historical lexicon, Laub, citing Biundo pastor register",
           "url": "https://www.eberhard-ref.net/pf%C3%A4lzer-pers%C3%B6nlichkeiten/litera-l/la-le/"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "correll_hans_jacob_schnetzler_candidate": {
+      "name": "Hans Jacob Schnetzler (candidate)",
+      "years": "fl. 1685",
+      "place": "Gächlingen, Schaffhausen, Switzerland",
+      "parents": [],
+      "note": "The 30 Aug1685 original Gächlingen baptism names father Hans Jacob Schnetzler. The child’s identification with Moses Schnetzler who married Elisabeth Wanner in 1715 is strong but not independently proven. No parents or dates beyond the original baptism inferred.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Original Neunkirch baptism register 1-23/1 viewer225, 30 Aug1685",
+          "url": "https://klio.sh.ch/records/2cdb69c4b57e4ac091200dd98f69e95e/c69e65e985622df0f7733333be8431da/preview?context=%2Frecords%2F2cdb69c4b57e4ac091200dd98f69e95e&options=%7B%22pages%22%3A%5B224%2C225%5D%2C%22pan%22%3A%7B%22x%22%3A1.273%2C%22y%22%3A0.798%7D%2C%22zoom%22%3A0.959%7D"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "correll_anna_erzinger_candidate": {
+      "name": "Anna Erzinger (candidate)",
+      "years": "fl. 1685",
+      "place": "Gächlingen, Schaffhausen, Switzerland",
+      "parents": [],
+      "note": "The 30 Aug1685 original Gächlingen baptism names mother Anna, maiden surname read as Erzinger (transcription tentative). The child’s identification with Moses Schnetzler who married Elisabeth Wanner in 1715 is strong but not independently proven. No parents or dates beyond the original baptism inferred.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Original Neunkirch baptism register 1-23/1 viewer225, 30 Aug1685",
+          "url": "https://klio.sh.ch/records/2cdb69c4b57e4ac091200dd98f69e95e/c69e65e985622df0f7733333be8431da/preview?context=%2Frecords%2F2cdb69c4b57e4ac091200dd98f69e95e&options=%7B%22pages%22%3A%5B224%2C225%5D%2C%22pan%22%3A%7B%22x%22%3A1.273%2C%22y%22%3A0.798%7D%2C%22zoom%22%3A0.959%7D"
         }
       ],
       "branch": "Eckert"

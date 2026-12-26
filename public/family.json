@@ -2365,7 +2365,7 @@
         "correll_moses_schnetzler",
         "correll_elsbeth_wanner"
       ],
-      "note": "Born February 1723, baptized 28 February in Gächlingen, Herrschaft Neunkirch, Switzerland; married Johann Jacob Correll 14 Dec1749. The original York Moravian funeral register p138 entry160 names her parents Moses Schnäzler and Elisabeth née Wanner, birth locality and baptism date, husband, and son Johann Jacob married Susanna Geiselmann; died 10 Aug1798, buried 11 Aug1798. Independent Gächlingen church record (early 19th-century parish copy) p5 precisely matches baptism date, names parents Moses Schnetzler and Elsbeth Wanner, sponsors Sebastian Vögeli and Magdalena Murbach. This disproves the earlier Kauffman maiden-name assignment for this woman. The 1761 Lancaster deed naming another Magdalena, wife of John Correll, as Andrew Kauffman’s daughter is a distinct unresolved identity, not this verified ancestor. The original contemporaneous Neunkirch mixed parish register p95, 28 Feb1723, Gächlingen baptism, names Magdalena, parents Moses Schnetzler and Elisabetha Wannerin; witnesses Sebastian Vögelin and Magdalena Murbachin. This is the original behind the later copy and matches the Pennsylvania funeral. Original Neunkirch mixed parish marriage register viewer589 records Moses Schnetzler and Elisabetha Wannerin of Schleitheim marrying on 11 Nov1715 in Gächlingen.",
+      "note": "Born February 1723, baptized 28 February in Gächlingen, Herrschaft Neunkirch, Switzerland; married Johann Jacob Correll 14 Dec1749. The original York Moravian funeral register p138 entry160 names her parents Moses Schnäzler and Elisabeth née Wanner, birth locality and baptism date, husband, and son Johann Jacob married Susanna Geiselmann; died 10 Aug1798, buried 11 Aug1798. Independent Gächlingen church record (early 19th-century parish copy) p5 precisely matches baptism date, names parents Moses Schnetzler and Elsbeth Wanner, sponsors Sebastian Vögeli and Magdalena Murbach. This disproves the earlier Kauffman maiden-name assignment for this woman. The 1761 Lancaster deed naming another Magdalena, wife of John Correll, as Andrew Kauffman’s daughter is a distinct unresolved identity, not this verified ancestor. The original contemporaneous Neunkirch mixed parish register p95, 28 Feb1723, Gächlingen baptism, names Magdalena, parents Moses Schnetzler and Elisabetha Wannerin; witnesses Sebastian Vögelin and Magdalena Murbachin. This is the original behind the later copy and matches the Pennsylvania funeral. Original Neunkirch mixed parish marriage register viewer589 records Moses Schnetzler and Elisabetha Wannerin of Schleitheim marrying on 11 Nov1715 in Gächlingen. An archival emigration list published by Ernst Steinemann in 1936 p96 records unmarried Maria Schnezler from Gächlingen going to Pennsylvania in 1744. This does not name parents and could describe another relative or individual rather than Magdalena.",
       "status": "confirmed",
       "sources": [
         {
@@ -2387,6 +2387,10 @@
         {
           "label": "Original Neunkirch marriage register 1-23/2 viewer589",
           "url": "https://klio.sh.ch/records/63800cb2f7b1499f864128e582313fb1/45bc39af52d2f0025a97961bfb7ccbbb/preview?context=%2Frecords%2F63800cb2f7b1499f864128e582313fb1&options=%7B%22pages%22%3A%5B588%2C589%5D%2C%22pan%22%3A%7B%22x%22%3A1.235%2C%22y%22%3A0.945%7D%2C%22zoom%22%3A0.959%7D"
+        },
+        {
+          "label": "Ernst Steinemann, Zur schaffhauserischen Auswanderung 1936 p96",
+          "url": "https://doi.org/10.5169/seals-840975"
         }
       ],
       "branch": "Eckert"
@@ -3514,7 +3518,7 @@
         "johannvalentin1580",
         "annahoffmann"
       ],
-      "note": "Potential father of Catharina; the earlier Dithmar chain is a compiled genealogy requiring primary confirmation. Public indexed baptism of Catharina Margretha Diethmaren, 28 December 1656, names father Valentin; earlier link to Johann Valentin and Anna Margaretha Hoffmann not independently established.",
+      "note": "Potential father of Catharina; the earlier Dithmar chain is a compiled genealogy requiring primary confirmation. Public indexed baptism of Catharina Margretha Diethmaren, 28 December 1656, names father Valentin; earlier link to Johann Valentin and Anna Margaretha Hoffmann not independently established. A detailed compiled entry cites Catharina’s 28 Dec1656 Rumbach baptism no114, naming sponsors Franz Gerhardt, Johannes Cunz, Hans Schneider, Johanna Katharina Dithmar, Maria Elisabetha Manderschied and Margaretha Ostertag. The proposed elder Dithmar family includes Johanna Catharina and Franz Gerhardt (husband of Margaretha Kunigunde); this is a potentially important collateral link to test against original records. No original sponsor image examined yet.",
       "status": "provisional",
       "sources": [
         {
@@ -3524,6 +3528,10 @@
         {
           "label": "1656 Bergzabern baptism index Catharina Margretha Diethmaren",
           "url": "https://www.familysearch.org/ark:/61903/1:1:NVBF-W8N?lang=en"
+        },
+        {
+          "label": "Morgenthaler compiled Catharina profile citing baptism no114",
+          "url": "https://gw.geneanet.org/robmor?lang=fr&n=dithmar&p=catharina+margaretha+elisabetha"
         }
       ],
       "branch": "Eckert"
@@ -3614,7 +3622,7 @@
       "parents": [
         "bartholomaus"
       ],
-      "note": "Tentative branch reported in compiled genealogy and German historical biographical references. Parentage of the younger Johann Valentin must be verified.",
+      "note": "Tentative branch reported in compiled genealogy and German historical biographical references. Parentage of the younger Johann Valentin must be verified. The Palatinate pastor lexicon Wernher Johannes entry with references to Kuby/Kastens (2007) and Stuck names Johann Valentin Diethmar (1540–1610, from Waltershausen, Thuringia), husband of Anna Margaretha Sturtz, court official at Bitsch and Zweibrücken, as maternal grandfather of Johannes Wernher (1604–1642). Dates conflict with the compiled 1550–1613 estimate; the link to the younger Dithmar remains unproved.",
       "status": "provisional",
       "sources": [
         {
@@ -3624,6 +3632,10 @@
         {
           "label": "Palatinate historical biographies, Dithmar entries",
           "url": "https://www.eberhard-ref.net/pf%C3%A4lzer-pers%C3%B6nlichkeiten/litera-d/"
+        },
+        {
+          "label": "Palatinate pastor lexicon Wernher Johannes B5876, references538–541",
+          "url": "https://www.eberhard-ref.net/pf%C3%A4lzisches-pfarrerlexikon/pfarrerlexikon-alte-fassung/litera-w-z/"
         }
       ],
       "branch": "Eckert"
@@ -12533,7 +12545,7 @@
         "ruchti_christen_candidate",
         "ruchti_verena_zimmermann_candidate"
       ],
-      "note": "Mennonite immigrant reported on Princess Augusta in September 1736 with son-in-law Christian Deppen; the local history cites Lancaster Deed B p.330, which is in fact Ruchty’s land purchase, not proof of his daughters. Older Kauffman compilation reports that Christian Ruchti of Hornberg married Anna Kaufmann on 24 Mar 1698 (not 13 Apr 1703, which applies to her sister and Peter Ruchti), and Swiss court record in 1712 identifies Christian as her brother’s brother-in-law. Original deed and register still needed. Original signatures verify immigrant Christian Ruchty aboard same ship as Christian Däppen; age 74 in actual passenger list, consistent with 30 March 1662 Steffisburg baptism to Christen Ruchti and Verena Zimmermann in cited church book vol.4 page63. A migration-project researcher explicitly disputes the identification of the immigrant as Anna Kauffmann’s husband; the reported 24 March marriage also conflicts with index date 1699 vs printed 1698. Earlier relationships therefore all provisional. The original 5 Dec 1739 deed B330–332 was inspected; it records John Page’s attorneys conveying Manor of Plumton land to Ruchty, recorded 9 June 1746. No heirs named. The relevant later 1755 Berks conveyances cited in local history remain unlocated.",
+      "note": "Mennonite immigrant reported on Princess Augusta in September 1736 with son-in-law Christian Deppen; the local history cites Lancaster Deed B p.330, which is in fact Ruchty’s land purchase, not proof of his daughters. Older Kauffman compilation reports that Christian Ruchti of Hornberg married Anna Kaufmann on 24 Mar 1698 (not 13 Apr 1703, which applies to her sister and Peter Ruchti), and Swiss court record in 1712 identifies Christian as her brother’s brother-in-law. Original deed and register still needed. Original signatures verify immigrant Christian Ruchty aboard same ship as Christian Däppen; age 74 in actual passenger list, consistent with 30 March 1662 Steffisburg baptism to Christen Ruchti and Verena Zimmermann in cited church book vol.4 page63. A migration-project researcher explicitly disputes the identification of the immigrant as Anna Kauffmann’s husband; the reported 24 March marriage also conflicts with index date 1699 vs printed 1698. Earlier relationships therefore all provisional. The original 5 Dec 1739 deed B330–332 was inspected; it records John Page’s attorneys conveying Manor of Plumton land to Ruchty, recorded 9 June 1746. No heirs named. The relevant later 1755 Berks conveyances cited in local history remain unlocated. The Princess Augusta passenger list age74 is a strong match for the 1662 Steffisburg baptism. The 1997 Yoder Newsletter calls Deppen his son-in-law, but the actual earlier deed B330 does not prove that relationship; the later 1755 conveyances are still needed. The Newsletter’s 1703 marriage date conflicts with separate research, so neither marriage date is accepted.",
       "sources": [
         {
           "label": "Press and Journal local history cites Lancaster Deed Book B p.330 naming Ruchty as father-in-law of Deppen",
@@ -12570,6 +12582,10 @@
         {
           "label": "Original Lancaster Deed Book B pp.330–332, 5 Dec 1739 (guest deed search)",
           "url": "https://searchiqs.com/palan/"
+        },
+        {
+          "label": "Steffisburg baptism register vol4 p63 catalog (not inspected)",
+          "url": "https://www.query.sta.be.ch/detail.aspx?ID=232447"
         }
       ],
       "status": "provisional",
@@ -12761,6 +12777,10 @@
         {
           "label": "Palatine Migration Project profile, references Steffisburg baptism vol.4 p.63 and disputed marriage vol.15 p.119",
           "url": "https://www.wikitree.com/wiki/Ruchti-3"
+        },
+        {
+          "label": "Indexed Steffisburg marriage Christen Hugli and Verena Zimmerman 12 Dec1651, researcher reports surname mistranscription",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JB-RBXT"
         }
       ],
       "branch": "Fry"
@@ -12770,12 +12790,20 @@
       "years": "17th century",
       "place": "Steffisburg, Bern, Switzerland",
       "parents": [],
-      "note": "Named parent of Christian in cited 30 Mar 1662 Steffisburg baptism, volume 4 p.63, via Palatine Migration Project profile. Identity as parent of emigrant is probable but original scan not inspected.",
+      "note": "Named parent of Christian in cited 30 Mar 1662 Steffisburg baptism, volume 4 p.63, via Palatine Migration Project profile. Identity as parent of emigrant is probable but original scan not inspected. A document-derived research report describes 20 Feb1681 Steffisburg lower court proceedings, Hans Zimmermann age78 living with daughter Verena and husband Christen Ruchti; researcher gives Verena’s mother Agatha Hebysen. The original volume is catalogued but not examined; additional parental links remain a research lead.",
       "status": "provisional",
       "sources": [
         {
           "label": "Palatine Migration Project profile, references Steffisburg baptism vol.4 p.63 and disputed marriage vol.15 p.119",
           "url": "https://www.wikitree.com/wiki/Ruchti-3"
+        },
+        {
+          "label": "Larry Zimmermann research citing 1681 lower court proceeding",
+          "url": "https://www.geneal-forum.com/phpbb/phpBB3/viewtopic.php?p=111980#p111980"
+        },
+        {
+          "label": "Bern Genealogical-Heraldic Society Steffisburg Chorgerichtsmanual 1677–1692 catalog",
+          "url": "https://www.ghgb.ch/angebot-chorgerichtsmanuale-s.html"
         }
       ],
       "branch": "Fry"
@@ -15422,6 +15450,14 @@
         {
           "label": "Bern State Archive Eggiwil baptism register, p97",
           "url": "https://www.query.sta.be.ch/Dateien/18/D94687.pdf#page=97"
+        },
+        {
+          "label": "Contemporaneous 1672 refugee report pp3 entries49/50 (Michel Schenk ages81 and32)",
+          "url": "https://stars.library.ucf.edu/cgi/viewcontent.cgi?article=1346&context=printmigrationnetwork-doopsgezinde-565a#page=3"
+        },
+        {
+          "label": "Bern archive Eggiwil baptism manuscript p97, PDF p50 (not visually inspected in this pass)",
+          "url": "https://www.query.sta.be.ch/Dateien/18/D94687.pdf#page=50"
         }
       ],
       "branch": "Eckert"
@@ -15451,6 +15487,10 @@
         {
           "label": "Original-derived 1672 refugee list continued, Müller p203",
           "url": "https://www.e-rara.ch/bes_1/content/pagetext/15463301"
+        },
+        {
+          "label": "Contemporaneous 1672 refugee report pp3 entries49/50 (Michel Schenk ages81 and32)",
+          "url": "https://stars.library.ucf.edu/cgi/viewcontent.cgi?article=1346&context=printmigrationnetwork-doopsgezinde-565a#page=3"
         }
       ],
       "branch": "Eckert"
@@ -15463,7 +15503,7 @@
         "host_stauffer_hans",
         "host_neuenschwander_madlena"
       ],
-      "note": "Davis’s church-derived research names parents Hans Stauffer and Madlena Neuenschwander, marriage to Michael Jr in 1660 and four children; her family was among the Anabaptists expelled in October1671. Money left to her brother in 1707 suggests but does not prove death that year. The ancestry connection to the Pennsylvania Hostetter family remains conditional on the identification of the Swiss-born Hans with the 1733 Helmhof testator.",
+      "note": "Davis’s church-derived research names parents Hans Stauffer and Madlena Neuenschwander, marriage to Michael Jr in 1660 and four children; her family was among the Anabaptists expelled in October1671. Money left to her brother in 1707 suggests but does not prove death that year. The ancestry connection to the Pennsylvania Hostetter family remains conditional on the identification of the Swiss-born Hans with the 1733 Helmhof testator. Contemporary 1672 refugee report entry40 describes elder Christian Stauffer and entry44 his grandson Hans (age27, unmarried). Published 1929 extracts of Hans Stauffer’s historic ledger refer to inheritance from grandfather, marriage gift from father in Switzerland c1685, father in Feb1695 and sister Anneli inheritance1707. This is collateral support for the Davis identification, but the ledger does not name Anneli’s married surname. Do not accept the 1929 editor’s conflicting Daniel genealogy.",
       "status": "provisional",
       "sources": [
         {
@@ -15477,6 +15517,14 @@
         {
           "label": "Original-derived 1672 refugee list continued, Müller p203",
           "url": "https://www.e-rara.ch/bes_1/content/pagetext/15463301"
+        },
+        {
+          "label": "Hans Stauffer account-book extracts, PGM 1929 p296",
+          "url": "https://genpa.org/wp-content/uploads/publications/pennsylvania-genealogical-magazine/Vol.X_No.3-Pages-293-326.pdf#page=4"
+        },
+        {
+          "label": "Contemporaneous 1672 refugee report p3 entries40/44",
+          "url": "https://stars.library.ucf.edu/cgi/viewcontent.cgi?article=1346&context=printmigrationnetwork-doopsgezinde-565a#page=3"
         }
       ],
       "branch": "Eckert"
@@ -15539,15 +15587,30 @@
     },
     "host_stauffer_hans": {
       "name": "Hans Stauffer",
-      "years": "fl.1643",
+      "years": "bap.1613?–?",
       "place": "Eggiwil, Bern, Switzerland",
-      "parents": [],
-      "note": "Davis identifies him as father of Anna Stauffer, wife of Michael Schenk Jr. The same article names persecuted Anabaptist preacher Christian Stauffer as Anna’s grandfather, imprisoned Thun in 1644 and exiled in 1671; exact intermediate relationship requires further source verification. The ancestry connection to the Pennsylvania Hostetter family remains conditional on the identification of the Swiss-born Hans with the 1733 Helmhof testator.",
+      "parents": [
+        "host_stauffer_christian_candidate",
+        "host_opliger_adelheit_candidate"
+      ],
+      "note": "Davis identifies him as father of Anna Stauffer, wife of Michael Schenk Jr. The same article names persecuted Anabaptist preacher Christian Stauffer as Anna’s grandfather, imprisoned Thun in 1644 and exiled in 1671; exact intermediate relationship requires further source verification. The ancestry connection to the Pennsylvania Hostetter family remains conditional on the identification of the Swiss-born Hans with the 1733 Helmhof testator. Davis’s parish-derived Stauffer research and Felix Aeppli family chart identify Hans, baptized 18 Apr1613 at Signau, as son of Christian Stauffer and Adelheit Opliger, and husband of Magdalena Neuenschwander. The parish image reference is known but has not been personally examined. These are provisional parents, and the Pennsylvania Hostetter bridge is not established.",
       "status": "provisional",
       "sources": [
         {
           "label": "Davis, Pennsylvania Mennonite Heritage Jan1994 p29, Eggiwil and refugee records",
           "url": "https://occgs.com/projects/rescue/locations/pennsylvania/VARIOUS%20Counties-MISC.pdf#page=15"
+        },
+        {
+          "label": "Richard W. Davis Stauffer family history pp26–28",
+          "url": "https://sites.google.com/site/staufferstamm/fathers/christian"
+        },
+        {
+          "label": "Felix Aeppli Stauffer genealogical chart p1",
+          "url": "https://aeppli.ch/Stammb/NameStauffer.pdf"
+        },
+        {
+          "label": "Signau original baptism image reference 18 Apr1613 (not inspected)",
+          "url": "https://familysearch.org/ark:/61903/3:1:939L-LQSV-K8"
         }
       ],
       "branch": "Eckert"
@@ -15854,7 +15917,7 @@
         "correll_hans_jacob_schnetzler_candidate",
         "correll_anna_erzinger_candidate"
       ],
-      "note": "Named as parent of Magdalena in both her 28 Feb 1723 Swiss baptism in the Gächlingen parish copy and her original 1798 York Moravian funeral record. Exact dates, parents and migration history remain unverified. The original contemporaneous Neunkirch mixed parish register p95, 28 Feb1723, Gächlingen baptism, names Magdalena, parents Moses Schnetzler and Elisabetha Wannerin; witnesses Sebastian Vögelin and Magdalena Murbachin. This is the original behind the later copy and matches the Pennsylvania funeral. Original Neunkirch mixed parish marriage register viewer589 records Moses Schnetzler and Elisabetha Wannerin of Schleitheim marrying on 11 Nov1715 in Gächlingen. The contemporaneous Neunkirch parish register 1-23/1, viewer225, records a Gächlingen baptism 30 Aug1685, Moses son of Hans Jacob Schnetzler and Anna (surname apparently Erzinger), witnesses Marx Vögeli and Elisabeth Müller. The uncommon given name, identical village and plausible age 30 at the established 1715 marriage make this a strong candidate identification, but the marriage does not independently name his parents. Retain the candidate ancestry as provisional.",
+      "note": "Named as parent of Magdalena in both her 28 Feb 1723 Swiss baptism in the Gächlingen parish copy and her original 1798 York Moravian funeral record. Exact dates, parents and migration history remain unverified. The original contemporaneous Neunkirch mixed parish register p95, 28 Feb1723, Gächlingen baptism, names Magdalena, parents Moses Schnetzler and Elisabetha Wannerin; witnesses Sebastian Vögelin and Magdalena Murbachin. This is the original behind the later copy and matches the Pennsylvania funeral. Original Neunkirch mixed parish marriage register viewer589 records Moses Schnetzler and Elisabetha Wannerin of Schleitheim marrying on 11 Nov1715 in Gächlingen. The contemporaneous Neunkirch parish register 1-23/1, viewer225, records a Gächlingen baptism 30 Aug1685, Moses son of Hans Jacob Schnetzler and Anna (surname apparently Erzinger), witnesses Marx Vögeli and Elisabeth Müller. The uncommon given name, identical village and plausible age 30 at the established 1715 marriage make this a strong candidate identification, but the marriage does not independently name his parents. Retain the candidate ancestry as provisional. Original parish baptisms name three older children of Moses and Elisabeth: Hans Jacob (26 Jul1716), Hans (12 Sep1717), and Ulrich (9 Jul1719), all with sponsors Ulrich Rüdi and Maria Huber. The first son named Hans Jacob is additional circumstantial evidence for the proposed Hans Jacob grandfather, not conclusive parentage.",
       "status": "confirmed",
       "sources": [
         {
@@ -15880,6 +15943,14 @@
         {
           "label": "Historical study confirms Neunkirch baptism register gap 1653–1663",
           "url": "https://klettgau-historia.de/downloads/henrici--albicastro-herkunft-d.-barockmusikers.pdf#page=10"
+        },
+        {
+          "label": "Neunkirch 1-23/2 original baptism page85, Hans Jacob 1716",
+          "url": "https://klio.sh.ch/records/63800cb2f7b1499f864128e582313fb1/45bc39af52d2f0025a97961bfb7ccbbb/preview?context=%2Frecords%2F63800cb2f7b1499f864128e582313fb1&options=%7B%22pages%22%3A%5B84%2C85%5D%2C%22pan%22%3A%7B%22x%22%3A0.625%2C%22y%22%3A0.638%7D%2C%22zoom%22%3A0.944%7D"
+        },
+        {
+          "label": "Neunkirch 1-23/2 original baptism viewer87, Hans 1717",
+          "url": "https://klio.sh.ch/records/63800cb2f7b1499f864128e582313fb1/45bc39af52d2f0025a97961bfb7ccbbb/preview?context=%2Frecords%2F63800cb2f7b1499f864128e582313fb1&options=%7B%22pages%22%3A%5B86%2C87%5D%2C%22pan%22%3A%7B%22x%22%3A1.003%2C%22y%22%3A0.724%7D%2C%22zoom%22%3A0.944%7D"
         }
       ],
       "branch": "Eckert"
@@ -15889,7 +15960,7 @@
       "years": "fl. 1715–1723",
       "place": "Schleitheim → Gächlingen, Schaffhausen, Switzerland",
       "parents": [],
-      "note": "Named as parent of Magdalena in both her 28 Feb 1723 Swiss baptism in the Gächlingen parish copy and her original 1798 York Moravian funeral record. Exact dates, parents and migration history remain unverified. The original contemporaneous Neunkirch mixed parish register p95, 28 Feb1723, Gächlingen baptism, names Magdalena, parents Moses Schnetzler and Elisabetha Wannerin; witnesses Sebastian Vögelin and Magdalena Murbachin. This is the original behind the later copy and matches the Pennsylvania funeral. Original Neunkirch mixed parish marriage register viewer589 records Moses Schnetzler and Elisabetha Wannerin of Schleitheim marrying on 11 Nov1715 in Gächlingen. A Schleitheim 1695 Elisabeth Wanner daughter of Jacob and Barbara was subsequently recorded marrying Hans Häusli in 1726 and dying in 1756. Without evidence of earlier marriage or widowhood, that baptism is not safely attributable to our Elisabeth. No parent assignment is made.",
+      "note": "Named as parent of Magdalena in both her 28 Feb 1723 Swiss baptism in the Gächlingen parish copy and her original 1798 York Moravian funeral record. Exact dates, parents and migration history remain unverified. The original contemporaneous Neunkirch mixed parish register p95, 28 Feb1723, Gächlingen baptism, names Magdalena, parents Moses Schnetzler and Elisabetha Wannerin; witnesses Sebastian Vögelin and Magdalena Murbachin. This is the original behind the later copy and matches the Pennsylvania funeral. Original Neunkirch mixed parish marriage register viewer589 records Moses Schnetzler and Elisabetha Wannerin of Schleitheim marrying on 11 Nov1715 in Gächlingen. A Schleitheim 1695 Elisabeth Wanner daughter of Jacob and Barbara was subsequently recorded marrying Hans Häusli in 1726 and dying in 1756. Without evidence of earlier marriage or widowhood, that baptism is not safely attributable to our Elisabeth. No parent assignment is made. Original parish baptisms name three older children of Moses and Elisabeth: Hans Jacob (26 Jul1716), Hans (12 Sep1717), and Ulrich (9 Jul1719), all with sponsors Ulrich Rüdi and Maria Huber. The first son named Hans Jacob is additional circumstantial evidence for the proposed Hans Jacob grandfather, not conclusive parentage. Schleitheim baptism register contains numerous Elisabeth Wanner daughters in 1685–1700. Two candidate women had documented later marriages in 1726 and 1729; at least three other candidates with no local marriage/death record remain unresolved. Her 1715 marriage gives exact hometown but does not identify parents.",
       "status": "confirmed",
       "sources": [
         {
@@ -15911,6 +15982,18 @@
         {
           "label": "Schleitheim parish register catalog (research target)",
           "url": "https://klio.sh.ch/records/d44c30219d3f40c8a0c8782d066fd1c7"
+        },
+        {
+          "label": "Neunkirch 1-23/2 original baptism page85, Hans Jacob 1716",
+          "url": "https://klio.sh.ch/records/63800cb2f7b1499f864128e582313fb1/45bc39af52d2f0025a97961bfb7ccbbb/preview?context=%2Frecords%2F63800cb2f7b1499f864128e582313fb1&options=%7B%22pages%22%3A%5B84%2C85%5D%2C%22pan%22%3A%7B%22x%22%3A0.625%2C%22y%22%3A0.638%7D%2C%22zoom%22%3A0.944%7D"
+        },
+        {
+          "label": "Neunkirch 1-23/2 original baptism viewer87, Hans 1717",
+          "url": "https://klio.sh.ch/records/63800cb2f7b1499f864128e582313fb1/45bc39af52d2f0025a97961bfb7ccbbb/preview?context=%2Frecords%2F63800cb2f7b1499f864128e582313fb1&options=%7B%22pages%22%3A%5B86%2C87%5D%2C%22pan%22%3A%7B%22x%22%3A1.003%2C%22y%22%3A0.724%7D%2C%22zoom%22%3A0.944%7D"
+        },
+        {
+          "label": "Schleitheim family register 1-31/9 p25 viewer33",
+          "url": "https://klio.sh.ch/records/031272f7d2cb4bc3b79cf5bd2dd745b1/5562f3f00942cc893eeb2d63b93c9812/preview?context=%2Frecords%2F031272f7d2cb4bc3b79cf5bd2dd745b1&options=%7B%22pages%22%3A%5B32%2C33%5D%2C%22pan%22%3A%7B%22x%22%3A1.001%2C%22y%22%3A0.782%7D%2C%22zoom%22%3A0.874%7D"
         }
       ],
       "branch": "Eckert"
@@ -15971,6 +16054,52 @@
         {
           "label": "Original Neunkirch baptism register 1-23/1 viewer225, 30 Aug1685",
           "url": "https://klio.sh.ch/records/2cdb69c4b57e4ac091200dd98f69e95e/c69e65e985622df0f7733333be8431da/preview?context=%2Frecords%2F2cdb69c4b57e4ac091200dd98f69e95e&options=%7B%22pages%22%3A%5B224%2C225%5D%2C%22pan%22%3A%7B%22x%22%3A1.273%2C%22y%22%3A0.798%7D%2C%22zoom%22%3A0.959%7D"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "host_stauffer_christian_candidate": {
+      "name": "Christian Stauffer (candidate)",
+      "years": "c.1581–?",
+      "place": "Signau, Bern, Switzerland / Dirmstein, Palatinate (candidate)",
+      "parents": [],
+      "note": "Davis and Aeppli’s research name Christian Stauffer and Adelheit Opliger as parents of Hans baptized 18 Apr1613; their marriage is reported at Signau 18 Jun1610. A contemporaneous Dutch printed translation of the January 1672 Mennonite refugee report entry40 describes Christiaen Stauffert, age over 90, married to a second wife of 70, whose descendants numbered 94 and who arrived without property. Entry44 names his grandson Hans Stauffert age27, unmarried; this is NOT Hans baptized 1613. The report proves the older refugee’s existence, not his identity as father of Hans baptized 1613. A 1615 Signau contract transcription refers to a deceased Christen Stouffer and his widow/children, in conflict with the proposed identification with the 1672 exile. Exact identity and earlier family links therefore remain provisional. If all intervening proposed links hold, Christian is Liam’s 13th great-grandfather.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Richard W Davis Stauffer family history pp26–28",
+          "url": "https://sites.google.com/site/staufferstamm/fathers/christian"
+        },
+        {
+          "label": "Felix Aeppli Stauffer genealogical chart p1",
+          "url": "https://aeppli.ch/Stammb/NameStauffer.pdf"
+        },
+        {
+          "label": "Contemporaneous 1672 refugee report, Amsterdam archive SAA565.A_1248.03, UCF PDF p3 entries40/44",
+          "url": "https://stars.library.ucf.edu/cgi/viewcontent.cgi?article=1346&context=printmigrationnetwork-doopsgezinde-565a#page=3"
+        },
+        {
+          "label": "1615 Signau contract transcription, conflicting candidate",
+          "url": "https://gw.geneanet.org/geriweiss?lang=en&n=stauffer&oc=17&p=anna"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "host_opliger_adelheit_candidate": {
+      "name": "Adelheit Opliger (candidate)",
+      "years": "fl.1610–1613",
+      "place": "Signau, Bern, Switzerland",
+      "parents": [],
+      "note": "Davis’s parish-derived history and Aeppli’s chart name Adelheit as wife of Christian and mother of Hans baptized18 Apr1613; marriage reported at Signau18 Jun1610. Earlier parents Peter Opliger and Adelheit Blonier are reported but not independently verified. She is not the unnamed second wife of the 1672 refugee. Parentage and identities remain provisional.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Richard W Davis Stauffer family history pp26–28",
+          "url": "https://sites.google.com/site/staufferstamm/fathers/christian"
+        },
+        {
+          "label": "Felix Aeppli Stauffer genealogical chart p1",
+          "url": "https://aeppli.ch/Stammb/NameStauffer.pdf"
         }
       ],
       "branch": "Eckert"
@@ -17949,6 +18078,28 @@
         {
           "label": "Household-register reconstruction of Höhn family",
           "url": "https://gw.geneanet.org/uezuercher?lang=en&n=hohn&oc=1&p=maria"
+        }
+      ]
+    },
+    {
+      "title": "Earlier Stauffer and Opliger parents (conflicting, not attached)",
+      "note": "Davis’s transcriptions and Aeppli’s chart propose Niclaus (Claus) Stauffer, c1555–1615, and Trini/Katharina Leemann as parents of Christian, based partly on 1609 and 1611 baptism references naming Claus; Adelheit Opliger’s proposed parents Peter Opliger and Adelheit Blonier are also named. A 1615 contract transcription mentioning a deceased Christen Stouffer contradicts the proposed identity with the 1672 refugee. The chart’s earlier Niklaus c1495 and Ulrich c1528 are not independently verified. Do not attach these generations until identities and original sources resolve.",
+      "sources": [
+        {
+          "label": "Davis, Niclaus Stauffer research",
+          "url": "https://sites.google.com/site/staufferstamm/fathers/niclaus"
+        },
+        {
+          "label": "Davis, Christian Stauffer research",
+          "url": "https://sites.google.com/site/staufferstamm/fathers/christian"
+        },
+        {
+          "label": "Aeppli genealogy chart",
+          "url": "https://aeppli.ch/Stammb/NameStauffer.pdf"
+        },
+        {
+          "label": "1615 conflicting Signau contract transcription",
+          "url": "https://gw.geneanet.org/geriweiss?lang=en&n=stauffer&oc=17&p=anna"
         }
       ]
     }

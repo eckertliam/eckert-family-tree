@@ -6715,8 +6715,11 @@
       "name": "Margaret Seitzinger",
       "years": "1753–1819?",
       "place": "Reading / Sinking Spring, PA",
-      "parents": [],
-      "note": "Wife of George Krick according to 1909 county annals; reported born March 6 1753, died March 9 1819. Parentage unresolved.",
+      "parents": [
+        "seitzinger_nicholas_1726",
+        "filsmeyer_anna_maria"
+      ],
+      "note": "Wife of George Krick according to 1909 county annals; reported born March 6 1753, died March 9 1819. Parentage unresolved. Philip Filsmeyer’s will dated 23 Mar1769, proved 28 Sep1775, explicitly bequeaths money to granddaughter Margaretha Seitzinger and refers to children of deceased daughter Maria and their parents Nicholas and Maria. A compiled sibling reconstruction identifies Margaret, wife of George Krick, with that family. This is a promising but still provisional direct parent link.",
       "status": "provisional",
       "sources": [
         {
@@ -6726,6 +6729,22 @@
         {
           "label": "Compiled genealogy, George Krick and Margaret Seitzinger",
           "url": "https://www.friede-abrahamson-genealogy.com/g0/p423.htm"
+        },
+        {
+          "label": "Berks County will abstracts, Philip Filsmeyer 1769/1775, vol2 p235",
+          "url": "https://berks.pagenweb.org/oldberkssite/wills/Abstracts1771-1775.html"
+        },
+        {
+          "label": "Genealogical Society of Pennsylvania Berks County wills p22",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/40-80-Berks-County-Wills.pdf#page=22"
+        },
+        {
+          "label": "Seitzinger collateral sibling reconstruction",
+          "url": "https://www.wikitree.com/wiki/Seitzinger-34"
+        },
+        {
+          "label": "FamilySearch collaborative profile, Anna Maria Filsmayer",
+          "url": "https://ancestors.familysearch.org/en/27PN-23R/anna-maria-filsmayer-1728-1768"
         }
       ],
       "branch": "Eckert"
@@ -7094,27 +7113,41 @@
       "years": "17th–18th century",
       "place": "Palatinate, Germany",
       "parents": [],
-      "note": "Named in 2000 Steffey family genealogy as father of Johann Philip; original baptism not examined.",
+      "note": "Named in 2000 Steffey family genealogy as father of Johann Philip; original baptism not examined. Original burial record of Elisabetha Haller in January 1726 names Johann Stephan as her husband, resident of Climbach. Their direct parentage of Johann Philip still requires his original baptism.",
       "status": "provisional",
       "sources": [
         {
           "label": "Steffey and Stephens, Ancestry and Descendants of Johan Philip Steffen (2000)",
           "url": "https://books.google.com/books/about/Ancestry_and_Descendants_of_Johan_Philip.html?id=W1XXnQEACAAJ"
+        },
+        {
+          "label": "Original Wingen parish burial register 3 E 537/1 scan138, 13/15 Jan1726",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F138"
         }
       ],
       "branch": "Eckert"
     },
     "elizabethhaller": {
       "name": "Elizabeth Haller",
-      "years": "17th–18th century",
-      "place": "Palatinate, Germany",
-      "parents": [],
-      "note": "Named in 2000 Steffey family genealogy as mother of Johann Philip; original register needed.",
+      "years": "c.1666–1726",
+      "place": "Zürich area, Switzerland → Climbach, Alsace, France",
+      "parents": [
+        "haller_johann_heinrich"
+      ],
+      "note": "Named in 2000 Steffey family genealogy as mother of Johann Philip; original register needed. Original Wingen burial register explicitly records death 13 January 1726, burial 15 January at Climbach, wife of Johann Stephan, daughter of Johann Heinrich Haller, born in the Zürich region. The precise place appears to read Dänigen/Däniken but remains uncertain; no matching 1666 Dällikon baptism found. Exact relationship to Philip still provisional.",
       "status": "provisional",
       "sources": [
         {
           "label": "Steffey and Stephens, Ancestry and Descendants of Johan Philip Steffen (2000)",
           "url": "https://books.google.com/books/about/Ancestry_and_Descendants_of_Johan_Philip.html?id=W1XXnQEACAAJ"
+        },
+        {
+          "label": "Original Wingen parish burial register 3 E 537/1 scan138, 13/15 Jan1726",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F138"
+        },
+        {
+          "label": "Original Dällikon baptism register 1666 (negative search)",
+          "url": "https://archivkatalog.ji.zh.ch/Dateien/310/D1550466.pdf#page=56"
         }
       ],
       "branch": "Eckert"
@@ -9147,10 +9180,21 @@
       "name": "Ron Clark",
       "years": "",
       "place": "",
-      "parents": [],
-      "note": "Father of Luke, confirmed by Liam. Given name as supplied; further parentage and origins are still being researched.",
+      "parents": [
+        "clark_robert_william_duncan"
+      ],
+      "note": "Father of Luke, confirmed by Liam. Given name as supplied; further parentage and origins are still being researched. Robert W. Clark’s 1999 obituary names a son Ron; exact birth date aligns with Robert W. Duncan on the historical reservation census, and family-provided details support this identification. The father identification is strongly supported but a separate direct civil parentage document has not been found.",
       "status": "confirmed",
-      "sources": [],
+      "sources": [
+        {
+          "label": "Robert W. Clark 1999 Colorado Springs obituary transcription, birth date and son Ron",
+          "url": "https://www.genealogybuff.com/co/elpaso/webbbs_config.pl/noframes/read/137"
+        },
+        {
+          "label": "Original 1933 Wind River Shoshone Indian census, M595 roll504 frame29, p25, entries257–258",
+          "url": "https://archive.org/details/indiancensusroll504unit/page/n29/mode/1up"
+        }
+      ],
       "branch": "Clark"
     },
     "nancygreenbachman": {
@@ -14402,6 +14446,315 @@
         }
       ],
       "branch": "Eckert"
+    },
+    "clark_robert_william_duncan": {
+      "name": "Robert William Duncan Clark",
+      "years": "1933–1999",
+      "place": "Colorado Springs, Colorado / Wind River Shoshone Agency, Wyoming",
+      "parents": [
+        "clark_walter_r_duncan",
+        "clark_dorothy_beasley"
+      ],
+      "note": "Born Robert W. Duncan, 27 Feb 1933, in Colorado Springs. Original Shoshone Agency census 1 Apr 1933, p25, entry258, names him as son of Walter R. Duncan and Dorothy L. Duncan (Beasley). The 1940 and 1950 Colorado census indexes list Robert W. Clark with Emil and Edna Clark. His 1999 obituary gives exact same birth date and birthplace and names his son Ron; Emil’s 1997 obituary also names Robert W. Clark as his son. Colorado Springs cemetery register gives full name Robert William Clark. This evidence corroborates the family account of adoption by Emil Clark. The pedigree here shows biological parents; Emil E. Clark (1911–1997) and Edna V. Clark (d.1966) were his adoptive household, not his biological parents. Original court adoption decree not yet obtained. Emil’s livestock and rodeo involvement is independently corroborated by his listing on the ProRodeo Hall of Fame Wall of Honor (not necessarily an induction). Historical Shoshone census records establish his enrollment at the time, not the current citizenship of descendants. Duplicate evidence for the same name and precise birth date makes this a strong identification. Whether the Ron named in the obituary is Luke’s father is strongly supported by family testimony and Colorado connection; exact civil parentage remains unverified.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Original 1933 Wind River Shoshone Indian census, M595 roll504 frame29, p25, entries257–258",
+          "url": "https://archive.org/details/indiancensusroll504unit/page/n29/mode/1up"
+        },
+        {
+          "label": "Robert W. Clark 1999 Colorado Springs obituary transcription, birth date and son Ron",
+          "url": "https://www.genealogybuff.com/co/elpaso/webbbs_config.pl/noframes/read/137"
+        },
+        {
+          "label": "Emil Clark 1997 Colorado Springs Gazette obituary transcription",
+          "url": "https://genealogytrails.com/ark/clay/cobits.html"
+        },
+        {
+          "label": "1940 Florissant, Teller County, Colorado census index",
+          "url": "https://ldsgenealogy.com/CO/1940-Census-Florissant-CO.htm"
+        },
+        {
+          "label": "1950 El Paso County, Colorado census index, Robert W. Clark, Emil and Edna",
+          "url": "https://www.myheritage.com/census/us/1950census/clark/robert_clark/colorado/0"
+        },
+        {
+          "label": "Evergreen Cemetery, Colorado Springs, burial records for Robert William, Edna V and Emil E Clark",
+          "url": "https://interment.net/data/us/co/elpaso/evergreen/records-cla-cly.htm"
+        },
+        {
+          "label": "Professional Rodeo Hall of Fame Wall of Honor, Emil Clark 1911–1997",
+          "url": "https://www.prorodeohalloffame.com/wp-content/uploads/2019/01/WOH-Names.pdf#page=3"
+        }
+      ],
+      "branch": "Clark"
+    },
+    "clark_walter_r_duncan": {
+      "name": "Walter R. Duncan",
+      "years": "1911–1938",
+      "place": "Wind River Shoshone Agency, Wyoming / Colorado Springs, Colorado",
+      "parents": [
+        "clark_robert_duncan_1889"
+      ],
+      "note": "The 1926 original Shoshone Agency census lists Walter born 1911 with father Robert. The 1930 original agency census lists Walter R. age19, son of Robert, both residing in Colorado Springs. The 1933 original census lists Walter R. as head, married to Dorothy L. Beasley, and baby Robert W. as their son. Walter’s Crystal Valley Cemetery sexton record gives 1911–1938, interment 31 Aug 1938, and names Emil Clark as next of kin, a direct corroboration of the connection between the Duncan and Clark families. Walter’s mother and precise death circumstances remain unverified.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "label": "Original 1926 Shoshone Agency Indian census, roll502 frame16, Robert and Walter",
+          "url": "https://archive.org/details/indiancensusroll502unit/page/n16/mode/1up"
+        },
+        {
+          "label": "Original 1930 Wind River Shoshone Indian census, roll503 frame23 entries231–232",
+          "url": "https://archive.org/details/indiancensusroll503unit/page/n23/mode/1up"
+        },
+        {
+          "label": "Original 1933 Wind River Shoshone Indian census, M595 roll504 frame29, p25, entries257–258",
+          "url": "https://archive.org/details/indiancensusroll504unit/page/n29/mode/1up"
+        },
+        {
+          "label": "Crystal Valley Cemetery sexton records, Walter Duncan, next of kin Emil Clark",
+          "url": "https://www.tombstone-inscriptions.ppgs.org/dcrystal.htm"
+        }
+      ],
+      "branch": "Clark"
+    },
+    "clark_dorothy_beasley": {
+      "name": "Dorothy L. Beasley Duncan",
+      "years": "fl.1933",
+      "place": "Colorado Springs, Colorado",
+      "parents": [],
+      "note": "1933 original Wind River Shoshone Agency census lists Dorothy L. Duncan (Beasley, Dorothy L.), wife of Walter R. and mother in the household with son Robert W. She was noted as non-enrolled in that historical record. Her dates, parents, and later life remain to be verified.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "label": "Original 1933 Wind River Shoshone Indian census, M595 roll504 frame29, p25, entries257–258",
+          "url": "https://archive.org/details/indiancensusroll504unit/page/n29/mode/1up"
+        }
+      ],
+      "branch": "Clark"
+    },
+    "clark_robert_duncan_1889": {
+      "name": "Robert Duncan",
+      "years": "c.1889–?",
+      "place": "Wind River Shoshone Agency, Wyoming / Colorado Springs, Colorado",
+      "parents": [],
+      "note": "The 1926 original Shoshone Agency Indian census records Robert born 1889, head of household, and son Walter born 1911. The 1930 original census records Robert age40, married, head and Walter R. age19, son, both residing Colorado Springs. Walter’s 1933 census ID agrees with his 1930 entry. This documents the paternal Duncan lineage through historical Shoshone agency records. Parents, full birth and death dates, and spouse still unverified.",
+      "status": "confirmed",
+      "sources": [
+        {
+          "label": "Original 1926 Shoshone Agency Indian census, roll502 frame16, Robert and Walter",
+          "url": "https://archive.org/details/indiancensusroll502unit/page/n16/mode/1up"
+        },
+        {
+          "label": "Original 1926 roll heading, 30 Jun 1926, Shoshone Indians of Shoshone Agency, Wyoming",
+          "url": "https://archive.org/details/indiancensusroll502unit/page/n4/mode/1up"
+        },
+        {
+          "label": "Original 1930 Wind River Shoshone Indian census, roll503 frame23 entries231–232",
+          "url": "https://archive.org/details/indiancensusroll503unit/page/n23/mode/1up"
+        },
+        {
+          "label": "Original 1933 Wind River Shoshone Indian census, M595 roll504 frame29, p25, entries257–258",
+          "url": "https://archive.org/details/indiancensusroll504unit/page/n29/mode/1up"
+        }
+      ],
+      "branch": "Clark"
+    },
+    "haller_johann_heinrich": {
+      "name": "Johann Heinrich Haller",
+      "years": "fl.1666",
+      "place": "Zürich area, Switzerland",
+      "parents": [],
+      "note": "The original 1726 Wingen burial register explicitly identifies Johann Heinrich Haller as father of Elisabetha Haller, wife of Johann Stephan of Climbach. Her recorded age fits a birth in 1666. Exact Swiss place reading and original baptism remain unverified; no matching entry in Dällikon register. Her link through Johann Philip remains provisional pending his baptism.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Original Wingen parish burial register 3 E 537/1 scan138, 13/15 Jan1726",
+          "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F138"
+        },
+        {
+          "label": "Original Dällikon baptism register 1666 (negative search)",
+          "url": "https://archivkatalog.ji.zh.ch/Dateien/310/D1550466.pdf#page=56"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "seitzinger_nicholas_1726": {
+      "name": "Nicholas Seitzinger",
+      "years": "c.1726–1786/87",
+      "place": "Reading / Heidelberg, Berks County, Pennsylvania",
+      "parents": [],
+      "note": "The 1769 Filsmeyer will names Nicholas and Maria as parents of grandchildren. The estate of Nicholas Seitzinger senior was administered to eldest son Nicholas on 24 Jan1787. Berks birth index names Nicolaus and Anna Maria/Maria for sons Alexander 1761 and Michael 1763, matching grandchildren in the will; Nicholas 1758 has a differing maternal name. Tüngental birth and exact dates are compiled only. Connection to wife of George Krick remains provisional.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Berks County will abstracts, Philip Filsmeyer 1769/1775, vol2 p235",
+          "url": "https://berks.pagenweb.org/oldberkssite/wills/Abstracts1771-1775.html"
+        },
+        {
+          "label": "Genealogical Society of Pennsylvania Berks County wills p22",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/40-80-Berks-County-Wills.pdf#page=22"
+        },
+        {
+          "label": "Berks County estate administrations, Nicholas Seitzinger, 24 Jan1787",
+          "url": "https://berks.pagenweb.org/oldberkssite/wills/Admins1786-1790.html"
+        },
+        {
+          "label": "GSP Berks county birth index, Nicolaus and Maria Seitzinger children p63",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Berks_County_Births_Power-Shneyder_264-327.pdf#page=63"
+        },
+        {
+          "label": "Seitzinger collateral sibling reconstruction",
+          "url": "https://www.wikitree.com/wiki/Seitzinger-34"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "filsmeyer_anna_maria": {
+      "name": "Johanna Maria (Anna Maria) Filsmeyer",
+      "years": "bap.1728–before 1769",
+      "place": "Langenselbold, Hesse (candidate) → Berks County, PA",
+      "parents": [
+        "filsmeyer_philip",
+        "stamm_anna_margaretha"
+      ],
+      "note": "Philip’s 1769 will names his deceased daughter Maria and refers to parents Nicholas and Maria, with granddaughter Margaretha Seitzinger named separately. A source citing Burgert records baptism 1 Aug 1728 at Langenselbold to Philip Filtzmeyer and Anna Margaretha Stamm. Original German register gated, so identity and exact transatlantic connection remain provisional. No verified exact death date.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Berks County will abstracts, Philip Filsmeyer 1769/1775, vol2 p235",
+          "url": "https://berks.pagenweb.org/oldberkssite/wills/Abstracts1771-1775.html"
+        },
+        {
+          "label": "Genealogical Society of Pennsylvania Berks County wills p22",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/40-80-Berks-County-Wills.pdf#page=22"
+        },
+        {
+          "label": "GSP Berks county birth index, Nicolaus and Maria Seitzinger children p63",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Berks_County_Births_Power-Shneyder_264-327.pdf#page=63"
+        },
+        {
+          "label": "Secondary source citing Annette Kunselman Burgert’s Langenselbold research",
+          "url": "https://www.heckman.family/2026-09-27"
+        },
+        {
+          "label": "FamilySearch collaborative profile, Anna Maria Filsmayer",
+          "url": "https://ancestors.familysearch.org/en/27PN-23R/anna-maria-filsmayer-1728-1768"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "filsmeyer_philip": {
+      "name": "Philip Filsmeyer (Fitzmeyer)",
+      "years": "c.1697–1775",
+      "place": "Langenselbold, Hesse (candidate) → Heidelberg, Pennsylvania",
+      "parents": [
+        "filsmeyer_dieterich"
+      ],
+      "note": "His 1769 will (proved 1775) names daughter Maria, grandchildren, and executor nephew Verner Stam. The original PA warrant and copied surveys document Philip Fitzmeyer acquiring 150 acres in Heidelberg/Tulpehocken, 1 Apr1734, and a second tract in 1740. Burgert-derived reconstruction proposes Philip Filtzmeyer, son of Dieterich, marrying Anna Margaretha Stamm in Langenselbold on 4 Feb1728 and emigrating as Philip Mire on Richard and Elizabeth in 1733. His nephew Wörner Stamm is traced by compiled research to a Langenselbold baptism to Johann Adam Stamm and Rachel Filtzmeyer; this corroborates the proposed migration. The exact German immigrant link remains provisional.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Berks County will abstracts, Philip Filsmeyer 1769/1775, vol2 p235",
+          "url": "https://berks.pagenweb.org/oldberkssite/wills/Abstracts1771-1775.html"
+        },
+        {
+          "label": "Genealogical Society of Pennsylvania Berks County wills p22",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/40-80-Berks-County-Wills.pdf#page=22"
+        },
+        {
+          "label": "Original Lancaster warrant register F39, Philip Fitzmeyer, 1 Apr1734",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r17-88WarrantRegisters/LancasterPages/Lancaster63.pdf"
+        },
+        {
+          "label": "Original copied survey, Philip Fitzmyer, Heidelberg, 15 Jul1737",
+          "url": "https://www.phmc.state.pa.us/Bah/dam/rg/di/r17-114CopiedSurveyBooks/Book%20%20A1-A89/Book%20A-52/Book%20A-52%20pg%204.pdf"
+        },
+        {
+          "label": "Original copied survey, Philip Philsmoyer, warrant 16 May1740",
+          "url": "https://www.phmc.state.pa.us/Bah/dam/rg/di/r17-114CopiedSurveyBooks/Book%20%20A1-A89/Book%20A-52/Book%20A-52%20pg%206.pdf"
+        },
+        {
+          "label": "Secondary source citing Annette Kunselman Burgert’s Langenselbold research",
+          "url": "https://www.heckman.family/2026-09-27"
+        },
+        {
+          "label": "Source-cited Philip Filsmeyer reconstruction",
+          "url": "https://www.werelate.org/wiki/Person%3APhilip_Filsmeyer_%281%29"
+        },
+        {
+          "label": "Original-derived Pennsylvania oath list, Philip Mire, Sep1733",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Names_of_foreigners_who_took_the_oath_of_allegiance_to_the_province_and_state_of_Pennsylvania%2C_1727-1775%2C_with_the_foreign_arrivals%2C_1786-1808_%28IA_namesofforeigner00eglew%29.pdf#page=102"
+        },
+        {
+          "label": "Source-cited Werner Stamm nephew reconstruction",
+          "url": "https://www.werelate.org/wiki/Person%3AWerner_Stamm_%281%29"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "stamm_anna_margaretha": {
+      "name": "Anna Margaretha Stamm",
+      "years": "c.1693–?",
+      "place": "Langenselbold, Hesse (candidate) → Pennsylvania",
+      "parents": [
+        "stamm_david"
+      ],
+      "note": "Source citing Burgert gives marriage to Philip Filtzmeyer 4 Feb1728, bride daughter of late David Stamm. The 1733 passenger reconstruction gives Anna Margaretha Mire age40, with a possible sister Anna Barbara Stammin. These are provisional compiled links; original parish record not yet inspected.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Secondary source citing Annette Kunselman Burgert’s Langenselbold research",
+          "url": "https://www.heckman.family/2026-09-27"
+        },
+        {
+          "label": "Source-cited Philip Filsmeyer reconstruction",
+          "url": "https://www.werelate.org/wiki/Person%3APhilip_Filsmeyer_%281%29"
+        },
+        {
+          "label": "Original-derived Pennsylvania oath list, Philip Mire, Sep1733",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Names_of_foreigners_who_took_the_oath_of_allegiance_to_the_province_and_state_of_Pennsylvania%2C_1727-1775%2C_with_the_foreign_arrivals%2C_1786-1808_%28IA_namesofforeigner00eglew%29.pdf#page=102"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "filsmeyer_dieterich": {
+      "name": "Dieterich Filtzmeyer",
+      "years": "c.1663–1743",
+      "place": "Langenselbold, Hesse (candidate)",
+      "parents": [],
+      "note": "A source citing Burgert gives Dieterich as the father of Philip in the proposed 1728 Reformed marriage record. Approximate dates from source-cited compiled genealogy. Original parish register access restricted. Earlier link remains provisional.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Secondary source citing Annette Kunselman Burgert’s Langenselbold research",
+          "url": "https://www.heckman.family/2026-09-27"
+        },
+        {
+          "label": "Source-cited Philip Filsmeyer reconstruction",
+          "url": "https://www.werelate.org/wiki/Person%3APhilip_Filsmeyer_%281%29"
+        }
+      ],
+      "branch": "Eckert"
+    },
+    "stamm_david": {
+      "name": "David Stamm",
+      "years": "d. before 1728",
+      "place": "Langenselbold, Hesse (candidate)",
+      "parents": [],
+      "note": "The proposed 1728 marriage entry for daughter Anna Margaretha, cited in secondary research, names her father as the late David Stamm. His exact dates and earlier parents are not verified.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Secondary source citing Annette Kunselman Burgert’s Langenselbold research",
+          "url": "https://www.heckman.family/2026-09-27"
+        },
+        {
+          "label": "Source-cited Philip Filsmeyer reconstruction",
+          "url": "https://www.werelate.org/wiki/Person%3APhilip_Filsmeyer_%281%29"
+        }
+      ],
+      "branch": "Eckert"
     }
   },
   "root": "vera",
@@ -16099,6 +16452,110 @@
         {
           "label": "Archion catalog, Beihingen am Neckar Lutheran parish register 1693–1793",
           "url": "https://www.archion.de/en/alle-archive/baden-wuerttemberg/evangelisches-archiv-baden-und-wuerttemberg-wuerttemberg/dekanat-ludwigsburg/beihingen-am-neckar/74166"
+        }
+      ]
+    },
+    {
+      "title": "Duncan–Clark: documented Wind River Shoshone ancestry and adoption",
+      "note": "The 1933 original Shoshone Agency census p25 entry258 names Robert W. Duncan, born 27 February 1933, son of Walter R. Duncan and Dorothy L. Beasley, living in Colorado Springs. The 1930 original reservation census establishes Walter as son of Robert Duncan, approximately 1889. Later census indexes and Colorado Springs obituaries identify Robert W. Clark as the son of Emil Clark and Edna Clark, with the exact same birth date and place; Emil’s obituary names Robert and Robert’s obituary names his son Ron. Cemetery records for Walter identify Emil Clark as next of kin. These independently support the family’s adoption account and strongly establish the Shoshone Duncan ancestral line. The actual adoption decree is not yet obtained; historical enrollment is not a statement of current tribal citizenship. Emil is honored on the ProRodeo Hall of Fame Wall of Honor, confirming the family’s rodeo connection.",
+      "sources": [
+        {
+          "label": "Original 1933 Wind River Shoshone Indian census, M595 roll504 frame29, p25, entries257–258",
+          "url": "https://archive.org/details/indiancensusroll504unit/page/n29/mode/1up"
+        },
+        {
+          "label": "Original 1930 Wind River Shoshone Indian census, roll503 frame23 entries231–232",
+          "url": "https://archive.org/details/indiancensusroll503unit/page/n23/mode/1up"
+        },
+        {
+          "label": "Original 1926 Shoshone Agency Indian census, roll502 frame16, Robert and Walter",
+          "url": "https://archive.org/details/indiancensusroll502unit/page/n16/mode/1up"
+        },
+        {
+          "label": "Original 1926 roll heading, 30 Jun 1926, Shoshone Indians of Shoshone Agency, Wyoming",
+          "url": "https://archive.org/details/indiancensusroll502unit/page/n4/mode/1up"
+        },
+        {
+          "label": "Robert W. Clark 1999 Colorado Springs obituary transcription, birth date and son Ron",
+          "url": "https://www.genealogybuff.com/co/elpaso/webbbs_config.pl/noframes/read/137"
+        },
+        {
+          "label": "Emil Clark 1997 Colorado Springs Gazette obituary transcription",
+          "url": "https://genealogytrails.com/ark/clay/cobits.html"
+        },
+        {
+          "label": "1940 Florissant, Teller County, Colorado census index",
+          "url": "https://ldsgenealogy.com/CO/1940-Census-Florissant-CO.htm"
+        },
+        {
+          "label": "1950 El Paso County, Colorado census index, Robert W. Clark, Emil and Edna",
+          "url": "https://www.myheritage.com/census/us/1950census/clark/robert_clark/colorado/0"
+        },
+        {
+          "label": "Crystal Valley Cemetery sexton records, Walter Duncan, next of kin Emil Clark",
+          "url": "https://www.tombstone-inscriptions.ppgs.org/dcrystal.htm"
+        },
+        {
+          "label": "Evergreen Cemetery, Colorado Springs, burial records for Robert William, Edna V and Emil E Clark",
+          "url": "https://interment.net/data/us/co/elpaso/evergreen/records-cla-cly.htm"
+        },
+        {
+          "label": "Professional Rodeo Hall of Fame Wall of Honor, Emil Clark 1911–1997",
+          "url": "https://www.prorodeohalloffame.com/wp-content/uploads/2019/01/WOH-Names.pdf#page=3"
+        },
+        {
+          "label": "Bureau of Indian Affairs, Wind River Agency",
+          "url": "https://www.bia.gov/regional-offices/rocky-mountain/wind-river-agency"
+        }
+      ]
+    },
+    {
+      "title": "Seitzinger–Filsmeyer: original 1769 will and Pennsylvania surveys",
+      "note": "Philip Filsmeyer’s will names granddaughter Margaretha Seitzinger, deceased daughter Maria, and family of Nicholas and Maria. Modern pedigree links that Margaretha to George Krick’s wife, but a direct independent marriage or probate bridge remains missing. Original PA survey confirms Philip’s 1734 warrant and another in 1740. Burgert-derived records point to Langenselbold and possible 1733 arrival under Philip Mire; nephew Verner Stam in the 1769 will is additional collateral evidence. The proposed German ancestry and exact Krick connection are provisional.",
+      "sources": [
+        {
+          "label": "Berks County will abstracts, Philip Filsmeyer 1769/1775, vol2 p235",
+          "url": "https://berks.pagenweb.org/oldberkssite/wills/Abstracts1771-1775.html"
+        },
+        {
+          "label": "Genealogical Society of Pennsylvania Berks County wills p22",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/40-80-Berks-County-Wills.pdf#page=22"
+        },
+        {
+          "label": "Berks County estate administrations, Nicholas Seitzinger, 24 Jan1787",
+          "url": "https://berks.pagenweb.org/oldberkssite/wills/Admins1786-1790.html"
+        },
+        {
+          "label": "GSP Berks county birth index, Nicolaus and Maria Seitzinger children p63",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Berks_County_Births_Power-Shneyder_264-327.pdf#page=63"
+        },
+        {
+          "label": "Original Lancaster warrant register F39, Philip Fitzmeyer, 1 Apr1734",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r17-88WarrantRegisters/LancasterPages/Lancaster63.pdf"
+        },
+        {
+          "label": "Original copied survey, Philip Fitzmyer, Heidelberg, 15 Jul1737",
+          "url": "https://www.phmc.state.pa.us/Bah/dam/rg/di/r17-114CopiedSurveyBooks/Book%20%20A1-A89/Book%20A-52/Book%20A-52%20pg%204.pdf"
+        },
+        {
+          "label": "Original copied survey, Philip Philsmoyer, warrant 16 May1740",
+          "url": "https://www.phmc.state.pa.us/Bah/dam/rg/di/r17-114CopiedSurveyBooks/Book%20%20A1-A89/Book%20A-52/Book%20A-52%20pg%206.pdf"
+        },
+        {
+          "label": "Secondary source citing Annette Kunselman Burgert’s Langenselbold research",
+          "url": "https://www.heckman.family/2026-09-27"
+        },
+        {
+          "label": "Source-cited Philip Filsmeyer reconstruction",
+          "url": "https://www.werelate.org/wiki/Person%3APhilip_Filsmeyer_%281%29"
+        },
+        {
+          "label": "Original-derived Pennsylvania oath list, Philip Mire, Sep1733",
+          "url": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Names_of_foreigners_who_took_the_oath_of_allegiance_to_the_province_and_state_of_Pennsylvania%2C_1727-1775%2C_with_the_foreign_arrivals%2C_1786-1808_%28IA_namesofforeigner00eglew%29.pdf#page=102"
+        },
+        {
+          "label": "Source-cited Werner Stamm nephew reconstruction",
+          "url": "https://www.werelate.org/wiki/Person%3AWerner_Stamm_%281%29"
         }
       ]
     }

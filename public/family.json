@@ -1221,7 +1221,7 @@
         "peterkeath",
         "elizacrawford"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. 1913 obituary names son Frank and brothers Michael and Samuel; Michael and David’s obituaries name Peter as father, David’s names Eliza Crawford as mother. Thomas operated Penryn general store. The 1883 county history names Thomas Keath as Penn Township supervisor in 1879 and 1882, and describes the Keaths as one of the older Pennsylvania-German families of the township. The history does not name the family immigrant or identify Peter’s parents.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. 1913 obituary names son Frank and brothers Michael and Samuel; Michael and David’s obituaries name Peter as father, David’s names Eliza Crawford as mother. Thomas operated Penryn general store. The 1883 county history names Thomas Keath as Penn Township supervisor in 1879 and 1882, and describes the Keaths as one of the older Pennsylvania-German families of the township. The history does not name the family immigrant or identify Peter’s parents. Original 2 Jun1880 federal census, Penn Township ED121 p4 line37, Thomas aged36 farmer, Pennsylvania-born, both parents Pennsylvania-born. His brother Michael on the same page also gives Pennsylvania for both parents.",
       "status": "supported",
       "sources": [
         {
@@ -1247,6 +1247,10 @@
         {
           "label": "History of Lancaster County 1883, Penn Township",
           "url": "https://ldsgenealogy.com/PA/books/History-of-Lancaster-County-Pennsylvania-with-biographical-sketches-of-many-of-its-prominent-men-part-105.htm"
+        },
+        {
+          "label": "Original 1880 Penn Township census ED121 p4",
+          "url": "https://archive.org/details/10thcensus1140unit/page/n726/mode/1up"
         }
       ],
       "branch": "Eckert"
@@ -1321,7 +1325,7 @@
         "balthasarkeath",
         "annabuff"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. A compiled family tree identifies Balthasar Keeth and Anna Maria Buffenmyer as parents of Peter (1811–1886). Historical Schaefferstown church records independently name Balthasar and Anna Maria as a couple; Peter’s own baptism is not verified. The 1886 obituary reports he died Wednesday night (14 April) at his son-in-law Samuel Beard’s home near Unionville, age 75, with funeral at White Oak. The exact dates differ by a day from compiled memorial data. His probable parents are still not proven by his own baptism. Son Michael’s obituary reports Peter’s native home was Switzerland, conflicting with proposed Pennsylvania birth/parents. Treat as family tradition pending baptism. David’s obituary names Peter and Eliza. Official Lancaster County death affidavit index records Peter Keath 1886 Book B, vol1 p761. The original affidavit remains to be inspected.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. A compiled family tree identifies Balthasar Keeth and Anna Maria Buffenmyer as parents of Peter (1811–1886). Historical Schaefferstown church records independently name Balthasar and Anna Maria as a couple; Peter’s own baptism is not verified. The 1886 obituary reports he died Wednesday night (14 April) at his son-in-law Samuel Beard’s home near Unionville, age 75, with funeral at White Oak. The exact dates differ by a day from compiled memorial data. His probable parents are still not proven by his own baptism. Son Michael’s obituary reports Peter’s native home was Switzerland, conflicting with proposed Pennsylvania birth/parents. Treat as family tradition pending baptism. David’s obituary names Peter and Eliza. Official Lancaster County death affidavit index records Peter Keath 1886 Book B, vol1 p761. The original affidavit remains to be inspected. The original 1880 federal census Penn Township, ED121, 2 June, p4 lists Michael Keath aged28 (line11), Thomas Keath aged36 (line37), each born Pennsylvania and each reporting both parents born Pennsylvania, in separate households. On p5 David Keath aged29, coachmaker, household41/45 (line29), also reports Pennsylvania birth for both parents. This is substantially stronger contemporary evidence for Pennsylvania birthplace than the later 1930 obituary saying Peter’s native home was Switzerland. These reports do not name Peter’s parents and do not prove the Balthasar–Buffenmoyer connection.",
       "status": "supported",
       "sources": [
         {
@@ -1359,6 +1363,14 @@
         {
           "label": "Lancaster County original death affidavit index p160",
           "url": "https://prison.co.lancaster.pa.us/DocumentCenter/View/11778/K-Death-Affidavit?bidId=#page=160"
+        },
+        {
+          "label": "Original 1880 Penn Township census ED121 p4 Michael and Thomas",
+          "url": "https://archive.org/details/10thcensus1140unit/page/n726/mode/1up"
+        },
+        {
+          "label": "Original 1880 Penn Township census ED121 p5 David",
+          "url": "https://archive.org/details/10thcensus1140unit/page/n727/mode/1up"
         }
       ],
       "branch": "Eckert"
@@ -1368,7 +1380,7 @@
       "years": "1814–1881",
       "place": "Penryn, PA",
       "parents": [],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. Her original obituary identifies a surviving sister Mrs. Todd of Lititz and reports death on Wednesday, 20 April 1881, with burial at White Oak. Margaret (Crawford) Todd, wife of Ralph Todd, is a strong match: her 1905 obituary reports birth near Mount Hope, Rapho Township, and age 85 years, 5 months, 12 days at death on 23 December 1905 (implied birth 11 July 1820). This creates a new avenue to identify their parents. David’s obituary names his parents Peter and Eliza Crawford Keath. Thomas names brother Michael, whose obituary identifies David as brother; corroborates Thomas parentage.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. Her original obituary identifies a surviving sister Mrs. Todd of Lititz and reports death on Wednesday, 20 April 1881, with burial at White Oak. Margaret (Crawford) Todd, wife of Ralph Todd, is a strong match: her 1905 obituary reports birth near Mount Hope, Rapho Township, and age 85 years, 5 months, 12 days at death on 23 December 1905 (implied birth 11 July 1820). This creates a new avenue to identify their parents. David’s obituary names his parents Peter and Eliza Crawford Keath. Thomas names brother Michael, whose obituary identifies David as brother; corroborates Thomas parentage. The original 1880 federal census Penn Township, ED121, 2 June, p4 lists Michael Keath aged28 (line11), Thomas Keath aged36 (line37), each born Pennsylvania and each reporting both parents born Pennsylvania, in separate households. On p5 David Keath aged29, coachmaker, household41/45 (line29), also reports Pennsylvania birth for both parents. This is substantially stronger contemporary evidence for Pennsylvania birthplace than the later 1930 obituary saying Peter’s native home was Switzerland. These reports do not name Peter’s parents and do not prove the Balthasar–Buffenmoyer connection.",
       "status": "supported",
       "sources": [
         {
@@ -1394,6 +1406,14 @@
         {
           "label": "1933 David obituary",
           "url": "https://digitalarchives.powerlibrary.org/papd/islandora/object/papd%3Aslchs-lnp1_17106"
+        },
+        {
+          "label": "Original 1880 Penn Township census ED121 p4 Michael and Thomas",
+          "url": "https://archive.org/details/10thcensus1140unit/page/n726/mode/1up"
+        },
+        {
+          "label": "Original 1880 Penn Township census ED121 p5 David",
+          "url": "https://archive.org/details/10thcensus1140unit/page/n727/mode/1up"
         }
       ],
       "branch": "Eckert"
@@ -7564,7 +7584,7 @@
       "parents": [
         "host_schenk_hans_1664"
       ],
-      "note": "Named as mother of Elizabeth in 1903 Lancaster County annals; maiden name unverified. Different compiled histories give conflicting maiden surnames Lorenz, Schenk, and Kreider; no choice has been established. A much stronger maiden-name candidate comes from a published translation of Hans Schenck’s 14 February 1733 Helmhof estate division, explicitly naming his daughter Anna, wife of Jacob Hochstetter, who emigrated to Pennsylvania. A 1731 census independently names Hans and Jacob Schenk and Oswald Hofstetter in nearby Hasselbach. The original 1733 estate image was not inspected, so this is strong probable rather than certain, and identification of her father as the Swiss-born Hans baptized 1664 remains provisional.",
+      "note": "Named as mother of Elizabeth in 1903 Lancaster County annals; maiden name unverified. Different compiled histories give conflicting maiden surnames Lorenz, Schenk, and Kreider; no choice has been established. A much stronger maiden-name candidate comes from a published translation of Hans Schenck’s 14 February 1733 Helmhof estate division, explicitly naming his daughter Anna, wife of Jacob Hochstetter, who emigrated to Pennsylvania. A 1731 census independently names Hans and Jacob Schenk and Oswald Hofstetter in nearby Hasselbach. The original 1733 estate image was not inspected, so this is strong probable rather than certain, and identification of her father as the Swiss-born Hans baptized 1664 remains provisional. The original-derived November1731 congregation list printed by Müller p209 names Hans and Jakob Schenk, Oswald Hofstetter and Kaspar Rasy in Hasselbach and Christian Schenk and congregation minister Heinrich Kündig at Grumbach. The names and associates agree with the 1733 estate translation, independently corroborating the family cluster. This does not establish the identification of Hans with the 1664 Swiss baptism.",
       "status": "supported",
       "sources": [
         {
@@ -7586,6 +7606,10 @@
         {
           "label": "Lancaster County heirs deed 1 Oct1761, book Z pp173–175 (image citation)",
           "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CSFB-1QDM-Z?i=91&cat=224489"
+        },
+        {
+          "label": "Ernst Müller 1895 Geschichte der bernischen Täufer, p209, primary-list transcription",
+          "url": "https://www.e-rara.ch/download/pdf/27894458.pdf#page=17"
         }
       ],
       "branch": "Eckert"
@@ -7992,7 +8016,7 @@
       "years": "c.1700–1760",
       "place": "Ban de la Roche, Alsace → Brickerville, PA",
       "parents": [],
-      "note": "Named as Catharine Bricker’s father in 1884 family genealogy and Mennonite encyclopedia. German/Swiss Anabaptist origins are debated; research cites children’s baptism registers at Rothau and Fouday in Alsace, 1732 Plaisance immigration and PA property deeds. Settlement later became Brickerville. Wife at Catharine’s birth may have been second spouse; maternity not verified.",
+      "note": "Named as Catharine Bricker’s father in 1884 family genealogy and Mennonite encyclopedia. German/Swiss Anabaptist origins are debated; research cites children’s baptism registers at Rothau and Fouday in Alsace, 1732 Plaisance immigration and PA property deeds. Settlement later became Brickerville. Wife at Catharine’s birth may have been second spouse; maternity not verified. A 24 May1754 Lancaster deed, book D p382, acknowledged 12 Jun1756, names Peter Bricker and wife Elizabeth as sellers of Cocalico land to Teetrick Gaglin. His 1760 will, probated1761 Book A vol1 p398, also names wife Elizabeth. This establishes his spouse at the time, not the maternity of Catharine born1743.",
       "status": "supported",
       "sources": [
         {
@@ -8006,6 +8030,18 @@
         {
           "label": "PA State Archives Clay Township land warrant map",
           "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r17-522WarranteeTwpMaps/r017Map2807LancasterClayWeb.pdf#page=1"
+        },
+        {
+          "label": "Lancaster County deed abstract compiled by Mayhill, D p382",
+          "url": "https://jeffsgenealogy.info/MooreSources/Books-And-Articles/Mayhill--Lancaster-Co-Deeds.pdf#page=22"
+        },
+        {
+          "label": "Original Lancaster County will index Peter Bricker 1761 A1 p398",
+          "url": "https://prison.co.lancaster.pa.us/DocumentCenter/View/21131/A-G-Will-Index?bidId=#page=108"
+        },
+        {
+          "label": "Lancaster County Magazine quotes Peter Bricker 1760 will",
+          "url": "https://lancastercountymag.com/recycling-the-past/"
         }
       ],
       "branch": "Eckert"
@@ -15424,7 +15460,7 @@
         "host_schenk_michael_1639",
         "host_stauffer_anna_1643"
       ],
-      "note": "The 1733 Helmhof estate translation names daughter Anna, wife of Jacob Hochstetter, in Pennsylvania. Independently transcribed 1731 Hasselbach census names Hans Schenk with neighboring Jacob and Oswald Hofstetter. Swiss baptism index and Davis research identify a Hans baptized 4 Dec1664 at Eggiwil, son of Michael Schenk and Anna Stauffer. Davis proposed but did not prove the identity between the two men. Exact spouse unknown. The ancestry connection to the Pennsylvania Hostetter family remains conditional on the identification of the Swiss-born Hans with the 1733 Helmhof testator.",
+      "note": "The 1733 Helmhof estate translation names daughter Anna, wife of Jacob Hochstetter, in Pennsylvania. Independently transcribed 1731 Hasselbach census names Hans Schenk with neighboring Jacob and Oswald Hofstetter. Swiss baptism index and Davis research identify a Hans baptized 4 Dec1664 at Eggiwil, son of Michael Schenk and Anna Stauffer. Davis proposed but did not prove the identity between the two men. Exact spouse unknown. The ancestry connection to the Pennsylvania Hostetter family remains conditional on the identification of the Swiss-born Hans with the 1733 Helmhof testator. The original-derived November1731 congregation list printed by Müller p209 names Hans and Jakob Schenk, Oswald Hofstetter and Kaspar Rasy in Hasselbach and Christian Schenk and congregation minister Heinrich Kündig at Grumbach. The names and associates agree with the 1733 estate translation, independently corroborating the family cluster. This does not establish the identification of Hans with the 1664 Swiss baptism.",
       "status": "provisional",
       "sources": [
         {
@@ -15458,6 +15494,10 @@
         {
           "label": "Bern archive Eggiwil baptism manuscript p97, PDF p50 (not visually inspected in this pass)",
           "url": "https://www.query.sta.be.ch/Dateien/18/D94687.pdf#page=50"
+        },
+        {
+          "label": "Ernst Müller 1895 Geschichte der bernischen Täufer, p209, primary-list transcription",
+          "url": "https://www.e-rara.ch/download/pdf/27894458.pdf#page=17"
         }
       ],
       "branch": "Eckert"
@@ -16063,7 +16103,7 @@
       "years": "c.1581–?",
       "place": "Signau, Bern, Switzerland / Dirmstein, Palatinate (candidate)",
       "parents": [],
-      "note": "Davis and Aeppli’s research name Christian Stauffer and Adelheit Opliger as parents of Hans baptized 18 Apr1613; their marriage is reported at Signau 18 Jun1610. A contemporaneous Dutch printed translation of the January 1672 Mennonite refugee report entry40 describes Christiaen Stauffert, age over 90, married to a second wife of 70, whose descendants numbered 94 and who arrived without property. Entry44 names his grandson Hans Stauffert age27, unmarried; this is NOT Hans baptized 1613. The report proves the older refugee’s existence, not his identity as father of Hans baptized 1613. A 1615 Signau contract transcription refers to a deceased Christen Stouffer and his widow/children, in conflict with the proposed identification with the 1672 exile. Exact identity and earlier family links therefore remain provisional. If all intervening proposed links hold, Christian is Liam’s 13th great-grandfather.",
+      "note": "Davis and Aeppli’s research name Christian Stauffer and Adelheit Opliger as parents of Hans baptized 18 Apr1613; their marriage is reported at Signau 18 Jun1610. A contemporaneous Dutch printed translation of the January 1672 Mennonite refugee report entry40 describes Christiaen Stauffert, age over 90, married to a second wife of 70, whose descendants numbered 94 and who arrived without property. Entry44 names his grandson Hans Stauffert age27, unmarried; this is NOT Hans baptized 1613. The report proves the older refugee’s existence, not his identity as father of Hans baptized 1613. A 1615 Signau contract transcription refers to a deceased Christen Stouffer and his widow/children, in conflict with the proposed identification with the 1672 exile. Exact identity and earlier family links therefore remain provisional. If all intervening proposed links hold, Christian is Liam’s 13th great-grandfather. Researcher Gerhard Weiss explicitly proposes two Christians: son of Claus, husband of Adelheid, father of Hans baptized1613 and deceased by 1615; and another Christian born c1581, of Glashütte and later refugee (1672), whom Adelheid is hypothesized to have married c1614/15. The hypothesized remarriage is not independently documented. A 1617 baptism witness Uli Galli matches a guardian in the 1615 document, and in 1622 an Ulrich brother reports the baptism of son Peter of Christian and Adeli; these support family continuity but do not resolve whether two men were involved. The refugee’s grandson Hans in 1672 might represent step-kinship if this hypothesis is correct. Therefore do not treat the refugee biography as securely attributable to the candidate ancestor.",
       "status": "provisional",
       "sources": [
         {
@@ -16081,6 +16121,14 @@
         {
           "label": "1615 Signau contract transcription, conflicting candidate",
           "url": "https://gw.geneanet.org/geriweiss?lang=en&n=stauffer&oc=17&p=anna"
+        },
+        {
+          "label": "Gerhard Weiss transcription and two-Christian hypothesis, first profile",
+          "url": "https://gw.geneanet.org/geriweiss?lang=en&n=stauffer&oc=6&p=christian"
+        },
+        {
+          "label": "Gerhard Weiss competing second Christian profile with Glashütte records",
+          "url": "https://gw.geneanet.org/geriweiss?lang=en&n=stauffer&oc=28&p=christian"
         }
       ],
       "branch": "Eckert"

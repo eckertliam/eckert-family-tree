@@ -3,12 +3,12 @@
     "liam": {
       "name": "Liam Eckert",
       "years": "",
-      "place": "Pennsylvania",
+      "place": "San Francisco, California",
       "parents": [
         "joel",
         "mona"
       ],
-      "note": "Vera’s father, confirmed by Liam. Includes both his father Joel’s ancestry and his mother Mona’s ancestry; focus primarily on these branches.",
+      "note": "Vera’s father, confirmed by Liam. Includes both his father Joel’s ancestry and his mother Mona’s ancestry; focus primarily on these branches. Current city of residence: San Francisco, California, confirmed by Liam. Originally from Pennsylvania.",
       "status": "confirmed",
       "sources": [],
       "branch": "Direct"
@@ -2110,7 +2110,7 @@
       "years": "c.1682–1742",
       "place": "Eschelbronn, Baden / Lititz, PA",
       "parents": [],
-      "note": "A 1907 family historical marker reports his departure with wife and eight children from Eschelbronn, Baden, on May 12, 1722. The family settled near Lititz. The German parish family book explicitly identifies him as a Mennonite tenant farmer on the castle's manorial estate in 1714, emigrated with wife Maria in 1722.",
+      "note": "A 1907 family historical marker reports his departure with wife and eight children from Eschelbronn, Baden, on May 12, 1722. The family settled near Lititz. The German parish family book explicitly identifies him as a Mennonite tenant farmer on the castle's manorial estate in 1714, emigrated with wife Maria in 1722. The published original-derived 1717 Palatine Mennonite census explicitly lists Christian Bamberger at Eschelbronn, Amt Dilsberg (30 July1717); the 1724 census lists other stewards but not Christian, consistent with his 1722 emigration. Eschelbronn church Familienbuch family42 identifies Christian and wife Maria and their children, including Elizabeth and Christian.",
       "status": "supported",
       "sources": [
         {
@@ -2124,6 +2124,10 @@
         {
           "label": "Historical marker inscription and photograph",
           "url": "https://www.hmdb.org/m.asp?m=165454"
+        },
+        {
+          "label": "Published Palatine Mennonite census lists 1717, Eschelbronn folio33",
+          "url": "https://frantzdigitizedlibrary.com/wp-content/uploads/2017/04/frantz-families-in-germany.pdf#page=6"
         }
       ],
       "branch": "Eckert"
@@ -2133,7 +2137,7 @@
       "years": "c.1682–1742",
       "place": "Eschelbronn, Baden / Lititz, PA",
       "parents": [],
-      "note": "Immigrant wife of Christian. Her maiden surname is disputed and has been intentionally omitted. The 1907 family marker identifies her as Maria.",
+      "note": "Immigrant wife of Christian. Her maiden surname is disputed and has been intentionally omitted. The 1907 family marker identifies her as Maria. The Eschelbronn local church family book records Maria as wife of Christian Bamberger and the family’s 1722 migration. No maiden surname is recorded, so no speculative parents have been attached.",
       "status": "supported",
       "sources": [
         {
@@ -5177,12 +5181,24 @@
         "philipbrown",
         "catherineschwab"
       ],
-      "note": "Married Samuel c.1825. Parents Philip Brown and Catherine Schwab named in compiled genealogy.",
+      "note": "Married Samuel c.1825. Parents Philip Brown and Catherine Schwab named in compiled genealogy. A published local genealogy feature independently identifies Elizabeth, daughter of Philip Brown and Catherine Schwab, as wife of Samuel Romberger. The earlier direct bridge from this family through Joseph and Emeline remains provisional. Independent 1916 family biography identifies Peter Braun, died about1835, son Philip Brown married Kate Swab, and daughter Elizabeth married Sam Bomberger (surname variant or error). This further corroborates the 1896 and 2014 family accounts but does not establish the unverified Romberger parent bridge.",
       "status": "provisional",
       "sources": [
         {
           "label": "Roger Cramer, Romberger first five generations (cites church and census records)",
           "url": "https://www.roger-cramer-genealogy.org/Romberger5.html"
+        },
+        {
+          "label": "2014 Press & Journal genealogy feature p26, Brown and Romberger connections",
+          "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/40eb372495.pdf#page=26"
+        },
+        {
+          "label": "1916 Schuylkill County genealogy vol II p1072, Harper H. Brown family",
+          "url": "https://cdn.website-editor.net/020d9c979f77483189db333592c7de7f/files/uploaded/Schuylkill%2520County%2520Pennsylvania%253B%2520genealogy%2520Vol%2520II%25201916.pdf#page=520"
+        },
+        {
+          "label": "1916 Schuylkill genealogy vol II, adjacent Brown family biography",
+          "url": "https://ldsgenealogy.com/PA/books/Schuylkill-County-Pennsylvania-genealogy-family-history-biography-containing-historical-sketches-of-old-families-and-of-representative-and-prominent-citizens-past-and-present-Volume-II-part-71.htm"
         }
       ],
       "branch": "Walsh"
@@ -5191,28 +5207,74 @@
       "name": "Philip Brown",
       "years": "18th–19th century",
       "place": "Pennsylvania",
-      "parents": [],
-      "note": "Named as father of Mary Elizabeth Brown in compiled family history.",
+      "parents": [
+        "brown_peter_braun",
+        "brown_catherina"
+      ],
+      "note": "Named as father of Mary Elizabeth Brown in compiled family history. The 1896 Eli Swab family biography names aunt Catherine, wife of Philip Brown of Williams Valley, and seven children. A 2014 local genealogy article identifies daughter Elizabeth as wife of Samuel Romberger and states Philip received a 152-acre tract from parents Peter Brown/Braun and Catherina in 1820. The original deed image has not yet been obtained, so the earlier parent link remains provisional. Independent 1916 family biography identifies Peter Braun, died about1835, son Philip Brown married Kate Swab, and daughter Elizabeth married Sam Bomberger (surname variant or error). This further corroborates the 1896 and 2014 family accounts but does not establish the unverified Romberger parent bridge.",
       "status": "provisional",
       "sources": [
         {
           "label": "Roger Cramer, Romberger first five generations (cites church and census records)",
           "url": "https://www.roger-cramer-genealogy.org/Romberger5.html"
+        },
+        {
+          "label": "1896 Commemorative Biographical Encyclopedia of Dauphin County, Eli Swab account",
+          "url": "https://blockbefore.com/pa/township-washington-township-dauphin-pa.html"
+        },
+        {
+          "label": "2014 Press & Journal genealogy feature p26, Brown and Romberger connections",
+          "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/40eb372495.pdf#page=26"
+        },
+        {
+          "label": "1916 Schuylkill County genealogy vol II p1072, Harper H. Brown family",
+          "url": "https://cdn.website-editor.net/020d9c979f77483189db333592c7de7f/files/uploaded/Schuylkill%2520County%2520Pennsylvania%253B%2520genealogy%2520Vol%2520II%25201916.pdf#page=520"
+        },
+        {
+          "label": "1916 Schuylkill genealogy vol II, adjacent Brown family biography",
+          "url": "https://ldsgenealogy.com/PA/books/Schuylkill-County-Pennsylvania-genealogy-family-history-biography-containing-historical-sketches-of-old-families-and-of-representative-and-prominent-citizens-past-and-present-Volume-II-part-71.htm"
         }
       ],
       "branch": "Walsh"
     },
     "catherineschwab": {
       "name": "Catherine Schwab",
-      "years": "18th–19th century",
+      "years": "b. 1788",
       "place": "Pennsylvania",
-      "parents": [],
-      "note": "Named as mother of Mary Elizabeth Brown in compiled family history.",
+      "parents": [
+        "schwab_john_jacob",
+        "schwab_anna_maria_hetzel"
+      ],
+      "note": "Named as mother of Mary Elizabeth Brown in compiled family history. Contemporary-derived Altalaha Lutheran register transcription records Catharina born 7 Jul1788, baptism 20 Jul1788 to Jacob Schwab and Anna Maria, sponsor M. Catharina Schwabin. The 1896 biography of her nephew Eli explicitly identifies Catherine wife of Philip Brown and names his grandparents John Jacob Schwab and Mary Hetzel. Her sister Anna Maria Weaver’s 1877 church death record independently names parents John Jacob Schwab and Anna Maria Hetzel. This supports the ancestral relationship strongly within this family, but earlier direct Romberger bridge remains provisional. Independent 1916 family biography identifies Peter Braun, died about1835, son Philip Brown married Kate Swab, and daughter Elizabeth married Sam Bomberger (surname variant or error). This further corroborates the 1896 and 2014 family accounts but does not establish the unverified Romberger parent bridge.",
       "status": "provisional",
       "sources": [
         {
           "label": "Roger Cramer, Romberger first five generations (cites church and census records)",
           "url": "https://www.roger-cramer-genealogy.org/Romberger5.html"
+        },
+        {
+          "label": "1896 Commemorative Biographical Encyclopedia of Dauphin County, Eli Swab account",
+          "url": "https://blockbefore.com/pa/township-washington-township-dauphin-pa.html"
+        },
+        {
+          "label": "Altalaha Lutheran church register transcript p51, Catharina Schwab birth and baptism",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/AltalahaEvangelicalLutheran-Berks-1.pdf#page=53"
+        },
+        {
+          "label": "Hoffman Reformed church record, Anna Maria Weaver death, 26 Jan1877",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/Church-Record-Hoffmans-Reformed-Church_1791_ocr.pdf#page=71"
+        },
+        {
+          "label": "2014 Press & Journal genealogy feature p26, Brown and Romberger connections",
+          "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/40eb372495.pdf#page=26"
+        },
+        {
+          "label": "1916 Schuylkill County genealogy vol II p1072, Harper H. Brown family",
+          "url": "https://cdn.website-editor.net/020d9c979f77483189db333592c7de7f/files/uploaded/Schuylkill%2520County%2520Pennsylvania%253B%2520genealogy%2520Vol%2520II%25201916.pdf#page=520"
+        },
+        {
+          "label": "1916 Schuylkill genealogy vol II, adjacent Brown family biography",
+          "url": "https://ldsgenealogy.com/PA/books/Schuylkill-County-Pennsylvania-genealogy-family-history-biography-containing-historical-sketches-of-old-families-and-of-representative-and-prominent-citizens-past-and-present-Volume-II-part-71.htm"
         }
       ],
       "branch": "Walsh"
@@ -9301,12 +9363,12 @@
     "vera": {
       "name": "Vera Eckert",
       "years": "",
-      "place": "",
+      "place": "San Francisco, California",
       "parents": [
         "liam",
         "kristina"
       ],
-      "note": "Starting person; her parents are confirmed by Liam.",
+      "note": "Starting person; her parents are confirmed by Liam. Current city of residence: San Francisco, California, confirmed by Liam.",
       "status": "confirmed",
       "sources": [],
       "branch": "Direct"
@@ -9314,12 +9376,12 @@
     "kristina": {
       "name": "Kristina Eckert (née Clark)",
       "years": "",
-      "place": "",
+      "place": "San Francisco, California",
       "parents": [
         "lukeclark",
         "staceyclark"
       ],
-      "note": "Vera’s mother and Liam’s wife; maiden name and parents confirmed by Liam. Her grandmother’s obituary independently corroborates the relationships.",
+      "note": "Vera’s mother and Liam’s wife; maiden name and parents confirmed by Liam. Her grandmother’s obituary independently corroborates the relationships. Current city of residence: San Francisco, California, confirmed by Liam.",
       "status": "confirmed",
       "sources": [
         {
@@ -14648,7 +14710,7 @@
         "clark_walter_r_duncan",
         "clark_dorothy_beasley"
       ],
-      "note": "Born Robert W. Duncan, 27 Feb 1933, in Colorado Springs. Original Shoshone Agency census 1 Apr 1933, p25, entry258, names him as son of Walter R. Duncan and Dorothy L. Duncan (Beasley). The 1940 and 1950 Colorado census indexes list Robert W. Clark with Emil and Edna Clark. His 1999 obituary gives exact same birth date and birthplace and names his son Ron; Emil’s 1997 obituary also names Robert W. Clark as his son. Colorado Springs cemetery register gives full name Robert William Clark. This evidence corroborates the family account of adoption by Emil Clark. The pedigree here shows biological parents; Emil E. Clark (1911–1997) and Edna V. Clark (d.1966) were his adoptive household, not his biological parents. Original court adoption decree not yet obtained. Emil’s livestock and rodeo involvement is independently corroborated by his listing on the ProRodeo Hall of Fame Wall of Honor (not necessarily an induction). Historical Shoshone census records establish his enrollment at the time, not the current citizenship of descendants. Duplicate evidence for the same name and precise birth date makes this a strong identification. Whether the Ron named in the obituary is Luke’s father is strongly supported by family testimony and Colorado connection; exact civil parentage remains unverified. Colorado marriage index shows Emil E. Clark married Edna Duncan on 29 Dec1932 in El Paso County, license19425, before Robert’s 1933 birth. This independently links Emil to the Duncan surname, but Edna’s relationship to Walter and the older Robert remains unknown. A 2013 Clark Ranch history documents Emil’s horse and cattle ranch in Divide, Colorado. The original 1950 federal census ED21-97 p6 lines27–29 describes Emil E Clark, Edna V Clark and son Robert W age17, born Colorado. Edna reported born Pennsylvania, Emil Illinois (conflicts with Arkansas obituary). This confirms their household; the historical 1950 classification does not change the earlier Shoshone agency record.",
+      "note": "Born Robert W. Duncan, 27 Feb 1933, in Colorado Springs. Original Shoshone Agency census 1 Apr 1933, p25, entry258, names him as son of Walter R. Duncan and Dorothy L. Duncan (Beasley). The 1940 and 1950 Colorado census indexes list Robert W. Clark with Emil and Edna Clark. His 1999 obituary gives exact same birth date and birthplace and names his son Ron; Emil’s 1997 obituary also names Robert W. Clark as his son. Colorado Springs cemetery register gives full name Robert William Clark. This evidence corroborates the family account of adoption by Emil Clark. The pedigree here shows biological parents; Emil E. Clark (1911–1997) and Edna V. Clark (d.1966) were his adoptive household, not his biological parents. Original court adoption decree not yet obtained. Emil’s livestock and rodeo involvement is independently corroborated by his listing on the ProRodeo Hall of Fame Wall of Honor (not necessarily an induction). Historical Shoshone census records establish his enrollment at the time, not the current citizenship of descendants. Duplicate evidence for the same name and precise birth date makes this a strong identification. Whether the Ron named in the obituary is Luke’s father is strongly supported by family testimony and Colorado connection; exact civil parentage remains unverified. Colorado marriage index shows Emil E. Clark married Edna Duncan on 29 Dec1932 in El Paso County, license19425, before Robert’s 1933 birth. This independently links Emil to the Duncan surname, but Edna’s relationship to Walter and the older Robert remains unknown. A 2013 Clark Ranch history documents Emil’s horse and cattle ranch in Divide, Colorado. The original 1950 federal census ED21-97 p6 lines27–29 describes Emil E Clark, Edna V Clark and son Robert W age17, born Colorado. Edna reported born Pennsylvania, Emil Illinois (conflicts with Arkansas obituary). This confirms their household; the historical 1950 classification does not change the earlier Shoshone agency record. A 1931 original Colorado Springs directory lists Robert L. Duncan with wife Edna V., and the 1932 directory lists Mrs. Edna V. Duncan separately before her marriage to Emil. The elder Robert L. Duncan on the Shoshone rolls was married in 1930 Colorado Springs, but a competing compiled Robert Loyd Duncan of Idaho/Wyoming married Edna Mathill. Thus the exact identity of the 1931 directory Robert and Edna’s relation to Walter remain under investigation; Edna is not attached as a biological ancestor.",
       "status": "supported",
       "sources": [
         {
@@ -14694,6 +14756,18 @@
         {
           "label": "Original NARA 1950 federal census, Colorado El Paso ED21-97 p6 lines27–29",
           "url": "https://1950census.archives.gov/search/?county=El%20Paso&name=Emil%20Clark&page=2&size=100&state=CO"
+        },
+        {
+          "label": "Original 1931 Colorado Springs city directory, printed p163, Robert L Duncan and Edna V",
+          "url": "https://digitalcollections.ppld.org/nodes/view/1046149"
+        },
+        {
+          "label": "Original 1932 Colorado Springs city directory, printed p151, Edna V Duncan",
+          "url": "https://digitalcollections.ppld.org/nodes/view/1046150"
+        },
+        {
+          "label": "Compiled competing Robert Loyd Duncan family history (identity unverified)",
+          "url": "https://www.collettfamilyhistory.co.uk/Part-61-The-Gloucestershire-and-Worcestershire-to-Utah-Line-Rev.11.htm"
         }
       ],
       "branch": "Clark"
@@ -15292,6 +15366,152 @@
         }
       ],
       "branch": "Clark"
+    },
+    "brown_peter_braun": {
+      "name": "Peter Braun / Brown",
+      "years": "fl. c.1770–c.1835",
+      "place": "Rhine region (reported) → Williams Valley, Pennsylvania",
+      "parents": [],
+      "note": "2014 local genealogy account reports immigrant Peter Brown/Braun arrived from the Rhine near the Swiss border in 1770, bought a 152-acre tract on 3 Apr1803 and deeded it with wife Catherina to son Philip in 1820. Original deeds and exact European birthplace unverified. The source also contains unverified oral traditions not asserted here. Independent 1916 family biography identifies Peter Braun, died about1835, son Philip Brown married Kate Swab, and daughter Elizabeth married Sam Bomberger (surname variant or error). This further corroborates the 1896 and 2014 family accounts but does not establish the unverified Romberger parent bridge.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "2014 Press & Journal genealogy feature p26, Brown and Romberger connections",
+          "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/40eb372495.pdf#page=26"
+        },
+        {
+          "label": "1916 Schuylkill County genealogy vol II p1072, Harper H. Brown family",
+          "url": "https://cdn.website-editor.net/020d9c979f77483189db333592c7de7f/files/uploaded/Schuylkill%2520County%2520Pennsylvania%253B%2520genealogy%2520Vol%2520II%25201916.pdf#page=520"
+        },
+        {
+          "label": "1916 Schuylkill genealogy vol II, adjacent Brown family biography",
+          "url": "https://ldsgenealogy.com/PA/books/Schuylkill-County-Pennsylvania-genealogy-family-history-biography-containing-historical-sketches-of-old-families-and-of-representative-and-prominent-citizens-past-and-present-Volume-II-part-71.htm"
+        }
+      ],
+      "branch": "Walsh"
+    },
+    "brown_catherina": {
+      "name": "Catherina Braun / Brown (maiden name unknown)",
+      "years": "fl.1820",
+      "place": "Williams Valley, Pennsylvania",
+      "parents": [],
+      "note": "Named as wife of Peter and co-grantor of the 1820 family deed in a published local history; probable mother of Philip. Original deed image and earlier parentage unverified.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "2014 Press & Journal genealogy feature p26, Brown and Romberger connections",
+          "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/40eb372495.pdf#page=26"
+        }
+      ],
+      "branch": "Walsh"
+    },
+    "schwab_john_jacob": {
+      "name": "John Jacob Schwab",
+      "years": "c.1763–1819",
+      "place": "Philadelphia / Berks → Washington Township, Dauphin County, Pennsylvania",
+      "parents": [
+        "schwab_john_immigrant"
+      ],
+      "note": "The 1896 biography of grandson Eli Swab names John Jacob, born in Philadelphia about 1763, lived Berks then Washington Township, died 1819 aged56, married Mary Hetzel around 1788–89; their daughter Catherine married Philip Brown. Altalaha register confirms Jacob and Anna Maria as Catharina’s parents in 1788; 1877 sibling death register names John Jacob and Anna Maria Hetzel. His father John’s German migration is based on the 1896 biography, not a passenger manifest.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "1896 Commemorative Biographical Encyclopedia of Dauphin County, Eli Swab account",
+          "url": "https://blockbefore.com/pa/township-washington-township-dauphin-pa.html"
+        },
+        {
+          "label": "Eli Swab 1896 biographical account, reproduced",
+          "url": "https://www.lykensvalley.org/elias-eli-swab-1824-1898/"
+        },
+        {
+          "label": "Altalaha Lutheran church register transcript p51, Catharina Schwab birth and baptism",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/AltalahaEvangelicalLutheran-Berks-1.pdf#page=53"
+        },
+        {
+          "label": "Hoffman Reformed church record, Anna Maria Weaver death, 26 Jan1877",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/Church-Record-Hoffmans-Reformed-Church_1791_ocr.pdf#page=71"
+        }
+      ],
+      "branch": "Walsh"
+    },
+    "schwab_anna_maria_hetzel": {
+      "name": "Anna Maria Hetzel Schwab",
+      "years": "c.1767–?",
+      "place": "Berks / Dauphin County, Pennsylvania",
+      "parents": [
+        "hetzel_john_peter",
+        "hetzel_anna_catharine"
+      ],
+      "note": "The 1896 grandson biography gives wife Mary Hetzel; Altalaha baptism names Anna Maria and the 1877 death record for Anna Maria Weaver gives parents John Jacob Schwab and Anna Maria Hetzel explicitly. A published Scholl family reconstruction gives birth 27 Aug1767, parents John Peter Hetzel and Anna Catharine, and marriage to Jacob Schwab, but her original baptism has not yet been inspected.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "1896 Commemorative Biographical Encyclopedia of Dauphin County, Eli Swab account",
+          "url": "https://blockbefore.com/pa/township-washington-township-dauphin-pa.html"
+        },
+        {
+          "label": "Altalaha Lutheran church register transcript p51, Catharina Schwab birth and baptism",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/AltalahaEvangelicalLutheran-Berks-1.pdf#page=53"
+        },
+        {
+          "label": "Hoffman Reformed church record, Anna Maria Weaver death, 26 Jan1877",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/Church-Record-Hoffmans-Reformed-Church_1791_ocr.pdf#page=71"
+        },
+        {
+          "label": "Published Scholl family genealogy p85, Hetzel family reconstruction",
+          "url": "https://www.seekingmyroots.com/members/files/G006376.pdf#page=101"
+        }
+      ],
+      "branch": "Walsh"
+    },
+    "schwab_john_immigrant": {
+      "name": "John Schwab",
+      "years": "fl. c.1735–1763",
+      "place": "Germany → Philadelphia / Berks County, Pennsylvania",
+      "parents": [],
+      "note": "The 1896 family biography of Eli Swab names his great-grandfather John Schwab, who reportedly emigrated from Germany about 1735 with family settling in Philadelphia then Berks. Exact birthplace, immigration manifest and spouse unverified.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "1896 Commemorative Biographical Encyclopedia of Dauphin County, Eli Swab account",
+          "url": "https://blockbefore.com/pa/township-washington-township-dauphin-pa.html"
+        },
+        {
+          "label": "Eli Swab 1896 biographical account, reproduced",
+          "url": "https://www.lykensvalley.org/elias-eli-swab-1824-1898/"
+        }
+      ],
+      "branch": "Walsh"
+    },
+    "hetzel_john_peter": {
+      "name": "John Peter Hetzel",
+      "years": "1740–c.1810",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "A published Scholl family genealogy gives birth 2 Feb1740, death about1810, and identifies daughter Anna Maria married Jacob Schwab. Original parish evidence for this parentage unavailable, so this is a candidate only.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Published Scholl family genealogy p85, Hetzel family reconstruction",
+          "url": "https://www.seekingmyroots.com/members/files/G006376.pdf#page=101"
+        }
+      ],
+      "branch": "Walsh"
+    },
+    "hetzel_anna_catharine": {
+      "name": "Anna Catharine Hetzel (maiden name unverified)",
+      "years": "1741–c.1817",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "A published Scholl family genealogy gives birth 10 Oct1741, death about1817, daughter Anna Maria. Other compiled sources propose Balmer as maiden name, but direct proof not found; do not attach earlier parents.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Published Scholl family genealogy p85, Hetzel family reconstruction",
+          "url": "https://www.seekingmyroots.com/members/files/G006376.pdf#page=101"
+        }
+      ],
+      "branch": "Walsh"
     }
   },
   "root": "vera",
@@ -17179,6 +17399,32 @@
         {
           "label": "Bern State Archive Eggiwil baptism register, p97",
           "url": "https://www.query.sta.be.ch/Dateien/18/D94687.pdf#page=97"
+        }
+      ]
+    },
+    {
+      "title": "Brown–Schwab: original church and family records",
+      "note": "1896 family biography of Eli Swab identifies his aunt Catherine wife Philip Brown and grandfather John Jacob Schwab and wife Mary Hetzel. Altalaha Lutheran baptism transcript gives Catharina born 7 Jul1788, baptized 20 Jul, daughter of Jacob and Anna Maria; later church death record for her sister names John Jacob Schwab and Anna Maria Hetzel explicitly. A 2014 genealogy feature connects their daughter Elizabeth to Samuel Romberger and reports Philip Brown’s 1820 deed from parents Peter and Catherina. The property deed and German immigration identities are still to be verified; all direct ancestry remains conditional on the Romberger bridge.",
+      "sources": [
+        {
+          "label": "1896 Commemorative Biographical Encyclopedia of Dauphin County, Eli Swab account",
+          "url": "https://blockbefore.com/pa/township-washington-township-dauphin-pa.html"
+        },
+        {
+          "label": "Altalaha Lutheran church register transcript p51, Catharina Schwab birth and baptism",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/AltalahaEvangelicalLutheran-Berks-1.pdf#page=53"
+        },
+        {
+          "label": "Hoffman Reformed church record, Anna Maria Weaver death, 26 Jan1877",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/Church-Record-Hoffmans-Reformed-Church_1791_ocr.pdf#page=71"
+        },
+        {
+          "label": "2014 Press & Journal genealogy feature p26, Brown and Romberger connections",
+          "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/40eb372495.pdf#page=26"
+        },
+        {
+          "label": "Published Scholl family genealogy p85, Hetzel family reconstruction",
+          "url": "https://www.seekingmyroots.com/members/files/G006376.pdf#page=101"
         }
       ]
     }

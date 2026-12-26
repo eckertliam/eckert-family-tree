@@ -2067,7 +2067,7 @@
         "danielbrub",
         "veronica"
       ],
-      "note": "FamilySearch profile also identifies Daniel and Veronica as parents and references Johannes's will. Independent family histories (1884 Brubacher pp7–8, Gibble 1951 A-56) identify John son of Daniel and daughter of Michael Dohner, and his wife Elisabeth Bomberger. County official probate index locates 1828 John Brubacher Sr will P1 p272, original not inspected.",
+      "note": "FamilySearch profile also identifies Daniel and Veronica as parents and references Johannes's will. Independent family histories (1884 Brubacher pp7–8, Gibble 1951 A-56) identify John son of Daniel and daughter of Michael Dohner, and his wife Elisabeth Bomberger. County official probate index locates 1828 John Brubacher Sr will P1 p272, original not inspected. County index also notes a transfer to will book Y-2 p128. The separately indexed FamilySearch will transcription preview identifies John Brubacher of Elizabeth Township, book Y-2 pp128–131. This distinguishes the likely correct John from the similarly named Hempfield decedent, but the complete text and named heirs have not been seen; no parentage upgrade.",
       "status": "supported",
       "sources": [
         {
@@ -2089,6 +2089,10 @@
         {
           "label": "Official Lancaster probate index, 1828 John Brubacher Sr, Will P1 p272",
           "url": "https://prison.co.lancaster.pa.us/DocumentCenter/View/21131/A-G-Will-Index?bidId=#page=83"
+        },
+        {
+          "label": "FamilySearch, will transcription title and public preview, book Y-2 pp128–131",
+          "url": "https://ancestors.familysearch.org/en/LZD3-76G/johannes-brubacher-1759-1828#story-highlight"
         }
       ],
       "branch": "Eckert"
@@ -2173,7 +2177,7 @@
         "michaeldohner",
         "magdalenadohner"
       ],
-      "note": "Memorial is a cenotaph and notes uncertainty in birth year. FamilySearch calls her Veronica Maudlin Dohner. Published Brubaker family history explicitly gives father Michael Dohner of Elizabeth Township; other compiled accounts identify his wife Magdalena, Swiss-background migrants from southern Germany. Gibble 1951 A-8 calls wife Veronica Dohner; 1884 Brubacher pp7–8 names only a daughter of Michael Doner and pp10–11 recount widow remarriage to Peter Eby. Marshall’s later cited research calls the same woman Anna Downer (1731–1817), with the same spouses and offspring. The given name, dates, and precise maternal parentage remain unresolved; do not treat the alternate as a separate mother without proof.",
+      "note": "Memorial is a cenotaph and notes uncertainty in birth year. FamilySearch calls her Veronica Maudlin Dohner. Published Brubaker family history explicitly gives father Michael Dohner of Elizabeth Township; other compiled accounts identify his wife Magdalena, Swiss-background migrants from southern Germany. Gibble 1951 A-8 calls wife Veronica Dohner; 1884 Brubacher pp7–8 names only a daughter of Michael Doner and pp10–11 recount widow remarriage to Peter Eby. Marshall’s later cited research calls the same woman Anna Downer (1731–1817), with the same spouses and offspring. The given name, dates, and precise maternal parentage remain unresolved; do not treat the alternate as a separate mother without proof. A transcription of Lancaster deed 3Q-206 dated 12 Jan 1803 records Daniel Downer’s release of his court-appointed guardian Peter Eby relating to Abraham Downer’s estate; related Warwick partition deeds WW-76/82/88 dated 10 Dec 1794 name Peter Eby. These records document the Dohner–Eby association, consistent with the widow’s reported remarriage, but do not prove her name or biological parents.",
       "status": "supported",
       "sources": [
         {
@@ -2207,6 +2211,10 @@
         {
           "label": "Marshall research citing Davis, Gibble and Landis, variant mother name",
           "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I77870.htm"
+        },
+        {
+          "label": "Marshall research, transcription of 1803 Lancaster deed 3Q-206 and 1794 partition deeds WW-76/82/88",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I180.htm"
         }
       ],
       "branch": "Eckert"
@@ -2704,12 +2712,32 @@
       "parents": [
         "hanseich"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. The published 1899 Warwick church book index lists Georg Michael on p60, separate from Joh. Georg on p6. Stoever’s marriage transcript records his 25 Nov 1754 marriage to Christina Elser in Warwick; 1912 Elser family history reports birth 29 Sep 1733 and death 22 Jan 1789. The 1997 birth index lists their children Magdalena, Maria Barbara and Christina under Georg Michael. Parentage to Johann Georg remains supported by linked family memorials, not established by these entries; mother unknown. A 1794 deed index names Christina Eichelberger and Michael Zartman as executors conveying Warwick land to George Eichelberger; relationship to this family requires the deed itself and Christina the executor is not automatically his wife.",
       "status": "supported",
       "sources": [
         {
           "label": "Family memorial and linked records",
           "url": "https://www.findagrave.com/memorial/27470421/georg_michael-eichelberger"
+        },
+        {
+          "label": "Warwick church records transcription, 1899, index of family heads",
+          "url": "https://www.lancasterhistory.org/images/stories/JournalArticles/vol3no4pp57_99_1124767.pdf#page=2"
+        },
+        {
+          "label": "Stoever marriage record transcript, Warwick 1754",
+          "url": "https://www.lebanon.pagenweb.org/records/StoeverMarriages.pdf#page=17"
+        },
+        {
+          "label": "1912 Lancaster historical society Elser family history, p52",
+          "url": "https://lancasterhistory.org/images/stories/JournalArticles/vol16no2pp51_59_240782.pdf#page=2"
+        },
+        {
+          "label": "Humphrey Lancaster births index, p81–82",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Doll-Henick_72-145-1.pdf#page=11"
+        },
+        {
+          "label": "Cocalico Valley Historical Society deed index MS78-297 Oct 21 1794",
+          "url": "https://www.cocalicovalleyhs.org/wp-content/uploads/2018/03/Card-Files-ED-to-EN-search-edited.pdf#page=47"
         }
       ],
       "branch": "Eckert"
@@ -2744,7 +2772,7 @@
         "johanneichjr",
         "mariabarbaraeich"
       ],
-      "note": "Certified parish extracts identify Johann Georg, born April 16, 1704 in Ittlingen, son of Johann Eichelberger Jr. and Maria Barbara. The 1733 Hope passenger list identifies Hans Jerg Eichelberger, aged 29, matching the baptism. A similarly named 1693 birth is distinct. The 1901 historical sketch’s printed pastor’s extracts identify two Johann Georg baptisms, in 1693 to Jakob and Anna Catharina and in 1704 to Johann Jr and Maria Barbara. The pastor could not establish which man married Juliana and favored the 1693 candidate for the Juliana family, but called it inference. The 1733 passenger list age 29 fits the 1704 baptism; any attribution of the other man’s spouse and children to this immigrant requires separate evidence.",
+      "note": "Certified parish extracts identify Johann Georg, born April 16, 1704 in Ittlingen, son of Johann Eichelberger Jr. and Maria Barbara. The 1733 Hope passenger list identifies Hans Jerg Eichelberger, aged 29, matching the baptism. A similarly named 1693 birth is distinct. The 1901 historical sketch’s printed pastor’s extracts identify two Johann Georg baptisms, in 1693 to Jakob and Anna Catharina and in 1704 to Johann Jr and Maria Barbara. The pastor could not establish which man married Juliana and favored the 1693 candidate for the Juliana family, but called it inference. The 1733 passenger list age 29 fits the 1704 baptism; any attribution of the other man’s spouse and children to this immigrant requires separate evidence. The 1899 Lancaster County Historical Society transcription of the early Brickerville (Warwick) church book names Hanz Jerch Eichelberger among its original household heads (undated list, compiled about 1743); separately records George Eichelberger signing the Tulpehocken Christ Lutheran cornerstone declaration 12 May 1743. The church baptism index distinguishes Joh. Georg (p6) from Georg Michael (p60). Humphrey’s 1997 birth-record index pp81–82 names Joh. Georg as father of Eva Barbara (12 Apr 1739), Eva (18 Jul 1741), Johann (22 Mar 1744) and Maria Margaretha (1 Oct 1745); the first two entries occur in Muddy Creek and Old Warwick registers, with no mother named. A separately listed Friedrich’s child Maria Barbara (15 Jan 1743) must not be conflated. These contemporary church records corroborate the Pennsylvania household, not its exact European identity. The Canfield-derived compilation places a possible marriage to Anna Juliana Catharina Illig on 26 Nov 1726 in Adelshofen (Eppingen), Baden; candidate bride birth 29 Sep 1702, proposed parents Hans Andreas Illig and Magdalena Elisabetha Stupp. Church archive K4 (1655–1729), film 445; FHL 1189094, DGS 102078130. Original marriage, baptism and proposed parents remain unverified. A separate compiled family history reports Juliana died 1737 with a second marriage about 1738; later children cannot be automatically attributed to her. Burgert’s Northern Kraichgau (1983), p99, is cited by the Palatine Migration Project but has not been examined. No new spouse or parent attached.",
       "status": "supported",
       "sources": [
         {
@@ -2766,6 +2794,42 @@
         {
           "label": "Ittlingen pastor extracts, historical sketch 1901 p11–13",
           "url": "https://archive.org/details/historicalsketch00eich/page/11/mode/1up"
+        },
+        {
+          "label": "1899 History of Brickerville congregation, early church book and Tulpehocken declaration",
+          "url": "https://www.lancasterhistory.org/images/stories/JournalArticles/vol3no4pp57_99_1124767.pdf#page=2"
+        },
+        {
+          "label": "Humphrey, Lancaster County Births 1723–1777, pp81–82, indexed children of Johann Georg",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/pa-birth-records-john-humphrey/Lancaster_County_Births_1723-1777_Doll-Henick_72-145-1.pdf#page=11"
+        },
+        {
+          "label": "Humphrey, source key nos4 and 5: Muddy Creek and Emanuel Lutheran",
+          "url": "https://jeffsgenealogy.info/MooreSources/Books-And-Articles/Humphrey--Penn-Births-Lancaster-Co-1723.pdf#page=4"
+        },
+        {
+          "label": "Baden Lutheran archive, Adelshofen K4 mixed register 1655–1729",
+          "url": "https://www.archiv-ekiba.de/media/download/variant/337397/045.01.-kirchenbuecher--deposita-_3.pdf#page=4"
+        },
+        {
+          "label": "Baden archive film 445, Adelshofen baptisms/marriages/burials",
+          "url": "https://www.archiv-ekiba.de/media/download/variant/259789/155.-kirchen---familienbuecher--israelit.-standesbuecher--verfilmungen-_7.pdf#page=5"
+        },
+        {
+          "label": "Regional genealogy source citation, FHL film 1189094 DGS 102078130",
+          "url": "https://kastners.info/baden.html"
+        },
+        {
+          "label": "Canfield-derived compilation, unverified 1726 marriage and Illig parents",
+          "url": "https://www.oocities.org/heartland/ranch/8428/ancestors.html"
+        },
+        {
+          "label": "Eichelberger compiled genealogy, conflicting spouse/death timeline",
+          "url": "https://cynthiaswope.com/withinthevines/eich.html"
+        },
+        {
+          "label": "Palatine Migration Project Illig profile citing Burgert p99, derivative lead",
+          "url": "https://www.wikitree.com/wiki/Illig-5#Sources"
         }
       ],
       "branch": "Eckert"
@@ -8239,7 +8303,7 @@
       "parents": [
         "theodoruseby"
       ],
-      "note": "Born 12 Feb 1698 in Switzerland according to 1889 family history (other research suggests Palatinate). Son of Theodorus, married Elizabeth Mayer; family settled on a 236-acre tract on Hammer Creek by 1735. The original family Bible identifies Christian as Durst’s son; Christian’s handwritten marriage entry records marriage to Elisabeth Mayerin on 26 April 1730. Andreas’s 1806 entry reports Christian died 15 September 1756 in his 52nd year, suggesting a birth around 1704–05, conflicting with the compiled 1698 birth date.",
+      "note": "Born 12 Feb 1698 in Switzerland according to 1889 family history (other research suggests Palatinate). Son of Theodorus, married Elizabeth Mayer; family settled on a 236-acre tract on Hammer Creek by 1735. The original family Bible identifies Christian as Durst’s son; Christian’s handwritten marriage entry records marriage to Elisabeth Mayerin on 26 April 1730. Andreas’s 1806 entry reports Christian died 15 September 1756 in his 52nd year, suggesting a birth around 1704–05, conflicting with the compiled 1698 birth date. Mennonite Archives of Ontario catalogs a 1973 photograph of a 1754 Hammer Creek house inscription naming Christian Ebi and Elizabetha (item CA MAO Hist.Mss.1.66-Hist.Mss.1.66-4/5.36); the full house photograph is item 4/5.33. The 1889 Eby family history also describes the inscription. The catalog description, not the photograph itself, was examined; this is corroboration of the elder couple and settlement, not new parentage proof.",
       "status": "supported",
       "sources": [
         {
@@ -8261,6 +8325,10 @@
         {
           "label": "LancasterHistory digitized pages and transcriptions of the Eby family Bible",
           "url": "https://embed.culturalspot.org/embedv2/story/FQUxvsba0Q-XLQ"
+        },
+        {
+          "label": "Mennonite Archives of Ontario, Hammer Creek collection, house detail item 4/5.36",
+          "url": "https://archives.mhsc.ca/index.php/hammer-creek-pennsylvania"
         }
       ],
       "branch": "Eckert"
@@ -8270,7 +8338,7 @@
       "years": "c.1700–1787",
       "place": "Europe → Lancaster County, PA",
       "parents": [],
-      "note": "Married Christian Eby Sr.; Mennonite encyclopedia and historical family genealogy name her. Her parents not verified.",
+      "note": "Married Christian Eby Sr.; Mennonite encyclopedia and historical family genealogy name her. Her parents not verified. The Mennonite Archives of Ontario catalog describes the elder Christian and Elizabetha’s 1754 Hammer Creek house inscription, a physical record of the couple (1973 photograph catalog item 4/5.36). It does not name her parents.",
       "status": "supported",
       "sources": [
         {
@@ -8284,6 +8352,10 @@
         {
           "label": "Waterloo Region genealogy based on family histories",
           "url": "https://generations.regionofwaterloo.ca/getperson.php?personID=I20968&tree=generations"
+        },
+        {
+          "label": "Mennonite Archives of Ontario, Hammer Creek house inscription",
+          "url": "https://archives.mhsc.ca/index.php/hammer-creek-pennsylvania"
         }
       ],
       "branch": "Eckert"
@@ -18863,7 +18935,7 @@
     },
     {
       "title": "Possible 1869 SS Minnesota Walsh family voyage (not verified)",
-      "note": "The NARA Castle Garden database and independent passenger-list transcription identify a contiguous group on the SS Minnesota, arrived New York 23 Nov 1869 from Liverpool and Queenstown: Mgt Welsh 35 matron, Cath11, Sarah9, Ths8, Bridt6, James4, infant Mary, and Cath Welsh50 matron. Thomas, Bridget, James and Mary closely match Margaret’s four children on the 1880 Shenandoah census; the 1881 county history reports immigration in 1870 and the mine inspector reports seven surviving children in 1871. But nationality is listed as Great Britain, unlike Irish-labeled passengers later in the manifest, and Michael is absent. Could be a distinct Welsh family or Irish residents embarking Liverpool. Original reel is available but specific image was not inspected; Catherine and Sarah have not been matched to the Pennsylvania family. No new nodes or confirmed migration claim.",
+      "note": "The NARA Castle Garden database and independent passenger-list transcription identify a contiguous group on the SS Minnesota, arrived New York 23 Nov 1869 from Liverpool and Queenstown: Mgt Welsh 35 matron, Cath11, Sarah9, Ths8, Bridt6, James4, infant Mary, and Cath Welsh50 matron. Thomas, Bridget, James and Mary closely match Margaret’s four children on the 1880 Shenandoah census; the 1881 county history reports immigration in 1870 and the mine inspector reports seven surviving children in 1871. But nationality is listed as Great Britain, unlike Irish-labeled passengers later in the manifest, and Michael is absent. Could be a distinct Welsh family or Irish residents embarking Liverpool. Original reel is available but specific image was not inspected; Catherine and Sarah have not been matched to the Pennsylvania family. No new nodes or confirmed migration claim. The 1881 history dates Michael’s arrival, not explicitly the wife’s, so earlier separate family passage remains possible. The original 1870 census reel M593-1450 includes Mahanoy Borough roughly images n444–583 in reverse stamped-page order; a few initial West Ward sheets were checked, without finding this family. The full search is incomplete. Schuylkill Orphans’ Court inventory gives guardian index roll 16151 and docket rolls 16155–16156 spanning the 1871 death; no matching guardianship case identified.",
       "sources": [
         {
           "label": "Independent passenger list transcription, SS Minnesota, 23 Nov 1869, rows115–122",
@@ -18888,6 +18960,14 @@
         {
           "label": "Original 1880 Shenandoah census Margaret and children",
           "url": "https://archive.org/details/populationsc18801192unit/page/n231/mode/1up"
+        },
+        {
+          "label": "Original 1870 census reel M593-1450, Mahanoy Borough",
+          "url": "https://archive.org/details/populationschedu1450unit"
+        },
+        {
+          "label": "PA State Archives Schuylkill County inventory, Orphans’ Court p40",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Schuylkill.pdf#page=40"
         }
       ]
     },

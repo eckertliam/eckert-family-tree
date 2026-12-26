@@ -1400,7 +1400,7 @@
       "years": "1814–1881",
       "place": "Penryn, PA",
       "parents": [],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. Her original obituary identifies a surviving sister Mrs. Todd of Lititz and reports death on Wednesday, 20 April 1881, with burial at White Oak. Margaret (Crawford) Todd, wife of Ralph Todd, is a strong match: her 1905 obituary reports birth near Mount Hope, Rapho Township, and age 85 years, 5 months, 12 days at death on 23 December 1905 (implied birth 11 July 1820). This creates a new avenue to identify their parents. David’s obituary names his parents Peter and Eliza Crawford Keath. Thomas names brother Michael, whose obituary identifies David as brother; corroborates Thomas parentage. The original 1880 federal census Penn Township, ED121, 2 June, p4 lists Michael Keath aged28 (line11), Thomas Keath aged36 (line37), each born Pennsylvania and each reporting both parents born Pennsylvania, in separate households. On p5 David Keath aged29, coachmaker, household41/45 (line29), also reports Pennsylvania birth for both parents. This is substantially stronger contemporary evidence for Pennsylvania birthplace than the later 1930 obituary saying Peter’s native home was Switzerland. These reports do not name Peter’s parents and do not prove the Balthasar–Buffenmoyer connection. A promising but unproved possible father is Thomas Crawford (1772–1860 according to descendant research), born Ireland, near Mount Hope Furnace in Rapho Township. A contemporary court report, Lineweaver v Crawford, 26 Pa. 417 (1856), states he began settling his 124-acre Rapho farm in 1815, while the appellate opinion gives 1821; both document continuous residence through 1856. A 1859 patent and 1862 land conveyance are indexed in local research. The same locality as Margaret Crawford Todd’s reported birth is suggestive, but the records do not name either daughter. No parent attached.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. Her original obituary identifies a surviving sister Mrs. Todd of Lititz and reports death on Wednesday, 20 April 1881, with burial at White Oak. Margaret (Crawford) Todd, wife of Ralph Todd, is a strong match: her 1905 obituary reports birth near Mount Hope, Rapho Township, and age 85 years, 5 months, 12 days at death on 23 December 1905 (implied birth 11 July 1820). This creates a new avenue to identify their parents. David’s obituary names his parents Peter and Eliza Crawford Keath. Thomas names brother Michael, whose obituary identifies David as brother; corroborates Thomas parentage. The original 1880 federal census Penn Township, ED121, 2 June, p4 lists Michael Keath aged28 (line11), Thomas Keath aged36 (line37), each born Pennsylvania and each reporting both parents born Pennsylvania, in separate households. On p5 David Keath aged29, coachmaker, household41/45 (line29), also reports Pennsylvania birth for both parents. This is substantially stronger contemporary evidence for Pennsylvania birthplace than the later 1930 obituary saying Peter’s native home was Switzerland. These reports do not name Peter’s parents and do not prove the Balthasar–Buffenmoyer connection. A promising but unproved possible father is Thomas Crawford (1772–1860 according to descendant research), born Ireland, near Mount Hope Furnace in Rapho Township. A contemporary court report, Lineweaver v Crawford, 26 Pa. 417 (1856), states he began settling his 124-acre Rapho farm in 1815, while the appellate opinion gives 1821; both document continuous residence through 1856. A 1859 patent and 1862 land conveyance are indexed in local research. The same locality as Margaret Crawford Todd’s reported birth is suggestive, but the records do not name either daughter. No parent attached. The original 1850 Rapho census M432-787 is freely available; scan n700 is the correct township, enumerated 15 Aug 1850. Full township section has not been systematically inspected; no Thomas Crawford household or daughter relationship located. Margaret Todd’s FamilySearch identifier LL9K-G56 appears on her son’s collaborative profile, with no additional parent proof.",
       "status": "supported",
       "sources": [
         {
@@ -1446,6 +1446,14 @@
         {
           "label": "Greiner land research, Map 4 and patent H55 p41",
           "url": "https://greinergenealogy.com/Greiner/ui51.htm"
+        },
+        {
+          "label": "Original 1850 census Rapho Township, reel M432-787, n700",
+          "url": "https://archive.org/details/populationschedu0787unix/page/n700/mode/1up"
+        },
+        {
+          "label": "William L Todd collaborative profile, Margaret’s identifying record",
+          "url": "https://ancestors.familysearch.org/en/K8F5-DT1/william-l.-todd-1865-1913"
         }
       ],
       "branch": "Eckert"
@@ -3754,12 +3762,28 @@
       "years": "1628–1661",
       "place": "Palatinate, Germany",
       "parents": [],
-      "note": "Potential mother of Catharina Dithmar; unverified compiled genealogy.",
+      "note": "Potential mother of Catharina Dithmar; unverified compiled genealogy. A local genealogy names proposed parents Johann Martin Manderschied (1603 Bergzabern–1667) and Anna Margaretha, citing Rumbach Reformed registers and clergy books. Eberhard Ref’s archival-source-based pastor lexicon B3285 independently confirms the pastor and wife Anna Margaretha (surname unknown), 17 Jul 1624 theology matriculation in Basel, 1641–1667 service in Barbelroth, and daughter Magdalena Juliane baptized 17 Oct 1644; it does not name Agnes. Compiled genealogy calls Maria Elisabetha Manderschied her sister, and this name appears as sponsor in a reported 1656 baptism of Agnes’s possible daughter. The official Zürich marriage index identifies a Maria Elisabeth Manderscheid of Bergzabern, widow of Zurzach pastor Johann Ulrich Müller, marrying Heinrich Römer 13 Jan 1680 (Urdorf-Dietikon E III 128.1 EDB242). Clergy lexicon B3602 records her previous 9 Jul 1667 marriage in Bergzabern, then widow of Salomo Walther. Her parentage and identity with the 1656 sponsor are unproved; no parent attachments to Agnes.",
       "status": "provisional",
       "sources": [
         {
           "label": "Compiled Dithmar genealogy",
           "url": "https://gw.geneanet.org/robmor?lang=de&m=N&v=Dithmar"
+        },
+        {
+          "label": "Morgenthaler compiled Johann Martin Manderschied profile citing parish and clergy records",
+          "url": "https://gw.geneanet.org/robmor?lang=fr&n=manderschied&p=johann+martin"
+        },
+        {
+          "label": "Palatinate clergy lexicon B3285, source-based biography of candidate father",
+          "url": "https://www.eberhard-ref.net/pf%C3%A4lzisches-pfarrerlexikon/neues-pf%C3%A4lzisches-pfarrerlexikon/litera-m-ma-mi/"
+        },
+        {
+          "label": "Zürich State Archives official 1680 Maria Elisabeth Manderscheid marriage index, p30",
+          "url": "https://www.zh.ch/content/dam/zhweb/bilder-dokumente/themen/politik-staat/recherche-im-staatsarchiv/ehedatenbank/Ehedaten_Frau_M-R_16-17_Jh.pdf#page=30"
+        },
+        {
+          "label": "Palatine clergy lexicon B3602, Huldreich Müller and wife",
+          "url": "https://www.eberhard-ref.net/pf%C3%A4lzisches-pfarrerlexikon/neues-pf%C3%A4lzisches-pfarrerlexikon/litera-m-mo-my/"
         }
       ],
       "branch": "Eckert"
@@ -3862,12 +3886,16 @@
       "years": "Dates unknown",
       "place": "Palatinate, Germany",
       "parents": [],
-      "note": "Tentative wife of Johann Valentin Dithmar in compiled genealogy.",
+      "note": "Tentative wife of Johann Valentin Dithmar in compiled genealogy. A proposed father Johannes Sturtz (c1520–after 1579) is repeated in Eberhard Ref’s historical lexicon, but the entry cites an online Harmon family tree, not a historical record. Do not attach this parent; several same-named men occur around Meisenheim and Zweibrücken.",
       "status": "provisional",
       "sources": [
         {
           "label": "Compiled Dithmar genealogy",
           "url": "https://gw.geneanet.org/robmor?lang=de&m=N&v=Dithmar"
+        },
+        {
+          "label": "Palatinate biographical lexicon Sturtz, explicitly derivative father claim",
+          "url": "https://www.eberhard-ref.net/pf%C3%A4lzer-pers%C3%B6nlichkeiten/litera-s/sm-sz/"
         }
       ],
       "branch": "Eckert"
@@ -4508,7 +4536,7 @@
       "years": "1630–1689",
       "place": "Seengen, Aargau, Switzerland",
       "parents": [],
-      "note": "Compiled profile gives christening May 16, 1630 at Seengen and marriage March 16, 1657. Parent claims not yet independently confirmed.",
+      "note": "Compiled profile gives christening May 16, 1630 at Seengen and marriage March 16, 1657. Parent claims not yet independently confirmed. Proposed parents Albrecht Hummel and Anna Steinhuesler are reported only in compiled pedigrees. Albrecht’s purported birth ranges from 1563 to about 1600, with marriage 1 Dec 1624; no original parent-naming baptism located. No parent attachments.",
       "status": "provisional",
       "sources": [
         {
@@ -4518,6 +4546,14 @@
         {
           "label": "Aargau State Archives: Seengen church register series, 1539–1875",
           "url": "https://www.ag.ch/staatsarchiv/suche/detail.aspx?ID=107158"
+        },
+        {
+          "label": "Compiled Hummel pedigree, uncertain dates",
+          "url": "https://www.our-royal-titled-noble-and-commoner-ancestors.com/p6167.htm"
+        },
+        {
+          "label": "FamilySearch collaborative profile, not primary evidence",
+          "url": "https://ancestors.familysearch.org/es/L215-PGW/anna-margaretha-humbel-1630-1689"
         }
       ],
       "branch": "Eckert"
@@ -4553,7 +4589,7 @@
       "years": "c.1589/91–1652",
       "place": "Unterkulm / Boniswil, Aargau",
       "parents": [],
-      "note": "Compiled profile gives 1591 birth and cites 1589 christening, so exact date is uncertain. Married Heini in 1609 according to family genealogy.",
+      "note": "Compiled profile gives 1591 birth and cites 1589 christening, so exact date is uncertain. Married Heini in 1609 according to family genealogy. Two entries in the same compiled Morgenthaler genealogy assign the woman born 1589 Kulm, wife of Heini Hollinger (1609), died 29 Jan 1653 Boniswil, to different couples: Jaggi Huber and Maryli Huntziker, versus Heini Huber and Anna Hollinger. The latter claims illegitimate birth but supplies no original record. A further online pedigree repeats Jaggi/Maryli but cites only a user-submitted tree. No parent attachment.",
       "status": "provisional",
       "sources": [
         {
@@ -4563,6 +4599,18 @@
         {
           "label": "Aargau State Archives: Seengen church register series, 1539–1875",
           "url": "https://www.ag.ch/staatsarchiv/suche/detail.aspx?ID=107158"
+        },
+        {
+          "label": "Morgenthaler candidate Anna Huber, Jaggi and Maryli",
+          "url": "https://gw.geneanet.org/robmor?lang=de&n=huber&oc=1&p=anna"
+        },
+        {
+          "label": "Morgenthaler duplicate Anna Huber, Heini and Anna",
+          "url": "https://gw.geneanet.org/robmor?lang=de&n=huber&p=anna"
+        },
+        {
+          "label": "Compiled pedigree citing a submitted family tree",
+          "url": "https://www.our-royal-titled-noble-and-commoner-ancestors.com/p6167.htm"
         }
       ],
       "branch": "Eckert"
@@ -5286,7 +5334,7 @@
       "years": "17th–18th century",
       "place": "Ittlingen, Germany",
       "parents": [],
-      "note": "Named on the 1704 Ittlingen baptism record of son Johann Georg; a Johann Senior is documented as a baptism sponsor in 1675 but relationship is not established. A published transcription of the original Ittlingen citizenship records (Generallandesarchiv Karlsruhe GLAK 69/Gemmingen-Gemmingen Akte 543, pp254–255) records Hans Eichelberger from a glassworks in Bern territory in 1664, Jacob Eilleberger admitted in 1679, and Hanns Aichelberger in 1684. This provides a concrete Swiss-migration lead for the local family, but does not identify these persons as relatives or establish the relationship between Johann Senior and Junior. No earlier parent attached. One possible location of the glassworks is Glashütten, now in Murgenthal, Aargau, historically Bern territory, in Wynau parish until 1824. Wynau baptism and marriage registers start in 1598. The historical geography is independently documented, but the unnamed glassworks in the Ittlingen entry has not been uniquely identified.",
+      "note": "Named on the 1704 Ittlingen baptism record of son Johann Georg; a Johann Senior is documented as a baptism sponsor in 1675 but relationship is not established. A published transcription of the original Ittlingen citizenship records (Generallandesarchiv Karlsruhe GLAK 69/Gemmingen-Gemmingen Akte 543, pp254–255) records Hans Eichelberger from a glassworks in Bern territory in 1664, Jacob Eilleberger admitted in 1679, and Hanns Aichelberger in 1684. This provides a concrete Swiss-migration lead for the local family, but does not identify these persons as relatives or establish the relationship between Johann Senior and Junior. No earlier parent attached. One possible location of the glassworks is Glashütten, now in Murgenthal, Aargau, historically Bern territory, in Wynau parish until 1824. Wynau baptism and marriage registers start in 1598. The historical geography is independently documented, but the unnamed glassworks in the Ittlingen entry has not been uniquely identified. The St. Louis County Library guide p143 confirms Wynau parish coverage of Glashütten: roll 801, DGS 4759274, baptisms 1598–1721; roll 803, DGS 4759276, marriages 1598–1683. Candidate 4 Apr 1619 and 31 Jan 1658 Eichelberger baptisms and c1640/41 marriage are research targets, not verified. Clifford R. Canfield’s 1997 family history is cited by a compiled pedigree but not inspected. No parent attachments.",
       "status": "supported",
       "sources": [
         {
@@ -5308,6 +5356,14 @@
         {
           "label": "Wynau parish register study, 1598 start",
           "url": "https://www.e-periodica.ch/cntmng?pid=oag-001%3A1985%3A28%3A%3A316#page=2"
+        },
+        {
+          "label": "St. Louis County Library, Guide to Church Books of Canton Bern p143, Wynau volumes",
+          "url": "https://www.slcl.org/sites/default/files/2024-05/hg-Guide-to-the-Church-Books-of-Canton-Bern-Switzerland-rev-2020.pdf#page=144"
+        },
+        {
+          "label": "Compiler citing Clifford R Canfield 1997 family history (unverified)",
+          "url": "https://www.oocities.org/heartland/ranch/8428/ancestors.html"
         }
       ],
       "branch": "Eckert"

@@ -3490,7 +3490,7 @@
         "valentindith",
         "agnesmand"
       ],
-      "note": "Wife of Hans Stoehr; earlier Dithmar links are compiled genealogical leads and need original records. Indexed 28 December 1656 baptism Catharina Margretha Diethmaren, Bergzabern, father Valentin Diethmaren, exact name/date match to compilation. Mother Agnes not named in accessible index; identification and maternal connection remain qualified.",
+      "note": "Wife of Hans Stoehr; earlier Dithmar links are compiled genealogical leads and need original records. Indexed 28 December 1656 baptism Catharina Margretha Diethmaren, Bergzabern, father Valentin Diethmaren, exact name/date match to compilation. Mother Agnes not named in accessible index; identification and maternal connection remain qualified. Local researcher Morgenthaler cites the baptism number 114 in the Rumbach register and six sponsors including Johanna Katharina Dithmar and Maria Elisabetha Manderschied. The official archive inventory identifies the surviving 1631–1721 Rumbach Reformed baptism register A197/77, Landesarchiv Speyer; original image not freely located. Kastens’s 1991 transcription is cataloged but not inspected. These exact leads support further verification, not new parentage.",
       "status": "supported",
       "sources": [
         {
@@ -3508,6 +3508,18 @@
         {
           "label": "1656 Bergzabern baptism index Catharina Margretha Diethmaren",
           "url": "https://www.familysearch.org/ark:/61903/1:1:NVBF-W8N?lang=en"
+        },
+        {
+          "label": "Morgenthaler research, 1656 Rumbach baptism entry114, sponsors",
+          "url": "https://gw.geneanet.org/robmor?lang=de&n=dithmar&p=catharina+margaretha+elisabetha"
+        },
+        {
+          "label": "Official Rheinland-Pfalz church register inventory, Rumbach Reformed baptisms A197/77",
+          "url": "https://lav.rlp.de/fileadmin/lav/Bilder/Finden_und_Benutzen/Tipps_fuer_den_Einstieg/Kirchenbuchverzeichnis_uebergreifend_18.12.2023.pdf#page=344"
+        },
+        {
+          "label": "Kastens 1991 Rumbach parish-register transcription, library catalog (not inspected)",
+          "url": "https://katalog.pfalzgeschichte.de/cgi-bin/koha/opac-detail.pl?biblionumber=20258"
         }
       ],
       "branch": "Eckert"
@@ -3564,6 +3576,18 @@
         {
           "label": "Morgenthaler compiled Catharina profile citing baptism no114",
           "url": "https://gw.geneanet.org/robmor?lang=fr&n=dithmar&p=catharina+margaretha+elisabetha"
+        },
+        {
+          "label": "Morgenthaler research, 1656 Rumbach baptism entry114, sponsors",
+          "url": "https://gw.geneanet.org/robmor?lang=de&n=dithmar&p=catharina+margaretha+elisabetha"
+        },
+        {
+          "label": "Official Rheinland-Pfalz church register inventory, Rumbach Reformed baptisms A197/77",
+          "url": "https://lav.rlp.de/fileadmin/lav/Bilder/Finden_und_Benutzen/Tipps_fuer_den_Einstieg/Kirchenbuchverzeichnis_uebergreifend_18.12.2023.pdf#page=344"
+        },
+        {
+          "label": "Kastens 1991 Rumbach parish-register transcription, library catalog (not inspected)",
+          "url": "https://katalog.pfalzgeschichte.de/cgi-bin/koha/opac-detail.pl?biblionumber=20258"
         }
       ],
       "branch": "Eckert"
@@ -3591,7 +3615,7 @@
         "johannvalentin1550",
         "annasturtz"
       ],
-      "note": "A German historical biography cites a pastor book for his court role and marriage, but the genealogical links to the later family remain provisional. Archival manuscript catalog names wedding Johann Valentin Dithmar and Anna Margareta Hoffmann in 1611. Historical park publication identifies Jean-Valentin Dithmar as estate farmer of count of Bitche, authorized by Duke Henri II to build ironworks in Mouterhouse in 1611; no proof that this is father of younger Valentin.",
+      "note": "A German historical biography cites a pastor book for his court role and marriage, but the genealogical links to the later family remain provisional. Archival manuscript catalog names wedding Johann Valentin Dithmar and Anna Margareta Hoffmann in 1611. Historical park publication identifies Jean-Valentin Dithmar as estate farmer of count of Bitche, authorized by Duke Henri II to build ironworks in Mouterhouse in 1611; no proof that this is father of younger Valentin. French government archive inventory names Valentin and Jean-Valentin Dithmar as Bitche receivers, records B572 and B3044–3233; this establishes officials, but does not establish the relationship.",
       "status": "provisional",
       "sources": [
         {
@@ -3609,6 +3633,10 @@
         {
           "label": "Regional heritage study, 1611 ironworks authorization",
           "url": "https://www.eco-renover-parcs-vosges.fr/wp-content/uploads/2025/10/03-La-maison-ouvriere_PNRVN.pdf#page=4"
+        },
+        {
+          "label": "French official archive inventory, Valentin and Jean-Valentin Dithmar, Bitche offices",
+          "url": "https://archives.meurthe-et-moselle.fr/sites/default/files/Contenu/Guide/Table_Series_Anciennes_Personnes.pdf#page=47"
         }
       ],
       "branch": "Eckert"
@@ -3692,11 +3720,15 @@
       "years": "c.1510–?",
       "place": "Palatinate, Germany",
       "parents": [],
-      "note": "Possible earliest person on this branch according to a German historical biography. The family chain has not been proven; this is a research lead only.",
+      "note": "Possible earliest person on this branch according to a German historical biography. The family chain has not been proven; this is a research lead only. Eberhard Ref’s lexicon explicitly labels his paternity conjectural and cites an online Harmon tree; the cited historical professional biography supports his career, not the genealogical link. Do not treat this generation as proven.",
       "status": "provisional",
       "sources": [
         {
           "label": "Palatinate historical biographies, Dithmar entries",
+          "url": "https://www.eberhard-ref.net/pf%C3%A4lzer-pers%C3%B6nlichkeiten/litera-d/"
+        },
+        {
+          "label": "Eberhard Ref Palatinate biographical lexicon, conjectural Bartholomäus parentage",
           "url": "https://www.eberhard-ref.net/pf%C3%A4lzer-pers%C3%B6nlichkeiten/litera-d/"
         }
       ],
@@ -4832,7 +4864,7 @@
         "michaelwalshire",
         "margaretcomer"
       ],
-      "note": "Born 1 May 1865 Ireland, died 21 Jun 1937 Pottsville according to memorial. The 1926 marriage names James J. Walsh as father; 1910 and 1920 records show son James of matching age in the James and Mary Walsh household. Brother Joseph’s 1925 marriage identifies James J. and Mary E. Burgan. The possible 1900 Philadelphia census records immigration 1870. The Irish county remains unknown. The 1910 household head’s own census says Irish-born c.1866, immigrated 1869; 1920 says born Ireland c.1865. These closely match 1900 and the grave record. An 1891 Shenandoah directory lists a James Welsh age 24, teamster, with Margaret Welsh, Thomas and Mary. Age, surname and locality fit the proposed family; identity and relationship remain probable rather than confirmed.",
+      "note": "Born 1 May 1865 Ireland, died 21 Jun 1937 Pottsville according to memorial. The 1926 marriage names James J. Walsh as father; 1910 and 1920 records show son James of matching age in the James and Mary Walsh household. Brother Joseph’s 1925 marriage identifies James J. and Mary E. Burgan. The possible 1900 Philadelphia census records immigration 1870. The Irish county remains unknown. The 1910 household head’s own census says Irish-born c.1866, immigrated 1869; 1920 says born Ireland c.1865. These closely match 1900 and the grave record. An 1891 Shenandoah directory lists a James Welsh age 24, teamster, with Margaret Welsh, Thomas and Mary. Age, surname and locality fit the proposed family; identity and relationship remain probable rather than confirmed. The actual 1880 census, 11–12 June, Shenandoah first ward ED199 p27 stamped486 lines14–18, records James Welsh age14, slate picker, as son of Margaret Welsh, Irish-born widow aged43 who keeps a boarding house. His siblings Thomas20, Bridget18 and Mary Ann11 were all born in Ireland and report both parents Irish-born. This matches the 1891 directory household, James’s later age/immigration and the county history of Margaret’s family. His maternal relationship is now strongly supported; Michael’s paternity is supported indirectly via Margaret as his documented widow and linked memorials, not directly named by the 1880 schedule.",
       "status": "supported",
       "sources": [
         {
@@ -4874,6 +4906,14 @@
         {
           "label": "Original 1891 Schuylkill directory, Shenandoah First Ward, p837",
           "url": "https://archive.org/details/directoryofeleve0000eesh/page/837/mode/1up"
+        },
+        {
+          "label": "Original 1880 federal census, Shenandoah Ward 1, ED199, p27 stamped486, lines14–18",
+          "url": "https://archive.org/details/populationsc18801192unit/page/n231/mode/1up"
+        },
+        {
+          "label": "Original 1880 Pennsylvania Soundex card, Margaret Welsh and children",
+          "url": "https://archive.org/details/soundex1880pa161/page/n1378/mode/1up"
         }
       ],
       "branch": "Walsh"
@@ -8327,8 +8367,8 @@
       "years": "1835–1871",
       "place": "Ireland → Mahanoy City, Pennsylvania",
       "parents": [],
-      "note": "Linked as father of James J. in the grave memorial, but primary record of parentage has not yet been checked. Country is a research inference from son's Irish birthplace, not independently verified. Memorial gives death Aug 5 1871 Mahanoy City, Saint Canicus Cemetery. An 1881 county history identifies Michael Walsh as Irish-born in 1835, farmer in Ireland, married Margaret Comber in July 1854, arrived in Schuylkill about 1870, worked at Ellengowan colliery. The 1871 official mine report confirms his death Aug 5 1871 with wife and seven children surviving; the 1881 history gives 1872, apparently an error. This confirms the matching memorial's identity, though James J.'s parent link has not yet been independently corroborated beyond memorials. Potential source to identify all seven children and prove the James parent link: Schuylkill Orphans’ Court minute books, 1857–1922, especially guardian appointments after his death in August 1871. The digitized collection may require free login.",
-      "status": "provisional",
+      "note": "Linked as James J. Walsh’s father in the family memorial. The 1881 county history identifies Irish-born Michael Walsh, born 1835, farmer in Ireland, husband of Margaret Comber, married July 1854 and emigrated to Schuylkill County around 1870, working at Ellengowan colliery. The official 1871 mine report gives death 5 Aug 1871 with wife and seven children surviving; the county history prints 1872, apparently an error. The 1880 original Shenandoah census names widow Margaret Welsh and son James age14, corroborating the memorial and 1891 household, and his siblings Thomas, Bridget and Mary Ann. All are Irish-born and report both parents Irish-born. Together these strongly support Michael as the likely father, though he is not named in this census and a direct Irish birth, immigration, or guardianship record is still needed. Potential original target: Schuylkill Orphans’ Court minute books 1857–1922 for guardian appointments after Aug 1871; do not infer further parentage.",
+      "status": "supported",
       "sources": [
         {
           "label": "James J. Walsh memorial with parent links",
@@ -8353,17 +8393,25 @@
         {
           "label": "Pennsylvania State Archives Schuylkill County original record inventory",
           "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Schuylkill.pdf"
+        },
+        {
+          "label": "Original 1880 federal census, Shenandoah Ward 1, ED199, p27 stamped486, lines14–18",
+          "url": "https://archive.org/details/populationsc18801192unit/page/n231/mode/1up"
+        },
+        {
+          "label": "Original 1880 Pennsylvania Soundex card, Margaret Welsh and children",
+          "url": "https://archive.org/details/soundex1880pa161/page/n1378/mode/1up"
         }
       ],
       "branch": "Walsh"
     },
     "margaretcomer": {
-      "name": "Margaret Comer (Comber) Walsh (probable)",
-      "years": "1840–1922",
+      "name": "Margaret Comer (Comber) Walsh",
+      "years": "c.1837–1840–1922",
       "place": "Ireland (possible)",
       "parents": [],
-      "note": "Linked as mother of James J. in the grave memorial; parentage and exact locality need primary-record confirmation. Memorial records birth May 1840 Ireland, death Apr 26 1922 Mahanoy City; married Michael 1860. Buried Saint Canicus Cemetery. 1881 county history records her marriage to Michael Walsh in July 1854 in Ireland, spelling her maiden name Comber. Her reported birth May 1840 in 1900 census would imply a very young marriage; date remains uncertain. Family moved to Shenandoah after Michael's death. Original state death index confirms Margaret Walsh died 26 Apr 1922 in Mahanoy City (certificate 42466); this is an index, not a certificate image. An 1891 Shenandoah directory lists Margaret Welsh at 14 Emerick Street with Thomas 28, James 24, teamster, and Mary. This fits the probable widow and age-compatible James, but their relationship is not explicitly stated.",
-      "status": "provisional",
+      "note": "The original 1880 federal census, Shenandoah Ward 1 ED199 p27 stamped486 lines14–18, explicitly records Irish-born widow Margaret Welsh, age43, boarding house keeper, and son James Welsh, age14, slate picker, with siblings Thomas20, Bridget18 and Mary Ann11, all born in Ireland and reporting both parents Irish-born. This corroborates James J. Walsh’s age, origin and later directory household. Margaret’s birth estimate is about 1837 in 1880, conflicting with May 1840 in 1900 and memorial. The 1881 county history identifies Michael Walsh’s spouse as Margaret Comber, married July 1854 in Ireland, and notes the family moved to Shenandoah; memorial gives marriage 1860. Exact marriage date, Irish parish and her own parents remain unproved. Original state death index gives Margaret Walsh died 26 April 1922 in Mahanoy City, certificate42466. The 1891 Shenandoah directory lists Margaret with Thomas, James and Mary. Her relationship to James is now strongly supported, not merely a memorial inference.",
+      "status": "supported",
       "sources": [
         {
           "label": "James J. Walsh memorial with parent links",
@@ -8388,6 +8436,14 @@
         {
           "label": "Original Pennsylvania death index, 1922, certificate 42466, p82",
           "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1922/D-22%20T-Z.pdf#page=82"
+        },
+        {
+          "label": "Original 1880 federal census, Shenandoah Ward 1, ED199, p27 stamped486, lines14–18",
+          "url": "https://archive.org/details/populationsc18801192unit/page/n231/mode/1up"
+        },
+        {
+          "label": "Original 1880 Pennsylvania Soundex card, Margaret Welsh and children",
+          "url": "https://archive.org/details/soundex1880pa161/page/n1378/mode/1up"
         }
       ],
       "branch": "Walsh"

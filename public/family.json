@@ -8407,10 +8407,10 @@
     },
     "edwardgreen": {
       "name": "Edward N. Green",
-      "years": "",
+      "years": "1927–2018",
       "place": "Connecticut, USA",
       "parents": [],
-      "note": "Husband of Doris Marie Hall; Connecticut marriage index records their wedding 2 July 1949 in Norwalk. Probable father of Nancy, pending her birth or a specific parentage record.",
+      "note": "Husband of Doris Marie Hall; Connecticut marriage index records their wedding 2 July 1949 in Norwalk. Probable father of Nancy, pending her birth or a specific parentage record. Original 1950 census identifies Edward Green, 22, Connecticut-born, son-in-law of John Hall, bench worker in jewelry business. Veteran burial index records Edward N. Green born 14 October 1927, died 2 October 2018, U.S. Navy WWII Seaman First Class, buried in Indian Hill Cemetery, Middletown, same cemetery as Doris. His parentage and exact relation to Nancy need confirmation.",
       "status": "provisional",
       "sources": [
         {
@@ -8420,6 +8420,18 @@
         {
           "label": "Connecticut State Library marriage index (Hall–McKeever, 10 Aug 1923; Green–Hall, 2 Jul 1949)",
           "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Marriages-1897-/fy7b-hj53"
+        },
+        {
+          "label": "Original 1950 Norwalk census, ED 1-213A, sheet 13 lines 26–30, Hall and Green household",
+          "url": "https://1950census.archives.gov/search/?scheduleId=772769"
+        },
+        {
+          "label": "Original 1950 Norwalk population schedule scan",
+          "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Connecticut/43290879-Connecticut-093488/43290879-Connecticut-093488-0014.jpg"
+        },
+        {
+          "label": "Connecticut veteran burial index, Indian Hill Cemetery, Edward N. Green",
+          "url": "https://www.interment.net/united-states/connecticut/veterans-burials/transcription/608.php?page=156"
         }
       ],
       "branch": "Clark"
@@ -8432,7 +8444,7 @@
         "johnhall",
         "claramckeever"
       ],
-      "note": "Born 10 April 1926; died 6 December 2021. Obituary identifies parents John Hall and Clara McKeever, daughter Nancy Bachman, and grandson Luke Clark.",
+      "note": "Born 10 April 1926; died 6 December 2021. Obituary identifies parents John Hall and Clara McKeever, daughter Nancy Bachman, and grandson Luke Clark. Original 1950 census explicitly places her as daughter of John and Clara Hall and married to Edward Green, age 24, Connecticut-born, clerk in woven-name business.",
       "status": "supported",
       "sources": [
         {
@@ -8442,16 +8454,27 @@
         {
           "label": "Connecticut State Library marriage index (Hall–McKeever, 10 Aug 1923; Green–Hall, 2 Jul 1949)",
           "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Marriages-1897-/fy7b-hj53"
+        },
+        {
+          "label": "Original 1950 Norwalk census, ED 1-213A, sheet 13 lines 26–30, Hall and Green household",
+          "url": "https://1950census.archives.gov/search/?scheduleId=772769"
+        },
+        {
+          "label": "Original 1950 Norwalk population schedule scan",
+          "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Connecticut/43290879-Connecticut-093488/43290879-Connecticut-093488-0014.jpg"
         }
       ],
       "branch": "Clark"
     },
     "johnhall": {
       "name": "John Hall",
-      "years": "",
+      "years": "1902–1983",
       "place": "Norwalk, Connecticut, USA",
-      "parents": [],
-      "note": "Named as Doris’s father in her obituary; official Connecticut index records marriage to Clara McKeever on 10 August 1923 in Norwalk. Birthplace not yet documented.",
+      "parents": [
+        "walterhall",
+        "annaheine"
+      ],
+      "note": "Named as Doris’s father in her obituary; official Connecticut index records marriage to Clara McKeever on 10 August 1923 in Norwalk. Birthplace not yet documented. The 1950 original census records John Hall age 47, born Connecticut, owner of a paint business, with wife Clara, daughter Doris, son-in-law Edward Green and brother Frederick (age 50). Frederick reports father England and mother Germany; these likely also apply to John. State birth and death indices match John born 9 October 1902, died 21 April 1983 Norwalk. A local veteran history identifies a matching John (1902–1983) as brother of Walter Kenneth Hall, son of Walter Hall and Anna. The Frederick/Ray discrepancy should be resolved before considering the parents proven.",
       "status": "supported",
       "sources": [
         {
@@ -8461,16 +8484,36 @@
         {
           "label": "Connecticut State Library marriage index (Hall–McKeever, 10 Aug 1923; Green–Hall, 2 Jul 1949)",
           "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Marriages-1897-/fy7b-hj53"
+        },
+        {
+          "label": "Original 1950 Norwalk census, ED 1-213A, sheet 13 lines 26–30, Hall and Green household",
+          "url": "https://1950census.archives.gov/search/?scheduleId=772769"
+        },
+        {
+          "label": "Original 1950 Norwalk population schedule scan",
+          "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Connecticut/43290879-Connecticut-093488/43290879-Connecticut-093488-0014.jpg"
+        },
+        {
+          "label": "Connecticut State Library birth index, 1897–1917, John Hall",
+          "url": "https://archive.org/details/connecticut-birth-index-1897-to-1917"
+        },
+        {
+          "label": "Connecticut State Library death index, 1897–2001",
+          "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Deaths-1897-200/psf6-3vsu"
+        },
+        {
+          "label": "Honor Norwalk CT Veterans, Walter Kenneth Hall (1896–1918)",
+          "url": "https://norwalkctheroes.org/2020/07/24/private-walter-kenneth-hall-u-s-army/"
         }
       ],
       "branch": "Clark"
     },
     "claramckeever": {
       "name": "Clara H. McKeever Hall",
-      "years": "d.1986",
+      "years": "c.1900–1986",
       "place": "Norwalk, Connecticut, USA",
       "parents": [],
-      "note": "Named as Doris’s mother in her obituary. Connecticut marriage index records marriage to John Hall on 10 August 1923 in Norwalk; birthplace unknown. Connecticut death index records her death on 28 March 1986 in Norwalk, also named as Clara H. McKeever Hall in the Norwalk Library newspaper obituary index (March 28 p6, March 29 p6 and April 1 p6).",
+      "note": "Named as Doris’s mother in her obituary. Connecticut marriage index records marriage to John Hall on 10 August 1923 in Norwalk; birthplace unknown. Connecticut death index records her death on 28 March 1986 in Norwalk, also named as Clara H. McKeever Hall in the Norwalk Library newspaper obituary index (March 28 p6, March 29 p6 and April 1 p6). Original 1950 census records Clara age 50, Connecticut-born, wife of John and mother of Doris. This indicates birth about 1899–1900; earlier state birth index search has not located her exact maiden-name entry.",
       "status": "supported",
       "sources": [
         {
@@ -8488,6 +8531,14 @@
         {
           "label": "Norwalk Library obituary index, printed page 134",
           "url": "https://norwalklib.org/Archive/ViewFile/Item/77#page=134"
+        },
+        {
+          "label": "Original 1950 Norwalk census, ED 1-213A, sheet 13 lines 26–30, Hall and Green household",
+          "url": "https://1950census.archives.gov/search/?scheduleId=772769"
+        },
+        {
+          "label": "Original 1950 Norwalk population schedule scan",
+          "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Connecticut/43290879-Connecticut-093488/43290879-Connecticut-093488-0014.jpg"
         }
       ],
       "branch": "Clark"
@@ -8538,10 +8589,13 @@
     },
     "johnzfry": {
       "name": "John Z. Fry",
-      "years": "",
+      "years": "c.1922–1996?",
       "place": "Ephrata, Pennsylvania",
-      "parents": [],
-      "note": "Named in obituaries of sons Thomas and John H.; Harford County, Maryland marriage index records his marriage to Iris H. Rice on 28 February 1942. Do not conflate with another John Zartman Fry (1926–2003) who had other spouses.",
+      "parents": [
+        "fry_harvey_leisey",
+        "fry_sarah_zinn"
+      ],
+      "note": "Named in obituaries of sons Thomas and John H.; Harford County, Maryland marriage index records his marriage to Iris H. Rice on 28 February 1942. Do not conflate with another John Zartman Fry (1926–2003) who had other spouses. Original 1950 census names John, 27, and wife Iris, 25, with children John Harvey, Thomas, Ellen, Martha and Timothy. His occupation is plumber. The 1940 original names John age 17, plumbing apprentice, son of Harvey L. and Sarah Fry. In 1950 Harvey and Sarah appear three households away; he owned a plumbing company. Sister Eleanor’s obituary and a genealogy citing their 1930 census corroborate the identity. Birth about 1922–23; 1996 death date from matching secondary index remains provisional.",
       "status": "supported",
       "sources": [
         {
@@ -8555,16 +8609,36 @@
         {
           "label": "Historical Society of Harford County, Maryland, marriage index, 28 Feb 1942",
           "url": "https://hshccatalog.org/uploads/MarriageCertificateIndex1930-1945.pdf#page=129"
+        },
+        {
+          "label": "Original 1940 census, Ephrata Twp ED36-49 sheet 10A lines 6–12, Harvey Fry family",
+          "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/lancaster-county/ed/36-49/m-t0627-03530-00203.jpg"
+        },
+        {
+          "label": "Original 1950 census, Ephrata Twp ED36-83 sheet 22, dwellings 206 and 209",
+          "url": "https://1950census.archives.gov/search/?scheduleId=5187559"
+        },
+        {
+          "label": "1950 original scan of John and Iris Fry and neighboring Harvey and Sarah",
+          "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Pennsylvania%2F43290879-Pennsylvania-068478%2F43290879-Pennsylvania-068478-0023.jpg/full/1800,/0/default.jpg"
+        },
+        {
+          "label": "Mennonite archives, obituary of Eleanor Fry, names parents and brother John",
+          "url": "https://mcusa-archives.org/mennobits/Lazarus/2013/LP%202013%20M.html"
+        },
+        {
+          "label": "Leisey family genealogy, John Z Fry with parents Harvey and Sarah, 1930 census citation",
+          "url": "https://www.leisey.family/html/d0000/g0000008.html"
         }
       ],
       "branch": "Fry"
     },
     "irishrice": {
       "name": "Iris H. Rice Fry",
-      "years": "d. by 2020",
+      "years": "c.1924–by 2020",
       "place": "Ephrata, Pennsylvania",
       "parents": [],
-      "note": "Named as mother in obituaries of sons Thomas and John H. Harford County, Maryland marriage index records marriage to John Z. Fry on 28 February 1942. Lancaster estate notice appeared November 2020.",
+      "note": "Named as mother in obituaries of sons Thomas and John H. Harford County, Maryland marriage index records marriage to John Z. Fry on 28 February 1942. Lancaster estate notice appeared November 2020. Original 1950 census gives age 25, born Pennsylvania, with husband John Fry and five children including John Harvey and Thomas. Her own parents remain unknown.",
       "status": "supported",
       "sources": [
         {
@@ -8582,6 +8656,14 @@
         {
           "label": "Lancaster Law Review, 13 November 2020, estate of Iris H. Fry",
           "url": "https://www.palegalads.org/journals/pdf/829_CCLJLancaster_Nov_13_book.pdf#page=3"
+        },
+        {
+          "label": "Original 1950 census, Ephrata Twp ED36-83 sheet 22, dwellings 206 and 209",
+          "url": "https://1950census.archives.gov/search/?scheduleId=5187559"
+        },
+        {
+          "label": "1950 original scan of John and Iris Fry and neighboring Harvey and Sarah",
+          "url": "https://1950census.archives.gov/iiif/2/1950census%2F43290879-Pennsylvania%2F43290879-Pennsylvania-068478%2F43290879-Pennsylvania-068478-0023.jpg/full/1800,/0/default.jpg"
         }
       ],
       "branch": "Fry"
@@ -8673,15 +8755,15 @@
       "branch": "Fry"
     },
     "fry_jacob_w_wise": {
-      "name": "Jacob W. Wise",
+      "name": "Jacob Weaver Wise",
       "years": "1903–1967?",
       "place": "Lancaster County, Pennsylvania",
       "parents": [
         "fry_jacob_g_wise",
         "fry_sarah_weaver"
       ],
-      "note": "Daughter’s obituary verifies him as her father. Dates and older parentage rely on compiled tree and cemetery derivative; these links remain provisional.",
-      "status": "provisional",
+      "note": "Daughter’s obituary verifies him as her father. Dates and older parentage rely on compiled tree and cemetery derivative; these links remain provisional. The 1910 census explicitly records their son Jacob, age six, and the 1942 draft card identifies Jacob Weaver Wise born 26 July 1903, with wife Luella. His parents married in 1895. This greatly strengthens his parentage; the 1967 death year still comes from compiled records.",
+      "status": "supported",
       "sources": [
         {
           "label": "Mennonite Archives, Esther Mae Wise Martin obituary, 2013",
@@ -8694,6 +8776,30 @@
         {
           "label": "Cemetery memorial derivative, Sarah Auker Weaver Wise",
           "url": "https://peoplelegacy.com/sarah_auker_weaver_wise-0Q680V"
+        },
+        {
+          "label": "Lancaster County marriage index, 9 October 1895, Jacob Wise and Sarah Weaver",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VF94-K2G"
+        },
+        {
+          "label": "Original Lancaster County marriage index, license 11252",
+          "url": "https://lancastercountyparks.org/DocumentCenter/View/12007/W-Bride?bidId=#page=169"
+        },
+        {
+          "label": "1910 East Cocalico census, Jacob Wise Jr. age six",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MGZW-K9D"
+        },
+        {
+          "label": "1910 East Cocalico census, Jacob and Sarah Wise",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MGZW-K9H"
+        },
+        {
+          "label": "1942 draft registration, Jacob Weaver Wise (born 26 July 1903), wife Luella",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:Q2SJ-1MNK"
+        },
+        {
+          "label": "1940 U.S. census, Earl Township, Jacob and Luella Wise",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:KQQ1-4Y2"
         }
       ],
       "branch": "Fry"
@@ -8706,7 +8812,7 @@
         "fry_martin_griffith",
         "fry_susie_martin"
       ],
-      "note": "Daughter’s obituary names her. A 1966 newspaper obituary names Louella wife of Jacob W. Wise as daughter of Martin Griffith. The first wife Susie Martin is a probable but unproven mother; dates from compiled pedigree.",
+      "note": "Daughter’s obituary names her. A 1966 newspaper obituary names Louella wife of Jacob W. Wise as daughter of Martin Griffith. The first wife Susie Martin is a probable but unproven mother; dates from compiled pedigree. The 1940 census and Jacob’s 1942 draft registration both identify wife Luella, corroborating the couple.",
       "status": "provisional",
       "sources": [
         {
@@ -8720,6 +8826,14 @@
         {
           "label": "Public family tree, Jacob W Wise",
           "url": "https://www.ancestry.com/genealogy/records/jacob-w-wise-24-r2ltd0"
+        },
+        {
+          "label": "1940 U.S. census, Earl Township, Jacob and Luella Wise",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:KQQ1-4Y2"
+        },
+        {
+          "label": "1942 draft registration, Jacob Weaver Wise (born 26 July 1903), wife Luella",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:Q2SJ-1MNK"
         }
       ],
       "branch": "Fry"
@@ -8795,12 +8909,28 @@
         "fry_jacob_g_wise_sr",
         "fry_anna_groff"
       ],
-      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. 1895 county marriage index names Jacob Wise and Sarah Weaver; the 1910 household names their son Jacob. His own older parentage is still provisional.",
       "status": "provisional",
       "sources": [
         {
           "label": "Public compiled Jacob Groff Wise profile",
           "url": "https://www.ancestry.mx/genealogy/records/jacob-groff-wise-24-3gdv6r"
+        },
+        {
+          "label": "Lancaster County marriage index, 9 October 1895, Jacob Wise and Sarah Weaver",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VF94-K2G"
+        },
+        {
+          "label": "Original Lancaster County marriage index, license 11252",
+          "url": "https://lancastercountyparks.org/DocumentCenter/View/12007/W-Bride?bidId=#page=169"
+        },
+        {
+          "label": "1910 East Cocalico census, Jacob Wise Jr. age six",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MGZW-K9D"
+        },
+        {
+          "label": "1910 East Cocalico census, Jacob and Sarah Wise",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MGZW-K9H"
         }
       ],
       "branch": "Fry"
@@ -8843,12 +8973,28 @@
         "fry_jacob_b_weaver",
         "fry_susanna_auker"
       ],
-      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
-      "status": "provisional",
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. The 1880 census in Walker Twp, Juniata Co., records Sarah Weaver, age five, with father Jacob B., age 36, and mother Susan, age 36. The 1895 marriage index identifies Sarah age 21 marrying Jacob Wise, independently confirming the family bridge. The exact Auker spelling remains from compiled sources.",
+      "status": "supported",
       "sources": [
         {
           "label": "Cemetery memorial derivative, Sarah Auker Weaver Wise",
           "url": "https://peoplelegacy.com/sarah_auker_weaver_wise-0Q680V"
+        },
+        {
+          "label": "1880 Walker Township, Juniata County census, Sarah Weaver",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWF2-NK2"
+        },
+        {
+          "label": "1880 Walker Township census, Jacob B Weaver",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWF2-NKF"
+        },
+        {
+          "label": "1880 Walker Township census, Susan Weaver",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWF2-NKN"
+        },
+        {
+          "label": "Lancaster County marriage index, 9 October 1895, Jacob Wise and Sarah Weaver",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VF94-K2G"
         }
       ],
       "branch": "Fry"
@@ -8861,12 +9007,32 @@
         "fry_david_b_weaver",
         "fry_elizabeth_b_brubacher"
       ],
-      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
-      "status": "provisional",
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. Original census indexes corroborate his relationship to David and Elizabeth Weaver (1850 and 1860), wife Susan and children (1870 and 1880), and 1900 shows birth April 1844 and marriage in 1866. His mother Elizabeth’s full maiden name still requires independent evidence.",
+      "status": "supported",
       "sources": [
         {
           "label": "FamilySearch profile David Buckwalter Weaver",
           "url": "https://ancestors.familysearch.org/en/LHND-96R/david-weaver-1820-1895"
+        },
+        {
+          "label": "1850 census, Weaver family",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M4HK-YLJ"
+        },
+        {
+          "label": "1860 census, Jacob with David and Elizabeth Weaver",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MXT4-FJC"
+        },
+        {
+          "label": "1870 census of Jacob Weaver and Susan",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MZP6-FKW"
+        },
+        {
+          "label": "1880 Walker Township census, Jacob B Weaver",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWF2-NKF"
+        },
+        {
+          "label": "1900 census of Jacob Weaver and Susannah",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M33Q-ZNH"
         }
       ],
       "branch": "Fry"
@@ -8876,12 +9042,20 @@
       "years": "1844–1919",
       "place": "Pennsylvania",
       "parents": [],
-      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. 1880 census explicitly records Susan, age 36, wife to Jacob and mother of Sarah; 1900 records Susannah. The Rupp Auker maiden name remains from a compiled memorial.",
       "status": "provisional",
       "sources": [
         {
           "label": "Cemetery memorial derivative, Sarah Auker Weaver Wise",
           "url": "https://peoplelegacy.com/sarah_auker_weaver_wise-0Q680V"
+        },
+        {
+          "label": "1880 Walker Township census, Susan Weaver",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWF2-NKN"
+        },
+        {
+          "label": "1900 census of Jacob Weaver and Susannah",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M33Q-ZNH"
         }
       ],
       "branch": "Fry"
@@ -8894,12 +9068,20 @@
         "fry_joseph_s_weaver",
         "fry_sarah_buckwalter"
       ],
-      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. The 1850 and 1860 census indexes verify David Weaver as father of Jacob B. Weaver alongside wife Elizabeth; exact middle name and own parentage remain provisional.",
       "status": "provisional",
       "sources": [
         {
           "label": "FamilySearch profile David Buckwalter Weaver",
           "url": "https://ancestors.familysearch.org/en/LHND-96R/david-weaver-1820-1895"
+        },
+        {
+          "label": "1850 census, Weaver family",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M4HK-YLJ"
+        },
+        {
+          "label": "1860 census, Jacob with David and Elizabeth Weaver",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MXT4-FJC"
         }
       ],
       "branch": "Fry"
@@ -8942,12 +9124,20 @@
         "fry_jacob_h_brubacher",
         "fry_mary_blosser"
       ],
-      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. 1850 and 1860 census indexes name Elizabeth as mother of Jacob B. Weaver; her maiden name and Brubacher pedigree are not yet independently established.",
       "status": "provisional",
       "sources": [
         {
           "label": "FamilySearch profile Elizabeth Blosser Brubacher",
           "url": "https://ancestors.familysearch.org/en/LZL3-RTY/elizabeth-blosser-brubaker-1821-1890"
+        },
+        {
+          "label": "1850 census, Weaver family",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M4HK-YLJ"
+        },
+        {
+          "label": "1860 census, Jacob with David and Elizabeth Weaver",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MXT4-FJC"
         }
       ],
       "branch": "Fry"
@@ -9352,6 +9542,442 @@
         }
       ],
       "branch": "Fry"
+    },
+    "fry_harvey_leisey": {
+      "name": "Harvey Leisey Fry",
+      "years": "1895–?",
+      "place": "East Cocalico, Lancaster County, Pennsylvania",
+      "parents": [
+        "fry_john_f_fry",
+        "fry_ellen_leisey"
+      ],
+      "note": "Plumbing contractor and father of John Z. in the 1940 census. 1950 same page shows owner of plumbing company. His daughter Eleanor’s obituary corroborates name and wife Sarah Zinn. 1916 Royer genealogy gives birth November 23, 1895 and parents John F. Fry and Ellen R. Leisey; the Leisey family database also names them with 1900 and 1910 census citations. 1940 age 40 conflicts with earlier sources and 1950 age about 54.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Original 1940 census, Ephrata Twp ED36-49 sheet 10A lines 6–12, Harvey Fry family",
+          "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/lancaster-county/ed/36-49/m-t0627-03530-00203.jpg"
+        },
+        {
+          "label": "Original 1950 census, Ephrata Twp ED36-83 sheet 22, dwellings 206 and 209",
+          "url": "https://1950census.archives.gov/search/?scheduleId=5187559"
+        },
+        {
+          "label": "Mennonite archives, obituary of Eleanor Fry, names parents and brother John",
+          "url": "https://mcusa-archives.org/mennobits/Lazarus/2013/LP%202013%20M.html"
+        },
+        {
+          "label": "Royer Family in America (1916), p.54, Matilda Royer and Ellen Leisey descendants",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=124"
+        },
+        {
+          "label": "Leisey family genealogy, Harvey L. Fry profile and census citations",
+          "url": "https://www.leisey.family/html/d0000/g0000039.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_sarah_zinn": {
+      "name": "Sarah Zinn Fry",
+      "years": "c.1895–?",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Wife of Harvey and mother of John documented in 1940 and 1950 censuses and Eleanor’s obituary. Birth around 1895–1896; parents unknown.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Original 1940 census, Ephrata Twp ED36-49 sheet 10A lines 6–12, Harvey Fry family",
+          "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/lancaster-county/ed/36-49/m-t0627-03530-00203.jpg"
+        },
+        {
+          "label": "Original 1950 census, Ephrata Twp ED36-83 sheet 22, dwellings 206 and 209",
+          "url": "https://1950census.archives.gov/search/?scheduleId=5187559"
+        },
+        {
+          "label": "Mennonite archives, obituary of Eleanor Fry, names parents and brother John",
+          "url": "https://mcusa-archives.org/mennobits/Lazarus/2013/LP%202013%20M.html"
+        },
+        {
+          "label": "Leisey family genealogy, Harvey L. Fry profile and census citations",
+          "url": "https://www.leisey.family/html/d0000/g0000039.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_john_f_fry": {
+      "name": "John F. Fry",
+      "years": "1870–?",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "1916 Royer family book gives birth 7 June 1870, marriage 6 Nov 1894 to Ellen R. Leisey, and names son Harvey. Leisey family database identifies him in 1900 (miller) and 1920 (farmer) censuses.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Royer Family in America (1916), p.54, Matilda Royer and Ellen Leisey descendants",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=124"
+        },
+        {
+          "label": "Leisey family genealogy, John F Fry profile",
+          "url": "https://www.leisey.family/html/d0002/g0000038.html"
+        },
+        {
+          "label": "Leisey family genealogy, Harvey L. Fry profile and census citations",
+          "url": "https://www.leisey.family/html/d0000/g0000039.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_ellen_leisey": {
+      "name": "Ellen R. Leisey Fry",
+      "years": "1876–?",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [
+        "fry_abraham_leisey",
+        "fry_matilda_royer"
+      ],
+      "note": "The 1916 Royer genealogy, based on family information, gives birth 18 September 1876 and identifies her parents Abraham and Matilda, husband John F Fry and son Harvey.",
+      "status": "supported",
+      "sources": [
+        {
+          "label": "Royer Family in America (1916), p.54, Matilda Royer and Ellen Leisey descendants",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=124"
+        },
+        {
+          "label": "Leisey family genealogy, Harvey L. Fry profile and census citations",
+          "url": "https://www.leisey.family/html/d0000/g0000039.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_abraham_leisey": {
+      "name": "Abraham Leisey",
+      "years": "1855?–?",
+      "place": "Reamstown, Pennsylvania",
+      "parents": [
+        "fry_amos_leisey",
+        "fry_elizabeth_grant"
+      ],
+      "note": "The 1916 Royer book names him as son of Amos, born 31 March 1855, and records marriage to Matilda Royer in fall 1875. Compiled Leisey genealogy gives 1857 and mother Elizabeth Grant; census citations support the family, but the maiden-name link needs independent proof.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Royer Family in America (1916), p.54, Matilda Royer and Ellen Leisey descendants",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=124"
+        },
+        {
+          "label": "Leisey family genealogy, Harvey L. Fry profile and census citations",
+          "url": "https://www.leisey.family/html/d0000/g0000039.html"
+        },
+        {
+          "label": "Leisey family genealogy, Amos Leisy; cites family Bible and 1850–1880 censuses",
+          "url": "https://www.leisey.family/html/d0000/g0000046.html"
+        },
+        {
+          "label": "Leisey family genealogy, Elizabeth Grant profile and census citations",
+          "url": "https://www.leisey.family/html/d0001/g0000046.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_matilda_royer": {
+      "name": "Matilda Royer",
+      "years": "1856–1939?",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [
+        "fry_philip_royer",
+        "fry_catharine_royer"
+      ],
+      "note": "The 1916 Royer family history gives marriage to Abraham and daughter Ellen. The Leisey database names Philip and Catharine as her parents; dates and their parentage need primary confirmation.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Royer Family in America (1916), p.54, Matilda Royer and Ellen Leisey descendants",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=124"
+        },
+        {
+          "label": "Leisey family genealogy, Harvey L. Fry profile and census citations",
+          "url": "https://www.leisey.family/html/d0000/g0000039.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_amos_leisey": {
+      "name": "Amos Leisy",
+      "years": "1821–1890",
+      "place": "East Cocalico, Lancaster County, Pennsylvania",
+      "parents": [
+        "fry_george_leysey",
+        "fry_barbara_leysey"
+      ],
+      "note": "1916 Royer genealogy names Amos as father of Abraham. Compiled Leisey database cites family Bible and 1850–1880 census records, giving his parents George and Barbara, birth November 29, 1821 and death June 30, 1890. These particular earlier links remain provisional.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Royer Family in America (1916), p.54, Matilda Royer and Ellen Leisey descendants",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=124"
+        },
+        {
+          "label": "Leisey family genealogy, Amos Leisy; cites family Bible and 1850–1880 censuses",
+          "url": "https://www.leisey.family/html/d0000/g0000046.html"
+        },
+        {
+          "label": "Leisey family genealogy, George Leysey; family Bible and census references",
+          "url": "https://www.leisey.family/html/d0002/g0000000.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_elizabeth_grant": {
+      "name": "Elizabeth Grant Leisy",
+      "years": "1826–1900",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Compiled genealogy cites several censuses including 1900 in household of son Abraham; maiden name, birth and death need original verification.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Leisey family genealogy, Elizabeth Grant profile and census citations",
+          "url": "https://www.leisey.family/html/d0001/g0000046.html"
+        },
+        {
+          "label": "Leisey family genealogy, Harvey L. Fry profile and census citations",
+          "url": "https://www.leisey.family/html/d0000/g0000039.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_philip_royer": {
+      "name": "Philip Royer",
+      "years": "c.1814–?",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Possible father of Matilda Royer, identified by the Leisey family genealogy; identify in original census and contemporary Royer family book.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Leisey family genealogy, Harvey L. Fry profile and census citations",
+          "url": "https://www.leisey.family/html/d0000/g0000039.html"
+        },
+        {
+          "label": "Royer Family in America (1916), p.54, Matilda Royer and Ellen Leisey descendants",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=124"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_catharine_royer": {
+      "name": "Catharine Royer",
+      "years": "c.1818–?",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Possible mother of Matilda Royer from Leisey family genealogy. Maiden name unverified.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Leisey family genealogy, Harvey L. Fry profile and census citations",
+          "url": "https://www.leisey.family/html/d0000/g0000039.html"
+        },
+        {
+          "label": "Royer Family in America (1916), p.54, Matilda Royer and Ellen Leisey descendants",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=124"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_george_leysey": {
+      "name": "George Leysey",
+      "years": "1787–1876",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [
+        "fry_joseph_leisey",
+        "fry_sophia_schneider"
+      ],
+      "note": "Compiled Leisey genealogy citing family Bible, census and other sources identifies him as son of Joseph and Sophia, and father of Amos. Married Barbara 7 February 1813. Dates and links to this family await independent original records.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Leisey family genealogy, Amos Leisy; cites family Bible and 1850–1880 censuses",
+          "url": "https://www.leisey.family/html/d0000/g0000046.html"
+        },
+        {
+          "label": "Leisey family genealogy, George Leysey; family Bible and census references",
+          "url": "https://www.leisey.family/html/d0002/g0000000.html"
+        },
+        {
+          "label": "Leisey family genealogy, Joseph Leisey; quotes 1896 Denver history and 1784 marriage record",
+          "url": "https://www.leisey.family/html/d0000/g0000079.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_barbara_leysey": {
+      "name": "Barbara Leysey",
+      "years": "c.1790–1869",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Compiled Leisey genealogy identifies wife Barbara and son Amos, cites 1850 census; maiden name unknown.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Leisey family genealogy, Amos Leisy; cites family Bible and 1850–1880 censuses",
+          "url": "https://www.leisey.family/html/d0000/g0000046.html"
+        },
+        {
+          "label": "Leisey family genealogy, George Leysey; family Bible and census references",
+          "url": "https://www.leisey.family/html/d0002/g0000000.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_joseph_leisey": {
+      "name": "Joseph Leisey",
+      "years": "1754–1826",
+      "place": "Bern, Switzerland? → Lancaster County, Pennsylvania",
+      "parents": [
+        "fry_george_leiseg"
+      ],
+      "note": "Compiled Leisey genealogy gives birth 17 February 1754 and death 15 June 1826. It quotes a Lancaster Historical Society marriage transcription naming Joseph Leiseg, son of deceased George Leiseg, and Sophia daughter of George Schnieder, 19 September 1784. Bern origin is tradition, not verified; the proposed father Hans Jerrik Lyssy arrived in 1753, which conflicts with a 1754 Swiss birth for Joseph. Do not treat that identification as proven. Historical Society catalog independently records a genealogy of immigrant George Leisey and son Joseph.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Leisey family genealogy, Joseph Leisey; quotes 1896 Denver history and 1784 marriage record",
+          "url": "https://www.leisey.family/html/d0000/g0000079.html"
+        },
+        {
+          "label": "Leisey family genealogy, George Leysey; family Bible and census references",
+          "url": "https://www.leisey.family/html/d0002/g0000000.html"
+        },
+        {
+          "label": "Historical Society of the Cocalico Valley, December 2016 librarian report, Leisey genealogy",
+          "url": "https://www.cocalicovalleyhs.org/wp-content/uploads/2018/04/LIBRARIANS-REPORT-DECEMBER-2016.pdf#page=4"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_sophia_schneider": {
+      "name": "Sophia Schneider Leisey",
+      "years": "1763–1834/37?",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [
+        "fry_george_schneider"
+      ],
+      "note": "Compiled genealogy quotes the 19 September 1784 marriage record naming Sophia, daughter of George Schnieder, and Joseph Leiseg. Exact birth/death dates and older links require primary proof.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Leisey family genealogy, Joseph Leisey; quotes 1896 Denver history and 1784 marriage record",
+          "url": "https://www.leisey.family/html/d0000/g0000079.html"
+        },
+        {
+          "label": "Leisey family genealogy, George Leysey; family Bible and census references",
+          "url": "https://www.leisey.family/html/d0002/g0000000.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_george_leiseg": {
+      "name": "George Leiseg (possible father)",
+      "years": "d. before 1784",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Named as deceased father in reported 1784 marriage transcription. The Cocalico Valley historical society catalogs a family history of immigrant George Leisey (d.1763) and son Joseph. Identification with Hans Jerrik Lyssy from ship Peggy in 1753 remains unproven.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Leisey family genealogy, Joseph Leisey; quotes 1896 Denver history and 1784 marriage record",
+          "url": "https://www.leisey.family/html/d0000/g0000079.html"
+        },
+        {
+          "label": "Historical Society of the Cocalico Valley, December 2016 librarian report, Leisey genealogy",
+          "url": "https://www.cocalicovalleyhs.org/wp-content/uploads/2018/04/LIBRARIANS-REPORT-DECEMBER-2016.pdf#page=4"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "fry_george_schneider": {
+      "name": "George Schneider",
+      "years": "",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Named as Sophia’s father in a reported 1784 Lancaster marriage transcription; identification and origins not yet proved.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Leisey family genealogy, Joseph Leisey; quotes 1896 Denver history and 1784 marriage record",
+          "url": "https://www.leisey.family/html/d0000/g0000079.html"
+        }
+      ],
+      "branch": "Fry"
+    },
+    "walterhall": {
+      "name": "Walter Hall (probable)",
+      "years": "1862–1906",
+      "place": "England? → Norwalk, Connecticut",
+      "parents": [],
+      "note": "Local veteran history names Walter Hall as father of Walter Kenneth Hall and his brother John (1902–1983). State death index records death 22 July 1906 Norwalk. A June 1906 Evening Sentinel notice names Sergeant Walter Hall of Elm Grove, consistent with the 1918 burial file for Walter Kenneth. John’s brother Frederick reported his father was born England in 1950; this is a strong candidate but the parent relation is not yet independently proven.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Honor Norwalk CT Veterans, Walter Kenneth Hall (1896–1918)",
+          "url": "https://norwalkctheroes.org/2020/07/24/private-walter-kenneth-hall-u-s-army/"
+        },
+        {
+          "label": "NARA World War I burial file for Walter Kenneth Hall",
+          "url": "https://drive.google.com/file/d/1D5Q3fZHf1Z_jYz-imlwzvk_BOTbld-rZ/view?usp=share_link"
+        },
+        {
+          "label": "Connecticut State Library death index, 1897–2001",
+          "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Deaths-1897-200/psf6-3vsu"
+        },
+        {
+          "label": "Evening Sentinel, 26 June 1906, Sergeant Walter Hall of Norwalk",
+          "url": "https://norwalkocr.com/page/15505%2FEvening_sentinel_1906-06-26_Page_3__15173.txt?s=4666&e=6107&t=Walter%2BHall"
+        },
+        {
+          "label": "Original 1950 Norwalk census, ED 1-213A, sheet 13 lines 26–30, Hall and Green household",
+          "url": "https://1950census.archives.gov/search/?scheduleId=772769"
+        }
+      ],
+      "branch": "Clark"
+    },
+    "annaheine": {
+      "name": "Anna Marie Heine Hall (probable)",
+      "years": "1868–1957",
+      "place": "Germany → Norwalk, Connecticut",
+      "parents": [],
+      "note": "Local veteran biography names Anna as Walter Kenneth’s mother and John’s probable mother. The original 1918 burial file confirms Mrs Anna M Hall received her son’s remains; state death index gives 12 September 1957 rather than historian’s 1967. A compiled profile gives maiden name Heine and conflicts on Walter Kenneth’s birth year; further proof needed. Frederick Hall reports mother born Germany in the 1950 census. Original 1950 Norwalk census ED 1-176 image 2 lines 15–17 identifies widowed Anna M. Hall, 82, born Germany, naturalized, residing with daughter Alice L. Allison, age 56. Her sample line reports both parents born Germany; this independently corroborates the local historian’s family and the birthplace reported by Frederick Hall. The precise John-to-Anna parent link is still provisional.",
+      "status": "provisional",
+      "sources": [
+        {
+          "label": "Honor Norwalk CT Veterans, Walter Kenneth Hall (1896–1918)",
+          "url": "https://norwalkctheroes.org/2020/07/24/private-walter-kenneth-hall-u-s-army/"
+        },
+        {
+          "label": "NARA World War I burial file for Walter Kenneth Hall",
+          "url": "https://drive.google.com/file/d/1D5Q3fZHf1Z_jYz-imlwzvk_BOTbld-rZ/view?usp=share_link"
+        },
+        {
+          "label": "Connecticut State Library death index, 1897–2001",
+          "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Deaths-1897-200/psf6-3vsu"
+        },
+        {
+          "label": "Public compiled profile, Kenneth Hall with parents Walter and Anna Marie Heine (birth year conflicts)",
+          "url": "https://www.ancestry.com.au/genealogy/records/kenneth-hall-24-1y3yl8l"
+        },
+        {
+          "label": "Original 1950 Norwalk census, ED 1-213A, sheet 13 lines 26–30, Hall and Green household",
+          "url": "https://1950census.archives.gov/search/?scheduleId=772769"
+        },
+        {
+          "label": "Original 1950 census, Anna M. Hall and Alice L. Allison, Norwalk ED 1-176",
+          "url": "https://1950census.archives.gov/search/?scheduleId=771643"
+        },
+        {
+          "label": "Original image, Anna M. Hall household, lines 15–17",
+          "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Connecticut/43290879-Connecticut-086011/43290879-Connecticut-086011-0002.jpg"
+        }
+      ],
+      "branch": "Clark"
     }
   },
   "root": "vera",
@@ -10193,6 +10819,96 @@
         {
           "label": "University of Michigan-hosted transcription of Swiss church and household records",
           "url": "https://websites.umich.edu/~bobwolfe/gen/mn/m5264x5265.htm"
+        }
+      ]
+    },
+    {
+      "title": "Wise–Weaver: two modern branches corroborated in censuses",
+      "note": "1895 marriage and 1910 census confirm Jacob Weaver Wise’s parents; 1880 census confirms Sarah Weaver as daughter of Jacob B. and Susan; 1850/1860 establish Jacob B. in the David and Elizabeth Weaver family. The Brubacher mother’s exact maiden identity remains key to proving the deeper Swiss branch.",
+      "sources": [
+        {
+          "label": "Lancaster County marriage index, 9 October 1895, Jacob Wise and Sarah Weaver",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VF94-K2G"
+        },
+        {
+          "label": "1910 East Cocalico census, Jacob Wise Jr. age six",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MGZW-K9D"
+        },
+        {
+          "label": "1942 draft registration, Jacob Weaver Wise (born 26 July 1903), wife Luella",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:Q2SJ-1MNK"
+        },
+        {
+          "label": "1880 Walker Township, Juniata County census, Sarah Weaver",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MWF2-NK2"
+        },
+        {
+          "label": "1850 census, Weaver family",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M4HK-YLJ"
+        },
+        {
+          "label": "1860 census, Jacob with David and Elizabeth Weaver",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:MXT4-FJC"
+        }
+      ]
+    },
+    {
+      "title": "Fry–Leisey: family of John Z Fry confirmed",
+      "note": "Original 1940 and 1950 census schedules identify John Z. as son of plumber Harvey and Sarah Zinn, with an independent sibling obituary. A contemporary 1916 family genealogy identifies Harvey’s parents and maternal grandparents. Compiled pedigrees lead to Joseph Leisey, immigrant with disputed birth origin and father identity, now provisional. Verify Leisey Bible records, primary 1784 marriage, and Sarah Zinn / Iris Rice parentage.",
+      "sources": [
+        {
+          "label": "Original 1940 census, Ephrata Twp ED36-49 sheet 10A lines 6–12, Harvey Fry family",
+          "url": "https://nara-1940-census.s3.us-east-2.amazonaws.com/population-schedules/pa/lancaster-county/ed/36-49/m-t0627-03530-00203.jpg"
+        },
+        {
+          "label": "Original 1950 census, Ephrata Twp ED36-83 sheet 22, dwellings 206 and 209",
+          "url": "https://1950census.archives.gov/search/?scheduleId=5187559"
+        },
+        {
+          "label": "Mennonite archives, obituary of Eleanor Fry, names parents and brother John",
+          "url": "https://mcusa-archives.org/mennobits/Lazarus/2013/LP%202013%20M.html"
+        },
+        {
+          "label": "Royer Family in America (1916), p.54, Matilda Royer and Ellen Leisey descendants",
+          "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=124"
+        },
+        {
+          "label": "Leisey family genealogy, Harvey L. Fry profile and census citations",
+          "url": "https://www.leisey.family/html/d0000/g0000039.html"
+        },
+        {
+          "label": "Leisey family genealogy, Joseph Leisey; quotes 1896 Denver history and 1784 marriage record",
+          "url": "https://www.leisey.family/html/d0000/g0000079.html"
+        },
+        {
+          "label": "Historical Society of the Cocalico Valley, December 2016 librarian report, Leisey genealogy",
+          "url": "https://www.cocalicovalleyhs.org/wp-content/uploads/2018/04/LIBRARIANS-REPORT-DECEMBER-2016.pdf#page=4"
+        }
+      ]
+    },
+    {
+      "title": "Hall–Green: original 1950 Norwalk household and candidate immigrants",
+      "note": "The census explicitly names John and Clara Hall, daughter Doris, son-in-law Edward Green and brother Frederick. Frederick reports his father born England and mother Germany. A local history identifies matching John (1902–1983) as brother of Walter Kenneth Hall, son of Walter and Anna; verify with 1900–1920 census and vital records. Ron Clark’s ancestry remains unresolved.",
+      "sources": [
+        {
+          "label": "Original 1950 Norwalk census, ED 1-213A, sheet 13 lines 26–30, Hall and Green household",
+          "url": "https://1950census.archives.gov/search/?scheduleId=772769"
+        },
+        {
+          "label": "Original 1950 Norwalk population schedule scan",
+          "url": "https://nara-1950-census.s3.amazonaws.com/1950census/43290879-Connecticut/43290879-Connecticut-093488/43290879-Connecticut-093488-0014.jpg"
+        },
+        {
+          "label": "Honor Norwalk CT Veterans, Walter Kenneth Hall (1896–1918)",
+          "url": "https://norwalkctheroes.org/2020/07/24/private-walter-kenneth-hall-u-s-army/"
+        },
+        {
+          "label": "NARA World War I burial file for Walter Kenneth Hall",
+          "url": "https://drive.google.com/file/d/1D5Q3fZHf1Z_jYz-imlwzvk_BOTbld-rZ/view?usp=share_link"
+        },
+        {
+          "label": "Connecticut State Library death index, 1897–2001",
+          "url": "https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Deaths-1897-200/psf6-3vsu"
         }
       ]
     }

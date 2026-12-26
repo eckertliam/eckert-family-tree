@@ -992,5 +992,26 @@
     47.216,
     8.605,
     "Town"
+  ],
+  [
+    "reamstown",
+    "Reamstown, Pennsylvania",
+    40.2123,
+    -76.1233,
+    "Town"
+  ],
+  [
+    "bern, switzerland|bern",
+    "Bern, Switzerland",
+    46.948,
+    7.447,
+    "Town"
+  ],
+  [
+    "juniata county",
+    "Juniata County, Pennsylvania",
+    40.53,
+    -77.42,
+    "County"
   ]
 ]

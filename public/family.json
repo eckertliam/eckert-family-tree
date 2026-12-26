@@ -5,9 +5,10 @@
       "years": "",
       "place": "Pennsylvania",
       "parents": [
-        "joel"
+        "joel",
+        "mona"
       ],
-      "note": "Vera’s father, confirmed by Liam. Includes his father Joel’s Eckert–Walsh ancestry; Liam’s own maternal branch remains out of scope per his original request.",
+      "note": "Vera’s father, confirmed by Liam. Includes both his father Joel’s ancestry and his mother Mona’s ancestry; focus primarily on these branches.",
       "status": "confirmed",
       "sources": [],
       "branch": "Direct"
@@ -1739,13 +1740,13 @@
     },
     "danielbrub": {
       "name": "Daniel Brubaker",
-      "years": "c.1726/35–1762",
+      "years": "1735–1762",
       "place": "Lancaster County, PA",
       "parents": [
         "hansbrub",
-        "annaernst"
+        "anna_brubaker_second"
       ],
-      "note": "FamilySearch tree identifies his parents and spouse: Veronica Maudlin Dohner. Published family history also names Daniel, though his reported birth year differs. Anna Ernst’s maternity is provisional: a historical society article says she died before 1730, and one family history reports Daniel's birth as 1735.",
+      "note": "Jane Evans Best’s 1993 source-cited reconstruction gives birth 1735 and death 21 April 1762, marriage to Veronica Dohner, and assigns him to Hans Brubaker’s second wife Annelly (Anna, unknown maiden name). 1748 will names surviving second wife and younger children. Prior candidate for his mother, Anna Ernst, is thought to have died before 1730; retained as a historical first wife, not a direct ancestor. Maternity still provisional.",
       "status": "supported",
       "sources": [
         {
@@ -1763,6 +1764,18 @@
         {
           "label": "Mennonite Historical Society of Ontario, Brubaker history",
           "url": "https://www.mhso.org/sites/default/files/publications/Ontmennohistory23-2.pdf#page=2"
+        },
+        {
+          "label": "Jane Evans Best, Swiss Bruppachers in Lancaster County, Pennsylvania, Pennsylvania Mennonite Heritage July 1993 pp.22–23, original article scan",
+          "url": "https://www.familysearch.org/en/memories/memory/167752535"
+        },
+        {
+          "label": "1748 Hans Brubaker will transcription, names second wife Annelly and children",
+          "url": "https://bushongunited.com/tree/g1/p672.htm"
+        },
+        {
+          "label": "Source-cited Brubaker family reconstruction, distinguishes first and second wives",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I12133.htm"
         }
       ],
       "branch": "Eckert"
@@ -1805,8 +1818,10 @@
       "name": "Hans “John” Brubaker",
       "years": "c.1685–1748",
       "place": "Ibersheim, Germany / Lancaster County, PA",
-      "parents": [],
-      "note": "Mennonite immigrant from Ibersheim, Germany, to Lancaster County between 1710 and 1717 according to the Palatinate Institute migration index. Several similarly named immigrant Brubakers existed; individual dates and land attribution need care. He and Christian Hershey jointly surveyed 1,000 acres on October 14, 1717, patented November 30, 1717, near present Route 741/Marietta Pike. Mennonite encyclopedia identifies Swiss family origin in Canton Zürich but cautions direct immigration from Switzerland is unproven. Distinct 1725 and 1748 immigrants have different pedigrees, so do not attach Hans Jacob's 1631 pedigree to this man.",
+      "parents": [
+        "fry_hans_bruppacher_1658"
+      ],
+      "note": "Mennonite immigrant from Ibersheim, Germany, to Lancaster County between 1710 and 1717 according to the Palatinate Institute migration index. Several similarly named immigrant Brubakers existed; individual dates and land attribution need care. He and Christian Hershey jointly surveyed 1,000 acres on October 14, 1717, patented November 30, 1717, near present Route 741/Marietta Pike. Mennonite encyclopedia identifies Swiss family origin in Canton Zürich but cautions direct immigration from Switzerland is unproven. Distinct 1725 and 1748 immigrants have different pedigrees, so do not attach Hans Jacob's 1631 pedigree to this man. Jane Evans Best’s original 1993 study printed pp22–23 proposes a link for the A-1 immigrant Hans, c.1685–1748, to an earlier Hans Bruppacher born by 1661, and through him Hans Heinrich 1627 of Hirzel. The author explicitly presents this as clues, not demonstrated proof, based on naming patterns, traditions and circumstances. This proposed line converges with the Fry-side Brubacher candidate line, and remains provisional. His first wife Anna Ernst is documented in the Palatine index, his second wife Annelly names in will. Do not conflate A-1 with other Brubaker immigrants.",
       "status": "supported",
       "sources": [
         {
@@ -1832,18 +1847,19 @@
         {
           "label": "Mennonite encyclopedia, Brubacher family",
           "url": "https://gameo.org/index.php?title=Brubacher_%28Brubacker%2C_Brubaker%2C_Brubaher%2C_Brupacher%29_family"
-        }
-      ],
-      "branch": "Eckert"
-    },
-    "annaernst": {
-      "name": "Anna Ernst",
-      "years": "c.1690–?",
-      "place": "Germany / Pennsylvania",
-      "parents": [],
-      "note": "Mennonite immigrant's wife; Palatinate migration index identifies Anna Ernst. Compiled sources differ on dates and later marriages. Her relationship as Daniel's mother is uncertain due to conflicting birth and death dates.",
-      "status": "provisional",
-      "sources": [
+        },
+        {
+          "label": "Jane Evans Best, Swiss Bruppachers in Lancaster County, Pennsylvania, Pennsylvania Mennonite Heritage July 1993 pp.22–23, original article scan",
+          "url": "https://www.familysearch.org/en/memories/memory/167752535"
+        },
+        {
+          "label": "1748 Hans Brubaker will transcription, names second wife Annelly and children",
+          "url": "https://bushongunited.com/tree/g1/p672.htm"
+        },
+        {
+          "label": "Source-cited Brubaker family reconstruction, distinguishes first and second wives",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I12133.htm"
+        },
         {
           "label": "Family memorial and linked records",
           "url": "https://www.findagrave.com/memorial/204177564/anna_eulalia_maria-brubaker"
@@ -3066,7 +3082,7 @@
       "years": "1850/51–1926 or 1928",
       "place": "England → Wiconisco, PA",
       "parents": [],
-      "note": "Original 1900 census lists Job, born March 1851 in England to English-born parents, as head of household, with son Haden (born May 1894). Job immigrated 1854 and was naturalized; occupation coal miner. The 1926 Pennsylvania death-index entry is a possible match but unverified. A matching Jobe White buried in Wiconisco Calvary Cemetery (1850–1928) is linked to Mary Alice Romberger White. Birth year differs from the census by one year; the match is highly plausible but not independently proved. A second original census in 1920 shows Job/Jobe, wife Mary A., and son Haydn living together in Wiconisco. In 1920, age 67 (c.1852–53), born England to English parents; recorded immigration year appears 1857 but 1900 gives 1854. The original state death index identifies a Job White dying March 23, 1926 in Dauphin County, certificate #32942. This is almost certainly a relevant candidate, but the 1928 grave date remains in conflict; full certificate required. A 1922 valley history reproduces an 1887 group photograph at Lykens Reservoir, identifying Job White as the fourth man standing from the left. The book also remembers him among well-known local hunters. The unusual name and the location make this a strong identification, although the caption provides no birth date. Historic portrait scan is preserved here.",
+      "note": "Original 1900 census lists Job, born March 1851 in England to English-born parents, as head of household, with son Haden (born May 1894). Job immigrated 1854 and was naturalized; occupation coal miner. The 1926 Pennsylvania death-index entry is a possible match but unverified. A matching Jobe White buried in Wiconisco Calvary Cemetery (1850–1928) is linked to Mary Alice Romberger White. Birth year differs from the census by one year; the match is highly plausible but not independently proved. A second original census in 1920 shows Job/Jobe, wife Mary A., and son Haydn living together in Wiconisco. In 1920, age 67 (c.1852–53), born England to English parents; recorded immigration year appears 1857 but 1900 gives 1854. The original state death index identifies a Job White dying March 23, 1926 in Dauphin County, certificate #32942. This is almost certainly a relevant candidate, but the 1928 grave date remains in conflict; full certificate required. A 1922 valley history reproduces an 1887 group photograph at Lykens Reservoir, identifying Job White as the fourth man standing from the left. The book also remembers him among well-known local hunters. The unusual name and the location make this a strong identification, although the caption provides no birth date. Historic portrait scan is preserved here. Candidate English family: 1851 Camerton, Somerset, census transcribed by FreeCEN records infant Job White, age one month, grandson of James White, coal miner, and wife Ann. St Peter parish baptism 8 June1851 names infant Job and mother Eliza White (no father stated). Birth timing and mining household match, but English infant is NOT yet proven to be our Pennsylvania Job. An indexed NARA passenger search yielded no age-compatible exact Job or Jobe White. Do not assign England locality or ancestors without further evidence.",
       "status": "confirmed",
       "sources": [
         {
@@ -3124,6 +3140,22 @@
         {
           "label": "Dauphin County naturalization archival inventory, p25",
           "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Dauphin.pdf#page=25"
+        },
+        {
+          "label": "FreeCEN transcription of 1851 census, Camerton HO107/1939A folio527 p4 household13",
+          "url": "https://www.freecen.org.uk/search_records/697c8655b18f7c1f1ec807b7/job-white-1851-somerset-camerton-1851-"
+        },
+        {
+          "label": "FreeREG Camerton St Peter original parish register transcription, baptism of Job White 8 June1851, entry557",
+          "url": "https://www.freereg.org.uk/search_records/68502c78865574058a3834aa/job-white-baptism-somerset-camerton-1851-06-08"
+        },
+        {
+          "label": "GRO birth index FreeBMD search, Job White births 1849–1854",
+          "url": "https://www.freebmd.org.uk/cgi/search.pl?surname=White&end=1854&given=Job%2A&start=1849&eq=4&sq=1&type=Births"
+        },
+        {
+          "label": "NARA digitized index of British and Irish immigrant arrivals, Castle Garden",
+          "url": "https://catalog.archives.gov/medialz/electronic-records/CGIC/PAS/PAS_IRUK_NSTR.zip"
         }
       ],
       "branch": "Walsh"
@@ -3213,7 +3245,7 @@
         "pawlorychly",
         "varvarawojtuik"
       ],
-      "note": "1920 and 1930 original census scans identify Katie/Kathryn as Anna's mother. In 1930 her birthplace and parents’ birthplace were Poland-Galicia, her native language Ukrainian, and her immigration year 1912. Exact birthplace and maiden name remain unverified. A separate Rychly descendant’s family history names Katherine Rychly, born about 1879, married to Michael Domelko, settling in Reinerton and immigrating in 1912—the same spouse, residence and immigration year as the independent census documents. Maiden name and proposed parents strongly plausible but not yet verified in original records. Her family lived in Bila near Ternopil (not Bila near Chortkiv).",
+      "note": "1920 and 1930 original census scans identify Katie/Kathryn as Anna's mother. In 1930 her birthplace and parents’ birthplace were Poland-Galicia, her native language Ukrainian, and her immigration year 1912. Exact birthplace and maiden name remain unverified. A separate Rychly descendant’s family history names Katherine Rychly, born about 1879, married to Michael Domelko, settling in Reinerton and immigrating in 1912—the same spouse, residence and immigration year as the independent census documents. Maiden name and proposed parents strongly plausible but not yet verified in original records. Her family lived in Bila near Ternopil (not Bila near Chortkiv). Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional.",
       "status": "confirmed",
       "sources": [
         {
@@ -3243,6 +3275,22 @@
         {
           "label": "Ternopil State Archive, R-3572 inventory 2, files 1201–1206",
           "url": "https://archives.te.gov.ua/media/uploads/804-03494729-t-f-w-r3572-2.pdf#page=86"
+        },
+        {
+          "label": "Original 1933 parish baptism extract, certificate no.138, St Nicholas Greek Catholic, Biała, book III p118",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieRmEYUtHJ9E2C2Qrhn6wo3PtebZ6F-La4IMKSDSNIh6vr96FiqGypEUb00Ptf4kc8qmZm_ZgTwBpbwiLZCOhJOEbyB7PG3zv-lQ4i_AW5Ly-Spriw2TUyxe2hGH_uFLVh6OWf6imTwsgT/s1600/P+rychly+baptismal+certificate.jpeg"
+        },
+        {
+          "label": "Lviv State Historical Archive Greek Catholic parish Biała duplicate register, fond201 opis4a file261",
+          "url": "https://archium.tsdial.archives.gov.ua/file-viewer/137521"
+        },
+        {
+          "label": "Lviv State Historical Archive, Biała duplicate registers, fond201 opis4a file262",
+          "url": "https://archium.tsdial.archives.gov.ua/file-viewer/137522"
+        },
+        {
+          "label": "Ternopil archive Greek Catholic fond487 opis1 file1077 marriage 1784–1872 (inventory)",
+          "url": "https://archives.te.gov.ua/media/documents/e-arhiv/2026/6/804-03494729-t-f-w-F487-1.pdf#page=94"
         }
       ],
       "branch": "Walsh"
@@ -6929,7 +6977,7 @@
       "name": "John Keim",
       "years": "c.1837–1895",
       "place": "Germany → Yorkville, Schuylkill County, Pennsylvania",
-      "note": "The 1880 Pottsville census explicitly names daughter Mary age seven and father John, born about 1837 in Germany, a laborer. John and Margretta Kime were also enumerated in Yorkville in 1870. Cemetery record gives death 1895. The precise German birthplace is unknown. The 1891 published substitute for the 1890 census records John Keim, age 56, laborer, in Pottsville Middle Ward; household includes Margaret, Barbara, Frances and George, age five. His reported age suggests birth around 1834 (earlier census approx. 1837).",
+      "note": "The 1880 Pottsville census explicitly names daughter Mary age seven and father John, born about 1837 in Germany, a laborer. John and Margretta Kime were also enumerated in Yorkville in 1870. Cemetery record gives death 1895. The precise German birthplace is unknown. The 1891 published substitute for the 1890 census records John Keim, age 56, laborer, in Pottsville Middle Ward; household includes Margaret, Barbara, Frances and George, age five. His reported age suggests birth around 1834 (earlier census approx. 1837). The 1889 original directory lists John and Anthony A. Keim, both laborers, at 1446 W Norwegian St; the 1891 substitute census gives same address for John and Margaret household. Anthony is a potential relative, not yet established son. 1871–72 directory lists John Kime laborer Market St Yorkville, which may be same person but not confirmed by relatives.",
       "parents": [],
       "status": "supported",
       "sources": [
@@ -6968,6 +7016,14 @@
         {
           "label": "Digitized 1891 census directory plain text (search Keim John)",
           "url": "https://archive.org/stream/directoryofeleve0000eesh/directoryofeleve0000eesh_djvu.txt"
+        },
+        {
+          "label": "Original Boyd 1889 Pottsville directory p149, Anthony A. and John Keim at same house",
+          "url": "https://archive.org/details/boydspottsvilled0000whar_h4b0/page/149/mode/1up"
+        },
+        {
+          "label": "Original Boyd 1871–72 Pottsville directory p146, John Kime candidate",
+          "url": "https://archive.org/details/boydsdirectoryof1871whar/page/146/mode/1up"
         }
       ],
       "branch": "Walsh"
@@ -6976,7 +7032,7 @@
       "name": "Margaret Keim",
       "years": "1845–1919",
       "place": "Germany → Pottsville, Pennsylvania",
-      "note": "George M. Keim, Edward Flanagan’s brother-in-law, is named as her son in 1900. Born October 11 1845 Germany, immigrated 1867, died Jan 18 1919 Pottsville, Yorkville Cemetery. Strongly supports her as Mary's mother; maiden surname still under investigation. The 1880 census independently establishes her in the John and Margaret household with daughter Mary; 1870 calls her Margretta Kime. The original state death index lists Margaret Keim dying Jan 13, 1919, Pottsville, certificate #7473, rather than the memorial’s Jan 18 date. The original certificate is the best target for her maiden name and parents. The 1891 directory independently places Margaret with John, Barbara, Frances and George (5). It does not specify the relationships among household members.",
+      "note": "George M. Keim, Edward Flanagan’s brother-in-law, is named as her son in 1900. Born October 11 1845 Germany, immigrated 1867, died Jan 18 1919 Pottsville, Yorkville Cemetery. Strongly supports her as Mary's mother; maiden surname still under investigation. The 1880 census independently establishes her in the John and Margaret household with daughter Mary; 1870 calls her Margretta Kime. The original state death index lists Margaret Keim dying Jan 13, 1919, Pottsville, certificate #7473, rather than the memorial’s Jan 18 date. The original certificate is the best target for her maiden name and parents. The 1891 directory independently places Margaret with John, Barbara, Frances and George (5). It does not specify the relationships among household members. The 1891 directory address matches the 1889 original listing for John and Anthony Keim; this independently confirms household location, not Anthony relation. Possible SS New York arrival from Bremen on 24 June 1867: Margth Keim age24 with same-named infant aged 10 months, no husband aboard. Her age and arrival year are close to Margaret’s reported details but no evidence this is the same person; check 1870 census for daughter Margaret born in Germany in 1866. A separate 1854 Westphalian couple is inconsistent with the known 1867 immigration claim.",
       "parents": [],
       "status": "supported",
       "sources": [
@@ -7015,6 +7071,14 @@
         {
           "label": "Digitized 1891 census directory plain text (search Keim John)",
           "url": "https://archive.org/stream/directoryofeleve0000eesh/directoryofeleve0000eesh_djvu.txt"
+        },
+        {
+          "label": "Original Boyd 1889 Pottsville directory p149, Anthony A. and John Keim at same house",
+          "url": "https://archive.org/details/boydspottsvilled0000whar_h4b0/page/149/mode/1up"
+        },
+        {
+          "label": "Passenger list transcription, SS New York, Bremen to NY 24 June 1867, Margth Keim age24 and infant age10 months, passengers 424–425",
+          "url": "https://immigrantships.net/v12/1800v12/newyork18670624_02.html"
         }
       ],
       "branch": "Walsh"
@@ -7672,7 +7736,7 @@
         "hansdoner",
         "annaschlupfer"
       ],
-      "note": "Published Brubaker family genealogy names him father of Veronica. Brickerville compiled history describes Swiss roots and southern German migration, wife Magdalena, and a 1752 family-owned Martyrs Mirror with an inheritance note. Exact parish and dates need verification.",
+      "note": "Published Brubaker family genealogy names him father of Veronica. Brickerville compiled history describes Swiss roots and southern German migration, wife Magdalena, and a 1752 family-owned Martyrs Mirror with an inheritance note. Exact parish and dates need verification. Transcribed 1751 deed D-527 identifies wife Maudlin and son John; 1762 deed H-12 names son Abraham. Michael’s 1759 will Y-2-104 names wife and sons John and Abraham, other children unnamed. These corroborate wife and family but not specific daughter maternity; proposed earlier birth c1690 and parents Hans Danner (baptized 1678 per cited genealogy) conflict by age; earlier parentage remains provisional.",
       "sources": [
         {
           "label": "Published Brubaker genealogy names daughter of Michael Dohner",
@@ -7685,6 +7749,10 @@
         {
           "label": "Brickerville family history describes Michael Doner and Magdalena",
           "url": "https://doczz.net/doc/3956991/10-brickerville"
+        },
+        {
+          "label": "Original Dohner family deeds 1751 D-527 and 1762 H-12 and 1759 will Y-2-104 transcriptions",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I720.htm"
         }
       ],
       "status": "supported",
@@ -7695,7 +7763,7 @@
       "years": "c.1692–1789",
       "place": "Southern Germany → Lancaster County, Pennsylvania",
       "parents": [],
-      "note": "Probable mother of Veronica. FamilySearch calls her Landis, other histories leave maiden name unknown; not asserted.",
+      "note": "Probable mother of Veronica. FamilySearch calls her Landis, other histories leave maiden name unknown; not asserted. 1751 deed names Maudlin as Michael’s wife; 1759 will names wife but not her maiden surname.",
       "sources": [
         {
           "label": "FamilySearch, Veronica Maudlin Dohner",
@@ -7704,6 +7772,10 @@
         {
           "label": "Brickerville family history describes Michael Doner and Magdalena",
           "url": "https://doczz.net/doc/3956991/10-brickerville"
+        },
+        {
+          "label": "Original Dohner family deeds 1751 D-527 and 1762 H-12 and 1759 will Y-2-104 transcriptions",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I720.htm"
         }
       ],
       "status": "supported",
@@ -7763,7 +7835,7 @@
       "years": "c.1850–?",
       "place": "Bila, Ternopil, Ukraine (residence)",
       "parents": [],
-      "note": "Proposed father of Katherine Rychly, per a Rychly descendant’s oral-history-based genealogy. Reportedly married Varvara Wojtuik in Bila around 1870–71; family farmed hemp. Possible Czech/Bohemian ancestry is a family tradition, not established; birthplace unknown. Original parish registers have not yet confirmed this relationship.",
+      "note": "Proposed father of Katherine Rychly, per a Rychly descendant’s oral-history-based genealogy. Reportedly married Varvara Wojtuik in Bila around 1870–71; family farmed hemp. Possible Czech/Bohemian ancestry is a family tradition, not established; birthplace unknown. Original parish registers have not yet confirmed this relationship. Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional.",
       "status": "provisional",
       "sources": [
         {
@@ -7785,6 +7857,22 @@
         {
           "label": "Rychly family memoir about life in Bila (2014)",
           "url": "https://eeroots.blogspot.com/2014/02/"
+        },
+        {
+          "label": "Original 1933 parish baptism extract, certificate no.138, St Nicholas Greek Catholic, Biała, book III p118",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieRmEYUtHJ9E2C2Qrhn6wo3PtebZ6F-La4IMKSDSNIh6vr96FiqGypEUb00Ptf4kc8qmZm_ZgTwBpbwiLZCOhJOEbyB7PG3zv-lQ4i_AW5Ly-Spriw2TUyxe2hGH_uFLVh6OWf6imTwsgT/s1600/P+rychly+baptismal+certificate.jpeg"
+        },
+        {
+          "label": "Lviv State Historical Archive Greek Catholic parish Biała duplicate register, fond201 opis4a file261",
+          "url": "https://archium.tsdial.archives.gov.ua/file-viewer/137521"
+        },
+        {
+          "label": "Lviv State Historical Archive, Biała duplicate registers, fond201 opis4a file262",
+          "url": "https://archium.tsdial.archives.gov.ua/file-viewer/137522"
+        },
+        {
+          "label": "Ternopil archive Greek Catholic fond487 opis1 file1077 marriage 1784–1872 (inventory)",
+          "url": "https://archives.te.gov.ua/media/documents/e-arhiv/2026/6/804-03494729-t-f-w-F487-1.pdf#page=94"
         }
       ],
       "branch": "Walsh"
@@ -7794,7 +7882,7 @@
       "years": "c.1850–?",
       "place": "Bila, Ternopil, Ukraine",
       "parents": [],
-      "note": "Proposed mother of Katherine Rychly; born around 1850 in Bila, according to a descendant’s family history, which cites a 1933 baptismal certificate for her name. Married Pawlo circa 1870–71; original marriage and birth entries not yet checked. Both the parent link and exact birthplace remain provisional.",
+      "note": "Proposed mother of Katherine Rychly; born around 1850 in Bila, according to a descendant’s family history, which cites a 1933 baptismal certificate for her name. Married Pawlo circa 1870–71; original marriage and birth entries not yet checked. Both the parent link and exact birthplace remain provisional. Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional.",
       "status": "provisional",
       "sources": [
         {
@@ -7816,6 +7904,22 @@
         {
           "label": "Rychly family memoir about life in Bila (2014)",
           "url": "https://eeroots.blogspot.com/2014/02/"
+        },
+        {
+          "label": "Original 1933 parish baptism extract, certificate no.138, St Nicholas Greek Catholic, Biała, book III p118",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieRmEYUtHJ9E2C2Qrhn6wo3PtebZ6F-La4IMKSDSNIh6vr96FiqGypEUb00Ptf4kc8qmZm_ZgTwBpbwiLZCOhJOEbyB7PG3zv-lQ4i_AW5Ly-Spriw2TUyxe2hGH_uFLVh6OWf6imTwsgT/s1600/P+rychly+baptismal+certificate.jpeg"
+        },
+        {
+          "label": "Lviv State Historical Archive Greek Catholic parish Biała duplicate register, fond201 opis4a file261",
+          "url": "https://archium.tsdial.archives.gov.ua/file-viewer/137521"
+        },
+        {
+          "label": "Lviv State Historical Archive, Biała duplicate registers, fond201 opis4a file262",
+          "url": "https://archium.tsdial.archives.gov.ua/file-viewer/137522"
+        },
+        {
+          "label": "Ternopil archive Greek Catholic fond487 opis1 file1077 marriage 1784–1872 (inventory)",
+          "url": "https://archives.te.gov.ua/media/documents/e-arhiv/2026/6/804-03494729-t-f-w-F487-1.pdf#page=94"
         }
       ],
       "branch": "Walsh"
@@ -9355,16 +9459,20 @@
       "branch": "Fry"
     },
     "fry_maria_herr": {
-      "name": "Maria Herr",
+      "name": "Maria (Herr or Furer?)",
       "years": "d.1756",
       "place": "Ibersheim, Palatinate",
       "parents": [],
-      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. A published transcription of a 1776 Sauer family Bible in Pennsylvania Mennonite Heritage July 1996 p27 reports Abraham Brubacher’s wife possibly Maria Furer, previously read Herr; maiden surname uncertain.",
       "status": "provisional",
       "sources": [
         {
           "label": "Referenced Mennonite genealogy (compiled research)",
           "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I159114.htm"
+        },
+        {
+          "label": "1776 Sauer family Bible transcription, Pennsylvania Mennonite Heritage July1996 p27",
+          "url": "https://frantzdigitizedlibrary.com/wp-content/uploads/2017/04/rosemarys-files-part-four.pdf#page=32"
         }
       ],
       "branch": "Fry"
@@ -9377,15 +9485,19 @@
         "fry_hans_heinrich_1627",
         "fry_elisabeth_rusterholz"
       ],
-      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. Jane Evans Best’s 1993 original published reconstruction supplies a possible shared earlier line for both Liam’s A-1 Brubaker and Kristina’s Abraham Brubaker line. The key Europe-to-Pennsylvania bridge remains provisional, as the author explicitly cautioned. In the original article, birth by 1661 and death in Europe; exact birthplace and fatherhood of Hans A-1 unproven.",
       "status": "provisional",
       "sources": [
         {
           "label": "Referenced Mennonite genealogy (compiled research)",
           "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I158943.htm"
+        },
+        {
+          "label": "Jane Evans Best, Swiss Bruppachers in Lancaster County, Pennsylvania, Pennsylvania Mennonite Heritage July 1993 pp.22–23, original article scan",
+          "url": "https://www.familysearch.org/en/memories/memory/167752535"
         }
       ],
-      "branch": "Fry"
+      "branch": "Eckert / Fry"
     },
     "fry_hans_heinrich_1627": {
       "name": "Hans Heinrich Bruppacher",
@@ -9395,7 +9507,7 @@
         "fry_petter_1596",
         "fry_anna_pfister"
       ],
-      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. Jane Evans Best’s 1993 original published reconstruction supplies a possible shared earlier line for both Liam’s A-1 Brubaker and Kristina’s Abraham Brubaker line. The key Europe-to-Pennsylvania bridge remains provisional, as the author explicitly cautioned. Baptism 16 Sep 1627 Hirzel; married Elisabeth Rusterholz 2 May 1648 Wädenswil. A 1661 letter from Hans Heinrich and brother Hans Jacob in Ibersheim petitioned Elector Karl Ludwig for the inheritance from mother Anna Pfister. Zurich refused on account of their Anabaptist faith.",
       "status": "provisional",
       "sources": [
         {
@@ -9405,9 +9517,25 @@
         {
           "label": "University of Michigan-hosted transcription of Swiss church and household records",
           "url": "https://websites.umich.edu/~bobwolfe/gen/mn/m5264x5265.htm"
+        },
+        {
+          "label": "Jane Evans Best, Swiss Bruppachers in Lancaster County, Pennsylvania, Pennsylvania Mennonite Heritage July 1993 pp.22–23, original article scan",
+          "url": "https://www.familysearch.org/en/memories/memory/167752535"
+        },
+        {
+          "label": "Zürich State Archive Hirzel baptism registers 1617–1754 E III 53.1",
+          "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=313192"
+        },
+        {
+          "label": "Zürich State Archive Wädenswil church register 1552–1647 E III 132.1",
+          "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=318409"
+        },
+        {
+          "label": "Zürich State Archive, Täuferamt individual confiscation accounts, F III 36 b17 Peter Bruppacher, b16 Werner Pfister, b2 Jakob Rusterholz",
+          "url": "https://archivkatalog.ji.zh.ch/archivplansuche.aspx?ID=324337"
         }
       ],
-      "branch": "Fry"
+      "branch": "Eckert / Fry"
     },
     "fry_elisabeth_rusterholz": {
       "name": "Elisabeth Rusterholz",
@@ -9417,45 +9545,69 @@
         "fry_jacob_rusterholz",
         "fry_susanna_vorster"
       ],
-      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. Jane Evans Best’s 1993 original published reconstruction supplies a possible shared earlier line for both Liam’s A-1 Brubaker and Kristina’s Abraham Brubaker line. The key Europe-to-Pennsylvania bridge remains provisional, as the author explicitly cautioned. Married Hans Heinrich 2 May 1648, daughter of Jacob and Susanna as reported in Best.",
       "status": "provisional",
       "sources": [
         {
           "label": "Referenced Mennonite genealogy (compiled research)",
           "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I158943.htm"
+        },
+        {
+          "label": "Jane Evans Best, Swiss Bruppachers in Lancaster County, Pennsylvania, Pennsylvania Mennonite Heritage July 1993 pp.22–23, original article scan",
+          "url": "https://www.familysearch.org/en/memories/memory/167752535"
+        },
+        {
+          "label": "Zürich State Archive Wädenswil church register 1552–1647 E III 132.1",
+          "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=318409"
+        },
+        {
+          "label": "Zürich State Archive, Täuferamt individual confiscation accounts, F III 36 b17 Peter Bruppacher, b16 Werner Pfister, b2 Jakob Rusterholz",
+          "url": "https://archivkatalog.ji.zh.ch/archivplansuche.aspx?ID=324337"
         }
       ],
-      "branch": "Fry"
+      "branch": "Eckert / Fry"
     },
     "fry_jacob_rusterholz": {
       "name": "Jacob Rusterholz",
       "years": "",
       "place": "Switzerland",
       "parents": [],
-      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. Jane Evans Best’s 1993 original published reconstruction supplies a possible shared earlier line for both Liam’s A-1 Brubaker and Kristina’s Abraham Brubaker line. The key Europe-to-Pennsylvania bridge remains provisional, as the author explicitly cautioned.",
       "status": "provisional",
       "sources": [
         {
           "label": "Referenced Mennonite genealogy (compiled research)",
           "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I158943.htm"
+        },
+        {
+          "label": "Jane Evans Best, Swiss Bruppachers in Lancaster County, Pennsylvania, Pennsylvania Mennonite Heritage July 1993 pp.22–23, original article scan",
+          "url": "https://www.familysearch.org/en/memories/memory/167752535"
+        },
+        {
+          "label": "Zürich State Archive, Täuferamt individual confiscation accounts, F III 36 b17 Peter Bruppacher, b16 Werner Pfister, b2 Jakob Rusterholz",
+          "url": "https://archivkatalog.ji.zh.ch/archivplansuche.aspx?ID=324337"
         }
       ],
-      "branch": "Fry"
+      "branch": "Eckert / Fry"
     },
     "fry_susanna_vorster": {
       "name": "Susanna Vorster",
       "years": "",
       "place": "Switzerland",
       "parents": [],
-      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. Jane Evans Best’s 1993 original published reconstruction supplies a possible shared earlier line for both Liam’s A-1 Brubaker and Kristina’s Abraham Brubaker line. The key Europe-to-Pennsylvania bridge remains provisional, as the author explicitly cautioned.",
       "status": "provisional",
       "sources": [
         {
           "label": "Referenced Mennonite genealogy (compiled research)",
           "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I158943.htm"
+        },
+        {
+          "label": "Jane Evans Best, Swiss Bruppachers in Lancaster County, Pennsylvania, Pennsylvania Mennonite Heritage July 1993 pp.22–23, original article scan",
+          "url": "https://www.familysearch.org/en/memories/memory/167752535"
         }
       ],
-      "branch": "Fry"
+      "branch": "Eckert / Fry"
     },
     "fry_petter_1596": {
       "name": "Petter Bruppacher",
@@ -9465,30 +9617,46 @@
         "fry_petter_1566",
         "fry_marg_negeli"
       ],
-      "note": "Compiled Mennonite research describes an Anabaptist imprisoned in 1637 and migration to Alsace and the Palatinate. Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "note": "Compiled Mennonite research describes an Anabaptist imprisoned in 1637 and migration to Alsace and the Palatinate. Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. Jane Evans Best’s 1993 original published reconstruction supplies a possible shared earlier line for both Liam’s A-1 Brubaker and Kristina’s Abraham Brubaker line. The key Europe-to-Pennsylvania bridge remains provisional, as the author explicitly cautioned. Reported baptism 10 Dec 1596 and marriage to Anna Pfister by 1625; he died in 1668, confiscated property and denied inheritance documented in Zürich archival files in Best’s study. One 1640 action seized property worth nearly 10,000 guilders; a later 1668 claim valued at 5,000 guilders.",
       "status": "provisional",
       "sources": [
         {
           "label": "Referenced Mennonite genealogy (compiled research)",
           "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I11616.htm"
+        },
+        {
+          "label": "Jane Evans Best, Swiss Bruppachers in Lancaster County, Pennsylvania, Pennsylvania Mennonite Heritage July 1993 pp.22–23, original article scan",
+          "url": "https://www.familysearch.org/en/memories/memory/167752535"
+        },
+        {
+          "label": "Zürich State Archive Wädenswil church register 1552–1647 E III 132.1",
+          "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=318409"
+        },
+        {
+          "label": "Zürich State Archive, Täuferamt individual confiscation accounts, F III 36 b17 Peter Bruppacher, b16 Werner Pfister, b2 Jakob Rusterholz",
+          "url": "https://archivkatalog.ji.zh.ch/archivplansuche.aspx?ID=324337"
         }
       ],
-      "branch": "Fry"
+      "branch": "Eckert / Fry"
     },
     "fry_anna_pfister": {
       "name": "Anna Pfister",
       "years": "d.1639",
       "place": "Hirzel, Zürich",
       "parents": [],
-      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. Jane Evans Best’s 1993 original published reconstruction supplies a possible shared earlier line for both Liam’s A-1 Brubaker and Kristina’s Abraham Brubaker line. The key Europe-to-Pennsylvania bridge remains provisional, as the author explicitly cautioned.",
       "status": "provisional",
       "sources": [
         {
           "label": "Referenced Mennonite genealogy (compiled research)",
           "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I11616.htm"
+        },
+        {
+          "label": "Jane Evans Best, Swiss Bruppachers in Lancaster County, Pennsylvania, Pennsylvania Mennonite Heritage July 1993 pp.22–23, original article scan",
+          "url": "https://www.familysearch.org/en/memories/memory/167752535"
         }
       ],
-      "branch": "Fry"
+      "branch": "Eckert / Fry"
     },
     "fry_petter_1566": {
       "name": "Petter Brubacher",
@@ -9498,7 +9666,7 @@
         "fry_rutschli_1540",
         "fry_anna_wis"
       ],
-      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. Jane Evans Best’s 1993 original published reconstruction supplies a possible shared earlier line for both Liam’s A-1 Brubaker and Kristina’s Abraham Brubaker line. The key Europe-to-Pennsylvania bridge remains provisional, as the author explicitly cautioned. Reported baptism 23 May 1566, marriage Marg Nägeli by 1596. Wädenswil earliest register is microfilm only; original image not yet inspected.",
       "status": "provisional",
       "sources": [
         {
@@ -9508,54 +9676,78 @@
         {
           "label": "University of Michigan-hosted transcription of Swiss church and household records",
           "url": "https://websites.umich.edu/~bobwolfe/gen/mn/m5264x5265.htm"
+        },
+        {
+          "label": "Jane Evans Best, Swiss Bruppachers in Lancaster County, Pennsylvania, Pennsylvania Mennonite Heritage July 1993 pp.22–23, original article scan",
+          "url": "https://www.familysearch.org/en/memories/memory/167752535"
+        },
+        {
+          "label": "Zürich State Archive Wädenswil church register 1552–1647 E III 132.1",
+          "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=318409"
         }
       ],
-      "branch": "Fry"
+      "branch": "Eckert / Fry"
     },
     "fry_marg_negeli": {
       "name": "Margaretha Negeli",
       "years": "",
       "place": "Wädenswil, Zürich",
       "parents": [],
-      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. Jane Evans Best’s 1993 original published reconstruction supplies a possible shared earlier line for both Liam’s A-1 Brubaker and Kristina’s Abraham Brubaker line. The key Europe-to-Pennsylvania bridge remains provisional, as the author explicitly cautioned.",
       "status": "provisional",
       "sources": [
         {
           "label": "Referenced Mennonite genealogy (compiled research)",
           "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I11616.htm"
+        },
+        {
+          "label": "Jane Evans Best, Swiss Bruppachers in Lancaster County, Pennsylvania, Pennsylvania Mennonite Heritage July 1993 pp.22–23, original article scan",
+          "url": "https://www.familysearch.org/en/memories/memory/167752535"
         }
       ],
-      "branch": "Fry"
+      "branch": "Eckert / Fry"
     },
     "fry_rutschli_1540": {
       "name": "Rutschli Brubacher",
       "years": "c.1540–?",
       "place": "Wädenswil, Zürich",
       "parents": [],
-      "note": "Possible earlier father is speculative and not attached. Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "note": "Possible earlier father is speculative and not attached. Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. Jane Evans Best’s 1993 original published reconstruction supplies a possible shared earlier line for both Liam’s A-1 Brubaker and Kristina’s Abraham Brubaker line. The key Europe-to-Pennsylvania bridge remains provisional, as the author explicitly cautioned. Named as father on published outline; married Anna Wis by 1566. Earliest register not inspected.",
       "status": "provisional",
       "sources": [
         {
           "label": "Referenced Mennonite genealogy (compiled research)",
           "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I46464.htm"
+        },
+        {
+          "label": "Jane Evans Best, Swiss Bruppachers in Lancaster County, Pennsylvania, Pennsylvania Mennonite Heritage July 1993 pp.22–23, original article scan",
+          "url": "https://www.familysearch.org/en/memories/memory/167752535"
+        },
+        {
+          "label": "Zürich State Archive Wädenswil church register 1552–1647 E III 132.1",
+          "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=318409"
         }
       ],
-      "branch": "Fry"
+      "branch": "Eckert / Fry"
     },
     "fry_anna_wis": {
       "name": "Anna Wis",
       "years": "",
       "place": "Wädenswil, Zürich",
       "parents": [],
-      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry.",
+      "note": "Candidate ancestry from compiled genealogy. The nineteenth-century Wise/Weaver bridge and each earlier link need corroboration before this is treated as family ancestry. Jane Evans Best’s 1993 original published reconstruction supplies a possible shared earlier line for both Liam’s A-1 Brubaker and Kristina’s Abraham Brubaker line. The key Europe-to-Pennsylvania bridge remains provisional, as the author explicitly cautioned.",
       "status": "provisional",
       "sources": [
         {
           "label": "Referenced Mennonite genealogy (compiled research)",
           "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I46464.htm"
+        },
+        {
+          "label": "Jane Evans Best, Swiss Bruppachers in Lancaster County, Pennsylvania, Pennsylvania Mennonite Heritage July 1993 pp.22–23, original article scan",
+          "url": "https://www.familysearch.org/en/memories/memory/167752535"
         }
       ],
-      "branch": "Fry"
+      "branch": "Eckert / Fry"
     },
     "fry_harvey_leisey": {
       "name": "Harvey Leisey Fry",
@@ -9601,10 +9793,13 @@
     },
     "fry_sarah_zinn": {
       "name": "Sara (Sarah) Zinn Fry",
-      "years": "c.1895–?",
+      "years": "c.1896–1969?",
       "place": "Pennsylvania",
-      "parents": [],
-      "note": "Wife of Harvey and mother of John documented in 1940 and 1950 censuses and Eleanor’s obituary. Birth around 1895–1896; parents unknown. Her 1917 Lancaster County marriage license index lists her given name Sara and spouse Harvey L. Fry, license 5524; Harvey’s 1960 obituary confirms she survived him and names their son John Z.",
+      "parents": [
+        "fry_john_j_zinn",
+        "fry_katie_leed"
+      ],
+      "note": "Wife of Harvey and mother of John documented in 1940 and 1950 censuses and Eleanor’s obituary. Birth around 1895–1896; parents unknown. Her 1917 Lancaster County marriage license index lists her given name Sara and spouse Harvey L. Fry, license 5524; Harvey’s 1960 obituary confirms she survived him and names their son John Z. Original 1910 census in Martindale records Sara age14 as daughter of John J. and Katie Zinn. 1890 marriage license names Katie Leed, and a 1969 death index names Sarah L Fry age73 Ephrata. The known 1917 marriage and matching names, age and location strongly support this candidate identity; a direct record tying her parents to Harvey’s wife still needed.",
       "status": "supported",
       "sources": [
         {
@@ -9630,6 +9825,22 @@
         {
           "label": "Gospel Herald, July 1960, Harvey L. Fry obituary",
           "url": "https://mcusa-archives.org/MennObits/60/jul1960.html"
+        },
+        {
+          "label": "Original 1910 census Earl Township Martindale ED35 sheet10B lines55–60 John J and Katie Zinn household",
+          "url": "https://archive.org/details/13thcensus1910po1353unit/page/n639/mode/1up"
+        },
+        {
+          "label": "Original 1890 Lancaster marriage license index J J Zinn and Katie Leed, license4938 Book I",
+          "url": "https://co.lancaster.pa.us/DocumentCenter/View/12027#page=52"
+        },
+        {
+          "label": "Official Pennsylvania death index 1969, Sarah L Fry, Ephrata, age73, cert048890",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/D-69_E-F-G.pdf#page=173"
+        },
+        {
+          "label": "Lancaster County births register Gracie Zinn, daughter John and Katie, May1894",
+          "url": "https://co.lancaster.pa.us/DocumentCenter/View/11655/I-Z-Births-1893-1907?bidId=#page=354"
         }
       ],
       "branch": "Fry"
@@ -11540,6 +11751,14 @@
         {
           "label": "Paths to Freedom, Durs Aebi and Margret Steiner from Sumiswald, historical archive references",
           "url": "https://wege-zur-freiheit.ch/en/verfolgt-und-vertrieben/durs-aebi-und-margret-steiner"
+        },
+        {
+          "label": "Oberburg indexed church marriage Urs Abi and Elsbet Eschlimann, 24 Jan 1631",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JV-JCCW"
+        },
+        {
+          "label": "Rüegsau indexed baptism Barbli, daughter of Urs Abi and Elsbet, 17 Feb 1639",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JT-W19Q"
         }
       ],
       "status": "supported",
@@ -11573,7 +11792,7 @@
       "years": "c.1610–after 1684",
       "place": "Sumiswald, Bern, Switzerland → Ehrstadt, Germany",
       "parents": [],
-      "note": "Swiss historian Hanspeter Jecker cites original State Archive Bern B III 194a: elder Durs, an Anabaptist teacher arrested in Oct 1670, spouse Margreth Steiner and son Andreas; confiscation record names their Ober-Kneubühl farm and glassmaking tools. Exile list 1671 names him aged60 at Ehrstadt. 1683 estate response names Andreas his son. His first wife, and suspected mother of Andreas, was Elsbeth Aeschlimann; Margreth was a later spouse according to the compiled family history. Date of death uncertain.",
+      "note": "Swiss historian Hanspeter Jecker cites original State Archive Bern B III 194a: elder Durs, an Anabaptist teacher arrested in Oct 1670, spouse Margreth Steiner and son Andreas; confiscation record names their Ober-Kneubühl farm and glassmaking tools. Exile list 1671 names him aged60 at Ehrstadt. 1683 estate response names Andreas his son. His first wife, and suspected mother of Andreas, was Elsbeth Aeschlimann; Margreth was a later spouse according to the compiled family history. Date of death uncertain. Original indexed Oberburg marriage on 24 Jan 1631 (Urs Abi and Elsbet Eschlimann) plus daughter Barbli’s 1639 Rüegsau baptism verifies his first marriage. Council minutes record his escape on 26 May 1684, showing he was alive then. Prior parentage claimed Ulrich Aebi and Elsi Marti from Newman 2003, not independently verified.",
       "sources": [
         {
           "label": "Hanspeter Jecker, Swiss Anabaptist History Association, 2016, archival research distinguishing the two Durs Aebi men",
@@ -11590,6 +11809,22 @@
         {
           "label": "Paths to Freedom, Durs Aebi and Margret Steiner from Sumiswald, historical archive references",
           "url": "https://wege-zur-freiheit.ch/en/verfolgt-und-vertrieben/durs-aebi-und-margret-steiner"
+        },
+        {
+          "label": "Oberburg indexed church marriage Urs Abi and Elsbet Eschlimann, 24 Jan 1631",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JV-JCCW"
+        },
+        {
+          "label": "Rüegsau indexed baptism Barbli, daughter of Urs Abi and Elsbet, 17 Feb 1639",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JT-W19Q"
+        },
+        {
+          "label": "1928 scholarly transcript Bern district financial accounts referring to teacher Durs Aebi",
+          "url": "https://www.e-periodica.ch/cntmng?pid=bbg-001%3A1928%3A24%3A%3A173#page=29"
+        },
+        {
+          "label": "Hanspeter Jecker 2022 article, ETH Zurich E-Periodica (access embargo)",
+          "url": "https://www.e-periodica.ch/view/meh-002/2022/45/50"
         }
       ],
       "status": "supported",
@@ -11600,7 +11835,7 @@
       "years": "1611–1645",
       "place": "Rüegsau / Oberburg, Bern, Switzerland",
       "parents": [],
-      "note": "Compiled Aebi genealogy identifies first wife of elder Durs, and mother of Andreas; reportedly died 2 Feb 1645. The 1670 archival record identifies later wife Margreth Steiner instead. Verify original birth/marriage and Andreas’s maternity before upgrading.",
+      "note": "Compiled Aebi genealogy identifies first wife of elder Durs, and mother of Andreas; reportedly died 2 Feb 1645. The 1670 archival record identifies later wife Margreth Steiner instead. Verify original birth/marriage and Andreas’s maternity before upgrading. Original church marriage index verifies 24 Jan 1631 marriage to elder Durs under name Elsbet Eschlimann; daughter Barbli’s baptism proves the same pair 17 Feb 1639. Andreas’s specific birth/maternity still unverified.",
       "sources": [
         {
           "label": "Durs Aebi elder profile, archival source and family research citations",
@@ -11613,10 +11848,143 @@
         {
           "label": "Hanspeter Jecker, Swiss Anabaptist History Association, 2016, archival research distinguishing the two Durs Aebi men",
           "url": "https://www.mennonitica.ch/durs-aebi-alias-theodorus-eby-von-sumiswald/"
+        },
+        {
+          "label": "Oberburg indexed church marriage Urs Abi and Elsbet Eschlimann, 24 Jan 1631",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JV-JCCW"
+        },
+        {
+          "label": "Rüegsau indexed baptism Barbli, daughter of Urs Abi and Elsbet, 17 Feb 1639",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JT-W19Q"
         }
       ],
       "status": "provisional",
       "branch": "Eckert"
+    },
+    "mona": {
+      "name": "Mona Eckert",
+      "years": "",
+      "place": "Pennsylvania",
+      "parents": [
+        "alan_souders",
+        "marilyn_grube"
+      ],
+      "note": "Liam identifies Mona as his mother, Marilyn as her mother and Alan Souders as her probable father. The 1972 Lancaster marriage index corroborates the Alan–Marilyn couple.",
+      "sources": [
+        {
+          "label": "Lancaster County original marriage license index, Alan R Souders and Marilyn E Grube, 1972, M-11 license 6419",
+          "url": "https://prison.co.lancaster.pa.us/DocumentCenter/View/15251/Groom-Index-S-Z-1952-1972?bidId=#page=92"
+        }
+      ],
+      "status": "confirmed",
+      "branch": "Direct"
+    },
+    "alan_souders": {
+      "name": "Alan R. Souders (probable father)",
+      "years": "",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Liam identifies Alan as his probable maternal grandfather; the original Lancaster County 1972 marriage index corroborates Alan R. Souders and Marilyn E. Grube as spouses. Marriage alone does not establish paternity; primary evidence remains wanted.",
+      "sources": [
+        {
+          "label": "Lancaster County original marriage license index, Alan R Souders and Marilyn E Grube, 1972, M-11 license 6419",
+          "url": "https://prison.co.lancaster.pa.us/DocumentCenter/View/15251/Groom-Index-S-Z-1952-1972?bidId=#page=92"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Souders"
+    },
+    "marilyn_grube": {
+      "name": "Marilyn E. Grube",
+      "years": "",
+      "place": "Pennsylvania",
+      "parents": [],
+      "note": "Liam identifies Marilyn Grube as his maternal grandmother. 1972 marriage index corroborates her full name and marriage to Alan R. Souders.",
+      "sources": [
+        {
+          "label": "Lancaster County original marriage license index, Alan R Souders and Marilyn E Grube, 1972, M-11 license 6419",
+          "url": "https://prison.co.lancaster.pa.us/DocumentCenter/View/15251/Groom-Index-S-Z-1952-1972?bidId=#page=92"
+        }
+      ],
+      "status": "confirmed",
+      "branch": "Grube"
+    },
+    "anna_brubaker_second": {
+      "name": "Anna (Annelly) Brubaker, second wife",
+      "years": "?–after 1748",
+      "place": "Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "Surviving wife Annelly in Hans Brubaker’s 1748 will. Published researcher Jane Evans Best assigns Daniel, born 1735, to second wife Anna, not the earlier wife Anna Ernst, who is thought to have died before 1730. Her maiden name remains unknown; maternity is probable but not proven.",
+      "sources": [
+        {
+          "label": "Jane Evans Best, Swiss Bruppachers in Lancaster County, Pennsylvania, Pennsylvania Mennonite Heritage July 1993 pp.22–23, original article scan",
+          "url": "https://www.familysearch.org/en/memories/memory/167752535"
+        },
+        {
+          "label": "1748 Hans Brubaker will transcription, names second wife Annelly and children",
+          "url": "https://bushongunited.com/tree/g1/p672.htm"
+        },
+        {
+          "label": "Source-cited Brubaker family reconstruction, distinguishes first and second wives",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I12133.htm"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Eckert"
+    },
+    "fry_john_j_zinn": {
+      "name": "John J. Zinn (probable father)",
+      "years": "1858–1933?",
+      "place": "Martindale, Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "1910 original census: John age51, house carpenter, second marriage of 20 years, wife Katie and four daughters including Sara age14. The 1890 county marriage index confirms J J Zinn and Katie Leed. Birth/death years from matching compiled genealogy; Sara’s identification as Harvey’s wife is strong but provisional. Parents not added based solely on compiled trees.",
+      "sources": [
+        {
+          "label": "Original 1910 census Earl Township Martindale ED35 sheet10B lines55–60 John J and Katie Zinn household",
+          "url": "https://archive.org/details/13thcensus1910po1353unit/page/n639/mode/1up"
+        },
+        {
+          "label": "Original 1890 Lancaster marriage license index J J Zinn and Katie Leed, license4938 Book I",
+          "url": "https://co.lancaster.pa.us/DocumentCenter/View/12027#page=52"
+        },
+        {
+          "label": "Lancaster County births register Gracie Zinn, daughter John and Katie, May1894",
+          "url": "https://co.lancaster.pa.us/DocumentCenter/View/11655/I-Z-Births-1893-1907?bidId=#page=354"
+        },
+        {
+          "label": "Compiled FamilySearch profile John J Zinn",
+          "url": "https://ancestors.familysearch.org/en/GZ5G-THX/john-j.-zinn-1858-1933"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "fry_katie_leed": {
+      "name": "Katie M. (Kathryn) Leed Zinn (probable mother)",
+      "years": "1870–1941",
+      "place": "Martindale, Lancaster County, Pennsylvania",
+      "parents": [],
+      "note": "1910 original census: Katie age39, first marriage for 20 years, four living children all Pennsylvania-born including Sara; cigar maker. Maiden name appears in 1890 county marriage index. 1941 county decedent index names Katie M Zinn. Adjacent household Mary L Leed age67 widow may be her mother, not proven.",
+      "sources": [
+        {
+          "label": "Original 1910 census Earl Township Martindale ED35 sheet10B lines55–60 John J and Katie Zinn household",
+          "url": "https://archive.org/details/13thcensus1910po1353unit/page/n639/mode/1up"
+        },
+        {
+          "label": "Original 1890 Lancaster marriage license index J J Zinn and Katie Leed, license4938 Book I",
+          "url": "https://co.lancaster.pa.us/DocumentCenter/View/12027#page=52"
+        },
+        {
+          "label": "Lancaster County births register Gracie Zinn, daughter John and Katie, May1894",
+          "url": "https://co.lancaster.pa.us/DocumentCenter/View/11655/I-Z-Births-1893-1907?bidId=#page=354"
+        },
+        {
+          "label": "1941 Lancaster County original death affidavit index, Katie M Zinn book H vol1 p459",
+          "url": "https://prison.co.lancaster.pa.us/DocumentCenter/View/11788/V-Z-Death-Affidavit?bidId=#page=82"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
     }
   },
   "root": "vera",
@@ -12069,7 +12437,7 @@
     },
     {
       "title": "Rychly–Wojtuik family: Bila, Ternopil, Ukraine",
-      "note": "Two independently inspected U.S. census schedules prove Anna Demelko’s parents Michael and Katherine/Katie in Reinerton; the separate Rychly family history matches the couple, location and 1912 immigration of Katherine. This makes the maiden name and proposed Ukrainian parents a strong lead, though not proof from a contemporaneous record. Archive files: Ternopil R-3572/2/1201 and 1202 births 1870–1944 and 1784–1942; 1205 marriages 1872–1942, 1206 marriages 1891–1943. Greek Catholic fond 487/1/1077 marriage register 1784–1872 may include Pawlo and Varvara. Lviv fond 201/4a/261–262 covers earlier registers in the area. Coverage may have gaps; images not yet accessed. Katherine Pylatiuk, a likely niece of Katherine Demelko (distinct person), left a personal account of ordinary life in Bila, reproduced by her descendant; historical background from that memoir is accessible online.",
+      "note": "Two independently inspected U.S. census schedules prove Anna Demelko’s parents Michael and Katherine/Katie in Reinerton; the separate Rychly family history matches the couple, location and 1912 immigration of Katherine. This makes the maiden name and proposed Ukrainian parents a strong lead, though not proof from a contemporaneous record. Archive files: Ternopil R-3572/2/1201 and 1202 births 1870–1944 and 1784–1942; 1205 marriages 1872–1942, 1206 marriages 1891–1943. Greek Catholic fond 487/1/1077 marriage register 1784–1872 may include Pawlo and Varvara. Lviv fond 201/4a/261–262 covers earlier registers in the area. Coverage may have gaps; Earlier Lviv duplicate register images now accessed; 1857–58 inspected without unequivocal parent matches. Katherine Pylatiuk, a likely niece of Katherine Demelko (distinct person), left a personal account of ordinary life in Bila, reproduced by her descendant; historical background from that memoir is accessible online. Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional. Lviv digital files cover 1835–45 and 1857–65 with gaps. Ternopil 487/1/1077 catalog specifically identifies marriages 1784–1872; no digitized copy located. The Demelko marriage and Katherine’s birth are still priority.",
       "sources": [
         {
           "label": "Rychly descendant’s family history (2013)",
@@ -12098,6 +12466,22 @@
         {
           "label": "Forgotten Galicia: excerpt of the Rychly family memoir",
           "url": "https://forgottengalicia.com/life-in-the-galician-village-of-bila-sickness-injury/"
+        },
+        {
+          "label": "Original 1933 parish baptism extract, certificate no.138, St Nicholas Greek Catholic, Biała, book III p118",
+          "url": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEieRmEYUtHJ9E2C2Qrhn6wo3PtebZ6F-La4IMKSDSNIh6vr96FiqGypEUb00Ptf4kc8qmZm_ZgTwBpbwiLZCOhJOEbyB7PG3zv-lQ4i_AW5Ly-Spriw2TUyxe2hGH_uFLVh6OWf6imTwsgT/s1600/P+rychly+baptismal+certificate.jpeg"
+        },
+        {
+          "label": "Lviv State Historical Archive Greek Catholic parish Biała duplicate register, fond201 opis4a file261",
+          "url": "https://archium.tsdial.archives.gov.ua/file-viewer/137521"
+        },
+        {
+          "label": "Lviv State Historical Archive, Biała duplicate registers, fond201 opis4a file262",
+          "url": "https://archium.tsdial.archives.gov.ua/file-viewer/137522"
+        },
+        {
+          "label": "Ternopil archive Greek Catholic fond487 opis1 file1077 marriage 1784–1872 (inventory)",
+          "url": "https://archives.te.gov.ua/media/documents/e-arhiv/2026/6/804-03494729-t-f-w-F487-1.pdf#page=94"
         }
       ]
     },
@@ -12694,6 +13078,86 @@
           "url": "https://gameo.org/index.php?title=Eby%2C_Peter_%281765-1843%29"
         }
       ]
+    },
+    {
+      "title": "Souders–Grube: maternal grandparents identified in county index",
+      "note": "Liam supplies mother Mona, grandmother Marilyn Grube and probable grandfather Alan Souders. Original Lancaster County marriage index names Alan R Souders and Marilyn E Grube in 1972, license 6419 Book M-11. Research deceased ancestors through public historical records; marriage proves spouse pair, not paternity by itself. Exact full license may supply parents; Lancaster County Archives describes paid copies under Book/License reference, so not requested under current free-sources-only instruction. Seek free wedding announcement or historical yearbook first.",
+      "sources": [
+        {
+          "label": "Lancaster County original marriage license index, Alan R Souders and Marilyn E Grube, 1972, M-11 license 6419",
+          "url": "https://prison.co.lancaster.pa.us/DocumentCenter/View/15251/Groom-Index-S-Z-1952-1972?bidId=#page=92"
+        },
+        {
+          "label": "Lancaster County Archives record request information",
+          "url": "https://www.co.lancaster.pa.us/194/Requesting-RecordsPayment"
+        }
+      ]
+    },
+    {
+      "title": "Shared Swiss Brubaker ancestry: proposed A-1 lineage",
+      "note": "Jane Evans Best (1993, pp22–23) explicitly proposes but does not prove a path from Hans A-1 (1685–1748) through Hans born by 1661, Hans Heinrich baptized 1627, Peter baptized 1596, Peter baptized 1566, to Rutschli born c1540 and Anna Wis. This possible shared line connects Eckert and Fry branches and is explicitly provisional. Corrected Daniel’s date to 1735 per same article and probable mother to second Anna (Annelly, maiden unknown), replacing older Anna Ernst hypothesis. Zürich Täuferamt individual accounts index identifies records of the persecuted relatives.",
+      "sources": [
+        {
+          "label": "Jane Evans Best, Swiss Bruppachers in Lancaster County, Pennsylvania, Pennsylvania Mennonite Heritage July 1993 pp.22–23, original article scan",
+          "url": "https://www.familysearch.org/en/memories/memory/167752535"
+        },
+        {
+          "label": "1748 Hans Brubaker will transcription, names second wife Annelly and children",
+          "url": "https://bushongunited.com/tree/g1/p672.htm"
+        },
+        {
+          "label": "Source-cited Brubaker family reconstruction, distinguishes first and second wives",
+          "url": "https://billmarshall.s3.us-east-2.amazonaws.com/marshall/I12133.htm"
+        },
+        {
+          "label": "Zürich State Archive, Täuferamt individual confiscation accounts, F III 36 b17 Peter Bruppacher, b16 Werner Pfister, b2 Jakob Rusterholz",
+          "url": "https://archivkatalog.ji.zh.ch/archivplansuche.aspx?ID=324337"
+        },
+        {
+          "label": "Zürich State Archive Wädenswil church register 1552–1647 E III 132.1",
+          "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=318409"
+        },
+        {
+          "label": "Zürich State Archive Hirzel baptism registers 1617–1754 E III 53.1",
+          "url": "https://archivkatalog.ji.zh.ch/detail.aspx?ID=313192"
+        }
+      ]
+    },
+    {
+      "title": "Job White: promising but unproven 1851 Somerset infant",
+      "note": "Camerton St Peter baptism register #557, 8 June 1851, names mother Eliza White and no father. 1851 census shows Job age one month as grandson in James White (49, miner), Ann White (44) household in Camerton, Somerset. Coal-miner background and birth timing match Pennsylvania records. Several other Job White candidates survived in Britain in later censuses; exact NARA childhood passenger name not found. Need migration or US death/naturalization record before identifying parents. No mother or grandfather attached yet.",
+      "sources": [
+        {
+          "label": "FreeCEN transcription of 1851 census, Camerton HO107/1939A folio527 p4 household13",
+          "url": "https://www.freecen.org.uk/search_records/697c8655b18f7c1f1ec807b7/job-white-1851-somerset-camerton-1851-"
+        },
+        {
+          "label": "FreeREG Camerton St Peter original parish register transcription, baptism of Job White 8 June1851, entry557",
+          "url": "https://www.freereg.org.uk/search_records/68502c78865574058a3834aa/job-white-baptism-somerset-camerton-1851-06-08"
+        },
+        {
+          "label": "GRO birth index FreeBMD search, Job White births 1849–1854",
+          "url": "https://www.freebmd.org.uk/cgi/search.pl?surname=White&end=1854&given=Job%2A&start=1849&eq=4&sq=1&type=Births"
+        },
+        {
+          "label": "NARA digitized index of British and Irish immigrant arrivals, Castle Garden",
+          "url": "https://catalog.archives.gov/medialz/electronic-records/CGIC/PAS/PAS_IRUK_NSTR.zip"
+        }
+      ]
+    },
+    {
+      "title": "Keim passenger research: 1867 ship candidate, not a confirmed origin",
+      "note": "NARA German passenger index names a possible 1867 Margaret Keim with infant daughter, matching approximate age and year. Independent ship list transcription reports infant age ten months. No spouse aboard; candidate match not established. An older same-surname couple on 6 Jan 1854 sailed from Westphalia, incompatible with 1867 without evidence of repeated migration. Seek original 1870 Pottsville/Yorkville census to test the possible daughter and death certificate of Margaret (1919 #7473) for maiden name.",
+      "sources": [
+        {
+          "label": "Passenger list transcription, SS New York, Bremen to NY 24 June 1867, Margth Keim age24 and infant age10 months, passengers 424–425",
+          "url": "https://immigrantships.net/v12/1800v12/newyork18670624_02.html"
+        },
+        {
+          "label": "NARA Castle Garden German arrivals dataset",
+          "url": "https://catalog.archives.gov/id/229630477"
+        }
+      ]
     }
   ],
   "branches": [
@@ -12704,6 +13168,14 @@
     {
       "id": "kathryn",
       "label": "Walsh branch"
+    },
+    {
+      "id": "alan_souders",
+      "label": "Souders branch"
+    },
+    {
+      "id": "marilyn_grube",
+      "label": "Grube branch"
     },
     {
       "id": "lukeclark",

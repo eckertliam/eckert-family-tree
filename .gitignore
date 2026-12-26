@@ -8,6 +8,7 @@ __pycache__/
 *.pyc
 .venv/
 node_modules/
+dist/
 
 # Local credentials or deployment settings (never needed by this static site)
 .env

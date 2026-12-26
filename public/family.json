@@ -1423,12 +1423,24 @@
         "danielwill",
         "elisabethweit"
       ],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation.",
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. Original church register transcription: born 21 Aug1798 baptized 30 Sep1798 Reading First Reformed, parents Daniel Will and Elizabeth, sponsors Peter Gual and Margarethe Wheil. 1861 county will index X vol1 p203.",
       "status": "supported",
       "sources": [
         {
           "label": "Family memorial and linked records",
           "url": "https://www.findagrave.com/memorial/57486487/peter-will"
+        },
+        {
+          "label": "First Reformed Reading register transcript, Peter Will b21 Aug bap30 Sep1798",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/FirstReformed-Reading-Berks-_1-6.pdf#page=22"
+        },
+        {
+          "label": "Indexed baptism",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6CTR-J87W?lang=en"
+        },
+        {
+          "label": "1861 county will index",
+          "url": "https://prison.co.lancaster.pa.us/DocumentCenter/View/21134#page=243"
         }
       ],
       "branch": "Eckert"
@@ -1460,8 +1472,11 @@
       "name": "Daniel Will",
       "years": "1774–1846",
       "place": "Manheim, PA",
-      "parents": [],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. The old cemetery’s German gravestone transcription gives birth 6 September 1774, death 28 October 1846.",
+      "parents": [
+        "daniel_will_elder",
+        "anna_maria_will"
+      ],
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. The old cemetery’s German gravestone transcription gives birth 6 September 1774, death 28 October 1846. 1795 HSP indexed marriage identifies father Daniel; 1804 Weid petition identifies Daniel Jr husband of Elisabeth; original 1811 will identifies son Daniel Jr. Anna Maria is probable mother. County 1846 intestacy index Bond Book M vol1 p211.",
       "status": "supported",
       "sources": [
         {
@@ -1471,6 +1486,38 @@
         {
           "label": "1941 transcription of St Paul’s old Reformed cemetery, Manheim",
           "url": "https://occgs.com/projects/rescue/locations/pennsylvania/LANCASTER%20CO._PA_CEMETERIES%20%26%20PROBATE.pdf#page=29"
+        },
+        {
+          "label": "Indexed 1795 HSP marriage, Daniel Will son of Daniel",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6CYX-71KQ?lang=en"
+        },
+        {
+          "label": "Elisabeth daughter Peter Waeyd",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6CYX-71K4?lang=en"
+        },
+        {
+          "label": "HSP original image reference",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS76-DSDB-N"
+        },
+        {
+          "label": "Berks Orphans Court petition, 9 Nov1804 p16, GSP transcript",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/Berks-County-Orphans-Court-Records-Sept.1803-Feb.-1806_ocr.pdf#page=4"
+        },
+        {
+          "label": "Original 1811 probate register image page 1",
+          "url": "https://www.wikitree.com/photo.php/4/4e/Will-1156.png"
+        },
+        {
+          "label": "Original 1811 probate register image page 2",
+          "url": "https://www.wikitree.com/photo.php/c/c1/Will-1156-1.png"
+        },
+        {
+          "label": "GSP Berks County will abstract",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/301-320-Berks-County-Wills.pdf#page=9"
+        },
+        {
+          "label": "1846 county intestate index",
+          "url": "https://www.co.lancaster.pa.us/DocumentCenter/View/21196/W-Intestate?bidId=#page=14"
         }
       ],
       "branch": "Eckert"
@@ -1479,8 +1526,11 @@
       "name": "Elisabeth Weith (Weit)",
       "years": "1774–1821",
       "place": "Manheim, PA",
-      "parents": [],
-      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. Old cemetery gravestone transcription confirms spelling Weith; recorded age 46 years 8 months 28 days at death 10 August 1821 implies 13 November 1774 birth, notwithstanding inconsistent printed/OCR birth year. Parents unidentified.",
+      "parents": [
+        "peter_weid",
+        "catharine_weid"
+      ],
+      "note": "Named in linked family memorials; original civil or church records may provide further confirmation. Old cemetery gravestone transcription confirms spelling Weith; recorded age 46 years 8 months 28 days at death 10 August 1821 implies 13 November 1774 birth, notwithstanding inconsistent printed/OCR birth year. Parents unidentified. 1795 marriage identifies father Peter Waeyd; 1804 estate petition confirms daughter Elizabeth wife Daniel Will Jr and widow Catharine, probable mother.",
       "status": "supported",
       "sources": [
         {
@@ -1490,6 +1540,22 @@
         {
           "label": "1941 cemetery transcription, maiden surname Weith",
           "url": "https://occgs.com/projects/rescue/locations/pennsylvania/LANCASTER%20CO._PA_CEMETERIES%20%26%20PROBATE.pdf#page=30"
+        },
+        {
+          "label": "Indexed 1795 HSP marriage, Daniel Will son of Daniel",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6CYX-71KQ?lang=en"
+        },
+        {
+          "label": "Elisabeth daughter Peter Waeyd",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6CYX-71K4?lang=en"
+        },
+        {
+          "label": "HSP original image reference",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS76-DSDB-N"
+        },
+        {
+          "label": "Berks Orphans Court petition, 9 Nov1804 p16, GSP transcript",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/Berks-County-Orphans-Court-Records-Sept.1803-Feb.-1806_ocr.pdf#page=4"
         }
       ],
       "branch": "Eckert"
@@ -3241,7 +3307,7 @@
         "jameswhite",
         "annwhite"
       ],
-      "note": "Original 1900 census lists Job, born March 1851 in England to English-born parents, as head of household, with son Haden (born May 1894). Job immigrated 1854 and was naturalized; occupation coal miner. The 1926 Pennsylvania death-index entry is a possible match but unverified. A matching Jobe White buried in Wiconisco Calvary Cemetery (1850–1928) is linked to Mary Alice Romberger White. Birth year differs from the census by one year; the match is highly plausible but not independently proved. A second original census in 1920 shows Job/Jobe, wife Mary A., and son Haydn living together in Wiconisco. In 1920, age 67 (c.1852–53), born England to English parents; recorded immigration year appears 1857 but 1900 gives 1854. The original state death index identifies a Job White dying March 23, 1926 in Dauphin County, certificate #32942. This is almost certainly a relevant candidate, but the 1928 grave date remains in conflict; full certificate required. A 1922 valley history reproduces an 1887 group photograph at Lykens Reservoir, identifying Job White as the fourth man standing from the left. The book also remembers him among well-known local hunters. The unusual name and the location make this a strong identification, although the caption provides no birth date. Historic portrait scan is preserved here. Candidate English family: 1851 Camerton, Somerset, census transcribed by FreeCEN records infant Job White, age one month, grandson of James White, coal miner, and wife Ann. St Peter parish baptism 8 June1851 names infant Job and mother Eliza White (no father stated). Birth timing and mining household match, but English infant is NOT yet proven to be our Pennsylvania Job. An indexed NARA passenger search yielded no age-compatible exact Job or Jobe White. Direct county marriage and census records name his father James and mother Ann. The Camerton 1851 infant was listed as their grandson, rather than their son; exact English parish and relationship remain open. Marriage 29 April 1893 to Mary A Rumberger names his father James and bride’s father Joseph; 1870 Wiconisco household records James, Ann, Job, Bertha, Amanda, Henry Collicot, and 1880 identifies Ann as mother.",
+      "note": "Original 1900 census lists Job, born March 1851 in England to English-born parents, as head of household, with son Haden (born May 1894). Job immigrated 1854 and was naturalized; occupation coal miner. The 1926 Pennsylvania death-index entry is a possible match but unverified. A matching Jobe White buried in Wiconisco Calvary Cemetery (1850–1928) is linked to Mary Alice Romberger White. Birth year differs from the census by one year; the match is highly plausible but not independently proved. A second original census in 1920 shows Job/Jobe, wife Mary A., and son Haydn living together in Wiconisco. In 1920, age 67 (c.1852–53), born England to English parents; recorded immigration year appears 1857 but 1900 gives 1854. The original state death index identifies a Job White dying March 23, 1926 in Dauphin County, certificate #32942. This is almost certainly a relevant candidate, but the 1928 grave date remains in conflict; full certificate required. A 1922 valley history reproduces an 1887 group photograph at Lykens Reservoir, identifying Job White as the fourth man standing from the left. The book also remembers him among well-known local hunters. The unusual name and the location make this a strong identification, although the caption provides no birth date. Historic portrait scan is preserved here. Candidate English family: 1851 Camerton, Somerset, census transcribed by FreeCEN records infant Job White, age one month, grandson of James White, coal miner, and wife Ann. St Peter parish baptism 8 June1851 names infant Job and mother Eliza White (no father stated). Birth timing and mining household match, but English infant is NOT yet proven to be our Pennsylvania Job. An indexed NARA passenger search yielded no age-compatible exact Job or Jobe White. Direct county marriage and census records name his father James and mother Ann. The Camerton 1851 infant was listed as their grandson, rather than their son; exact English parish and relationship remain open. Marriage 29 April 1893 to Mary A Rumberger names his father James and bride’s father Joseph; 1870 Wiconisco household records James, Ann, Job, Bertha, Amanda, Henry Collicot, and 1880 identifies Ann as mother. Original 1870 census confirms James68 Ann65 Bertha20 Job15 Amanda11 Henry Collicot24. Bertha appears to be Bethia Ann White Prout: official 1923 index uses Bethia A Prout, cemetery Bertha White, daughter marriage Bertha White, 1900 census Mar1850 England immigration1854, 1905 family funeral names Job White. Bath local civil index explicitly identifies Bethia Ann White born 1850 Midsomer Norton with mother maiden Bevan, matching Camerton 1825 marriage; Job White birth 1851 has no maternal maiden name, matching Eliza baptism. Strongly supports Camerton family. However English Job is Eliza’s child and James/Ann’s grandson, US parents could represent social parents; biological role remains unproven.",
       "status": "confirmed",
       "sources": [
         {
@@ -3331,6 +3397,54 @@
         {
           "label": "1880 Wiconisco census",
           "url": "https://www.familysearch.org/ark:/61903/1:1:MWF3-13S?lang=en"
+        },
+        {
+          "label": "Original 1870 Wiconisco census n651 lines30–35",
+          "url": "https://archive.org/details/populationschedu1335unit/page/n651/mode/1up"
+        },
+        {
+          "label": "1900 Bertha A Prout census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M3SH-4DX?lang=en"
+        },
+        {
+          "label": "1920 Bethia Prout census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M61K-HR2?lang=en"
+        },
+        {
+          "label": "1916 daughter Violet marriage names Bertha White",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFMF-SCX?lang=en"
+        },
+        {
+          "label": "1923 PA death index Bethia A Prout #96517",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1923/D-23%20P-R.pdf#page=46"
+        },
+        {
+          "label": "Riverview cemetery transcription Bertha White Prout",
+          "url": "https://www.geocities.ws/heartland/estates/5506/rv19231951.html"
+        },
+        {
+          "label": "1905 Prout family funeral names Job White",
+          "url": "https://www.lykensvalley.org/clarence-e-prout-1880-1905-a-tribute-at-his-passing/"
+        },
+        {
+          "label": "1851 Camerton census transcript",
+          "url": "https://www.freecen.org.uk/search_records/697c8655b18f7c1f1ec807b7/job-white-1851-somerset-camerton-1851-"
+        },
+        {
+          "label": "1825 James White and Anne Beven marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502da2865574058a38952a/james-white-anne-beven-marriage-somerset-camerton-1825-05-26"
+        },
+        {
+          "label": "1803 James baptism",
+          "url": "https://www.freereg.org.uk/search_records/68502c31865574058a3803de/james-white-baptism-somerset-camerton-1803-03-06"
+        },
+        {
+          "label": "1797 John White and Elizabeth Green marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502d97865574058a3890ed/john-white-elizabeth-green-marriage-somerset-camerton-1797-12-26"
+        },
+        {
+          "label": "Bath local register index: Bethia Ann White, Bevan mother, MSN/7/393; Job White no maiden name MSN/8/195",
+          "url": "https://bathbmd.org.uk/birthsearch.php"
         }
       ],
       "branch": "Walsh"
@@ -3440,7 +3554,7 @@
         "pawlorychly",
         "varvarawojtuik"
       ],
-      "note": "1920 and 1930 original census scans identify Katie/Kathryn as Anna's mother. In 1930 her birthplace and parents’ birthplace were Poland-Galicia, her native language Ukrainian, and her immigration year 1912. Exact birthplace remains unverified. Anna’s obituary names mother Catherine Rychley, and daughter’s marriage index gives Kate Reichley, confirming maiden surname variants. A separate Rychly descendant’s family history names Katherine Rychly, born about 1879, married to Michael Domelko, settling in Reinerton and immigrating in 1912—the same spouse, residence and immigration year as the independent census documents. Proposed parents remain plausible but not directly verified. Her family lived in Bila near Ternopil (not Bila near Chortkiv). Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional. Maiden surname independently corroborated, parentage remains provisional.",
+      "note": "1920 and 1930 original census scans identify Katie/Kathryn as Anna's mother. In 1930 her birthplace and parents’ birthplace were Poland-Galicia, her native language Ukrainian, and her immigration year 1912. Exact birthplace remains unverified. Anna’s obituary names mother Catherine Rychley, and daughter’s marriage index gives Kate Reichley, confirming maiden surname variants. A separate Rychly descendant’s family history names Katherine Rychly, born about 1879, married to Michael Domelko, settling in Reinerton and immigrating in 1912—the same spouse, residence and immigration year as the independent census documents. Proposed parents remain plausible but not directly verified. Her family lived in Bila near Ternopil (not Bila near Chortkiv). Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional. Maiden surname independently corroborated, parentage remains provisional. Official Ellis Island collateral records independently corroborate Bila migration: Selwester and Kosc on Roon 1910 Ruthenian, Kosc last residence Bila Tarnipol Galicia; Paranka 1914 lists Biala Galicia. Not direct proof of Katherine’s parents.",
       "status": "confirmed",
       "sources": [
         {
@@ -3494,6 +3608,18 @@
         {
           "label": "Daughter marriage index",
           "url": "https://www.familysearch.org/ark:/61903/1:1:KMC1-WWY?lang=en"
+        },
+        {
+          "label": "Official Ellis Island Selwester Rychly, Roon 1910",
+          "url": "https://www.statueofliberty.org/arrival-details/?id=JJ6B-Y2S"
+        },
+        {
+          "label": "Official Ellis Island Kosc Rychly, Bila Tarnipol Galicia",
+          "url": "https://www.statueofliberty.org/arrival-details/?id=JJ6B-Y23"
+        },
+        {
+          "label": "Official Ellis Island Paranka Rychlyj, 1914",
+          "url": "https://www.statueofliberty.org/arrival-details/?id=JJQ6-5Z6"
         }
       ],
       "branch": "Walsh"
@@ -8074,7 +8200,7 @@
       "years": "c.1850–?",
       "place": "Bila, Ternopil, Ukraine (residence)",
       "parents": [],
-      "note": "Proposed father of Katherine Rychly, per a Rychly descendant’s oral-history-based genealogy. Reportedly married Varvara Wojtuik in Bila around 1870–71; family farmed hemp. Possible Czech/Bohemian ancestry is a family tradition, not established; birthplace unknown. Original parish registers have not yet confirmed this relationship. Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional.",
+      "note": "Proposed father of Katherine Rychly, per a Rychly descendant’s oral-history-based genealogy. Reportedly married Varvara Wojtuik in Bila around 1870–71; family farmed hemp. Possible Czech/Bohemian ancestry is a family tradition, not established; birthplace unknown. Original parish registers have not yet confirmed this relationship. Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional. Official Ellis Island collateral records independently corroborate Bila migration: Selwester and Kosc on Roon 1910 Ruthenian, Kosc last residence Bila Tarnipol Galicia; Paranka 1914 lists Biala Galicia. Not direct proof of Katherine’s parents.",
       "status": "provisional",
       "sources": [
         {
@@ -8112,6 +8238,18 @@
         {
           "label": "Ternopil archive Greek Catholic fond487 opis1 file1077 marriage 1784–1872 (inventory)",
           "url": "https://archives.te.gov.ua/media/documents/e-arhiv/2026/6/804-03494729-t-f-w-F487-1.pdf#page=94"
+        },
+        {
+          "label": "Official Ellis Island Selwester Rychly, Roon 1910",
+          "url": "https://www.statueofliberty.org/arrival-details/?id=JJ6B-Y2S"
+        },
+        {
+          "label": "Official Ellis Island Kosc Rychly, Bila Tarnipol Galicia",
+          "url": "https://www.statueofliberty.org/arrival-details/?id=JJ6B-Y23"
+        },
+        {
+          "label": "Official Ellis Island Paranka Rychlyj, 1914",
+          "url": "https://www.statueofliberty.org/arrival-details/?id=JJQ6-5Z6"
         }
       ],
       "branch": "Walsh"
@@ -8121,7 +8259,7 @@
       "years": "c.1850–?",
       "place": "Bila, Ternopil, Ukraine",
       "parents": [],
-      "note": "Proposed mother of Katherine Rychly; born around 1850 in Bila, according to a descendant’s family history, which cites a 1933 baptismal certificate for her name. Married Pawlo circa 1870–71; original marriage and birth entries not yet checked. Both the parent link and exact birthplace remain provisional. Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional.",
+      "note": "Proposed mother of Katherine Rychly; born around 1850 in Bila, according to a descendant’s family history, which cites a 1933 baptismal certificate for her name. Married Pawlo circa 1870–71; original marriage and birth entries not yet checked. Both the parent link and exact birthplace remain provisional. Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional. Official Ellis Island collateral records independently corroborate Bila migration: Selwester and Kosc on Roon 1910 Ruthenian, Kosc last residence Bila Tarnipol Galicia; Paranka 1914 lists Biala Galicia. Not direct proof of Katherine’s parents.",
       "status": "provisional",
       "sources": [
         {
@@ -8159,6 +8297,18 @@
         {
           "label": "Ternopil archive Greek Catholic fond487 opis1 file1077 marriage 1784–1872 (inventory)",
           "url": "https://archives.te.gov.ua/media/documents/e-arhiv/2026/6/804-03494729-t-f-w-F487-1.pdf#page=94"
+        },
+        {
+          "label": "Official Ellis Island Selwester Rychly, Roon 1910",
+          "url": "https://www.statueofliberty.org/arrival-details/?id=JJ6B-Y2S"
+        },
+        {
+          "label": "Official Ellis Island Kosc Rychly, Bila Tarnipol Galicia",
+          "url": "https://www.statueofliberty.org/arrival-details/?id=JJ6B-Y23"
+        },
+        {
+          "label": "Official Ellis Island Paranka Rychlyj, 1914",
+          "url": "https://www.statueofliberty.org/arrival-details/?id=JJQ6-5Z6"
         }
       ],
       "branch": "Walsh"
@@ -13167,8 +13317,11 @@
       "name": "James White",
       "years": "c. 1802–after 1870",
       "place": "England → Wiconisco, Pennsylvania",
-      "parents": [],
-      "note": "Job’s 1893 marriage index explicitly names James White as father; 1870 Wiconisco census corroborates household. Exact English origin remains open. 1870 age68 born England matches Camerton 1851 James age49, with Ann age44, newborn grandson Job and one-year-old Ann B (potentially US Bertha). The 1825 local marriage to Anne Beven and 1803 baptism son of John/Elizabeth are promising but transatlantic link remains unproven. The US James could be social father, rather than biological father, if the English Job son of Eliza is same individual. Do not yet merge English ancestry.",
+      "parents": [
+        "john_white_camerton",
+        "elizabeth_green_camerton"
+      ],
+      "note": "Job’s 1893 marriage index explicitly names James White as father; 1870 Wiconisco census corroborates household. Exact English origin remains open. 1870 age68 born England matches Camerton 1851 James age49, with Ann age44, newborn grandson Job and one-year-old Ann B (potentially US Bertha). The 1825 local marriage to Anne Beven and 1803 baptism son of John/Elizabeth are promising but transatlantic link remains unproven. The US James could be social father, rather than biological father, if the English Job son of Eliza is same individual. Candidate English ancestry attached provisionally, biological parent role unresolved. Original 1870 census confirms James68 Ann65 Bertha20 Job15 Amanda11 Henry Collicot24. Bertha appears to be Bethia Ann White Prout: official 1923 index uses Bethia A Prout, cemetery Bertha White, daughter marriage Bertha White, 1900 census Mar1850 England immigration1854, 1905 family funeral names Job White. Bath local civil index explicitly identifies Bethia Ann White born 1850 Midsomer Norton with mother maiden Bevan, matching Camerton 1825 marriage; Job White birth 1851 has no maternal maiden name, matching Eliza baptism. Strongly supports Camerton family. However English Job is Eliza’s child and James/Ann’s grandson, US parents could represent social parents; biological role remains unproven.",
       "status": "supported",
       "branch": "Walsh",
       "sources": [
@@ -13239,15 +13392,63 @@
         {
           "label": "Clutton birth index, Bethia Ann and Job",
           "url": "https://www.freebmd.org.uk/cgi/search.pl?type=Births&eq=4&sq=1&start=1849&end=1851&surname=White&districtid=1132"
+        },
+        {
+          "label": "Original 1870 Wiconisco census n651 lines30–35",
+          "url": "https://archive.org/details/populationschedu1335unit/page/n651/mode/1up"
+        },
+        {
+          "label": "1900 Bertha A Prout census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M3SH-4DX?lang=en"
+        },
+        {
+          "label": "1920 Bethia Prout census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M61K-HR2?lang=en"
+        },
+        {
+          "label": "1916 daughter Violet marriage names Bertha White",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFMF-SCX?lang=en"
+        },
+        {
+          "label": "1923 PA death index Bethia A Prout #96517",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1923/D-23%20P-R.pdf#page=46"
+        },
+        {
+          "label": "Riverview cemetery transcription Bertha White Prout",
+          "url": "https://www.geocities.ws/heartland/estates/5506/rv19231951.html"
+        },
+        {
+          "label": "1905 Prout family funeral names Job White",
+          "url": "https://www.lykensvalley.org/clarence-e-prout-1880-1905-a-tribute-at-his-passing/"
+        },
+        {
+          "label": "1851 Camerton census transcript",
+          "url": "https://www.freecen.org.uk/search_records/697c8655b18f7c1f1ec807b7/job-white-1851-somerset-camerton-1851-"
+        },
+        {
+          "label": "1825 James White and Anne Beven marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502da2865574058a38952a/james-white-anne-beven-marriage-somerset-camerton-1825-05-26"
+        },
+        {
+          "label": "1803 James baptism",
+          "url": "https://www.freereg.org.uk/search_records/68502c31865574058a3803de/james-white-baptism-somerset-camerton-1803-03-06"
+        },
+        {
+          "label": "1797 John White and Elizabeth Green marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502d97865574058a3890ed/john-white-elizabeth-green-marriage-somerset-camerton-1797-12-26"
+        },
+        {
+          "label": "Bath local register index: Bethia Ann White, Bevan mother, MSN/7/393; Job White no maiden name MSN/8/195",
+          "url": "https://bathbmd.org.uk/birthsearch.php"
         }
       ]
     },
     "annwhite": {
-      "name": "Ann White",
+      "name": "Ann White (probably Anne Beven)",
       "years": "c. 1805–10–after 1880",
       "place": "England → Wiconisco, Pennsylvania",
       "parents": [],
-      "note": "1880 Wiconisco census explicitly identifies Ann White as Job’s mother, and Amanda as sister; 1870 census corroborates. Maiden name and English origin unresolved. 1870 birth about 1805 England, 1880 about 1810; Camerton 1851 Ann age44 and daughter Ann B age1 closely match name and ages, marriage Anne Beven. If same couple she was Job’s grandmother/social mother, not biological mother. English identity remains unproved.",
+      "note": "1880 Wiconisco census explicitly identifies Ann White as Job’s mother, and Amanda as sister; 1870 census corroborates. Maiden name and English origin unresolved. 1870 birth about 1805 England, 1880 about 1810; Camerton 1851 Ann age44 and daughter Ann B age1 closely match name and ages, marriage Anne Beven. If same couple she was Job’s grandmother/social mother, not biological mother. English identity remains unproved. Original 1870 census confirms James68 Ann65 Bertha20 Job15 Amanda11 Henry Collicot24. Bertha appears to be Bethia Ann White Prout: official 1923 index uses Bethia A Prout, cemetery Bertha White, daughter marriage Bertha White, 1900 census Mar1850 England immigration1854, 1905 family funeral names Job White. Bath local civil index explicitly identifies Bethia Ann White born 1850 Midsomer Norton with mother maiden Bevan, matching Camerton 1825 marriage; Job White birth 1851 has no maternal maiden name, matching Eliza baptism. Strongly supports Camerton family. However English Job is Eliza’s child and James/Ann’s grandson, US parents could represent social parents; biological role remains unproven. 1825 Camerton marriage names Anne Beven; Bath civil birth index explicitly identifies Bethia Ann White’s maternal surname BEVAN, strong corroboration. Original US/English migration bridge not fully proved.",
       "status": "supported",
       "branch": "Walsh",
       "sources": [
@@ -13314,6 +13515,74 @@
         {
           "label": "Clutton birth index, Bethia Ann and Job",
           "url": "https://www.freebmd.org.uk/cgi/search.pl?type=Births&eq=4&sq=1&start=1849&end=1851&surname=White&districtid=1132"
+        },
+        {
+          "label": "Original 1870 Wiconisco census n651 lines30–35",
+          "url": "https://archive.org/details/populationschedu1335unit/page/n651/mode/1up"
+        },
+        {
+          "label": "1900 Bertha A Prout census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M3SH-4DX?lang=en"
+        },
+        {
+          "label": "1920 Bethia Prout census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M61K-HR2?lang=en"
+        },
+        {
+          "label": "1916 daughter Violet marriage names Bertha White",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFMF-SCX?lang=en"
+        },
+        {
+          "label": "1923 PA death index Bethia A Prout #96517",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1923/D-23%20P-R.pdf#page=46"
+        },
+        {
+          "label": "Riverview cemetery transcription Bertha White Prout",
+          "url": "https://www.geocities.ws/heartland/estates/5506/rv19231951.html"
+        },
+        {
+          "label": "1905 Prout family funeral names Job White",
+          "url": "https://www.lykensvalley.org/clarence-e-prout-1880-1905-a-tribute-at-his-passing/"
+        },
+        {
+          "label": "1851 Camerton census transcript",
+          "url": "https://www.freecen.org.uk/search_records/697c8655b18f7c1f1ec807b7/job-white-1851-somerset-camerton-1851-"
+        },
+        {
+          "label": "1825 James White and Anne Beven marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502da2865574058a38952a/james-white-anne-beven-marriage-somerset-camerton-1825-05-26"
+        },
+        {
+          "label": "1803 James baptism",
+          "url": "https://www.freereg.org.uk/search_records/68502c31865574058a3803de/james-white-baptism-somerset-camerton-1803-03-06"
+        },
+        {
+          "label": "1797 John White and Elizabeth Green marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502d97865574058a3890ed/john-white-elizabeth-green-marriage-somerset-camerton-1797-12-26"
+        },
+        {
+          "label": "Bath local register index: Bethia Ann White, Bevan mother, MSN/7/393; Job White no maiden name MSN/8/195",
+          "url": "https://bathbmd.org.uk/birthsearch.php"
+        },
+        {
+          "label": "1851 Camerton census transcript",
+          "url": "https://www.freecen.org.uk/search_records/697c8655b18f7c1f1ec807b7/job-white-1851-somerset-camerton-1851-"
+        },
+        {
+          "label": "1825 James White and Anne Beven marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502da2865574058a38952a/james-white-anne-beven-marriage-somerset-camerton-1825-05-26"
+        },
+        {
+          "label": "1803 James baptism",
+          "url": "https://www.freereg.org.uk/search_records/68502c31865574058a3803de/james-white-baptism-somerset-camerton-1803-03-06"
+        },
+        {
+          "label": "1797 John White and Elizabeth Green marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502d97865574058a3890ed/john-white-elizabeth-green-marriage-somerset-camerton-1797-12-26"
+        },
+        {
+          "label": "Bath local register index: Bethia Ann White, Bevan mother, MSN/7/393; Job White no maiden name MSN/8/195",
+          "url": "https://bathbmd.org.uk/birthsearch.php"
         }
       ]
     },
@@ -13389,8 +13658,11 @@
       "name": "Hans Rummel",
       "years": "–before 1685",
       "place": "Lembach, Alsace, France",
-      "parents": [],
-      "note": "Original 1685 Wingen register records son Hans Michael, son of Hans Rümmel former citizen of Lembach. The 1684 Jacob Frey marriage also names his daughter Anna Catharina as surviving daughter of Hans Rummel.",
+      "parents": [
+        "jost_rummel",
+        "anna_winter"
+      ],
+      "note": "Original 1685 Wingen register records son Hans Michael, son of Hans Rümmel former citizen of Lembach. The 1684 Jacob Frey marriage also names his daughter Anna Catharina as surviving daughter of Hans Rummel. 1648 original marriage names Hans son of late Jost Rummel; bride Elisabeth (surname possibly Binsfeld, faded). 1616 marriage and 1619 baptism prove Jost and Anna Winter spouses; identification of groom as Hans father of Michael awaits baptism and parent links are provisional.",
       "status": "supported",
       "branch": "Eckert",
       "sources": [
@@ -13401,6 +13673,18 @@
         {
           "label": "Original Wingen 3 E 537/1 p114, Frey marriage 28 Oct 1684",
           "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F114"
+        },
+        {
+          "label": "Original Lembach marriage 13 April 1648, 3 E 263/10 scan15",
+          "url": "https://archives67.alsace.eu/ark:/78665/1994820/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1994820%2Fcanvas%2F0%2F15"
+        },
+        {
+          "label": "Original Lembach marriage 17 November 1616, 3 E 263/9 scan4",
+          "url": "https://archives67.alsace.eu/ark:/78665/1994819/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1994819%2Fcanvas%2F0%2F4"
+        },
+        {
+          "label": "Original Lembach baptism 1619, scan53",
+          "url": "https://archives67.alsace.eu/ark:/78665/1994819/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1994819%2Fcanvas%2F0%2F53"
         }
       ]
     },
@@ -13416,6 +13700,259 @@
         {
           "label": "Original Wingen 3 E 537/1 p114, marriage 20 Feb 1685",
           "url": "https://archives67.alsace.eu/ark:/78665/2126556/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F2126556%2Fcanvas%2F0%2F114"
+        }
+      ]
+    },
+    "daniel_will_elder": {
+      "name": "Daniel Will Sr.",
+      "years": "–1811",
+      "place": "Cumru Township, Berks County, Pennsylvania",
+      "parents": [],
+      "note": "1795 marriage names father Daniel of Daniel Will Jr; 1804 Peter Weid petition names Daniel Jr married Elizabeth; original elder Daniel Will testament names son Daniel Jr and wife Anna Maria. Signed July25 1804 probate Oct24 1811. Distinguish Cumru and Bern Township namesakes. Earlier European origin unknown.",
+      "status": "supported",
+      "branch": "Eckert",
+      "sources": [
+        {
+          "label": "Indexed 1795 HSP marriage, Daniel Will son of Daniel",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6CYX-71KQ?lang=en"
+        },
+        {
+          "label": "Elisabeth daughter Peter Waeyd",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6CYX-71K4?lang=en"
+        },
+        {
+          "label": "HSP original image reference",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS76-DSDB-N"
+        },
+        {
+          "label": "Berks Orphans Court petition, 9 Nov1804 p16, GSP transcript",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/Berks-County-Orphans-Court-Records-Sept.1803-Feb.-1806_ocr.pdf#page=4"
+        },
+        {
+          "label": "Original 1811 probate register image page 1",
+          "url": "https://www.wikitree.com/photo.php/4/4e/Will-1156.png"
+        },
+        {
+          "label": "Original 1811 probate register image page 2",
+          "url": "https://www.wikitree.com/photo.php/c/c1/Will-1156-1.png"
+        },
+        {
+          "label": "GSP Berks County will abstract",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/301-320-Berks-County-Wills.pdf#page=9"
+        },
+        {
+          "label": "1780 Cumru tax transcript p340",
+          "url": "https://archive.org/details/proprietaryands00pagoog/page/n362/mode/1up"
+        },
+        {
+          "label": "1781 Cumru tax transcript p468",
+          "url": "https://archive.org/details/proprietaryands00pagoog/page/n488/mode/1up"
+        }
+      ]
+    },
+    "anna_maria_will": {
+      "name": "Anna Maria (maiden name unverified)",
+      "years": "",
+      "place": "Cumru Township, Berks County, Pennsylvania",
+      "parents": [],
+      "note": "Wife of Daniel Will Sr. in his will, probably mother of Daniel Jr but direct maternity not documented. Compiled Fry surname unverified.",
+      "status": "provisional",
+      "branch": "Eckert",
+      "sources": [
+        {
+          "label": "Original 1811 probate register image page 1",
+          "url": "https://www.wikitree.com/photo.php/4/4e/Will-1156.png"
+        },
+        {
+          "label": "Original 1811 probate register image page 2",
+          "url": "https://www.wikitree.com/photo.php/c/c1/Will-1156-1.png"
+        },
+        {
+          "label": "GSP Berks County will abstract",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/301-320-Berks-County-Wills.pdf#page=9"
+        }
+      ]
+    },
+    "peter_weid": {
+      "name": "Peter Weid / Waeyd",
+      "years": "–c. 1793–94",
+      "place": "Cumru Township, Berks County, Pennsylvania",
+      "parents": [],
+      "note": "1795 marriage names Peter Waeyd father of Elisabeth; 1804 petition explicitly names daughter Elizabeth married Daniel Will Jr, late Peter Weid of Cumru died intestate about 11 years earlier, widow Catharine. 1794 administration confirms.",
+      "status": "supported",
+      "branch": "Eckert",
+      "sources": [
+        {
+          "label": "Indexed 1795 HSP marriage, Daniel Will son of Daniel",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6CYX-71KQ?lang=en"
+        },
+        {
+          "label": "Elisabeth daughter Peter Waeyd",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:6CYX-71K4?lang=en"
+        },
+        {
+          "label": "HSP original image reference",
+          "url": "https://www.familysearch.org/ark:/61903/3:1:3Q9M-CS76-DSDB-N"
+        },
+        {
+          "label": "Berks Orphans Court petition, 9 Nov1804 p16, GSP transcript",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/Berks-County-Orphans-Court-Records-Sept.1803-Feb.-1806_ocr.pdf#page=4"
+        },
+        {
+          "label": "1794 estate administration",
+          "url": "https://pagenweb.org/~berks/oldberkssite/wills/Admins1791-1795.html"
+        },
+        {
+          "label": "1780 Cumru tax transcript p340",
+          "url": "https://archive.org/details/proprietaryands00pagoog/page/n362/mode/1up"
+        },
+        {
+          "label": "1781 Cumru tax transcript p468",
+          "url": "https://archive.org/details/proprietaryands00pagoog/page/n488/mode/1up"
+        }
+      ]
+    },
+    "catharine_weid": {
+      "name": "Catharine (maiden name unverified)",
+      "years": "",
+      "place": "Cumru Township, Berks County, Pennsylvania",
+      "parents": [],
+      "note": "Widow of Peter Weid in 1804 estate petition/1794 administration; probable mother of Elisabeth, earlier marriage not ruled out.",
+      "status": "provisional",
+      "branch": "Eckert",
+      "sources": [
+        {
+          "label": "Berks Orphans Court petition, 9 Nov1804 p16, GSP transcript",
+          "url": "https://genpa.org/wp-content/uploads/member-collections/fritz-berryman/Berks-County-Orphans-Court-Records-Sept.1803-Feb.-1806_ocr.pdf#page=4"
+        },
+        {
+          "label": "1794 estate administration",
+          "url": "https://pagenweb.org/~berks/oldberkssite/wills/Admins1791-1795.html"
+        }
+      ]
+    },
+    "jost_rummel": {
+      "name": "Jost Rimm / Rummel",
+      "years": "–before 1648",
+      "place": "Lembach, Alsace, France",
+      "parents": [],
+      "note": "1648 original marriage names Hans son of late Jost; 1616 original marriage Jost Rimm and Anna Winter; 1619 baptism confirms couple. 1648 groom not conclusively same Hans father of Michael; provisional.",
+      "status": "provisional",
+      "branch": "Eckert",
+      "sources": [
+        {
+          "label": "Original Lembach marriage 13 April 1648, 3 E 263/10 scan15",
+          "url": "https://archives67.alsace.eu/ark:/78665/1994820/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1994820%2Fcanvas%2F0%2F15"
+        },
+        {
+          "label": "Original Lembach marriage 17 November 1616, 3 E 263/9 scan4",
+          "url": "https://archives67.alsace.eu/ark:/78665/1994819/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1994819%2Fcanvas%2F0%2F4"
+        },
+        {
+          "label": "Original Lembach baptism 1619, scan53",
+          "url": "https://archives67.alsace.eu/ark:/78665/1994819/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1994819%2Fcanvas%2F0%2F53"
+        }
+      ]
+    },
+    "anna_winter": {
+      "name": "Anna Winter",
+      "years": "",
+      "place": "Rumbach / Lembach",
+      "parents": [
+        "lucas_winter"
+      ],
+      "note": "1616 original marriage names Anna surviving daughter of Lucas Winter; 1619 baptism names Jost and Anna. Maternal connection to Hans probable pending baptism; earlier links provisional.",
+      "status": "provisional",
+      "branch": "Eckert",
+      "sources": [
+        {
+          "label": "Original Lembach marriage 17 November 1616, 3 E 263/9 scan4",
+          "url": "https://archives67.alsace.eu/ark:/78665/1994819/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1994819%2Fcanvas%2F0%2F4"
+        },
+        {
+          "label": "Original Lembach baptism 1619, scan53",
+          "url": "https://archives67.alsace.eu/ark:/78665/1994819/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1994819%2Fcanvas%2F0%2F53"
+        },
+        {
+          "label": "Original Lembach marriage 13 April 1648, 3 E 263/10 scan15",
+          "url": "https://archives67.alsace.eu/ark:/78665/1994820/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1994820%2Fcanvas%2F0%2F15"
+        }
+      ]
+    },
+    "lucas_winter": {
+      "name": "Lucas Winter",
+      "years": "–before 1616",
+      "place": "Rumbach, Germany",
+      "parents": [],
+      "note": "1616 original marriage names Anna surviving daughter of Lucas Winter citizen Rumbach. Link to Michael Rummel remains provisional.",
+      "status": "provisional",
+      "branch": "Eckert",
+      "sources": [
+        {
+          "label": "Original Lembach marriage 17 November 1616, 3 E 263/9 scan4",
+          "url": "https://archives67.alsace.eu/ark:/78665/1994819/dao/0/1?id=https%3A%2F%2Farchives67.alsace.eu%2Fark%3A%2F78665%2F1994819%2Fcanvas%2F0%2F4"
+        }
+      ]
+    },
+    "john_white_camerton": {
+      "name": "John White (Camerton candidate)",
+      "years": "",
+      "place": "Camerton, Somerset, England",
+      "parents": [],
+      "note": "1803 James baptism names John/Elizabeth; 1797 local marriage John White/Elizabeth Green. Rare Bethia Ann White maiden-mother link strengthens transatlantic identity but still provisional.",
+      "status": "provisional",
+      "branch": "Walsh",
+      "sources": [
+        {
+          "label": "1851 Camerton census transcript",
+          "url": "https://www.freecen.org.uk/search_records/697c8655b18f7c1f1ec807b7/job-white-1851-somerset-camerton-1851-"
+        },
+        {
+          "label": "1825 James White and Anne Beven marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502da2865574058a38952a/james-white-anne-beven-marriage-somerset-camerton-1825-05-26"
+        },
+        {
+          "label": "1803 James baptism",
+          "url": "https://www.freereg.org.uk/search_records/68502c31865574058a3803de/james-white-baptism-somerset-camerton-1803-03-06"
+        },
+        {
+          "label": "1797 John White and Elizabeth Green marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502d97865574058a3890ed/john-white-elizabeth-green-marriage-somerset-camerton-1797-12-26"
+        },
+        {
+          "label": "Bath local register index: Bethia Ann White, Bevan mother, MSN/7/393; Job White no maiden name MSN/8/195",
+          "url": "https://bathbmd.org.uk/birthsearch.php"
+        }
+      ]
+    },
+    "elizabeth_green_camerton": {
+      "name": "Elizabeth Green (Camerton candidate)",
+      "years": "",
+      "place": "Camerton, Somerset, England",
+      "parents": [],
+      "note": "1797 Camerton marriage John White/Elizabeth Green; 1803 baptism names parents John and Elizabeth. US/English ancestral link remains provisional.",
+      "status": "provisional",
+      "branch": "Walsh",
+      "sources": [
+        {
+          "label": "1851 Camerton census transcript",
+          "url": "https://www.freecen.org.uk/search_records/697c8655b18f7c1f1ec807b7/job-white-1851-somerset-camerton-1851-"
+        },
+        {
+          "label": "1825 James White and Anne Beven marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502da2865574058a38952a/james-white-anne-beven-marriage-somerset-camerton-1825-05-26"
+        },
+        {
+          "label": "1803 James baptism",
+          "url": "https://www.freereg.org.uk/search_records/68502c31865574058a3803de/james-white-baptism-somerset-camerton-1803-03-06"
+        },
+        {
+          "label": "1797 John White and Elizabeth Green marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502d97865574058a3890ed/john-white-elizabeth-green-marriage-somerset-camerton-1797-12-26"
+        },
+        {
+          "label": "Bath local register index: Bethia Ann White, Bevan mother, MSN/7/393; Job White no maiden name MSN/8/195",
+          "url": "https://bathbmd.org.uk/birthsearch.php"
         }
       ]
     }
@@ -13510,7 +14047,7 @@
     },
     {
       "title": "English and Galician immigration",
-      "note": "The 1900 original census establishes Job White’s English birthplace and 1854 immigration. 1920 and 1930 original censuses establish Michael and Kathryn Demelko’s Galician origin; the 1930 record explicitly states Ukrainian as native language, Michael arrived 1907 and Kathryn 1912. Exact villages and maiden surnames are not verified.",
+      "note": "The 1900 original census establishes Job White’s English birthplace and 1854 immigration. 1920 and 1930 original censuses establish Michael and Kathryn Demelko’s Galician origin; the 1930 record explicitly states Ukrainian as native language, Michael arrived 1907 and Kathryn 1912. Anna White obituary independently confirms mother maiden Rychley; Michael birthplace and Catherine parentage remain unresolved.",
       "sources": [
         {
           "label": "Original 1900 Census, Wiconisco ED109, Sheet 2A",
@@ -13596,7 +14133,7 @@
     },
     {
       "title": "Romberger, Zerbe and Pennypacker: a large possible Walsh-side branch",
-      "note": "Mary A. White may be Mary Alice Romberger White, who is buried with Jobe White in Wiconisco. Her reported birth year differs from the 1900 census by 6 years, but birth month, name, location and spouse match. If confirmed, her genealogy reaches Bavarian parish records, Palatine immigrants, and the handwritten 1745 Pannebakker family register. All descendants through this connection remain provisional, especially Martha Pennypacker’s parentage.",
+      "note": "1893 county marriage names Job White and Mary A Rumberger, bride father Joseph. Censuses name their son Haydn, confirming earlier proposed bridge. Mary’s maternal relation and deeper lines remain under research; Martha Pennypacker parentage provisional.",
       "sources": [
         {
           "label": "Mary Alice Romberger White grave memorial, linked spouse and parents",
@@ -13621,6 +14158,10 @@
         {
           "label": "Umstat family Bible transcription and images",
           "url": "https://www.umstead.org/bible.html"
+        },
+        {
+          "label": "1893 county marriage",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VF4S-C6C?lang=en"
         }
       ]
     },
@@ -13886,7 +14427,7 @@
     },
     {
       "title": "Rychly–Wojtuik family: Bila, Ternopil, Ukraine",
-      "note": "Two independently inspected U.S. census schedules prove Anna Demelko’s parents Michael and Katherine/Katie in Reinerton; the separate Rychly family history matches the couple, location and 1912 immigration of Katherine. This makes the maiden name and proposed Ukrainian parents a strong lead, though not proof from a contemporaneous record. Archive files: Ternopil R-3572/2/1201 and 1202 births 1870–1944 and 1784–1942; 1205 marriages 1872–1942, 1206 marriages 1891–1943. Greek Catholic fond 487/1/1077 marriage register 1784–1872 may include Pawlo and Varvara. Lviv fond 201/4a/261–262 covers earlier registers in the area. Coverage may have gaps; Earlier Lviv duplicate register images now accessed; 1857–58 inspected without unequivocal parent matches. Katherine Pylatiuk, a likely niece of Katherine Demelko (distinct person), left a personal account of ordinary life in Bila, reproduced by her descendant; historical background from that memoir is accessible online. Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional. Lviv digital files cover 1835–45 and 1857–65 with gaps. Ternopil 487/1/1077 catalog specifically identifies marriages 1784–1872; no digitized copy located. The Demelko marriage and Katherine’s birth are still priority.",
+      "note": "Two independently inspected U.S. census schedules prove Anna Demelko’s parents Michael and Katherine/Katie in Reinerton; the separate Rychly family history matches the couple, location and 1912 immigration of Katherine. This makes the maiden name and proposed Ukrainian parents a strong lead, though not proof from a contemporaneous record. Archive files: Ternopil R-3572/2/1201 and 1202 births 1870–1944 and 1784–1942; 1205 marriages 1872–1942, 1206 marriages 1891–1943. Greek Catholic fond 487/1/1077 marriage register 1784–1872 may include Pawlo and Varvara. Lviv fond 201/4a/261–262 covers earlier registers in the area. Coverage may have gaps; Earlier Lviv duplicate register images now accessed; 1857–58 inspected without unequivocal parent matches. Katherine Pylatiuk, a likely niece of Katherine Demelko (distinct person), left a personal account of ordinary life in Bila, reproduced by her descendant; historical background from that memoir is accessible online. Original 1933 Polish-era extract from St Nicholas Greek Catholic parish, Biała, cert138 book III p118, records baptism 19 September 1898/1899 (hand-corrected numeral) of collateral relative Parasceva, daughter of Silvester Rychlij. His parents are explicitly written Pauli et Barbarae Wojtiuk, proving his father Pawlo and mother Barbara/Varvara. The identification of Katherine as Silvester’s sister is from independent family testimony matching her spouse, residence and immigration, not direct birth record; therefore her parent link stays provisional. Lviv digital files cover 1835–45 and 1857–65 with gaps. Ternopil 487/1/1077 catalog specifically identifies marriages 1784–1872; no digitized copy located. The Demelko marriage and Katherine’s birth are still priority. Three official Ellis Island indexes independently confirm collateral Bila/Tarnipol origin, not direct parentage of Katherine.",
       "sources": [
         {
           "label": "Rychly descendant’s family history (2013)",
@@ -13931,6 +14472,18 @@
         {
           "label": "Ternopil archive Greek Catholic fond487 opis1 file1077 marriage 1784–1872 (inventory)",
           "url": "https://archives.te.gov.ua/media/documents/e-arhiv/2026/6/804-03494729-t-f-w-F487-1.pdf#page=94"
+        },
+        {
+          "label": "Official Ellis Island Selwester Rychly, Roon 1910",
+          "url": "https://www.statueofliberty.org/arrival-details/?id=JJ6B-Y2S"
+        },
+        {
+          "label": "Official Ellis Island Kosc Rychly, Bila Tarnipol Galicia",
+          "url": "https://www.statueofliberty.org/arrival-details/?id=JJ6B-Y23"
+        },
+        {
+          "label": "Official Ellis Island Paranka Rychlyj, 1914",
+          "url": "https://www.statueofliberty.org/arrival-details/?id=JJQ6-5Z6"
         }
       ]
     },
@@ -13990,7 +14543,7 @@
     },
     {
       "title": "Rychly collateral passenger manifest target",
-      "note": "Family history describes Pauline Rychly traveling with Constantine, Maria and Anna on Kronprinz Wilhelm in June 1914. Irene’s obituary independently identifies her parents Stanley and Maria Rychley of Minneapolis. The original manifest is not yet inspected.",
+      "note": "Family history describes Pauline Rychly traveling with Constantine, Maria and Anna on Kronprinz Wilhelm in June 1914. Irene’s obituary independently identifies her parents Stanley and Maria Rychley of Minneapolis. The original manifest is not yet inspected. Official Ellis Island indexes confirm Paranka Jun30 1914 Kronprinz Wilhelm, Biala Galicia; Selwester/Kosc Nov17 1910 Roon, Kosc Bila Tarnipol Galicia. Full manifest not yet reviewed.",
       "sources": [
         {
           "label": "Rychly family account, July 2014",
@@ -13999,6 +14552,18 @@
         {
           "label": "Irene Stevenson obituary",
           "url": "https://obituaries.startribune.com/obituary/irene-e-stevenson-1090531101/"
+        },
+        {
+          "label": "Official Ellis Island Selwester Rychly, Roon 1910",
+          "url": "https://www.statueofliberty.org/arrival-details/?id=JJ6B-Y2S"
+        },
+        {
+          "label": "Official Ellis Island Kosc Rychly, Bila Tarnipol Galicia",
+          "url": "https://www.statueofliberty.org/arrival-details/?id=JJ6B-Y23"
+        },
+        {
+          "label": "Official Ellis Island Paranka Rychlyj, 1914",
+          "url": "https://www.statueofliberty.org/arrival-details/?id=JJQ6-5Z6"
         }
       ]
     },
@@ -14650,7 +15215,7 @@
     },
     {
       "title": "Job White: promising but unproven 1851 Somerset infant",
-      "note": "Camerton St Peter baptism register #557, 8 June 1851, names mother Eliza White and no father. 1851 census shows Job age one month as grandson in James White (49, miner), Ann White (44) household in Camerton, Somerset. Coal-miner background and birth timing match Pennsylvania records. Several other Job White candidates survived in Britain in later censuses; exact NARA childhood passenger name not found. Need migration or US death/naturalization record before identifying parents. No Camerton ancestors attached yet. 1893 marriage index names father James; 1870 Wiconisco census and 1880 mother relationship identify James and Ann, now attached. The 1851 Camerton grandparents are not established as same family. 1870 census James born c1802, Ann c1805, Bertha c1850 England, Amanda c1859 PA and Henry Collicot c1846 England. Matching Camerton 1851 ages James49, Ann44, Ann B1 and grandson Job1 month make candidate very strong. Possible Bethia Ann White birth June quarter1850 Clutton vol11 p112. Camerton James/Anne Beven married 1825; 1831 Eliza baptism names them, 1803 James baptism names John/Elizabeth; 1797 John White/Elizabeth Green married Camerton. These English links remain provisional, not attached until migration or siblings confirm identity. NY index 1855 Job White b1852 is plausible but manifest not recovered.",
+      "note": "Camerton St Peter baptism register #557, 8 June 1851, names mother Eliza White and no father. 1851 census shows Job age one month as grandson in James White (49, miner), Ann White (44) household in Camerton, Somerset. Coal-miner background and birth timing match Pennsylvania records. Several other Job White candidates survived in Britain in later censuses; exact NARA childhood passenger name not found. Need migration or US death/naturalization record before identifying parents. No Camerton ancestors attached yet. 1893 marriage index names father James; 1870 Wiconisco census and 1880 mother relationship identify James and Ann, now attached. The 1851 Camerton grandparents are not established as same family. 1870 census James born c1802, Ann c1805, Bertha c1850 England, Amanda c1859 PA and Henry Collicot c1846 England. Matching Camerton 1851 ages James49, Ann44, Ann B1 and grandson Job1 month make candidate very strong. Possible Bethia Ann White birth June quarter1850 Clutton vol11 p112. Camerton James/Anne Beven married 1825; 1831 Eliza baptism names them, 1803 James baptism names John/Elizabeth; 1797 John White/Elizabeth Green married Camerton. These English links remain provisional, not attached until migration or siblings confirm identity. NY index 1855 Job White b1852 is plausible but manifest not recovered. Original 1870 census confirms household. Rare Bertha later Bethia A Prout, maiden White, born Mar1850 in England, immigration1854, plus funeral names Job. Bath local civil index explicitly names Bethia Ann White mother maiden BEVAN, 1850 Midsomer Norton MSN/7/393, and Job White no maiden name 1851 MSN/8/195, matching 1825 marriage and unmarried Eliza baptism. Very strong Camerton candidate. Provisional grandparents of the possible English James shown John White and Elizabeth Green; distinguish US social parent roles from possible biological mother Eliza.",
       "sources": [
         {
           "label": "FreeCEN transcription of 1851 census, Camerton HO107/1939A folio527 p4 household13",
@@ -14739,6 +15304,54 @@
         {
           "label": "Clutton birth index, Bethia Ann and Job",
           "url": "https://www.freebmd.org.uk/cgi/search.pl?type=Births&eq=4&sq=1&start=1849&end=1851&surname=White&districtid=1132"
+        },
+        {
+          "label": "Original 1870 Wiconisco census n651 lines30–35",
+          "url": "https://archive.org/details/populationschedu1335unit/page/n651/mode/1up"
+        },
+        {
+          "label": "1900 Bertha A Prout census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M3SH-4DX?lang=en"
+        },
+        {
+          "label": "1920 Bethia Prout census",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:M61K-HR2?lang=en"
+        },
+        {
+          "label": "1916 daughter Violet marriage names Bertha White",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:VFMF-SCX?lang=en"
+        },
+        {
+          "label": "1923 PA death index Bethia A Prout #96517",
+          "url": "https://www.phmc.state.pa.us/bah/dam/rg/di/r11_090_DeathIndexes/Death_1923/D-23%20P-R.pdf#page=46"
+        },
+        {
+          "label": "Riverview cemetery transcription Bertha White Prout",
+          "url": "https://www.geocities.ws/heartland/estates/5506/rv19231951.html"
+        },
+        {
+          "label": "1905 Prout family funeral names Job White",
+          "url": "https://www.lykensvalley.org/clarence-e-prout-1880-1905-a-tribute-at-his-passing/"
+        },
+        {
+          "label": "1851 Camerton census transcript",
+          "url": "https://www.freecen.org.uk/search_records/697c8655b18f7c1f1ec807b7/job-white-1851-somerset-camerton-1851-"
+        },
+        {
+          "label": "1825 James White and Anne Beven marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502da2865574058a38952a/james-white-anne-beven-marriage-somerset-camerton-1825-05-26"
+        },
+        {
+          "label": "1803 James baptism",
+          "url": "https://www.freereg.org.uk/search_records/68502c31865574058a3803de/james-white-baptism-somerset-camerton-1803-03-06"
+        },
+        {
+          "label": "1797 John White and Elizabeth Green marriage",
+          "url": "https://www.freereg.org.uk/search_records/68502d97865574058a3890ed/john-white-elizabeth-green-marriage-somerset-camerton-1797-12-26"
+        },
+        {
+          "label": "Bath local register index: Bethia Ann White, Bevan mother, MSN/7/393; Job White no maiden name MSN/8/195",
+          "url": "https://bathbmd.org.uk/birthsearch.php"
         }
       ]
     },

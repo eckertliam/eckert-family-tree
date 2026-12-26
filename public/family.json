@@ -6803,13 +6803,14 @@
       "branch": "Eckert"
     },
     "theodoruseby": {
-      "name": "Theodorus (Durs) Eby",
-      "years": "c.1663/66–1727/32",
-      "place": "Switzerland → Palatinate → Lancaster County, PA",
+      "name": "Durs (Theodorus) Aebi / Eby",
+      "years": "1666?–1727",
+      "place": "Sumiswald, Bern, Switzerland → Kraichgau, Germany → Lancaster County, PA",
       "parents": [
-        "jacobeby"
+        "aebi_andreas",
+        "aebi_elsi_blatti"
       ],
-      "note": "The Mennonite encyclopedia reports Swiss origins and migration to the Palatinate in 1704 and Lancaster in 1715; family Bible and early land records exist. The older history names father Bishop Jacob Eby, but newer research proposes Andreas Aebi of Sumiswald and baptism in 1666. Dates and parentage controversial; no mother identified. The original 1596 family Bible carried by the immigrant survives at LancasterHistory. Andreas Eby’s 1806 family genealogy in it identifies Durst and his son Christian; it reports Durst died in Pennsylvania in 1727 in his 63rd year, implying birth about 1664–65. The proposed father Bishop Jacob Eby is family tradition, not proven by the Bible.",
+      "note": "The Mennonite encyclopedia reports Swiss origins and migration to the Palatinate in 1704 and Lancaster in 1715; family Bible and early land records exist. The older history names father Bishop Jacob Eby, but newer research proposes Andreas Aebi of Sumiswald and baptism in 1666. Dates and parentage controversial; no mother identified. The original 1596 family Bible carried by the immigrant survives at LancasterHistory. Andreas Eby’s 1806 family genealogy in it identifies Durst and his son Christian; it reports Durst died in Pennsylvania in 1727 in his 63rd year, implying birth about 1664–65. The proposed father Bishop Jacob Eby is family tradition, not proven by the Bible. Stronger Swiss evidence: 8 April 1666 Sumiswald church-register baptism index (DGS004758464 image547) names Andres Aebi and Elsi Blatti as parents. Historian Hanspeter Jecker distinguishes this emigrant miller as grandson of elder Anabaptist teacher Durs of Sumiswald, whose original 1670 confiscation documents name son Andreas. The 1671 exile list records their family in Ehrstadt; younger Durs is documented in Helmstadt 1683, took a Rohrbach mill lease in 1698, paid for protection at Mannheim 1711 and probably emigrated about 1717. His family Bible says death in 1727, age in 63rd year; baptism 1666 slightly conflicts but is much stronger than the older Jacob parentage tradition. Wife or wives unidentified.",
       "status": "supported",
       "sources": [
         {
@@ -6831,25 +6832,26 @@
         {
           "label": "LancasterHistory digitized pages and transcriptions of the Eby family Bible",
           "url": "https://embed.culturalspot.org/embedv2/story/FQUxvsba0Q-XLQ"
-        }
-      ],
-      "branch": "Eckert"
-    },
-    "jacobeby": {
-      "name": "Bishop Jacob Eby (traditional candidate)",
-      "years": "17th century",
-      "place": "Zürich region, Switzerland",
-      "parents": [],
-      "note": "Mennonite historical accounts report ordination as bishop in 1683 and name him as father of Theodorus; some newer genealogies instead name Andreas Aebi. Traditional candidate only, not demonstrated direct parentage.",
-      "status": "provisional",
-      "sources": [
-        {
-          "label": "Global Anabaptist Mennonite Encyclopedia, Eby family history",
-          "url": "https://gameo.org/index.php?title=Eby_%28Ebi%2C_Ebie%2C_Uebi%2C_Aby%2C_Aebi%2C_Eaby%2C_Ebee%29_family"
         },
         {
-          "label": "Global Anabaptist Mennonite Encyclopedia, Peter Eby",
-          "url": "https://gameo.org/index.php?title=Eby%2C_Peter_%281765-1843%29"
+          "label": "Hanspeter Jecker, Swiss Anabaptist History Association, 2016, archival research distinguishing the two Durs Aebi men",
+          "url": "https://www.mennonitica.ch/durs-aebi-alias-theodorus-eby-von-sumiswald/"
+        },
+        {
+          "label": "Sumiswald church register indexed baptism, 8 April 1666, DGS004758464 image547, KB2 p489",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JD-D6SJ"
+        },
+        {
+          "label": "Sumiswald church register indexed marriage Andreas Aebi and Elsbeth Blatti, 11 March 1652",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JV-W71M"
+        },
+        {
+          "label": "Palatine Migration Project compiled archive references, Durs Aebi of Sumiswald",
+          "url": "https://www.wikitree.com/wiki/%C3%84bi-4"
+        },
+        {
+          "label": "Andreas Aebi research profile citing 1671 refugee list and 1683 Trachselwald estate response",
+          "url": "https://www.wikitree.com/wiki/Aebi-24"
         }
       ],
       "branch": "Eckert"
@@ -10029,12 +10031,12 @@
     "annaheine": {
       "name": "Anna Marie Heine Hall (probable)",
       "years": "1868–1957",
-      "place": "Germany → Norwalk, Connecticut",
+      "place": "Württemberg, Germany → New York → Norwalk, Connecticut",
       "parents": [
         "albert_heine",
         "heine_dorothea_candidate"
       ],
-      "note": "Local veteran biography names Anna as Walter Kenneth’s mother and John’s probable mother. The original 1918 burial file confirms Mrs Anna M Hall received her son’s remains; state death index gives 12 September 1957 rather than historian’s 1967. A compiled profile gives maiden name Heine and conflicts on Walter Kenneth’s birth year; further proof needed. Frederick Hall reports mother born Germany in the 1950 census. Original 1950 Norwalk census ED 1-176 image 2 lines 15–17 identifies widowed Anna M. Hall, 82, born Germany, naturalized, residing with daughter Alice L. Allison, age 56. Her sample line reports both parents born Germany; this independently corroborates the local historian’s family and the birthplace reported by Frederick Hall. The precise John-to-Anna parent link is still provisional. The 1912 marriage report names Alice as daughter of Mrs Marie Hall and Kenneth Hall attended the wedding. Walter’s 1906 obituary names his wife as a daughter of Professor Albert Heine; Albert’s 1911 obituary independently lists Mrs Walter Hall among his children. This strongly supports Anna’s maiden family; the segment through John remains provisional. The 1900 original Soundex card establishes Albert’s wife Dorothea, born Feb 1842 Germany; whether she was Anna’s mother or stepmother awaits marriage-duration and child-birth evidence.",
+      "note": "Local veteran biography names Anna as Walter Kenneth’s mother and John’s probable mother. The original 1918 burial file confirms Mrs Anna M Hall received her son’s remains; state death index gives 12 September 1957 rather than historian’s 1967. A compiled profile gives maiden name Heine and conflicts on Walter Kenneth’s birth year; further proof needed. Frederick Hall reports mother born Germany in the 1950 census. Original 1950 Norwalk census ED 1-176 image 2 lines 15–17 identifies widowed Anna M. Hall, 82, born Germany, naturalized, residing with daughter Alice L. Allison, age 56. Her sample line reports both parents born Germany; this independently corroborates the local historian’s family and the birthplace reported by Frederick Hall. The precise John-to-Anna parent link is still provisional. The 1912 marriage report names Alice as daughter of Mrs Marie Hall and Kenneth Hall attended the wedding. Walter’s 1906 obituary names his wife as a daughter of Professor Albert Heine; Albert’s 1911 obituary independently lists Mrs Walter Hall among his children. This strongly supports Anna’s maiden family; the segment through John remains provisional. The 1900 original Soundex card establishes Albert’s wife Dorothea, born Feb 1842 Germany; whether she was Anna’s mother or stepmother awaits marriage-duration and child-birth evidence. The original 1869 SS Holsatia arrival manifest records Albert, 36, wife Dora, 27, and baby Marie, age 8 months, arriving in New York on 8 September from Hamburg via Le Havre. Original 1880 Soundex cards list Albert 47, wife Dora 38 and daughter Mary 12, all born Württemberg. Other children Frederick, Margaret and Albert were born in New York. The family had settled in Connecticut by June 1880. Original 1900 census gives marriage duration 33 years (about 1867), Dorothea ten children, seven living. This strengthens the parents of Mary/Anna Marie; the lineage through John Hall remains provisional. Her 1869 manifest and 1880 Soundex records are strongly supported matches for Anna Marie, as is her 1950 census listing German-born parents. The infant’s exact birth date remains approximate; place is regional, not a specific town.",
       "status": "provisional",
       "sources": [
         {
@@ -10084,6 +10086,26 @@
         {
           "label": "Original 1900 Connecticut census Soundex card, Albert and Dorothea Heine, ED90 sheet22 line40",
           "url": "https://archive.org/details/soundex1900ct046/page/n1248/mode/1up"
+        },
+        {
+          "label": "Original New York arrival manifest, SS Holsatia, 8 Sep 1869, NARA M237 roll317 list1039 passengers 332–334",
+          "url": "https://archive.org/details/passengerlistsof0317unit/page/n421/mode/1up"
+        },
+        {
+          "label": "SS Holsatia arrival manifest transcription, 8 September 1869",
+          "url": "https://immigrantships.net/v26/1800v26/holsatia18690908.html"
+        },
+        {
+          "label": "Original 1880 Connecticut census Soundex cards, Albert Heine household, Württemberg birthplaces",
+          "url": "https://archive.org/details/soundex1880ct012/page/n17/mode/1up"
+        },
+        {
+          "label": "1880 Soundex household card continued",
+          "url": "https://archive.org/details/soundex1880ct012/page/n18/mode/1up"
+        },
+        {
+          "label": "Original 1900 Norwalk census, ED90, sheet22B, lines90–93",
+          "url": "https://archive.org/details/12thcensusofpopu134unit/page/n437/mode/1up"
         }
       ],
       "branch": "Clark"
@@ -10091,9 +10113,9 @@
     "albert_heine": {
       "name": "Professor Albert Heine",
       "years": "1833–1911",
-      "place": "Germany → Norwalk, Connecticut",
+      "place": "Württemberg, Germany → New York → Norwalk, Connecticut",
       "parents": [],
-      "note": "South Norwalk music teacher and leader of a band and orchestra; reported age 78 at death on 3 December 1911. His daughter Mrs Walter Hall is named in his obituary, reciprocally corroborating Walter Hall’s 1906 obituary identifying his father-in-law. His wife survived but is unnamed; children also included Meinrad Heine, G. Frederick Heine, Albert J. Heine, Mrs E. B. Hyde, Mrs John Hamilton, Verna and Dora. Buried Riverside Cemetery. Anna’s 1950 census reports both parents born Germany. This documented parentage is part of a still-provisional link through John Hall. 1883 Fairfield County directory already records him as a music teacher in South Norwalk. The original 1900 census Soundex card records birth May 1833 in Germany, naturalized, wife Dorothea born Feb 1842 Germany, and twin daughters Dora and Verena born Oct 1883 Connecticut.",
+      "note": "South Norwalk music teacher and leader of a band and orchestra; reported age 78 at death on 3 December 1911. His daughter Mrs Walter Hall is named in his obituary, reciprocally corroborating Walter Hall’s 1906 obituary identifying his father-in-law. His wife survived but is unnamed; children also included Meinrad Heine, G. Frederick Heine, Albert J. Heine, Mrs E. B. Hyde, Mrs John Hamilton, Verna and Dora. Buried Riverside Cemetery. Anna’s 1950 census reports both parents born Germany. This documented parentage is part of a still-provisional link through John Hall. 1883 Fairfield County directory already records him as a music teacher in South Norwalk. The original 1900 census Soundex card records birth May 1833 in Germany, naturalized, wife Dorothea born Feb 1842 Germany, and twin daughters Dora and Verena born Oct 1883 Connecticut. The original 1869 SS Holsatia arrival manifest records Albert, 36, wife Dora, 27, and baby Marie, age 8 months, arriving in New York on 8 September from Hamburg via Le Havre. Original 1880 Soundex cards list Albert 47, wife Dora 38 and daughter Mary 12, all born Württemberg. Other children Frederick, Margaret and Albert were born in New York. The family had settled in Connecticut by June 1880. Original 1900 census gives marriage duration 33 years (about 1867), Dorothea ten children, seven living. This strengthens the parents of Mary/Anna Marie; the lineage through John Hall remains provisional. In 1900 Albert reported immigration in 1866; the 1869 manifest may reflect a later crossing or inaccurate recall. He was naturalized; occupation musician, German-born parents.",
       "status": "provisional",
       "sources": [
         {
@@ -10119,6 +10141,30 @@
         {
           "label": "Original 1900 Connecticut census Soundex card, Albert and Dorothea Heine, ED90 sheet22 line40",
           "url": "https://archive.org/details/soundex1900ct046/page/n1248/mode/1up"
+        },
+        {
+          "label": "Original New York arrival manifest, SS Holsatia, 8 Sep 1869, NARA M237 roll317 list1039 passengers 332–334",
+          "url": "https://archive.org/details/passengerlistsof0317unit/page/n421/mode/1up"
+        },
+        {
+          "label": "Original ship manifest header, Holsatia, Hamburg Aug25 via Le Havre Aug28 1869",
+          "url": "https://archive.org/details/passengerlistsof0317unit/page/n415/mode/1up"
+        },
+        {
+          "label": "SS Holsatia arrival manifest transcription, 8 September 1869",
+          "url": "https://immigrantships.net/v26/1800v26/holsatia18690908.html"
+        },
+        {
+          "label": "Original 1880 Connecticut census Soundex cards, Albert Heine household, Württemberg birthplaces",
+          "url": "https://archive.org/details/soundex1880ct012/page/n17/mode/1up"
+        },
+        {
+          "label": "1880 Soundex household card continued",
+          "url": "https://archive.org/details/soundex1880ct012/page/n18/mode/1up"
+        },
+        {
+          "label": "Original 1900 Norwalk census, ED90, sheet22B, lines90–93",
+          "url": "https://archive.org/details/12thcensusofpopu134unit/page/n437/mode/1up"
         }
       ],
       "branch": "Clark"
@@ -10834,7 +10880,7 @@
         "lebenstein_david_jr",
         "lebenstein_hock"
       ],
-      "note": "Born 12 Jan 1774 to David Lebenstein Jr and Elisabeth Hock per art historical research citing original tax, probate and cemetery records. Married John Royer in 1789, had seven children; her surviving painted marriage chest bearing name and 1789 date is illustrated in figure 48 of the cited article. Other family account names her mother Catherine Hoke rather than Elisabeth; need probate and church records.",
+      "note": "Born 12 Jan 1774 to David Lebenstein Jr and Elisabeth Hock per art historical research citing original tax, probate and cemetery records. Married John Royer in 1789, had seven children; her surviving painted marriage chest bearing name and 1789 date is illustrated in figure 48 of the cited article. Other family account names her mother Catherine Hoke rather than Elisabeth; need probate and church records. A cemetery derivative reports death 28 Dec 1823, contradicting the scholarly article’s 1828 value; exact original inscription or probate needed.",
       "status": "supported",
       "sources": [
         {
@@ -10848,6 +10894,10 @@
         {
           "label": "Jay G. Francis, Genealogical Records of the Royer Family in America (1928), index, Royer family",
           "url": "https://www.seekingmyroots.com/members/files/G005627.pdf#page=36"
+        },
+        {
+          "label": "Cemetery derivative, conflicting death date (1823)",
+          "url": "https://peoplelegacy.com/catharine_lebenstein_or_loebenstine_royer-7I5%3D7E"
         }
       ],
       "branch": "Fry"
@@ -10877,8 +10927,11 @@
       "name": "Elisabeth (possibly Catharine) Hock Lebenstein",
       "years": "c.1741–1810?",
       "place": "Millbach, Lebanon County, Pennsylvania",
-      "parents": [],
-      "note": "Mother of Catharina Lebenstein in art historical research (Elisabeth Hock), married David Jr in 1762. Family account calls her Catherine Hoke and reports dates 29 Mar 1741–4 Apr 1810. 1798 direct tax record names widow Lebenstein in daughter’s household. Exact forename and dates require original records.",
+      "parents": [
+        "hock_hans_georg_candidate",
+        "hock_juliana_sophia_candidate"
+      ],
+      "note": "Mother of Catharina Lebenstein in art historical research (Elisabeth Hock), married David Jr in 1762. Family account calls her Catherine Hoke and reports dates 29 Mar 1741–4 Apr 1810. 1798 direct tax record names widow Lebenstein in daughter’s household. Exact forename and dates require original records. One compiled family account identifies a separate Elisabeth born in Pennsylvania in 1741, daughter of Hans Georg Hock and Juliana Sophia Schwartz; another tree identifies the wife as their German-born daughter Charlotte Elisabetha (baptized 28 Aug 1735). The German archive documents Charlotte and her parents, not her later marriage. Treat this whole parent connection as a research hypothesis; do not identify the two daughters as one.",
       "status": "provisional",
       "sources": [
         {
@@ -10888,6 +10941,22 @@
         {
           "label": "Immigrant Ships Transcribers Guild, appended Royer–Lebenstein family account (conflicting details)",
           "url": "https://www.immigrantships.net/1700/norris320515.html"
+        },
+        {
+          "label": "Compiled Hock family account, possible Elisabeth daughter born 1741",
+          "url": "https://wagenweb.org/skagit/kimble3.html"
+        },
+        {
+          "label": "Hoch family profile quoting Burgert, Eighteenth Century Emigrants vol.II p.168; identity conflicts",
+          "url": "https://www.wikitree.com/wiki/Hoch-553"
+        },
+        {
+          "label": "Institute for Palatine History migration index: Hans Georg Hock, cited Mimbach-Webenheim church register and Virtuous Grace passage",
+          "url": "https://migration.pfalzgeschichte.de/person/80972"
+        },
+        {
+          "label": "Institute for Palatine History migration index: Charlotte Elisabetha Hock",
+          "url": "https://migration.pfalzgeschichte.de/person/80980"
         }
       ],
       "branch": "Fry"
@@ -10965,7 +11034,7 @@
         "ruchti_christian",
         "kauffman_anna1680"
       ],
-      "note": "Named as mother of eldest son John by a 2010 local Deppen family account. A separate historical note cites Lancaster County Deed B p.330 identifying Christian Ruchty as father-in-law of Christian Deppen. Wife Anna Kauffmann plausible mother but she is not listed among the three known baptized children; this whole maternal line is provisional. Another printed local account specifically names Anna and Veronica, wives of Hans Zimmerman and Christian Deppen, as sole heirs of Ruchty’s 1739 land. The migration project disputes whether the immigrant is Anna Kauffmann’s husband, making her maternity branch particularly uncertain.",
+      "note": "Named as mother of eldest son John by a 2010 local Deppen family account. A separate historical account reports Christian Deppen inherited land through Veronica; its cited original Lancaster Deed B pp.330–332 documents Christian Ruchty’s purchase but does not name heirs. Wife Anna Kauffmann plausible mother but she is not listed among the three known baptized children; this whole maternal line is provisional. Another printed local account specifically names Anna and Veronica, wives of Hans Zimmerman and Christian Deppen, as sole heirs of Ruchty’s 1739 land. The migration project disputes whether the immigrant is Anna Kauffmann’s husband, making her maternity branch particularly uncertain. The original 5 Dec 1739 deed B330–332 was inspected; it records John Page’s attorneys conveying Manor of Plumton land to Ruchty, recorded 9 June 1746. No heirs named. The relevant later 1755 Berks conveyances cited in local history remain unlocated.",
       "sources": [
         {
           "label": "Press and Journal, 30 June 2010, Deppen family history, eldest son John",
@@ -10990,6 +11059,10 @@
         {
           "label": "Palatine Migration Project profile, references Steffisburg baptism vol.4 p.63 and disputed marriage vol.15 p.119",
           "url": "https://www.wikitree.com/wiki/Ruchti-3"
+        },
+        {
+          "label": "Original Lancaster Deed Book B pp.330–332, 5 Dec 1739 (guest deed search)",
+          "url": "https://searchiqs.com/palan/"
         }
       ],
       "status": "provisional",
@@ -11003,7 +11076,7 @@
         "ruchti_christen_candidate",
         "ruchti_verena_zimmermann_candidate"
       ],
-      "note": "Mennonite immigrant reported on Princess Augusta in September 1736 with son-in-law Christian Deppen; local history cites original Lancaster Deed B p.330. Older Kauffman compilation reports that Christian Ruchti of Hornberg married Anna Kaufmann on 24 Mar 1698 (not 13 Apr 1703, which applies to her sister and Peter Ruchti), and Swiss court record in 1712 identifies Christian as her brother’s brother-in-law. Original deed and register still needed. Original signatures verify immigrant Christian Ruchty aboard same ship as Christian Däppen; age 74 in actual passenger list, consistent with 30 March 1662 Steffisburg baptism to Christen Ruchti and Verena Zimmermann in cited church book vol.4 page63. A migration-project researcher explicitly disputes the identification of the immigrant as Anna Kauffmann’s husband; the reported 24 March marriage also conflicts with index date 1699 vs printed 1698. Earlier relationships therefore all provisional.",
+      "note": "Mennonite immigrant reported on Princess Augusta in September 1736 with son-in-law Christian Deppen; the local history cites Lancaster Deed B p.330, which is in fact Ruchty’s land purchase, not proof of his daughters. Older Kauffman compilation reports that Christian Ruchti of Hornberg married Anna Kaufmann on 24 Mar 1698 (not 13 Apr 1703, which applies to her sister and Peter Ruchti), and Swiss court record in 1712 identifies Christian as her brother’s brother-in-law. Original deed and register still needed. Original signatures verify immigrant Christian Ruchty aboard same ship as Christian Däppen; age 74 in actual passenger list, consistent with 30 March 1662 Steffisburg baptism to Christen Ruchti and Verena Zimmermann in cited church book vol.4 page63. A migration-project researcher explicitly disputes the identification of the immigrant as Anna Kauffmann’s husband; the reported 24 March marriage also conflicts with index date 1699 vs printed 1698. Earlier relationships therefore all provisional. The original 5 Dec 1739 deed B330–332 was inspected; it records John Page’s attorneys conveying Manor of Plumton land to Ruchty, recorded 9 June 1746. No heirs named. The relevant later 1755 Berks conveyances cited in local history remain unlocated.",
       "sources": [
         {
           "label": "Press and Journal local history cites Lancaster Deed Book B p.330 naming Ruchty as father-in-law of Deppen",
@@ -11036,6 +11109,10 @@
         {
           "label": "Press and Journal, 2010 local history reports 1739 land title, names two Ruchty heiresses",
           "url": "https://cdn4.creativecirclemedia.com/pressandjournal/files/1ffd62d8b7.pdf#page=5"
+        },
+        {
+          "label": "Original Lancaster Deed Book B pp.330–332, 5 Dec 1739 (guest deed search)",
+          "url": "https://searchiqs.com/palan/"
         }
       ],
       "status": "provisional",
@@ -11247,19 +11324,299 @@
       "branch": "Fry"
     },
     "heine_dorothea_candidate": {
-      "name": "Dorothea Heine (probable mother)",
+      "name": "Dorothea (Dora) Heine (probable mother)",
       "years": "1842–1939?",
-      "place": "Germany → Norwalk, Connecticut",
+      "place": "Württemberg, Germany → New York → Norwalk, Connecticut",
       "parents": [],
-      "note": "1900 census Soundex original confirms wife of Albert Heine, born Feb 1842 in Germany, mother or stepmother of Anna (provisional). A matching cemetery memorial with death 1939 is a candidate; maiden name, immigration and maternity under investigation.",
+      "note": "1900 census Soundex original confirms wife of Albert Heine, born Feb 1842 in Germany, mother or stepmother of Anna (provisional). A matching cemetery memorial with death 1939 is a candidate; maiden name, immigration and maternity under investigation. The original 1869 SS Holsatia arrival manifest records Albert, 36, wife Dora, 27, and baby Marie, age 8 months, arriving in New York on 8 September from Hamburg via Le Havre. Original 1880 Soundex cards list Albert 47, wife Dora 38 and daughter Mary 12, all born Württemberg. Other children Frederick, Margaret and Albert were born in New York. The family had settled in Connecticut by June 1880. Original 1900 census gives marriage duration 33 years (about 1867), Dorothea ten children, seven living. This strengthens the parents of Mary/Anna Marie; the lineage through John Hall remains provisional. She reported immigration in 1869, matching the ship record; her parents are reported Germany-born. Her maiden name remains unknown. Notwithstanding strong evidence for the Heine nuclear family, this entire upper ancestry remains provisional because of the unresolved link through John Hall.",
       "status": "provisional",
       "sources": [
         {
           "label": "Original 1900 Connecticut census Soundex card, Albert and Dorothea Heine, ED90 sheet22 line40",
           "url": "https://archive.org/details/soundex1900ct046/page/n1248/mode/1up"
+        },
+        {
+          "label": "Original New York arrival manifest, SS Holsatia, 8 Sep 1869, NARA M237 roll317 list1039 passengers 332–334",
+          "url": "https://archive.org/details/passengerlistsof0317unit/page/n421/mode/1up"
+        },
+        {
+          "label": "SS Holsatia arrival manifest transcription, 8 September 1869",
+          "url": "https://immigrantships.net/v26/1800v26/holsatia18690908.html"
+        },
+        {
+          "label": "Original 1880 Connecticut census Soundex cards, Albert Heine household, Württemberg birthplaces",
+          "url": "https://archive.org/details/soundex1880ct012/page/n17/mode/1up"
+        },
+        {
+          "label": "1880 Soundex household card continued",
+          "url": "https://archive.org/details/soundex1880ct012/page/n18/mode/1up"
+        },
+        {
+          "label": "Original 1900 Norwalk census, ED90, sheet22B, lines90–93",
+          "url": "https://archive.org/details/12thcensusofpopu134unit/page/n437/mode/1up"
         }
       ],
       "branch": "Clark"
+    },
+    "hock_hans_georg_candidate": {
+      "name": "Hans Georg Hock (candidate father)",
+      "years": "c.1704/09–?",
+      "place": "Webenheim, Saarland, Germany → Lebanon County, Pennsylvania",
+      "parents": [
+        "hock_andreas",
+        "hock_anna_catharina"
+      ],
+      "note": "German archival index names Andreas and Anna Catharina as parents, marriage to Juliana Sophia Schwartz on 22 July 1732 Mimbach, arrival at Philadelphia 24 Sep 1737 aboard Virtuous Grace from Rotterdam. Disputed dates 1704 vs 1709, and no proof that David Lebenstein’s wife was his daughter.",
+      "sources": [
+        {
+          "label": "Institute for Palatine History migration index: Hans Georg Hock, cited Mimbach-Webenheim church register and Virtuous Grace passage",
+          "url": "https://migration.pfalzgeschichte.de/person/80972"
+        },
+        {
+          "label": "Hoch family profile quoting Burgert, Eighteenth Century Emigrants vol.II p.168; identity conflicts",
+          "url": "https://www.wikitree.com/wiki/Hoch-553"
+        },
+        {
+          "label": "Compiled Hock family account, possible Elisabeth daughter born 1741",
+          "url": "https://wagenweb.org/skagit/kimble3.html"
+        },
+        {
+          "label": "German emigrant compilation, Hock, Webenheim, Virtuous Grace 1737",
+          "url": "https://www.genealogie-pirmasens.de/Emigrants/emig-h.htm"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "hock_juliana_sophia_candidate": {
+      "name": "Juliana Sophia Schwartz (candidate mother)",
+      "years": "1711–?",
+      "place": "Webenheim / Mimbach, Saarland, Germany → Pennsylvania",
+      "parents": [
+        "schwartz_peter",
+        "bernhardt_susanna_barbara"
+      ],
+      "note": "German archive index records baptism 22 Feb 1711 and marriage on 22 July 1732 in Mimbach; names parents Peter Schwartz and Susanna Barbara Bernhardt. Parentage of David Lebenstein’s wife remains unproven.",
+      "sources": [
+        {
+          "label": "Institute for Palatine History migration index: Juliana Sophia Schwartz",
+          "url": "https://migration.pfalzgeschichte.de/person/80976"
+        },
+        {
+          "label": "Institute for Palatine History migration index: Hans Georg Hock, cited Mimbach-Webenheim church register and Virtuous Grace passage",
+          "url": "https://migration.pfalzgeschichte.de/person/80972"
+        },
+        {
+          "label": "Compiled Hock family account, possible Elisabeth daughter born 1741",
+          "url": "https://wagenweb.org/skagit/kimble3.html"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "hock_andreas": {
+      "name": "Andreas Hock",
+      "years": "17th–18th century",
+      "place": "Webenheim, Saarland, Germany",
+      "parents": [],
+      "note": "German migration index linked record names father of Hans Georg, Andreas and Michael Hock. Further dates and parents unknown; provisional through Hock wife identification.",
+      "sources": [
+        {
+          "label": "Institute for Palatine History migration index: Andreas Hock",
+          "url": "https://migration.pfalzgeschichte.de/person/80974"
+        },
+        {
+          "label": "Institute for Palatine History migration index: Hans Georg Hock, cited Mimbach-Webenheim church register and Virtuous Grace passage",
+          "url": "https://migration.pfalzgeschichte.de/person/80972"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "hock_anna_catharina": {
+      "name": "Anna Catharina Hock (maiden name unknown)",
+      "years": "17th–18th century",
+      "place": "Webenheim, Saarland, Germany",
+      "parents": [],
+      "note": "Named as mother of Hans Georg, Andreas and Michael in German migration index. Maiden name unknown.",
+      "sources": [
+        {
+          "label": "Institute for Palatine History migration index: Anna Catharina Hock",
+          "url": "https://migration.pfalzgeschichte.de/person/80975"
+        },
+        {
+          "label": "Institute for Palatine History migration index: Hans Georg Hock, cited Mimbach-Webenheim church register and Virtuous Grace passage",
+          "url": "https://migration.pfalzgeschichte.de/person/80972"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "schwartz_peter": {
+      "name": "Peter Schwartz",
+      "years": "?–1737",
+      "place": "Webenheim, Saarland, Germany",
+      "parents": [],
+      "note": "German index names wife Susanna Barbara Bernhardt and marriage 7 Feb 1704; death recorded 20 Jan 1737. Same index also lists arrival 24 Sep 1737 with daughter’s family, which conflicts with death date and likely reflects family rather than personal migration; do not infer he reached America.",
+      "sources": [
+        {
+          "label": "Institute for Palatine History migration index: Peter Schwartz",
+          "url": "https://migration.pfalzgeschichte.de/person/80977"
+        },
+        {
+          "label": "Institute for Palatine History migration index: Susanna Barbara Bernhardt",
+          "url": "https://migration.pfalzgeschichte.de/person/80978"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "bernhardt_susanna_barbara": {
+      "name": "Susanna Barbara Bernhardt Schwartz",
+      "years": "17th–18th century",
+      "place": "Webenheim / Einöd, Saarland, Germany → America",
+      "parents": [
+        "bernhardt_hans"
+      ],
+      "note": "German archival migration index reports marriage to Peter Schwartz 7 Feb 1704 and migration as widow in 1737, names father Hans Bernhardt. The archive reports destination Carolina, while family tradition names Pennsylvania. Exact US destination and death unknown.",
+      "sources": [
+        {
+          "label": "Institute for Palatine History migration index: Susanna Barbara Bernhardt",
+          "url": "https://migration.pfalzgeschichte.de/person/80978"
+        },
+        {
+          "label": "Institute for Palatine History migration index: Juliana Sophia Schwartz",
+          "url": "https://migration.pfalzgeschichte.de/person/80976"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "bernhardt_hans": {
+      "name": "Hans Bernhardt",
+      "years": "17th century",
+      "place": "Webenheim, Saarland, Germany",
+      "parents": [],
+      "note": "German migration register linked index identifies father of Susanna Barbara Bernhardt. Birth and death unknown. Whole lineage provisional through Lebenstein–Hock connection.",
+      "sources": [
+        {
+          "label": "Institute for Palatine History migration index: Hans Bernhardt",
+          "url": "https://migration.pfalzgeschichte.de/person/163595"
+        },
+        {
+          "label": "Institute for Palatine History migration index: Susanna Barbara Bernhardt",
+          "url": "https://migration.pfalzgeschichte.de/person/80978"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Fry"
+    },
+    "aebi_andreas": {
+      "name": "Andreas (Andres) Aebi",
+      "years": "c.1631–after 1683",
+      "place": "Sumiswald, Bern, Switzerland → Ehrstadt / Helmstadt, Kraichgau, Germany",
+      "parents": [
+        "aebi_durs_elder",
+        "aebi_elsbeth_aeschlimann"
+      ],
+      "note": "Married Elsbeth Blatti at Sumiswald 11 March 1652 (church index), named as father in Durs’s 1666 baptism. 1671 Anabaptist refugee list shows Andreas aged40, wife and eight children at Ehrstadt. His confiscated family estate request 1683 was rejected and the response expressly names him son of elder Durs; Jecker’s archival account corroborates the link. Elsbeth Aeschlimann as his mother is from compiled family history; verify first marriage and baptism.",
+      "sources": [
+        {
+          "label": "Hanspeter Jecker, Swiss Anabaptist History Association, 2016, archival research distinguishing the two Durs Aebi men",
+          "url": "https://www.mennonitica.ch/durs-aebi-alias-theodorus-eby-von-sumiswald/"
+        },
+        {
+          "label": "Sumiswald church register indexed baptism, 8 April 1666, DGS004758464 image547, KB2 p489",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JD-D6SJ"
+        },
+        {
+          "label": "Sumiswald church register indexed marriage Andreas Aebi and Elsbeth Blatti, 11 March 1652",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JV-W71M"
+        },
+        {
+          "label": "Andreas Aebi research profile citing 1671 refugee list and 1683 Trachselwald estate response",
+          "url": "https://www.wikitree.com/wiki/Aebi-24"
+        },
+        {
+          "label": "Paths to Freedom, Durs Aebi and Margret Steiner from Sumiswald, historical archive references",
+          "url": "https://wege-zur-freiheit.ch/en/verfolgt-und-vertrieben/durs-aebi-und-margret-steiner"
+        }
+      ],
+      "status": "supported",
+      "branch": "Eckert"
+    },
+    "aebi_elsi_blatti": {
+      "name": "Elsi (Elsbeth) Blatti Aebi",
+      "years": "c.1632–after 1671",
+      "place": "Sumiswald, Bern, Switzerland → Ehrstadt, Germany",
+      "parents": [],
+      "note": "Original marriage index names Elsbeth Platti, 11 Mar 1652, and Durs’s 1666 baptism names Elsi Blatti. 1671 exile list names her with Andreas and eight children. Her own parents not yet identified.",
+      "sources": [
+        {
+          "label": "Sumiswald church register indexed baptism, 8 April 1666, DGS004758464 image547, KB2 p489",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JD-D6SJ"
+        },
+        {
+          "label": "Sumiswald church register indexed marriage Andreas Aebi and Elsbeth Blatti, 11 March 1652",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JV-W71M"
+        },
+        {
+          "label": "Andreas Aebi research profile citing 1671 refugee list and 1683 Trachselwald estate response",
+          "url": "https://www.wikitree.com/wiki/Aebi-24"
+        }
+      ],
+      "status": "supported",
+      "branch": "Eckert"
+    },
+    "aebi_durs_elder": {
+      "name": "Durs Aebi, elder",
+      "years": "c.1610–after 1684",
+      "place": "Sumiswald, Bern, Switzerland → Ehrstadt, Germany",
+      "parents": [],
+      "note": "Swiss historian Hanspeter Jecker cites original State Archive Bern B III 194a: elder Durs, an Anabaptist teacher arrested in Oct 1670, spouse Margreth Steiner and son Andreas; confiscation record names their Ober-Kneubühl farm and glassmaking tools. Exile list 1671 names him aged60 at Ehrstadt. 1683 estate response names Andreas his son. His first wife, and suspected mother of Andreas, was Elsbeth Aeschlimann; Margreth was a later spouse according to the compiled family history. Date of death uncertain.",
+      "sources": [
+        {
+          "label": "Hanspeter Jecker, Swiss Anabaptist History Association, 2016, archival research distinguishing the two Durs Aebi men",
+          "url": "https://www.mennonitica.ch/durs-aebi-alias-theodorus-eby-von-sumiswald/"
+        },
+        {
+          "label": "Andreas Aebi research profile citing 1671 refugee list and 1683 Trachselwald estate response",
+          "url": "https://www.wikitree.com/wiki/Aebi-24"
+        },
+        {
+          "label": "Durs Aebi elder profile, archival source and family research citations",
+          "url": "https://www.wikitree.com/wiki/Aebi-14"
+        },
+        {
+          "label": "Paths to Freedom, Durs Aebi and Margret Steiner from Sumiswald, historical archive references",
+          "url": "https://wege-zur-freiheit.ch/en/verfolgt-und-vertrieben/durs-aebi-und-margret-steiner"
+        }
+      ],
+      "status": "supported",
+      "branch": "Eckert"
+    },
+    "aebi_elsbeth_aeschlimann": {
+      "name": "Elsbeth Aeschlimann (candidate mother)",
+      "years": "1611–1645",
+      "place": "Rüegsau / Oberburg, Bern, Switzerland",
+      "parents": [],
+      "note": "Compiled Aebi genealogy identifies first wife of elder Durs, and mother of Andreas; reportedly died 2 Feb 1645. The 1670 archival record identifies later wife Margreth Steiner instead. Verify original birth/marriage and Andreas’s maternity before upgrading.",
+      "sources": [
+        {
+          "label": "Durs Aebi elder profile, archival source and family research citations",
+          "url": "https://www.wikitree.com/wiki/Aebi-14"
+        },
+        {
+          "label": "Andreas Aebi research profile citing 1671 refugee list and 1683 Trachselwald estate response",
+          "url": "https://www.wikitree.com/wiki/Aebi-24"
+        },
+        {
+          "label": "Hanspeter Jecker, Swiss Anabaptist History Association, 2016, archival research distinguishing the two Durs Aebi men",
+          "url": "https://www.mennonitica.ch/durs-aebi-alias-theodorus-eby-von-sumiswald/"
+        }
+      ],
+      "status": "provisional",
+      "branch": "Eckert"
     }
   },
   "root": "vera",
@@ -11508,7 +11865,7 @@
     },
     {
       "title": "Second Bomberger convergence; Swiss Eby families",
-      "note": "The 1884 Brubacher and 1889 Eby histories identify Elizabeth Bucher's parents Joseph Bucher and Elizabeth Eby. Joseph’s paternal grandfather-in-law Christian Bomberger's will and heirs’ deed connect to Martin Bucher, while Elizabeth Eby’s father was a Mennonite leader descended from Swiss immigrant Theodorus Eby. Theodorus’s own father is disputed; the published Jacob Eby claim is provisional.",
+      "note": "The 1884 Brubacher and 1889 Eby histories identify Elizabeth Bucher's parents Joseph Bucher and Elizabeth Eby. Joseph’s paternal grandfather-in-law Christian Bomberger's will and heirs’ deed connect to Martin Bucher, while Elizabeth Eby’s father was a Mennonite leader descended from Swiss immigrant Theodorus Eby. Theodorus’s own father is disputed; the published Jacob Eby claim is provisional. New evidence in the separate Eby/Sumiswald research lead supersedes the old Jacob candidate.",
       "sources": [
         {
           "label": "1884 Brubacher Genealogy in America, pp.19–20",
@@ -11902,7 +12259,7 @@
     },
     {
       "title": "Crawford: sister located; possible Irish-born father",
-      "note": "Eliza Keath’s 1881 obituary identifies a sister Mrs. Todd. Margaret Crawford Todd’s 1905 obituary reports birth near Mount Hope in Rapho Township around July 1820. A genealogical society article identifies Thomas Crawford (1772–1860), born in Ireland, living near Mount Hope Furnace and working as an auctioneer; his land patent is independently documented. He is a plausible candidate to investigate, not yet a parent or established ancestor. Seek 1860 estate, deeds, and censuses for daughters Eliza and Margaret. The county intestate index lists Thomas Crawford in 1860, Bond Book S volume 1 page 113. The Pennsylvania Supreme Court decision Lineweaver v. Crawford (1856) documents Thomas cultivating the Rapho property since the early nineteenth century, and affirms the favorable trial verdict. This confirms his presence near the sisters’ reported birthplace, not kinship. Original Lancaster County Deed Book A9 p.593, 20 March 1861, identifies death in February 1860 intestate with no widow, nine children and eight grandchildren through deceased daughters. Administrator John Crawford sold land under Orphans’ Court order 27 Aug 1860, sale 22 Sep, confirmed 15 Oct 1860. Petition and confirmation may list heirs; no proof yet of Eliza or Margaret. Another Thomas Crawford petition #75 dated 27 Aug 1802 is a naturalization lead, identity unverified.",
+      "note": "Eliza Keath’s 1881 obituary identifies a sister Mrs. Todd. Margaret Crawford Todd’s 1905 obituary reports birth near Mount Hope in Rapho Township around July 1820. A genealogical society article identifies Thomas Crawford (1772–1860), born in Ireland, living near Mount Hope Furnace and working as an auctioneer; his land patent is independently documented. He is a plausible candidate to investigate, not yet a parent or established ancestor. Seek 1860 estate, deeds, and censuses for daughters Eliza and Margaret. The county intestate index lists Thomas Crawford in 1860, Bond Book S volume 1 page 113. The Pennsylvania Supreme Court decision Lineweaver v. Crawford (1856) documents Thomas cultivating the Rapho property since the early nineteenth century, and affirms the favorable trial verdict. This confirms his presence near the sisters’ reported birthplace, not kinship. Original Lancaster County Deed Book A9 p.593, 20 March 1861, identifies death in February 1860 intestate with no widow, nine children and eight grandchildren through deceased daughters. Administrator John Crawford sold land under Orphans’ Court order 27 Aug 1860, sale 22 Sep, confirmed 15 Oct 1860. Petition and confirmation may list heirs; no proof yet of Eliza or Margaret. Another Thomas Crawford petition #75 dated 27 Aug 1802 is a naturalization lead, identity unverified. The original county Orphans’ Court index identifies sale award and confirmation Miscellaneous Book 1859–1861 pp.375–376 and guardian appointments 1861–1863 p.105 and 1863–1865 p.276 (potentially the eight grandchildren). State microfilm reels 2346, 2347 and 2348; FamilySearch film 941242 DGS 007725326 requires sign-in. No anonymous scan obtained yet.",
       "sources": [
         {
           "label": "Lititz Record, 22 April 1881, Mrs. Peter Keath obituary",
@@ -11935,6 +12292,14 @@
         {
           "label": "Lancaster naturalization index, 1802 petition no.75",
           "url": "https://co.lancaster.pa.us/DocumentCenter/View/12326/Naturalization-Petition-Index-1800-1991#page=48"
+        },
+        {
+          "label": "Lancaster County original Orphans’ Court index, Thomas Crawford, PDF p159",
+          "url": "https://co.lancaster.pa.us/DocumentCenter/View/12099/C-Orphans-Court?bidId=#page=159"
+        },
+        {
+          "label": "PA State Archives Lancaster microfilm inventory p.28",
+          "url": "https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/research-online/documents/Lancaster.pdf#page=28"
         }
       ]
     },
@@ -12249,6 +12614,84 @@
         {
           "label": "A Genealogy and History of the Kauffman-Coffman Families, p. xv, Isaac Kaufmann",
           "url": "https://www.seekingmyroots.com/members/files/G003886.pdf#page=17"
+        }
+      ]
+    },
+    {
+      "title": "Heine: 1869 family passenger list and Württemberg birthplace",
+      "note": "SS Holsatia original list shows Albert, Dora and infant Marie arriving together from Hamburg via Le Havre; 1880 census cards independently name three matching family members born Württemberg. The 1900 census establishes marriage c1867. Seek Hamburg departure registers Staatsarchiv 373-7 I VIII for last residence, Dorothea’s maiden name, and German baptism. Bodnegg original parish May 1833 inspected, no matching Albert; do not attach this locality. John Hall’s link to the Hall–Heine household still needs direct evidence.",
+      "sources": [
+        {
+          "label": "Original New York arrival manifest, SS Holsatia, 8 Sep 1869, NARA M237 roll317 list1039 passengers 332–334",
+          "url": "https://archive.org/details/passengerlistsof0317unit/page/n421/mode/1up"
+        },
+        {
+          "label": "Original ship manifest header, Holsatia, Hamburg Aug25 via Le Havre Aug28 1869",
+          "url": "https://archive.org/details/passengerlistsof0317unit/page/n415/mode/1up"
+        },
+        {
+          "label": "Original 1880 Connecticut census Soundex cards, Albert Heine household, Württemberg birthplaces",
+          "url": "https://archive.org/details/soundex1880ct012/page/n17/mode/1up"
+        },
+        {
+          "label": "Original 1900 Norwalk census, ED90, sheet22B, lines90–93",
+          "url": "https://archive.org/details/12thcensusofpopu134unit/page/n437/mode/1up"
+        }
+      ]
+    },
+    {
+      "title": "Hock–Schwartz: possible German branch, exact ancestor not resolved",
+      "note": "The German archival migration index documents the Hock and Schwartz families of Webenheim and Mimbach, 1732 marriage, and 1737 arrival. Sources disagree whether David Lebenstein’s spouse Elisabeth Hock was Charlotte Elisabetha born 1735 in Webenheim or a separately named daughter born 1741 PA. Original marriage, will, tax and church records needed before treating this branch as established.",
+      "sources": [
+        {
+          "label": "Institute for Palatine History migration index: Hans Georg Hock, cited Mimbach-Webenheim church register and Virtuous Grace passage",
+          "url": "https://migration.pfalzgeschichte.de/person/80972"
+        },
+        {
+          "label": "Compiled Hock family account, possible Elisabeth daughter born 1741",
+          "url": "https://wagenweb.org/skagit/kimble3.html"
+        },
+        {
+          "label": "Hoch family profile quoting Burgert, Eighteenth Century Emigrants vol.II p.168; identity conflicts",
+          "url": "https://www.wikitree.com/wiki/Hoch-553"
+        },
+        {
+          "label": "Institute for Palatine History migration index: Charlotte Elisabetha Hock",
+          "url": "https://migration.pfalzgeschichte.de/person/80980"
+        }
+      ]
+    },
+    {
+      "title": "Eby: original Sumiswald baptism replaces traditional Bishop Jacob claim",
+      "note": "Earlier Mennonite family histories identified Bishop Jacob Eby as the immigrant’s father; that candidate is no longer the best-supported one. Swiss historian Hanspeter Jecker identifies Pennsylvania miller Durs as grandson of the imprisoned Sumiswald Anabaptist teacher Durs; a 1666 church index names father Andreas and mother Elsi Blatti, and the 1683 estate correspondence identifies Andreas’s father as elder Durs. The modern historical identification and church index together strongly outweigh the unsupported older Jacob tradition. Earlier ancestors of elder Durs and the exact mother of Andreas still require further archival verification.",
+      "sources": [
+        {
+          "label": "Hanspeter Jecker, Swiss Anabaptist History Association, 2016, archival research distinguishing the two Durs Aebi men",
+          "url": "https://www.mennonitica.ch/durs-aebi-alias-theodorus-eby-von-sumiswald/"
+        },
+        {
+          "label": "Sumiswald church register indexed baptism, 8 April 1666, DGS004758464 image547, KB2 p489",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JD-D6SJ"
+        },
+        {
+          "label": "Sumiswald church register indexed marriage Andreas Aebi and Elsbeth Blatti, 11 March 1652",
+          "url": "https://www.familysearch.org/ark:/61903/1:1:66JV-W71M"
+        },
+        {
+          "label": "Andreas Aebi research profile citing 1671 refugee list and 1683 Trachselwald estate response",
+          "url": "https://www.wikitree.com/wiki/Aebi-24"
+        },
+        {
+          "label": "Durs Aebi elder profile, archival source and family research citations",
+          "url": "https://www.wikitree.com/wiki/Aebi-14"
+        },
+        {
+          "label": "Global Anabaptist Mennonite Encyclopedia, Eby family history",
+          "url": "https://gameo.org/index.php?title=Eby_%28Ebi%2C_Ebie%2C_Uebi%2C_Aby%2C_Aebi%2C_Eaby%2C_Ebee%29_family"
+        },
+        {
+          "label": "Global Anabaptist Mennonite Encyclopedia, Peter Eby",
+          "url": "https://gameo.org/index.php?title=Eby%2C_Peter_%281765-1843%29"
         }
       ]
     }

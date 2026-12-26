@@ -1062,5 +1062,54 @@
     40.3518,
     -76.1344,
     "Town"
+  ],
+  [
+    "württemberg|wurttemberg|wuerttemberg",
+    "Württemberg, southwestern Germany (historical region)",
+    48.7,
+    9.2,
+    "Region"
+  ],
+  [
+    "webenheim",
+    "Webenheim, Saarland, Germany",
+    49.2417,
+    7.273,
+    "Town"
+  ],
+  [
+    "mimbach",
+    "Mimbach, Saarland, Germany",
+    49.2271,
+    7.2675,
+    "Town"
+  ],
+  [
+    "sumiswald",
+    "Sumiswald, Bern, Switzerland",
+    47.02747,
+    7.74526,
+    "Town"
+  ],
+  [
+    "ehrstadt|ehrstädt",
+    "Ehrstädt, Sinsheim, Germany",
+    49.24294,
+    8.98226,
+    "Town"
+  ],
+  [
+    "helmstadt-bargen|helmstadt",
+    "Helmstadt-Bargen, Kraichgau, Germany",
+    49.32583,
+    8.97611,
+    "Town"
+  ],
+  [
+    "kraichgau",
+    "Kraichgau, southwestern Germany",
+    49.2,
+    8.8,
+    "Region"
   ]
 ]

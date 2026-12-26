@@ -11869,7 +11869,7 @@
         "alan_souders",
         "marilyn_grube"
       ],
-      "note": "Liam identifies Mona as his mother, Marilyn as her mother and Alan Souders as her probable father. The 1972 Lancaster marriage index corroborates the Alan–Marilyn couple.",
+      "note": "Liam identifies Mona as his mother, Marilyn Grube as her mother and Alan Souders as her father. All three direct family relationships are user-confirmed; the 1972 marriage index corroborates the Alan–Marilyn couple.",
       "sources": [
         {
           "label": "Lancaster County original marriage license index, Alan R Souders and Marilyn E Grube, 1972, M-11 license 6419",
@@ -11880,18 +11880,18 @@
       "branch": "Direct"
     },
     "alan_souders": {
-      "name": "Alan R. Souders (probable father)",
+      "name": "Alan R. Souders",
       "years": "",
       "place": "Pennsylvania",
       "parents": [],
-      "note": "Liam identifies Alan as his probable maternal grandfather; the original Lancaster County 1972 marriage index corroborates Alan R. Souders and Marilyn E. Grube as spouses. Marriage alone does not establish paternity; primary evidence remains wanted.",
+      "note": "Liam explicitly confirms Alan as his maternal grandfather. The original Lancaster County 1972 marriage license index corroborates Alan R. Souders and Marilyn E. Grube as spouses. Earlier ancestry remains under investigation.",
       "sources": [
         {
           "label": "Lancaster County original marriage license index, Alan R Souders and Marilyn E Grube, 1972, M-11 license 6419",
           "url": "https://prison.co.lancaster.pa.us/DocumentCenter/View/15251/Groom-Index-S-Z-1952-1972?bidId=#page=92"
         }
       ],
-      "status": "provisional",
+      "status": "confirmed",
       "branch": "Souders"
     },
     "marilyn_grube": {
@@ -13081,7 +13081,7 @@
     },
     {
       "title": "Souders–Grube: maternal grandparents identified in county index",
-      "note": "Liam supplies mother Mona, grandmother Marilyn Grube and probable grandfather Alan Souders. Original Lancaster County marriage index names Alan R Souders and Marilyn E Grube in 1972, license 6419 Book M-11. Research deceased ancestors through public historical records; marriage proves spouse pair, not paternity by itself. Exact full license may supply parents; Lancaster County Archives describes paid copies under Book/License reference, so not requested under current free-sources-only instruction. Seek free wedding announcement or historical yearbook first.",
+      "note": "Liam supplies mother Mona, grandmother Marilyn Grube and grandfather Alan Souders. Original Lancaster County marriage index names Alan R Souders and Marilyn E Grube in 1972, license 6419 Book M-11. All direct relationships are user-confirmed; research deceased ancestors through public historical records. Exact full license may supply parents; Lancaster County Archives describes paid copies under Book/License reference, so not requested under current free-sources-only instruction. Seek free wedding announcement or historical yearbook first.",
       "sources": [
         {
           "label": "Lancaster County original marriage license index, Alan R Souders and Marilyn E Grube, 1972, M-11 license 6419",

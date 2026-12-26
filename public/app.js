@@ -1,6 +1,6 @@
-(() => {
+export function initTree(F) {
 "use strict";
-const F=window.FAMILY, $=id=>document.getElementById(id);
+const $=id=>document.getElementById(id);
 if(!F || !F.people || !F.people[F.root]){
   $("tree").innerHTML='<div class="error">Family records have not loaded. Please refresh the page.</div>';
   return;
@@ -309,7 +309,7 @@ function jump(id,interactive){
   if(btn)btn.focus({preventScroll:true});
   select(id,interactive);
 }
-window.FAMILY_TREE_SHOW_PROFILE=id=>jump(id,true);
+
 function hideSearch(){$("results").classList.remove("show");$("search").setAttribute("aria-expanded","false");}
 function search(){
   const q=$("search").value.trim().toLowerCase();
@@ -354,4 +354,5 @@ if(leads.length){
   leads.forEach(l=>{const card=el("article","lead");card.append(badge("provisional"),el("h3","",l.title),el("p","",asText(l.note)));if(l.sources?.length)card.append(safeSources(l.sources));$("leadList").append(card);});
 }
 renderTree();renderDetail();
-})();
+return {showProfile:id=>jump(id,true)};
+}

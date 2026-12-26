@@ -1,14 +1,14 @@
-(()=>{
+export function initMap(F, gazetteer, showProfile) {
 "use strict";
-const F=window.FAMILY, $=id=>document.getElementById(id);
-if(!F?.people||!window.ORIGIN_GAZETTEER)return;
+const $=id=>document.getElementById(id);
+if(!F?.people||!Array.isArray(gazetteer))throw new Error("Map data is unavailable.");
 const people=F.people, viewport=$("originsViewport"), markerLayer=$("mapMarkers"), art=$("worldArt"), selection=$("mapSelection");
 const captions={confirmed:"Confirmed",supported:"Supported",provisional:"Provisional"};
 const score={confirmed:2,supported:1,provisional:0};
 const asText=x=>x==null?"":Array.isArray(x)?x.join(" / "):String(x);
 const el=(tag,cls,txt)=>{const e=document.createElement(tag);if(cls)e.className=cls;if(txt!=null)e.textContent=txt;return e;};
 const normal=x=>asText(x).toLowerCase().normalize("NFD").replace(/[\u0300-\u036f]/g,"").replace(/ß/g,"ss").trim();
-const gaz=window.ORIGIN_GAZETTEER.map(([aliases,label,lat,lon,precision])=>({aliases:aliases.split("|").map(normal),label,lat,lon,precision,key:label}));
+const gaz=gazetteer.map(([aliases,label,lat,lon,precision])=>({aliases:aliases.split("|").map(normal),label,lat,lon,precision,key:label}));
 // Geographic places are matched only on the first recorded place. Multiple named
 // places may reflect migration, a range, or uncertainty; we do NOT infer sequence.
 const starts=(str,alias)=>str===alias||(str.startsWith(alias)&&/^[\s,;(:-]/.test(str.slice(alias.length)));
@@ -148,7 +148,7 @@ function sourceLink(s){
 function badge(status){return el("span","badge "+status,captions[status]);}
 function profileButton(entry){
   const b=el("button","map-profile-link","View tree profile");b.type="button";
-  b.addEventListener("click",()=>{setView("tree");requestAnimationFrame(()=>window.FAMILY_TREE_SHOW_PROFILE?.(entry.id));});
+  b.addEventListener("click",()=>{setView("tree");requestAnimationFrame(()=>showProfile?.(entry.id));});
   return b;
 }
 function renderLocation(group,expanded){
@@ -270,5 +270,5 @@ function setView(view){
   }
 }
 $("treeTab").addEventListener("click",()=>setView("tree"));$("mapTab").addEventListener("click",()=>setView("map"));
-window.ORIGIN_MAP={matchPlace,groups,unmapped,best,setView}; // local helpers for maintenance/test; no network calls
-})();
+return {matchPlace,groups,unmapped,best,setView}; // local controller; no external network calls
+}

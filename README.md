@@ -24,12 +24,14 @@ The contents of `public/` are ready to serve from any static web server. Point t
 
 | File | Purpose |
 |---|---|
-| `public/data.js` | Ancestors, parent connections, dates, notes, sources, confidence levels, and research leads. |
-| `public/index.html`, `public/app.js` | Family tree interface and profile navigation. |
-| `public/map-places.js` | Local place aliases, approximate coordinates, and precision labels. Add a new row to map a newly researched town or region. |
+| `public/family.json` | Ancestors, parent connections, dates, notes, sources, confidence levels, and research leads. |
+| `public/index.html`, `public/main.js`, `public/app.js` | Family data loader, tree interface and profile navigation. |
+| `public/map-places.json` | Local place aliases, approximate coordinates, and precision labels. Add a new row to map a newly researched town or region. |
 | `public/map.js`, `public/map.css` | Origins map, filtering, clustering and controls. |
 | `public/world-land.svg` | Bundled world outline. |
 | `public/*.png`, `public/*.jpg` | Local digitized record images linked from profiles. |
+
+Family records and locality coordinates are ordinary JSON files, separate from executable code. Edit `public/family.json` directly; preserve valid JSON (quoted keys, no comments or trailing commas). `public/main.js` loads both JSON files over same-origin HTTP, so start the local server instead of opening `index.html` as a file.
 
 Keep person IDs stable when editing data; parent links refer to those IDs. Preserve evidence levels so documented connections stay distinguishable from provisional research. Record source links with each profile, and keep images alongside the web assets if used as relative links.
 

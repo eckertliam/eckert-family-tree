@@ -64,6 +64,12 @@
 }
 @media(max-width:750px){.branch-bar button{flex:1 0 auto;min-width:100px;min-height:42px;white-space:normal}}
 @media(prefers-reduced-motion:reduce){*{scroll-behavior:auto!important;transition:none!important}}
+[hidden]{display:none!important}
+.archive-loading{max-width:700px;margin:1.5rem auto;padding:1.25rem 1.4rem;background:var(--card);border:1px solid var(--line);border-radius:12px;box-shadow:var(--shadow);line-height:1.5}
+.archive-loading strong{font-family:var(--serif);font-size:1.35rem;color:var(--deep)}
+.archive-loading p{color:var(--muted);margin:.4rem 0}
+.archive-loading button{margin-top:.5rem;padding:.55rem .9rem;min-height:42px;border:1px solid #cad6c7;border-radius:8px;background:#eff3e9;font-weight:650}
+@media(max-width:750px){.archive-loading{margin:1rem .8rem}}
 </style>
 <link rel="stylesheet" href="map.css">
 </head>
@@ -76,7 +82,13 @@
 <div class="stats" aria-label="Archive summary"><div><strong id="statCount">—</strong><small>People recorded</small></div><div><strong id="statGen">—</strong><small>Generations mapped</small></div><div><strong id="statEra">—</strong><small>Earliest supported birth</small></div></div>
 </div>
 </header>
-<main>
+<section id="archiveLoading" class="archive-loading" aria-live="polite">
+  <strong id="archiveLoadTitle">Loading your family archive…</strong>
+  <p id="archiveLoadMessage">Reading the family records and location data.</p>
+  <button type="button" id="archiveRetry" hidden>Retry</button>
+</section>
+<noscript><p class="archive-loading">JavaScript is required to load and explore the family archive.</p></noscript>
+<main id="archiveMain" hidden>
 <nav class="archive-tabs" aria-label="Family archive views">
   <button type="button" id="treeTab" aria-controls="treeView" aria-pressed="true">Family tree</button>
   <button type="button" id="mapTab" aria-controls="mapView" aria-pressed="false">Origins map</button>
@@ -141,9 +153,6 @@
 </section>
 </main>
 <div id="backdrop" class="backdrop" aria-hidden="true"></div>
-<script src="data.js"></script>
-<script src="app.js"></script>
-<script src="map-places.js"></script>
-<script src="map.js"></script>
+<script type="module" src="main.js"></script>
 </body>
 </html>
